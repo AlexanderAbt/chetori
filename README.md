@@ -1,0 +1,63 @@
+# Goftogu – Persisch sprechen
+
+Eine kleine Web-App (PWA) zum Lernen von **gesprochenem Teheraner Alltagspersisch** – nach dem Babbel-Prinzip:
+kurze Lektionen zu Alltagssituationen, neue Wörter mit Audio, dann Sätze und ein Abschlussdialog,
+Grammatik nur in kurzen Tipps, Übungen (Lückentext, Reihenfolge, Zuordnen, Nachsprechen) und
+Wiederholung mit Spaced Repetition. Angezeigt wird nur die Umschrift, keine persische Schrift, keine Bilder.
+
+- Läuft auf GitHub Pages, offline nutzbar, auf dem iPhone über „Zum Home-Bildschirm“.
+- Audio: ElevenLabs v3, einmalig erzeugt und als MP3 im Repo gespeichert.
+- Fortschritt: wird über eine Datei in einem **privaten** GitHub-Repo zwischen Mac und iPhone synchronisiert.
+  Der Zugangsschlüssel wird nur im Speicher des jeweiligen Geräts abgelegt, nie im Code.
+
+## Aufbau
+
+| Pfad | Inhalt |
+| --- | --- |
+| `content/course.js` | Alle Lektionen, Wörter, Sätze, Dialoge, Tipps (hier wird Inhalt gepflegt) |
+| `js/steps.js` | Baut aus einer Lektion die Übungsabfolge |
+| `js/lesson.js`, `js/review.js` | Lektions-Player und Wiederholung |
+| `js/srs.js` | Spaced Repetition (vereinfachtes SM-2) |
+| `js/sync.js`, `js/store.js` | Fortschritt lokal + GitHub-Synchronisation |
+| `sw.js` | Service Worker (offline, Audio-Cache) |
+| `audio/` | Generierte Aufnahmen + `index.json` |
+| `tools/generate-audio.mjs` | Audio in Etappen erzeugen |
+| `tools/validate.mjs` | Inhalte prüfen |
+
+## Audio erzeugen (in Etappen)
+
+Der ganze Kurs braucht rund 3.000 ElevenLabs-Credits (v3 ≈ 1 Credit pro Zeichen). Das Skript
+fragt dein Restguthaben ab und hört rechtzeitig auf; beim nächsten Lauf macht es dort weiter.
+
+1. ElevenLabs-API-Schlüssel anlegen (Berechtigungen: *Text to Speech*, *User: Read*) und einmalig
+   im macOS-Schlüsselbund speichern – das Kommando fragt ihn verdeckt ab:
+   ```sh
+   security add-generic-password -a "$USER" -s elevenlabs-api -w
+   ```
+2. Stimmen in `tools/voices.json` eintragen (`f` = weiblich, `m` = männlich).
+   **Achtung Free-Plan:** Stimmen aus der Voice Library sind per API nur in bezahlten Plänen nutzbar.
+   Nimm selbst designte Stimmen (Voice Design, z. B. „Teheraner Sprecherin, Mitte 30, freundlich, klar,
+   Alltagston“) – die gehören dir und funktionieren per API.
+3. Probe hören, dann loslegen:
+   ```sh
+   node tools/generate-audio.mjs --test && afplay tools/probe-f.mp3
+   node tools/generate-audio.mjs --dry-run
+   node tools/generate-audio.mjs --push
+   ```
+
+Weitere Optionen: `--lessons 1-3`, `--budget 1500`, `--redo l03`, `--redo flagged`
+(neu erzeugen, was du in der App mit „Audio klingt falsch“ markiert hast), `--prune`.
+
+## Inhalte ändern
+
+`content/course.js` bearbeiten, dann `node tools/validate.mjs`. Das Feld `fa` (persische Schrift in
+Umgangssprache-Schreibung) dient nur der Sprachausgabe; ändert es sich, wird die Aufnahme beim
+nächsten Lauf neu erzeugt.
+
+## Synchronisation einrichten
+
+1. Privates Repo `goftogu-fortschritt` (existiert schon).
+2. Fine-grained Token: github.com → Settings → Developer settings → Fine-grained tokens →
+   nur dieses Repo, Berechtigung **Contents: Read and write**.
+3. In der App unter *Einstellungen* einfügen – einmal auf dem Mac, einmal auf dem iPhone
+   (in der Home-Bildschirm-App, nicht in Safari).

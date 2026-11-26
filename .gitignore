@@ -1,0 +1,5 @@
+tools/probe-*.mp3
+.DS_Store
+node_modules/
+*.local.json
+.env

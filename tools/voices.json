@@ -1,0 +1,11 @@
+{
+  "model": "eleven_v3",
+  "language_code": "fa",
+  "stability": 0.5,
+  "format": "mp3_44100_64",
+  "progressRepo": "goftogu-fortschritt",
+  "voices": {
+    "f": { "id": "HIER_VOICE_ID_WEIBLICH", "name": "weiblich, Teheran" },
+    "m": { "id": "HIER_VOICE_ID_MAENNLICH", "name": "männlich, Teheran" }
+  }
+}
