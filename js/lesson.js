@@ -326,7 +326,7 @@ export function runLesson(root, lesson, course, { onExit, onNext }) {
       const d = lesson.dialog;
       stage.innerHTML = `
         <div class="kicker">Jetzt bist du dran</div>
-        <p class="hint">Du bist <b>${esc(d.names[d.learner])}</b>. Wähle, was du sagst – und sprich es laut mit.</p>
+        <p class="hint">${roleHint(d.names[d.learner])} Wähle, was du sagst – und sprich es laut mit.</p>
         <div class="chat"></div>
         <div class="opts role-opts"></div>`;
       const chat = stage.querySelector('.chat');
@@ -477,6 +477,12 @@ export function runLesson(root, lesson, course, { onExit, onNext }) {
   }
 
   show();
+}
+
+function roleHint(name) {
+  const m = /\(([^)]+)\)/.exec(name);
+  if (m) return `Du bist <b>${esc(m[1])}</b>.`;
+  return name === 'Du' ? 'Du sprichst die rechte Seite.' : `Du bist <b>${esc(name)}</b>.`;
 }
 
 export function shake(el) {
