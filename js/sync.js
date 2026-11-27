@@ -3,12 +3,12 @@
 import * as store from './store.js';
 import { canonical } from './util.js';
 
-const CKEY = 'goftogu.sync.v1';
+const CKEY = 'chetori.sync.v1';
 const API = 'https://api.github.com';
 const FILE = 'progress.json';
 
 export function getCfg() {
-  try { return { repo: 'goftogu-fortschritt', owner: '', token: '', ...JSON.parse(localStorage.getItem(CKEY) || '{}') }; } catch { return { repo: 'goftogu-fortschritt', owner: '', token: '' }; }
+  try { return { repo: 'chetori-fortschritt', owner: '', token: '', ...JSON.parse(localStorage.getItem(CKEY) || '{}') }; } catch { return { repo: 'chetori-fortschritt', owner: '', token: '' }; }
 }
 export function setCfg(patch) {
   const c = { ...getCfg(), ...patch };

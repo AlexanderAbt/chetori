@@ -2,12 +2,13 @@
 // App-Dateien: sofort aus dem Cache, im Hintergrund aktualisieren (beim nächsten Start neu).
 // audio/index.json: Netz zuerst (damit neue Aufnahmen sofort auftauchen), offline aus dem Cache.
 // Aufnahmen: Cache zuerst (Dateinamen ändern sich, wenn eine Aufnahme neu erzeugt wird).
-const SHELL = 'goftogu-shell-v1';
-const AUDIO = 'goftogu-audio';
+const SHELL = 'chetori-shell-v2';
+const AUDIO = 'chetori-audio';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/app.js', 'js/util.js', 'js/steps.js', 'js/srs.js', 'js/store.js', 'js/sync.js',
   'js/audio.js', 'js/lesson.js', 'js/review.js', 'js/icons.js', 'content/course.js',
+  ...Array.from({ length: 10 }, (_, i) => `content/lessons/u${String(i + 1).padStart(2, '0')}.js`),
   'audio/index.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png',
 ];
 

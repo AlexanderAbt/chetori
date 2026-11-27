@@ -4,10 +4,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 OUT = Path(__file__).resolve().parent.parent / "icons"
-TEAL = (13, 124, 122)
-TEAL_DARK = (9, 92, 90)
+TEAL = (48, 72, 201)
+TEAL_DARK = (37, 56, 166)
 WHITE = (255, 255, 255)
-GOLD = (233, 178, 76)
+GOLD = (242, 169, 59)
 
 
 def draw_icon(size: int, maskable: bool = False, rounded: bool = False) -> Image.Image:

@@ -1,6 +1,12 @@
 #!/usr/bin/env node
 // Prüft die Kursinhalte und baut testweise jede Lektion.  node tools/validate.mjs
-import { lessons, units, sounds } from '../content/course.js';
+import { pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
+
+const fileArg = process.argv.includes('--file') ? process.argv[process.argv.indexOf('--file') + 1] : null;
+const course = await import('../content/course.js').catch((e) => (fileArg ? { units: [], sounds: [], lessons: [] } : Promise.reject(e)));
+const { units, sounds } = course;
+const lessons = fileArg ? (await import(pathToFileURL(resolve(fileArg)).href)).default : course.lessons;
 import { lessonItems, buildSteps, audioItems } from '../js/steps.js';
 import { norm, tokens } from '../js/util.js';
 
@@ -12,7 +18,21 @@ const ids = new Set();
 for (const l of lessons) {
   if (ids.has(l.id)) err(`doppelte Lektion ${l.id}`);
   ids.add(l.id);
-  if (!units.find((u) => u.id === l.unit)) err(`${l.id}: unbekannte Unit ${l.unit}`);
+  if (!fileArg && !units.find((u) => u.id === l.unit)) err(`${l.id}: unbekannte Unit ${l.unit}`);
+  if (!/^l\d{2,3}$/.test(l.id)) err(`${l.id}: Lektions-ID muss l13 … l100 heißen`);
+  if (!l.title || !l.subtitle || !l.intro) err(`${l.id}: title/subtitle/intro fehlt`);
+  if (l.words.length < 4) err(`${l.id}: zu wenige Wörter (${l.words.length})`);
+  if (l.sentences.length < 4) err(`${l.id}: zu wenige Sätze (${l.sentences.length})`);
+  if (l.dialog.lines.length < 5) err(`${l.id}: Dialog zu kurz`);
+  if (l.dialog.lines.filter((x) => x.s === l.dialog.learner).length < 2) err(`${l.id}: Lerner hat < 2 Dialogzeilen`);
+  for (const x of l.dialog.lines) if (!l.dialog.voices[x.s] || !l.dialog.names[x.s]) err(`${l.id}: Sprecher ${x.s} ohne Stimme/Namen`);
+  for (const s of l.sentences) if (!s.gap) err(`${l.id}: Satz ohne gap: ${s.t}`);
+  for (const it of [...l.words, ...l.sentences, ...l.dialog.lines]) {
+    if (/\d/.test(it.fa || '')) err(`${l.id}: Ziffern in fa (ausschreiben): ${it.t}`);
+    if (/[\u0660-\u0669\u06F0-\u06F9]/.test(it.fa || '')) err(`${l.id}: persische Ziffern in fa: ${it.t}`);
+    if (/[A-Za-z]/.test(it.fa || '')) err(`${l.id}: lateinische Buchstaben in fa: ${it.t}`);
+    if (/'/.test(it.t)) err(`${l.id}: gerader Apostroph in t (bitte ’ verwenden): ${it.t}`);
+  }
   const { words, sentences, lines } = lessonItems(l);
   for (const it of [...words, ...sentences, ...lines]) {
     if (!it.t || !it.fa || !it.de) err(`${it.key}: t/fa/de fehlt`);
@@ -44,7 +64,7 @@ for (const l of lessons) {
 }
 
 const allWords = new Set(lessons.flatMap((l) => l.words.map((w) => w.t)));
-for (const s of sounds) for (const e of s.ex) if (!allWords.has(e)) err(`Aussprache „${s.sym}“: Beispiel „${e}“ ist kein Kurswort`);
+if (!fileArg) for (const s of sounds) for (const e of s.ex) if (!allWords.has(e)) err(`Aussprache „${s.sym}“: Beispiel „${e}“ ist kein Kurswort`);
 
 const items = audioItems(lessons);
 const chars = items.reduce((a, x) => a + x.fa.length, 0);

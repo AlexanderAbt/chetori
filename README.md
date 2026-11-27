@@ -1,4 +1,4 @@
-# Goftogu – Persisch sprechen
+# Chetori – Persisch, wie man es spricht
 
 Eine kleine Web-App (PWA) zum Lernen von **gesprochenem Teheraner Alltagspersisch** – nach dem Babbel-Prinzip:
 kurze Lektionen zu Alltagssituationen, neue Wörter mit Audio, dann Sätze und ein Abschlussdialog,
@@ -14,7 +14,8 @@ Wiederholung mit Spaced Repetition. Angezeigt wird nur die Umschrift, keine pers
 
 | Pfad | Inhalt |
 | --- | --- |
-| `content/course.js` | Alle Lektionen, Wörter, Sätze, Dialoge, Tipps (hier wird Inhalt gepflegt) |
+| `content/lessons/uXX.js` | 10 Einheiten mit je 10 Lektionen (A1: 1–50, A2: 51–100) |
+| `content/course.js` | Einheiten, Aussprache-Seite |
 | `js/steps.js` | Baut aus einer Lektion die Übungsabfolge |
 | `js/lesson.js`, `js/review.js` | Lektions-Player und Wiederholung |
 | `js/srs.js` | Spaced Repetition (vereinfachtes SM-2) |
@@ -26,7 +27,7 @@ Wiederholung mit Spaced Repetition. Angezeigt wird nur die Umschrift, keine pers
 
 ## Audio erzeugen (in Etappen)
 
-Der ganze Kurs braucht rund 3.000 ElevenLabs-Credits (v3 ≈ 1 Credit pro Zeichen). Das Skript
+Der ganze Kurs (100 Lektionen, A1–A2, 2.560 Aufnahmen) braucht knapp 50.000 ElevenLabs-Credits (v3 ≈ 1 Credit pro Zeichen), mit Puffer für Neuaufnahmen rund 57.000. Das Skript
 fragt dein Restguthaben ab und hört rechtzeitig auf; beim nächsten Lauf macht es dort weiter.
 
 1. ElevenLabs-API-Schlüssel anlegen (Berechtigungen: *Text to Speech*, *User: Read*) und einmalig
@@ -35,9 +36,8 @@ fragt dein Restguthaben ab und hört rechtzeitig auf; beim nächsten Lauf macht 
    security add-generic-password -a "$USER" -s elevenlabs-api -w
    ```
 2. Stimmen in `tools/voices.json` eintragen (`f` = weiblich, `m` = männlich).
-   **Achtung Free-Plan:** Stimmen aus der Voice Library sind per API nur in bezahlten Plänen nutzbar.
-   Nimm selbst designte Stimmen (Voice Design, z. B. „Teheraner Sprecherin, Mitte 30, freundlich, klar,
-   Alltagston“) – die gehören dir und funktionieren per API.
+   Mit einem bezahlten Plan gehen Stimmen aus der Voice Library (z. B. native Teheraner Sprecher).
+   Im Free-Plan nur selbst designte Stimmen. Stimmen mit Credit-Multiplikator vermeiden.
 3. Probe hören, dann loslegen:
    ```sh
    node tools/generate-audio.mjs --test && afplay tools/probe-f.mp3
@@ -50,13 +50,13 @@ Weitere Optionen: `--lessons 1-3`, `--budget 1500`, `--redo l03`, `--redo flagge
 
 ## Inhalte ändern
 
-`content/course.js` bearbeiten, dann `node tools/validate.mjs`. Das Feld `fa` (persische Schrift in
+Lektionen stehen in `content/lessons/u01.js` … `u10.js` (Lehrplan: `content/syllabus.md`, Regeln: `content/README-inhalte.md`). Nach Änderungen `node tools/validate.mjs`. Das Feld `fa` (persische Schrift in
 Umgangssprache-Schreibung) dient nur der Sprachausgabe; ändert es sich, wird die Aufnahme beim
 nächsten Lauf neu erzeugt.
 
 ## Synchronisation einrichten
 
-1. Privates Repo `goftogu-fortschritt` (existiert schon).
+1. Privates Repo `chetori-fortschritt` (existiert schon).
 2. Fine-grained Token: github.com → Settings → Developer settings → Fine-grained tokens →
    nur dieses Repo, Berechtigung **Contents: Read and write**.
 3. In der App unter *Einstellungen* einfügen – einmal auf dem Mac, einmal auf dem iPhone

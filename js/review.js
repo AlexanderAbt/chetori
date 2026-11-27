@@ -3,52 +3,58 @@ import { esc, shuffle, pickDistinct } from './util.js';
 import * as audio from './audio.js';
 import * as store from './store.js';
 import { grade, previewLabel, newCard } from './srs.js';
-import { icon } from './icons.js';
+import { icon, spk } from './icons.js';
 
 export function runReview(root, cardMap, { keys, extra = false, onExit }) {
   const queue = keys.map((k) => ({ key: k, again: 0 })).filter((q) => cardMap.has(q.key));
   const pool = [...cardMap.values()].filter((it) => store.state.cards[it.key]);
   const total = queue.length;
+  const started = Date.now();
   let done = 0;
   let right = 0;
-  let tok = 0;
 
   root.innerHTML = `
     <div class="player">
       <header class="p-top">
-        <button class="icon-btn" data-exit aria-label="Wiederholung beenden">${icon('close')}</button>
+        <button class="x" data-exit aria-label="Wiederholung beenden">${icon('close')}</button>
         <div class="bar"><i></i></div>
         <span class="count"></span>
       </header>
-      <main class="stage"></main>
-      <footer class="p-foot"></footer>
+      <main class="stage"><div class="stage-in"></div></main>
+      <footer class="p-foot"><div class="p-foot-in"></div></footer>
     </div>`;
-  const stage = root.querySelector('.stage');
-  const foot = root.querySelector('.p-foot');
+  const stage = root.querySelector('.stage-in');
+  const footer = root.querySelector('.p-foot');
+  const foot = root.querySelector('.p-foot-in');
   const bar = root.querySelector('.bar i');
   const count = root.querySelector('.count');
-  const exit = () => { tok++; audio.stop(); document.removeEventListener('keydown', onKey); store.save(); onExit(); };
+  const exit = () => { audio.stop(); document.removeEventListener('keydown', onKey); store.save(); onExit(); };
   root.querySelector('[data-exit]').onclick = exit;
 
   const onKey = (e) => {
-    if (e.key === 'Enter' || e.key === ' ') {
+    if (e.key === 'Enter') {
       const b = foot.querySelector('.btn.primary:not([disabled])');
       if (b) { e.preventDefault(); b.click(); }
     } else if (/^[1-4]$/.test(e.key)) {
       const b = root.querySelectorAll('[data-opt]:not([disabled]), [data-g]')[+e.key - 1];
       if (b) b.click();
+    } else if (e.key === ' ') {
+      const b = stage.querySelector('.spk[data-main]');
+      if (b) { e.preventDefault(); b.click(); }
     }
   };
   document.addEventListener('keydown', onKey);
 
-  const rate = () => store.settings().rate;
-  const say = (it, slow) => audio.play(it.fa, it.voice, { rate: slow ? 0.7 : rate() });
+  function say(it, btn) {
+    const p = audio.play(it.fa, it.voice, { rate: store.settings().rate });
+    if (btn) { btn.classList.add('playing'); p.then((r) => { btn.classList.remove('playing'); if (r.missing) btn.classList.add('missing'); }); }
+    return p;
+  }
 
   function apply(key, g) {
     if (g >= 3) right++;
     if (extra) return;
-    const c = store.state.cards[key] || newCard();
-    store.state.cards[key] = grade(c, g);
+    store.state.cards[key] = grade(store.state.cards[key] || newCard(), g);
     if (g === 1) {
       const q = queue.find((x) => x.key === key);
       if (!q || q.again < 1) queue.push({ key, again: 1 });
@@ -57,84 +63,81 @@ export function runReview(root, cardMap, { keys, extra = false, onExit }) {
   }
 
   function nextCard() {
-    tok++;
     audio.stop();
     const q = queue.shift();
     bar.style.width = `${Math.round((done / Math.max(1, total)) * 100)}%`;
-    count.textContent = `${Math.min(done + 1, total)}/${total}`;
+    count.textContent = `${Math.min(done + 1, total)} / ${total}`;
     if (!q) return finish();
     const it = cardMap.get(q.key);
-    const canListen = audio.has(it.fa, it.voice);
-    if (canListen && Math.random() < 0.45) listen(it, q); else recall(it, q);
+    if (audio.has(it.fa, it.voice) && Math.random() < 0.45) listen(it, q); else recall(it, q);
+  }
+
+  function setFoot(kind, html) {
+    footer.className = `p-foot ${kind}`;
+    foot.innerHTML = html;
   }
 
   function listen(it, q) {
-    const distract = pickDistinct(pool.filter((x) => x.key !== it.key), 3, [it.de], (x) => x.de);
-    const options = shuffle([it, ...distract]);
-    stage.className = 'stage';
+    const options = shuffle([it, ...pickDistinct(pool.filter((x) => x.key !== it.key), 3, [it.de], (x) => x.de)]);
     stage.innerHTML = `
-      <div class="kicker">Hör zu – was bedeutet das?</div>
-      <button class="big-play" data-replay>${icon('play')}</button>
-      <div class="opts">${options.map((o, i) => `<button class="opt" data-opt="${i}">${esc(o.de)}</button>`).join('')}</div>`;
-    foot.className = 'p-foot'; foot.innerHTML = '';
-    stage.querySelector('[data-replay]').onclick = () => say(it);
-    say(it);
+      <p class="prompt">Hör zu – was bedeutet das?</p>
+      <div class="listen-hero">${spk('data-main')}</div>
+      <div class="opts">${options.map((o, i) => `<button class="opt" data-opt="${i}"><span class="k">${i + 1}</span>${esc(o.de)}</button>`).join('')}</div>`;
+    setFoot('hidden', '<button class="btn primary wide" disabled>Weiter</button>');
+    const main = stage.querySelector('.spk[data-main]');
+    main.onclick = () => say(it, main);
+    say(it, main);
     stage.querySelectorAll('[data-opt]').forEach((b) => {
       b.onclick = () => {
         const ok = options[+b.dataset.opt] === it;
         stage.querySelectorAll('[data-opt]').forEach((x) => { x.disabled = true; if (options[+x.dataset.opt] === it) x.classList.add('ok'); });
         if (!ok) b.classList.add('bad');
-        stage.insertAdjacentHTML('beforeend', `<div class="reveal"><div class="phrase sm">${esc(it.t)}</div></div>`);
         apply(q.key, ok ? 3 : 1);
-        done += q.again ? 0 : 1;
-        say(it);
-        foot.className = `p-foot ${ok ? 'ok' : 'bad'}`;
-        foot.innerHTML = `<div class="fb">${icon(ok ? 'check' : 'close')} <b>${ok ? 'Richtig!' : `${esc(it.t)} = ${esc(it.de)}`}</b></div><button class="btn primary wide">Weiter</button>`;
-        foot.querySelector('button').onclick = nextCard;
+        if (!q.again) done++;
+        say(it, main);
+        setFoot(ok ? 'ok' : 'bad', `<div class="fb"><div class="fb-ic">${icon(ok ? 'check' : 'close')}</div><div class="fb-t"><b>${ok ? 'Richtig!' : 'Nicht ganz'}</b><span><b style="display:inline;font-size:1rem;color:var(--ink)">${esc(it.t)}</b> = ${esc(it.de)}</span></div></div><button class="btn primary wide">Weiter</button>`);
+        foot.querySelector('.btn').onclick = nextCard;
       };
     });
   }
 
   function recall(it, q) {
     const card = store.state.cards[q.key] || newCard();
-    stage.className = 'stage';
     stage.innerHTML = `
-      <div class="kicker">Wie sagt man auf Persisch?</div>
-      <div class="meaning big">${esc(it.de)}</div>
-      <p class="hint">Sag es laut. Dann deck auf und vergleiche.</p>
-      <div class="reveal" hidden>
-        <button class="phrase" data-replay>${esc(it.t)}</button>
-        ${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}
-        ${it.formal ? `<div class="formal"><span class="tag">Förmlich</span><b>${esc(it.formal)}</b></div>` : ''}
+      <p class="prompt">Wie sagt man das auf Persisch? Sag es laut.</p>
+      <p class="trans big">${esc(it.de)}</p>
+      <div class="reveal" hidden style="margin-top:28px">
+        <div class="phrase-row">${spk('data-main', 'lg')}<div class="phrase ${it.kind === 's' ? 'md' : ''}">${esc(it.t)}</div></div>
+        ${it.note ? `<div class="info"><div class="note"><div class="note-h">${icon('bulb')} Gut zu wissen</div>${esc(it.note)}</div></div>` : ''}
       </div>`;
-    foot.className = 'p-foot next';
-    foot.innerHTML = `<button class="btn primary wide">${icon('eye')} Aufdecken</button>`;
-    foot.querySelector('button').onclick = () => {
+    setFoot('', `<button class="btn secondary wide">${icon('eye')} Aufdecken</button>`);
+    foot.querySelector('.btn').onclick = () => {
       stage.querySelector('.reveal').hidden = false;
-      stage.querySelector('[data-replay]').onclick = () => say(it);
-      say(it);
+      const main = stage.querySelector('.spk[data-main]');
+      main.onclick = () => say(it, main);
+      say(it, main);
       const labels = ['Nochmal', 'Schwer', 'Gut', 'Leicht'];
-      foot.className = 'p-foot grade';
-      foot.innerHTML = `<p class="g-q">Wie gut wusstest du es?</p><div class="grades">${labels.map((l, i) => `
-        <button class="g g${i + 1}" data-g="${i + 1}"><b>${l}</b><small>${extra ? '' : previewLabel(card, i + 1)}</small></button>`).join('')}</div>`;
+      setFoot('', `<p class="grade-q">Wie gut wusstest du es?</p><div class="grades">${labels.map((l, i) => `
+        <button class="g g${i + 1}" data-g="${i + 1}">${l}<small>${extra ? '' : previewLabel(card, i + 1)}</small></button>`).join('')}</div>`);
       foot.querySelectorAll('[data-g]').forEach((b) => {
-        b.onclick = () => { const g = +b.dataset.g; apply(q.key, g); done += q.again ? 0 : 1; nextCard(); };
+        b.onclick = () => { apply(q.key, +b.dataset.g); if (!q.again) done++; nextCard(); };
       });
     };
   }
 
   function finish() {
     bar.style.width = '100%';
-    if (total) store.addXp(5 + right);
+    if (total) store.addActivity(Math.max(1, Math.round((Date.now() - started) / 60000)));
     store.save();
     stage.innerHTML = `
-      <div class="done-badge">${icon('check')}</div>
-      <h1 class="l-title center">${total ? 'Wiederholung geschafft!' : 'Nichts zu wiederholen'}</h1>
-      <p class="l-sub center">${total ? `${total} Karten${extra ? ' (Extra-Runde, ohne Planung)' : ''}` : 'Mach eine neue Lektion – dann gibt es Nachschub.'}</p>
-      ${total ? `<div class="stats"><div><b>${right}</b><span>gewusst</span></div><div><b>+${5 + right}</b><span>XP</span></div></div>` : ''}`;
-    foot.className = 'p-foot next';
-    foot.innerHTML = '<button class="btn primary wide">Fertig</button>';
-    foot.querySelector('button').onclick = exit;
+      <div class="done-wrap">
+        <div class="done-ring">${icon('check')}</div>
+        <h1>${total ? 'Wiederholung geschafft!' : 'Gerade nichts fällig'}</h1>
+        <p>${total ? (extra ? 'Extra-Runde – zählt nicht für die Planung.' : 'Die Karten kommen wieder, kurz bevor du sie vergisst.') : 'Mach eine neue Lektion, dann gibt es Nachschub.'}</p>
+        ${total ? `<div class="stats"><div><b>${total}</b><span>Karten</span></div><div><b>${right}</b><span>gewusst</span></div><div><b>${Math.max(1, Math.round((Date.now() - started) / 60000))}</b><span>Minuten</span></div></div>` : ''}
+      </div>`;
+    setFoot('', '<button class="btn primary wide">Fertig</button>');
+    foot.querySelector('.btn').onclick = exit;
   }
 
   nextCard();

@@ -1,5 +1,5 @@
 // Audio-Wiedergabe der vorab generierten ElevenLabs-Dateien
-const AUDIO_CACHE = 'goftogu-audio';
+const AUDIO_CACHE = 'chetori-audio';
 let index = { items: {} };
 let byFa = new Map();
 

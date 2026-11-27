@@ -1,7 +1,7 @@
 // Lokaler Fortschritt (localStorage) + Zusammenführen zweier Stände (Mac ↔ iPhone)
 import { dayKey } from './util.js';
 
-const KEY = 'goftogu.progress.v1';
+const KEY = 'chetori.progress.v1';
 const blank = () => ({ v: 1, lessons: {}, cards: {}, days: {}, flagged: {}, u: 0 });
 
 function load() {
@@ -71,9 +71,10 @@ export function merge(a, b) {
   return out;
 }
 
-export function addXp(n) {
+// days[Datum] = Lernminuten an diesem Tag
+export function addActivity(minutes) {
   const d = dayKey();
-  state.days[d] = (state.days[d] || 0) + n;
+  state.days[d] = (state.days[d] || 0) + minutes;
 }
 
 export function streak() {
@@ -84,16 +85,15 @@ export function streak() {
   return n;
 }
 
-export const todayXp = () => state.days[dayKey()] || 0;
-export const totalXp = () => Object.values(state.days).reduce((a, b) => a + b, 0);
+export const todayMinutes = () => state.days[dayKey()] || 0;
 
 export function dueCards(now = Date.now()) {
   return Object.entries(state.cards).filter(([, c]) => c.due <= now).sort((x, y) => x[1].due - y[1].due);
 }
 
 // Einstellungen bleiben pro Gerät (nicht synchronisiert)
-const SKEY = 'goftogu.settings.v1';
-const defaults = { autoplay: true, speakPause: true, rate: 1, reviewLimit: 20, autoDownload: true };
+const SKEY = 'chetori.settings.v1';
+const defaults = { autoplay: true, speakPause: true, rate: 1, reviewLimit: 20, autoDownload: true, theme: 'light' };
 export function settings() {
   try { return { ...defaults, ...JSON.parse(localStorage.getItem(SKEY) || '{}') }; } catch { return { ...defaults }; }
 }
