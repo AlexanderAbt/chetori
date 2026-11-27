@@ -5,7 +5,13 @@
   "format": "mp3_44100_64",
   "progressRepo": "chetori-fortschritt",
   "voices": {
-    "f": { "id": "HIER_VOICE_ID_WEIBLICH", "name": "weiblich, Teheran" },
-    "m": { "id": "HIER_VOICE_ID_MAENNLICH", "name": "männlich, Teheran" }
+    "f": {
+      "id": "RBEKbcQ62sKk2tsmPsAU",
+      "name": "Sara – Neutral Persian Female"
+    },
+    "m": {
+      "id": "4COD2AbGomb4Znu8FPyr",
+      "name": "amir (Teheran)"
+    }
   }
 }

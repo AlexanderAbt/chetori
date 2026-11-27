@@ -3,3 +3,4 @@ tools/probe-*.mp3
 node_modules/
 *.local.json
 .env
+tools/raw/
