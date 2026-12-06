@@ -130,12 +130,24 @@ function homeView() {
     </section>` : `<section class="hero"><h2>Kurs abgeschlossen!</h2><p class="sub">Du hast alle ${lessons.length} Lektionen geschafft. Bleib mit der Wiederholung dran.</p></section>`}
 
     ${due ? `<a class="tile" href="#/review/run"><span class="tile-ic">${icon('refresh')}</span><div><b>${due} ${due === 1 ? 'Karte' : 'Karten'} wiederholen</b><small>Dauert nur ein paar Minuten</small></div>${icon('chevron')}</a>` : ''}
+    ${syncNotice(doneCount > 0)}
 
     <div class="section-h"><h3>Dein Kurs</h3><span>${doneCount} von ${lessons.length} Lektionen</span></div>
     ${levels.map((lv) => `<div class="level-h">${lv === 'A1' ? 'Niveau A1 · Grundlagen' : 'Niveau A2 · Alltag sicher meistern'}</div>
       ${units.map((u, i) => (u.level === lv ? unitHtml(u, i) : '')).join('')}`).join('')}
     ${lessons.length < 100 ? '<p class="empty small">Weitere Lektionen sind in Arbeit.</p>' : ''}`;
   shell('home', html);
+}
+
+// Ohne eingerichtete Synchronisation liegt der Lernstand nur in diesem Browser – das soll man sehen.
+const syncProblem = () => sync.status.state === 'error';
+function syncNotice(hasProgress) {
+  let title, sub;
+  if (syncProblem()) [title, sub] = ['Synchronisation klappt nicht', sync.status.msg];
+  else if (sync.isConfigured()) return '';
+  else if (hasProgress) [title, sub] = ['Lernstand nur auf diesem Gerät', 'Synchronisation einrichten, damit er auf allen Geräten ankommt'];
+  else [title, sub] = ['Schon auf einem anderen Gerät gelernt?', 'Synchronisation einrichten und Lernstand holen'];
+  return `<a class="tile" href="#/settings"><span class="tile-ic">${icon('cloud')}</span><div><b>${esc(title)}</b><small>${esc(sub)}</small></div>${icon('chevron')}</a>`;
 }
 
 function startLesson(l) {
@@ -348,7 +360,14 @@ async function boot() {
   store.onChange(() => {
     if (!fullscreen && store.state.u !== lastU && !location.hash.startsWith('#/settings')) { lastU = store.state.u; route(); }
   });
-  sync.onStatus(() => { if (location.hash.startsWith('#/settings') && !document.activeElement?.matches('input')) settingsView(); });
+  let lastProblem = syncProblem();
+  sync.onStatus(() => {
+    if (location.hash.startsWith('#/settings') && !document.activeElement?.matches('input')) settingsView();
+    // Startseite neu zeichnen, wenn ein Sync-Fehler auftaucht oder verschwindet
+    const onHome = !location.hash.replace(/^#\/?/, '');
+    if (syncProblem() !== lastProblem && onHome && !fullscreen) route();
+    lastProblem = syncProblem();
+  });
   window.addEventListener('hashchange', route);
   route();
   if (sync.isConfigured()) sync.syncNow();
