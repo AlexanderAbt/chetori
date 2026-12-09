@@ -1,0 +1,127 @@
+{
+  "id": "a2-11",
+  "level": "A2",
+  "order": 21,
+  "title": "Der Film, den ich mag",
+  "grammar": "Relativpronomen qui und que",
+  "goal": "Du kannst Menschen und Dinge mit einem Relativsatz genauer beschreiben: le film qui passe ce soir, l'acteur que j'adore.",
+  "requires": ["a2-08"],
+  "rankLimit": 1850,
+  "newWords": ["acteur__n", "assassin__n", "commissaire__n", "deviner__v", "public__n", "témoin__n"],
+  "dialog": {
+    "title": "Ein Krimi für heute Abend",
+    "scene": "Marie und Paul überlegen, was sie heute Abend ansehen. Paul hat im Fernsehprogramm einen neuen Krimi entdeckt.",
+    "lines": [
+      { "who": "Paul", "fr": "Regarde, il y a un film qui passe ce soir.", "de": "Schau mal, da ist ein Film, der heute Abend läuft." },
+      { "who": "Marie", "fr": "C'est le film que tu as vu chez ta mère ?", "de": "Ist das der Film, den du bei deiner Mutter gesehen hast?" },
+      { "who": "Paul", "fr": "Non, c'est un nouveau film. C'est l'histoire d'un commissaire qui cherche un assassin.", "de": "Nein, das ist ein neuer Film. Es ist die Geschichte eines Kommissars, der einen Mörder sucht." },
+      { "who": "Marie", "fr": "Et le commissaire, c'est un acteur que je connais ?", "de": "Und der Kommissar, ist das ein Schauspieler, den ich kenne?" },
+      { "who": "Paul", "fr": "Oui, c'est l'acteur que ta sœur adore.", "de": "Ja, das ist der Schauspieler, den deine Schwester so liebt." },
+      { "who": "Marie", "fr": "Et il y a un témoin qui a tout vu ?", "de": "Und gibt es einen Zeugen, der alles gesehen hat?" },
+      { "who": "Paul", "fr": "Oui, une vieille femme qu'on ne croit pas.", "de": "Ja, eine alte Frau, der man nicht glaubt." },
+      { "who": "Marie", "fr": "J'adore ça ! J'aime bien deviner l'assassin avant la fin.", "de": "Das liebe ich! Ich errate gern den Mörder vor dem Ende." },
+      { "who": "Paul", "fr": "Le public adore ce film. Les gens qui l'ont vu parlent tous de la fin.", "de": "Das Publikum liebt diesen Film. Die Leute, die ihn gesehen haben, reden alle über das Ende." },
+      { "who": "Marie", "fr": "Bon, j'achète le vin que tu aimes, et on regarde le film.", "de": "Gut, ich kaufe den Wein, den du magst, und wir sehen uns den Film an." },
+      { "who": "Paul", "fr": "Super ! Le film commence à 21 heures.", "de": "Super! Der Film fängt um 21 Uhr an." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Il y a un film qui passe ce soir.", "de": "Da ist ein Film, der heute Abend läuft.", "mark": ["qui passe"] },
+      { "fr": "C'est l'acteur que ta sœur adore.", "de": "Das ist der Schauspieler, den deine Schwester so liebt.", "mark": ["que ta sœur adore"] },
+      { "fr": "Les gens qui l'ont vu parlent tous de la fin.", "de": "Die Leute, die ihn gesehen haben, reden alle über das Ende.", "mark": ["qui l'ont vu"] },
+      { "fr": "J'achète le vin que tu aimes.", "de": "Ich kaufe den Wein, den du magst.", "mark": ["que tu aimes"] }
+    ],
+    "question": "Was steht direkt nach ‚qui‘, was nach ‚que‘? Wer tut im Nebensatz jeweils etwas?",
+    "answer": "Nach ‚qui‘ kommt kein eigenes Subjekt: ‚qui‘ ist selbst das Subjekt, der Film läuft, die Leute haben ihn gesehen. Nach ‚que‘ steht ein eigenes Subjekt (ta sœur, tu), denn ‚que‘ ist das Objekt: Deine Schwester liebt den Schauspieler. Ob das Nomen männlich oder weiblich ist, spielt keine Rolle."
+  },
+  "rule": {
+    "id": "a2-qui-que",
+    "level": "A2",
+    "title": "Relativpronomen qui und que",
+    "summary": "Mit qui und que hängst du an ein Nomen einen Relativsatz, also einen Nebensatz wie ‚der Film, den ich mag‘. Darin ist ‚qui‘ das Subjekt (es folgt gleich das Verb) und ‚que‘ das Objekt (es folgt ein eigenes Subjekt wie je, tu oder Paul).",
+    "table": {
+      "head": ["Wort", "Rolle im Relativsatz", "danach folgt", "Beispiel"],
+      "rows": [
+        ["qui", "Subjekt (wer oder was?)", "das Verb", "le film qui passe"],
+        ["que", "Objekt (wen oder was?)", "Subjekt + Verb", "le film que j'aime"],
+        ["qu'", "que vor Vokal", "il, elle, on …", "l'acteur qu'elle adore"]
+      ]
+    },
+    "examples": [
+      { "fr": "Voilà l'homme qui cherche Paul.", "de": "Da ist der Mann, der Paul sucht." },
+      { "fr": "Voilà l'homme que Paul cherche.", "de": "Da ist der Mann, den Paul sucht." },
+      { "fr": "C'est un film qu'on regarde avec les enfants.", "de": "Das ist ein Film, den man mit den Kindern ansieht." }
+    ],
+    "notes": [
+      "‚qui‘ heißt hier nicht ‚wer‘ und steht auch für Dinge: le film qui passe. Anders als bei der, die, das zählt nicht das Geschlecht, sondern nur die Rolle im Nebensatz.",
+      "‚que‘ wird vor Vokal zu ‚qu'‘ (l'acteur qu'elle adore), ‚qui‘ wird nie verkürzt (l'ami qui arrive). Vor dem Relativsatz steht kein Komma.",
+      "Im passé composé mit avoir passt sich das Partizip an das Nomen vor ‚que‘ an: la maison que j'ai achetée, les films que j'ai vus."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "C'est un commissaire {qui} cherche un assassin.", "options": ["que", "qu'"], "de": "Das ist ein Kommissar, der einen Mörder sucht.", "hint": "Wer sucht den Mörder? Nach der Lücke kommt sofort das Verb.", "explain": "Der Kommissar ist das Subjekt von ‚cherche‘, also ‚qui‘." },
+    { "id": "k02", "type": "bank", "fr": "C'est l'acteur {que} Marie adore.", "options": ["qui", "qu'"], "de": "Das ist der Schauspieler, den Marie so liebt.", "hint": "Nach der Lücke steht mit ‚Marie‘ schon ein eigenes Subjekt.", "explain": "Marie liebt den Schauspieler, er ist also das Objekt: ‚que‘. Vor dem Konsonanten M bleibt es bei ‚que‘." },
+    { "id": "k03", "type": "bank", "fr": "C'est la musique {qu'elle} écoute le soir.", "options": ["qui elle", "que elle"], "de": "Das ist die Musik, die sie abends hört.", "hint": "‚elle‘ ist das Subjekt, die Musik das Objekt. Achte auf den Vokal am Anfang von ‚elle‘.", "explain": "Für das Objekt steht ‚que‘, und vor Vokal wird es zu ‚qu'‘: qu'elle." },
+    { "id": "c01", "type": "cloze", "fr": "Marie a une fille {qui} habite à Lyon.", "de": "Marie hat eine Tochter, die in Lyon wohnt.", "hint": "Die Tochter wohnt in Lyon: Sie ist das Subjekt des Nebensatzes.", "explain": "Nach der Lücke folgt direkt das Verb ‚habite‘, also ‚qui‘." },
+    { "id": "c02", "type": "cloze", "fr": "Voilà le livre {que} tu cherches.", "de": "Da ist das Buch, das du suchst.", "hint": "Wer sucht hier, und was wird gesucht?", "explain": "‚tu‘ ist das Subjekt, das Buch das Objekt von ‚cherches‘, also ‚que‘." },
+    { "id": "r01", "type": "recognize", "fr": "Paul a un chien qui adore Marie.", "question": "Wer liebt Marie?", "options": ["Paul", "der Hund"], "correct": 1, "de": "Paul hat einen Hund, der Marie liebt.", "hint": "‚qui‘ steht für das Nomen direkt davor.", "explain": "‚qui‘ vertritt ‚un chien‘ und ist das Subjekt von ‚adore‘: Der Hund liebt Marie." },
+    { "id": "c03", "type": "cloze", "fr": "Je n'aime pas les gens {qui} parlent trop.", "de": "Ich mag keine Leute, die zu viel reden.", "hint": "Die Leute reden: Nach der Lücke kommt gleich das Verb.", "explain": "‚les gens‘ ist das Subjekt von ‚parlent‘, also ‚qui‘." },
+    { "id": "c04", "type": "cloze", "fr": "Le café {que} nous buvons est très bon.", "de": "Der Kaffee, den wir trinken, ist sehr gut.", "hint": "Im Nebensatz gibt es schon ein Subjekt: nous.", "explain": "Wir trinken den Kaffee, er ist also das Objekt: ‚que‘." },
+    { "id": "s01", "type": "build", "de": "Das ist der Film, den ich mag.", "answer": "C'est le film que j'aime.", "extra": ["qui"], "hint": "Ich mag den Film: Der Film ist das Objekt.", "explain": "Nach ‚que‘ folgt das Subjekt ‚j'‘: C'est le film que j'aime." },
+    { "id": "r02", "type": "recognize", "fr": "La maison que Marie cherche est à Lyon.", "question": "Warum steht hier ‚que‘?", "options": ["Weil ‚maison‘ weiblich ist.", "Weil danach mit ‚Marie‘ ein eigenes Subjekt folgt.", "Weil es um eine Sache geht."], "correct": 1, "de": "Das Haus, das Marie sucht, ist in Lyon.", "hint": "Frag dich: Wer sucht hier, und was wird gesucht?", "explain": "Marie sucht das Haus, ‚que‘ ist also das Objekt. Geschlecht und ‚Person oder Sache‘ spielen keine Rolle." },
+    { "id": "c05", "type": "cloze", "fr": "La maison {que} mon père a achetée est très grande.", "de": "Das Haus, das mein Vater gekauft hat, ist sehr groß.", "hint": "Wer hat gekauft? Das Subjekt steht direkt nach der Lücke.", "explain": "‚mon père‘ ist das Subjekt, das Haus das Objekt, also ‚que‘. Darum hat ‚achetée‘ auch ein -e." },
+    { "id": "s02", "type": "build", "de": "Ich habe eine Schwester, die in Paris arbeitet.", "answer": "J'ai une sœur qui travaille à Paris.", "extra": ["que"], "hint": "Die Schwester arbeitet: Sie ist das Subjekt des Nebensatzes.", "explain": "Nach ‚qui‘ folgt direkt das Verb: une sœur qui travaille à Paris." },
+    { "id": "c06", "type": "cloze", "fr": "Le garçon {qui} joue avec le chien est le frère de la fille {que} tu connais.", "de": "Der Junge, der mit dem Hund spielt, ist der Bruder des Mädchens, das du kennst.", "hint": "Zwei Nebensätze: Im ersten fehlt ein Subjekt, im zweiten ist ‚tu‘ das Subjekt.", "explain": "Der Junge spielt (Subjekt: qui), du kennst das Mädchen (Objekt: que)." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Marie", "fr": "Tu connais l'homme {qui} parle avec ta mère ?", "de": "Kennst du den Mann, der mit deiner Mutter spricht?" },
+      { "who": "Hugo", "fr": "Oui, c'est un ami {que} mon père voit souvent.", "de": "Ja, das ist ein Freund, den mein Vater oft sieht." },
+      { "who": "Marie", "fr": "Il est très grand !", "de": "Er ist sehr groß!" }
+    ], "hint": "Prüfe in jedem Nebensatz, ob nach der Lücke schon ein Subjekt steht.", "explain": "Der Mann spricht (Subjekt: qui), mein Vater sieht den Freund (Objekt: que)." },
+    { "id": "r03", "type": "recognize", "fr": "La fille que Paul regarde est ma sœur.", "question": "Wer schaut hier wen an?", "options": ["Das Mädchen schaut Paul an.", "Paul schaut das Mädchen an."], "correct": 1, "de": "Das Mädchen, das Paul ansieht, ist meine Schwester.", "hint": "Nach ‚que‘ steht das Subjekt des Nebensatzes.", "explain": "‚Paul‘ ist das Subjekt von ‚regarde‘, ‚que‘ steht für das Mädchen als Objekt: Paul schaut sie an." },
+    { "id": "s03", "type": "build", "de": "Das ist eine Stadt, die er sehr mag.", "answer": "C'est une ville qu'il aime beaucoup.", "extra": ["que", "il"], "hint": "Er mag die Stadt: Die Stadt ist das Objekt. Achte auf den Vokal von ‚il‘.", "explain": "Für das Objekt steht ‚que‘, vor ‚il‘ wird daraus ‚qu'il‘." },
+    { "id": "c07", "type": "cloze", "fr": "C'est une histoire {qu'on} lit aux enfants.", "cue": "que + on", "de": "Das ist eine Geschichte, die man den Kindern vorliest.", "hint": "Vor einem Vokal verliert ‚que‘ sein -e.", "explain": "‚que‘ und ‚on‘ werden zu ‚qu'on‘ zusammengezogen." },
+    { "id": "t01", "type": "transform", "task": "Verbinde die beiden Sätze mit qui.", "from": "J'ai un ami. Il lit beaucoup.", "answers": ["J'ai un ami qui lit beaucoup."], "de": "Ich habe einen Freund, der viel liest.", "hint": "‚Il‘ ist im zweiten Satz das Subjekt und wird durch das Relativpronomen ersetzt.", "explain": "‚il‘ ist Subjekt, darum ersetzt ‚qui‘ es: un ami qui lit beaucoup." },
+    { "id": "s04", "type": "build", "de": "Der Zeuge, der den Mörder gesehen hat, spricht mit dem Kommissar.", "answer": "Le témoin qui a vu l'assassin parle avec le commissaire.", "extra": ["que"], "hint": "Der Zeuge hat den Mörder gesehen: Er ist im Nebensatz das Subjekt.", "explain": "Der Relativsatz ‚qui a vu l'assassin‘ steht direkt hinter ‚Le témoin‘, danach folgt ‚parle‘." },
+    { "id": "t02", "type": "transform", "task": "Verbinde die beiden Sätze mit qui oder que.", "from": "C'est un acteur. Tout le monde connaît cet acteur.", "answers": ["C'est un acteur que tout le monde connaît."], "de": "Das ist ein Schauspieler, den alle kennen.", "hint": "Im zweiten Satz ist ‚tout le monde‘ das Subjekt und ‚cet acteur‘ das Objekt.", "explain": "‚cet acteur‘ ist Objekt, darum ‚que‘; das Subjekt ‚tout le monde‘ folgt danach." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu as aimé le film ?", "de": "Hat dir der Film gefallen?" },
+      { "who": "Tom", "fr": "Oui, c'est le film {que} je préfère !", "de": "Ja, das ist der Film, der mir am besten gefällt!" },
+      { "who": "Léa", "fr": "Et l'acteur {qui} joue le commissaire ?", "de": "Und der Schauspieler, der den Kommissar spielt?" },
+      { "who": "Tom", "fr": "Il est super !", "de": "Er ist super!" }
+    ], "hint": "Prüfe in jedem Nebensatz: Gibt es schon ein Subjekt?", "explain": "Ich ziehe den Film vor (Objekt: que), der Schauspieler spielt (Subjekt: qui)." },
+    { "id": "t03", "type": "transform", "task": "Mach aus dem zweiten Satz einen Relativsatz mit qui und setze ihn direkt hinter ‚Le film‘.", "from": "Le film est très bon. Il passe ce soir.", "answers": ["Le film qui passe ce soir est très bon."], "de": "Der Film, der heute Abend läuft, ist sehr gut.", "hint": "Der Relativsatz steht direkt hinter dem Nomen, das er beschreibt.", "explain": "Der Nebensatz kommt direkt hinter ‚Le film‘, danach geht der Hauptsatz weiter: est très bon." },
+    { "id": "e01", "type": "error", "fr": "Les photos qui tu fais sont très belles.", "wrong": "qui", "fix": "que", "de": "Die Fotos, die du machst, sind sehr schön.", "hint": "Im Nebensatz gibt es mit ‚tu‘ schon ein Subjekt.", "explain": "Du machst die Fotos, sie sind also das Objekt: ‚que‘." },
+    { "id": "u01", "type": "translate", "de": "Der Mann, der dort wartet, ist mein Vater.", "answers": ["L'homme qui attend là-bas est mon père.", "L'homme qui attend là est mon père."], "hint": "Der Mann wartet: Im Nebensatz ist er das Subjekt.", "explain": "Nach ‚qui‘ folgt direkt das Verb: L'homme qui attend là-bas est mon père." },
+    { "id": "u02", "type": "translate", "de": "Wo ist das Buch, das ich gekauft habe?", "answers": ["Où est le livre que j'ai acheté ?", "Il est où, le livre que j'ai acheté ?"], "hint": "Ich habe das Buch gekauft: Das Buch ist das Objekt.", "explain": "‚j'‘ ist das Subjekt, darum steht ‚que‘: le livre que j'ai acheté." },
+    { "id": "e02", "type": "error", "fr": "J'ai un frère que adore le café.", "wrong": "que", "fix": "qui", "de": "Ich habe einen Bruder, der Kaffee liebt.", "hint": "Wer liebt hier den Kaffee? Ohne das Relativpronomen hätte der Nebensatz kein Subjekt.", "explain": "Der Bruder liebt den Kaffee, er ist also das Subjekt: ‚qui‘." },
+    { "id": "u03", "type": "translate", "de": "Ich mag Geschichten, die gut ausgehen.", "answers": ["J'aime les histoires qui finissent bien.", "J'aime bien les histoires qui finissent bien."], "hint": "‚gut ausgehen‘ heißt hier ‚finir bien‘. Die Geschichten sind im Nebensatz das Subjekt.", "explain": "Die Geschichten gehen gut aus, sie sind also das Subjekt: ‚qui‘." },
+    { "id": "u04", "type": "translate", "de": "Die Leute, die ich kenne, mögen diesen Film.", "answers": ["Les gens que je connais aiment ce film.", "Les gens que je connais aiment bien ce film.", "Les personnes que je connais aiment ce film."], "hint": "Ich kenne die Leute: Wer ist hier das Subjekt des Nebensatzes?", "explain": "‚je‘ ist das Subjekt, die Leute sind das Objekt, also ‚que‘." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreibe deinen Lieblingsfilm in fünf bis sieben Sätzen: Worum geht es, wer spielt mit, und warum magst du ihn? Benutze dabei qui und que.",
+    "minWords": 40,
+    "points": [
+      "mindestens zweimal qui (der Film, der …)",
+      "mindestens zweimal que oder qu' (der Schauspieler, den …)",
+      "worum es geht und wer mitspielt",
+      "warum du den Film magst"
+    ],
+    "sample": "Le film que je préfère, c'est une vieille histoire de commissaire. Le commissaire est un homme qui ne parle pas beaucoup, mais qui voit tout. Il cherche un assassin que la police ne trouve pas. Il y a aussi une jeune femme qui l'aide. L'acteur qui joue le commissaire est génial : c'est un acteur que j'adore depuis longtemps. C'est un film qu'on regarde chaque année à Noël dans ma famille.",
+    "sampleDe": "Mein Lieblingsfilm ist eine alte Kommissar-Geschichte. Der Kommissar ist ein Mann, der nicht viel redet, aber alles sieht. Er sucht einen Mörder, den die Polizei nicht findet. Es gibt auch eine junge Frau, die ihm hilft. Der Schauspieler, der den Kommissar spielt, ist genial: Das ist ein Schauspieler, den ich schon lange liebe. Das ist ein Film, den wir in meiner Familie jedes Jahr an Weihnachten ansehen."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Tu vois la femme {qui} attend devant la maison ?", "de": "Siehst du die Frau, die vor dem Haus wartet?", "hint": "Die Frau wartet: Wer tut hier etwas?", "explain": "‚la femme‘ ist das Subjekt von ‚attend‘, also ‚qui‘." },
+    { "id": "b02", "type": "cloze", "fr": "Tu as lu le livre {que} je t'ai donné ?", "de": "Hast du das Buch gelesen, das ich dir gegeben habe?", "hint": "Im Nebensatz steht schon ein Subjekt.", "explain": "Ich habe dir das Buch gegeben, es ist also das Objekt: ‚que‘." },
+    { "id": "b03", "type": "cloze", "fr": "Le chien {que} vous voyez là-bas est à moi.", "de": "Der Hund, den Sie dort sehen, gehört mir.", "hint": "Sie sehen den Hund: Was ist Subjekt, was Objekt?", "explain": "‚vous‘ ist das Subjekt, der Hund das Objekt, also ‚que‘." },
+    { "id": "b04", "type": "translate", "de": "Wir suchen einen Film, der um 20 Uhr anfängt.", "answers": ["Nous cherchons un film qui commence à 20 heures.", "On cherche un film qui commence à 20 heures."], "hint": "Der Film fängt an: Er ist im Nebensatz das Subjekt.", "explain": "Nach ‚qui‘ folgt direkt das Verb: un film qui commence à 20 heures." },
+    { "id": "b05", "type": "translate", "de": "Das ist der Wein, den mein Vater mag.", "answers": ["C'est le vin que mon père aime.", "C'est le vin que mon père aime bien.", "C'est le vin qu'aime mon père.", "Voilà le vin que mon père aime."], "hint": "Mein Vater mag den Wein: Der Wein ist das Objekt.", "explain": "‚mon père‘ ist das Subjekt, der Wein das Objekt, also ‚que‘." },
+    { "id": "b06", "type": "transform", "task": "Mach aus dem zweiten Satz einen Relativsatz mit qui und setze ihn direkt hinter ‚Le train‘.", "from": "Le train va à Lyon. Il part à 8 heures.", "answers": ["Le train qui part à 8 heures va à Lyon."], "de": "Der Zug, der um 8 Uhr abfährt, fährt nach Lyon.", "hint": "‚Il‘ ist das Subjekt des zweiten Satzes und wird durch das Relativpronomen ersetzt.", "explain": "‚il‘ (der Zug) ist Subjekt, also ‚qui‘, direkt hinter ‚Le train‘." },
+    { "id": "b07", "type": "transform", "task": "Verbinde die beiden Sätze mit qui oder que.", "from": "Voilà le garçon. Marie aime ce garçon.", "answers": ["Voilà le garçon que Marie aime."], "de": "Da ist der Junge, den Marie liebt.", "hint": "Im zweiten Satz ist ‚Marie‘ das Subjekt.", "explain": "‚ce garçon‘ ist Objekt, darum ‚que‘." },
+    { "id": "b08", "type": "error", "fr": "Je connais une femme qu'habite à Rome.", "wrong": "qu'habite", "fix": "qui habite", "de": "Ich kenne eine Frau, die in Rom wohnt.", "hint": "Nur eines der beiden Relativpronomen wird vor Vokal verkürzt.", "explain": "Die Frau wohnt in Rom, sie ist also das Subjekt: ‚qui‘. Und ‚qui‘ wird nie zu ‚qu'‘ verkürzt." },
+    { "id": "b09", "type": "recognize", "fr": "L'homme que Julie appelle est son père.", "question": "Wer ruft wen an?", "options": ["Der Mann ruft Julie an.", "Julie ruft den Mann an."], "correct": 1, "de": "Der Mann, den Julie anruft, ist ihr Vater.", "hint": "Nach ‚que‘ steht das Subjekt des Nebensatzes.", "explain": "‚Julie‘ ist das Subjekt von ‚appelle‘, ‚que‘ steht für den Mann als Objekt." },
+    { "id": "b10", "type": "build", "de": "Ich sehe mir das Foto an, das Paul mir gegeben hat.", "answer": "Je regarde la photo que Paul m'a donnée.", "extra": ["qui"], "hint": "Paul hat mir das Foto geschickt: Das Foto ist das Objekt.", "explain": "‚Paul‘ ist das Subjekt, also ‚que‘; ‚donnée‘ passt sich an ‚la photo‘ an." }
+  ]
+}

@@ -1,0 +1,105 @@
+[
+ {
+  "id": "fois__n",
+  "lemma": "fois",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "pl": true,
+  "ipa": "fwa"
+ },
+ {
+  "id": "mois__n",
+  "lemma": "mois",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mwa"
+ },
+ {
+  "id": "fils__n",
+  "lemma": "fils",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "fis"
+ },
+ {
+  "id": "parent__n",
+  "lemma": "parent",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "paʁɑ̃"
+ },
+ {
+  "id": "cours__n",
+  "lemma": "cours",
+  "pos": "n",
+  "level": "A1",
+  "pl": true,
+  "ipa": "kuʁ"
+ },
+ {
+  "id": "gare__n",
+  "lemma": "gare",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɡaʁ"
+ },
+ {
+  "id": "deuxième__adj",
+  "lemma": "deuxième",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "døzjɛm"
+ },
+ {
+  "id": "seconde__n",
+  "lemma": "seconde",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "səɡɔ̃d"
+ },
+ {
+  "id": "stylo__n",
+  "lemma": "stylo",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "stilo"
+ },
+ {
+  "id": "manteau__n",
+  "lemma": "manteau",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "mɑ̃to"
+ },
+ {
+  "id": "lunette__n",
+  "lemma": "lunette",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "lynɛt"
+ },
+ {
+  "id": "troisième__adj",
+  "lemma": "troisième",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "tʁwazjɛm"
+ },
+ {
+  "id": "truc__n",
+  "lemma": "truc",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "tʁyk"
+ }
+]

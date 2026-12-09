@@ -1,0 +1,56 @@
+{
+  "id": "t-a2-17",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Adieu Paris, bonjour la campagne",
+  "titleDe": "Adieu Paris, hallo Landleben",
+  "rankLimit": 1865,
+  "lines": [
+    { "who": "Julien", "fr": "Nadia, c'est vrai ? Tu quittes Paris ?", "de": "Nadia, stimmt das? Du verlässt Paris?" },
+    { "who": "Nadia", "fr": "Oui. Le mois prochain, on déménage dans un petit village en Bourgogne.", "de": "Ja. Nächsten Monat ziehen wir in ein kleines Dorf in Burgund." },
+    { "who": "Julien", "fr": "En Bourgogne ? Mais… et ton travail ?", "de": "Nach Burgund? Aber … und deine Arbeit?" },
+    { "who": "Nadia", "fr": "Je le garde. Le chef est d'accord : je vais travailler de chez moi quatre jours par semaine.", "de": "Die behalte ich. Der Chef ist einverstanden: Ich werde vier Tage pro Woche von zu Hause aus arbeiten." },
+    { "who": "Julien", "fr": "Et le reste du temps ?", "de": "Und den Rest der Zeit?" },
+    { "who": "Nadia", "fr": "Le lundi, je viens au bureau. Il y a deux heures de train, mais je peux travailler pendant le voyage.", "de": "Montags komme ich ins Büro. Es sind zwei Stunden mit dem Zug, aber ich kann während der Fahrt arbeiten." },
+    { "who": "Julien", "fr": "Deux heures ! Moi, je passe déjà une heure dans le métro, debout.", "de": "Zwei Stunden! Ich verbringe schon eine Stunde in der Metro, im Stehen." },
+    { "who": "Nadia", "fr": "Tu vois ! Et pour le prix de notre petit appartement, on a une maison avec un grand jardin.", "de": "Siehst du! Und für den Preis unserer kleinen Wohnung haben wir ein Haus mit einem großen Garten." },
+    { "who": "Julien", "fr": "Avec des poules et un âne, j'imagine ?", "de": "Mit Hühnern und einem Esel, nehme ich an?" },
+    { "who": "Nadia", "fr": "Pas d'âne. Mais mon mari veut des poules, oui. Il a déjà acheté un livre sur les poules.", "de": "Keinen Esel. Aber mein Mann will Hühner, ja. Er hat schon ein Buch über Hühner gekauft." },
+    { "who": "Julien", "fr": "Et tu ne vas pas t'ennuyer ? Pas de cinéma, pas de restaurants, pas de bars…", "de": "Und wirst du dich nicht langweilen? Kein Kino, keine Restaurants, keine Bars …" },
+    { "who": "Nadia", "fr": "Il y a un cinéma dans la ville la plus proche, à vingt minutes. Et un marché le samedi.", "de": "In der nächsten Stadt gibt es ein Kino, zwanzig Minuten entfernt. Und samstags einen Markt." },
+    { "who": "Julien", "fr": "Et internet ? Dans les villages, ça ne marche pas toujours très bien.", "de": "Und das Internet? In den Dörfern funktioniert das nicht immer besonders gut." },
+    { "who": "Nadia", "fr": "J'ai posé la question au maire. Il m'a dit : « Ici, internet marche très bien. Sauf quand il pleut. »", "de": "Ich habe den Bürgermeister gefragt. Er hat zu mir gesagt: „Hier funktioniert das Internet sehr gut. Außer wenn es regnet.“" },
+    { "who": "Julien", "fr": "Et il pleut souvent en Bourgogne ?", "de": "Und regnet es oft in Burgund?" },
+    { "who": "Nadia", "fr": "Je ne sais pas. Je préfère ne pas le savoir.", "de": "Ich weiß es nicht. Ich will es lieber nicht wissen." },
+    { "who": "Julien", "fr": "Bon. Si un jour tu as besoin de quelqu'un pour garder les poules, appelle-moi.", "de": "Na gut. Wenn du mal jemanden brauchst, der auf die Hühner aufpasst, ruf mich an." },
+    { "who": "Nadia", "fr": "Toi ? Mais tu as peur des chiens, des chats et même des oiseaux !", "de": "Du? Aber du hast Angst vor Hunden, vor Katzen und sogar vor Vögeln!" },
+    { "who": "Julien", "fr": "Justement. Les poules, c'est un bon début.", "de": "Eben. Hühner sind ein guter Anfang." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Nadia erzählt ihrem Kollegen, dass sie aufs Land zieht.", "Nadia und Julien planen einen Ausflug nach Burgund.", "Nadia sucht eine neue Stelle in Paris."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wie oft fährt Nadia nach dem Umzug ins Büro?",
+      "options": ["Jeden Tag", "Vier Tage pro Woche", "Einmal pro Woche, montags"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was hat der Bürgermeister über das Internet gesagt?",
+      "options": ["Es gibt im Dorf noch kein Internet.", "Es funktioniert gut, außer wenn es regnet.", "Es ist schneller als in Paris."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was hat Nadias Mann schon gekauft?",
+      "options": ["Ein Buch über Hühner", "Einen Esel", "Ein Auto für die Fahrt zum Bahnhof"],
+      "correct": 0
+    }
+  ],
+  "gloss": { "poule": "das Huhn" }
+}

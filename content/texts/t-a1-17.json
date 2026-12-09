@@ -1,0 +1,59 @@
+{
+  "id": "t-a1-17",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "Chez le médecin",
+  "titleDe": "Beim Arzt",
+  "rankLimit": 950,
+  "lines": [
+    { "who": "La médecin", "fr": "Bonjour, monsieur. Alors, qu'est-ce qui ne va pas ?", "de": "Guten Tag. Also, was fehlt Ihnen?" },
+    { "who": "Antoine", "fr": "Je suis toujours fatigué, du matin au soir.", "de": "Ich bin immer müde, von morgens bis abends." },
+    { "who": "La médecin", "fr": "Vous dormez bien ?", "de": "Schlafen Sie gut?" },
+    { "who": "Antoine", "fr": "Pas vraiment. Je me couche tard, et je me réveille souvent la nuit.", "de": "Nicht wirklich. Ich gehe spät ins Bett und wache nachts oft auf." },
+    { "who": "La médecin", "fr": "Vous vous couchez à quelle heure ?", "de": "Um wie viel Uhr gehen Sie ins Bett?" },
+    { "who": "Antoine", "fr": "Vers une heure. Avant, je lis mes messages sur mon téléphone.", "de": "Gegen eins. Vorher lese ich meine Nachrichten auf dem Handy." },
+    { "who": "La médecin", "fr": "Et vous buvez du café ?", "de": "Und trinken Sie Kaffee?" },
+    { "who": "Antoine", "fr": "Un peu. Cinq ou six cafés par jour.", "de": "Ein bisschen. Fünf oder sechs Tassen am Tag." },
+    { "who": "La médecin", "fr": "Six cafés ! Et le dernier, c'est à quelle heure ?", "de": "Sechs Tassen! Und wann trinken Sie die letzte?" },
+    { "who": "Antoine", "fr": "Après le dîner, vers dix heures. Sinon, je dors devant la télé.", "de": "Nach dem Abendessen, gegen zehn. Sonst schlafe ich vor dem Fernseher ein." },
+    { "who": "La médecin", "fr": "Je vois. Alors, voilà mon conseil : pas de café après le déjeuner, et pas de téléphone au lit.", "de": "Verstehe. Also, mein Rat: kein Kaffee nach dem Mittagessen und kein Handy im Bett." },
+    { "who": "Antoine", "fr": "C'est tout ? Vous ne me donnez rien ?", "de": "Das ist alles? Sie geben mir nichts?" },
+    { "who": "La médecin", "fr": "Non. Vous essayez une semaine, et vous revenez me voir.", "de": "Nein. Sie probieren das eine Woche lang und kommen dann wieder zu mir." },
+    { "who": "Antoine", "fr": "Et vous, vous buvez combien de cafés par jour ?", "de": "Und Sie, wie viele Tassen Kaffee trinken Sie am Tag?" },
+    { "who": "La médecin", "fr": "Moi ? Euh… Ce n'est pas la question.", "de": "Ich? Äh … Darum geht es hier nicht." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Mann ist immer müde und holt sich beim Arzt Rat.",
+        "Eine Ärztin erklärt, wie man guten Kaffee macht.",
+        "Ein Mann hat nach einem Unfall Kopfschmerzen."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wann geht Antoine ins Bett?",
+      "options": ["Gegen zehn Uhr", "Gegen ein Uhr nachts", "Gleich nach dem Abendessen"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viel Kaffee trinkt Antoine am Tag?",
+      "options": ["Ein oder zwei Tassen", "Drei oder vier Tassen", "Fünf oder sechs Tassen"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was rät ihm die Ärztin?",
+      "options": [
+        "Mehr Sport und weniger Arbeit",
+        "Kein Kaffee nach dem Mittagessen und kein Handy im Bett",
+        "Eine Woche lang ein Medikament"
+      ],
+      "correct": 1
+    }
+  ]
+}

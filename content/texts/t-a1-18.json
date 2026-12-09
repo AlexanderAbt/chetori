@@ -1,0 +1,58 @@
+{
+  "id": "t-a1-18",
+  "level": "A1",
+  "kind": "story",
+  "title": "Le cadeau",
+  "titleDe": "Das Geschenk",
+  "rankLimit": 1000,
+  "lines": [
+    { "fr": "Pour son anniversaire, Julie reçoit un cadeau de son collègue Marc.", "de": "Zum Geburtstag bekommt Julie ein Geschenk von ihrem Kollegen Marc." },
+    { "fr": "C'est un tableau : un cheval bleu devant un soleil vert.", "de": "Es ist ein Bild: ein blaues Pferd vor einer grünen Sonne." },
+    { "fr": "Julie trouve ce tableau horrible.", "de": "Julie findet das Bild schrecklich." },
+    { "fr": "Mais elle sourit et dit : « Merci, Marc ! Il est… très spécial ! »", "de": "Aber sie lächelt und sagt: „Danke, Marc! Es ist … wirklich speziell!“" },
+    { "fr": "À la maison, elle cache le tableau sous son lit.", "de": "Zu Hause versteckt sie das Bild unter ihrem Bett." },
+    { "fr": "En décembre, elle donne le tableau à son cousin Paul pour Noël.", "de": "Im Dezember schenkt sie das Bild ihrem Cousin Paul zu Weihnachten." },
+    { "fr": "Paul déteste ce cheval bleu, alors il offre le tableau à sa voisine.", "de": "Paul hasst das blaue Pferd, also schenkt er das Bild seiner Nachbarin." },
+    { "fr": "La voisine non plus n'aime pas ce cheval : elle vend le tableau au marché pour deux euros.", "de": "Die Nachbarin mag das Pferd auch nicht: Sie verkauft das Bild auf dem Markt für zwei Euro." },
+    { "fr": "Un an après, c'est de nouveau l'anniversaire de Julie.", "de": "Ein Jahr später hat Julie wieder Geburtstag." },
+    { "fr": "Marc arrive au bureau avec un grand sourire et un gros paquet.", "de": "Marc kommt mit einem breiten Lächeln und einem großen Paket ins Büro." },
+    { "fr": "« Joyeux anniversaire, Julie ! C'est un cadeau du marché. »", "de": "„Alles Gute zum Geburtstag, Julie! Das ist ein Geschenk vom Markt.“" },
+    { "fr": "Julie ouvre le paquet.", "de": "Julie öffnet das Paket." },
+    { "fr": "Un cheval bleu. Un soleil vert. Le même tableau !", "de": "Ein blaues Pferd. Eine grüne Sonne. Dasselbe Bild!" },
+    { "fr": "« Tu vois, dit Marc, je sais que tu aimes ce peintre ! »", "de": "„Siehst du“, sagt Marc, „ich weiß doch, dass du diesen Maler magst!“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Was passiert in der Geschichte?",
+      "options": [
+        "Julie verkauft ein Bild und verdient viel Geld.",
+        "Ein hässliches Bild wird weitergeschenkt und kommt zu Julie zurück.",
+        "Marc malt ein Bild für Julie."
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist auf dem Bild?",
+      "options": [
+        "Ein blaues Pferd vor einer grünen Sonne",
+        "Eine grüne Katze unter einer blauen Sonne",
+        "Ein blaues Haus in einem grünen Garten"
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht Julie zuerst mit dem Bild?",
+      "options": ["Sie hängt es im Büro auf.", "Sie verkauft es auf dem Markt.", "Sie versteckt es unter ihrem Bett."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Wo findet Marc das Geschenk im nächsten Jahr?",
+      "options": ["Auf dem Markt", "Bei Julies Cousin", "In einem Museum"],
+      "correct": 0
+    }
+  ]
+}

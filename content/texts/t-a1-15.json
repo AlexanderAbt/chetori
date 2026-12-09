@@ -1,0 +1,60 @@
+{
+  "id": "t-a1-15",
+  "level": "A1",
+  "kind": "story",
+  "title": "Le mauvais message",
+  "titleDe": "Die falsche Nachricht",
+  "rankLimit": 850,
+  "lines": [
+    { "fr": "Jeudi matin, au bureau, Manon écrit un message à son amie Sarah.", "de": "Am Donnerstagmorgen schreibt Manon im Büro ihrer Freundin Sarah eine Nachricht." },
+    { "fr": "« Mon directeur est terrible aujourd'hui : il ne dit pas bonjour, il ne sourit pas, il crie pour rien ! »", "de": "„Mein Chef ist heute schrecklich: Er sagt nicht Hallo, er lächelt nicht, er schreit wegen nichts!“" },
+    { "fr": "Elle envoie le message, puis elle regarde encore son téléphone.", "de": "Sie schickt die Nachricht ab und schaut dann noch einmal auf ihr Handy." },
+    { "fr": "Oh non ! À côté du message, il y a le nom de son directeur, pas le nom de Sarah !", "de": "Oh nein! Neben der Nachricht steht der Name ihres Chefs, nicht der von Sarah!" },
+    { "fr": "Manon devient toute rouge. Elle a très peur.", "de": "Manon wird knallrot. Sie hat große Angst." },
+    { "fr": "Dix minutes après, son téléphone sonne : c'est la réponse du directeur.", "de": "Zehn Minuten später klingelt ihr Handy: Es ist die Antwort des Chefs." },
+    { "fr": "« Vous avez raison, je suis terrible aujourd'hui. Pardon.", "de": "„Sie haben recht, ich bin heute schrecklich. Entschuldigung." },
+    { "fr": "Mon fils a deux ans, et il me réveille toutes les nuits à quatre heures. »", "de": "Mein Sohn ist zwei Jahre alt, und er weckt mich jede Nacht um vier Uhr.“" },
+    { "fr": "Manon lit le message deux fois.", "de": "Manon liest die Nachricht zweimal." },
+    { "fr": "Puis elle va à la cuisine et prépare un grand café, très fort.", "de": "Dann geht sie in die Küche und macht einen großen, sehr starken Kaffee." },
+    { "fr": "Elle frappe à la porte du directeur et pose le café sur son bureau.", "de": "Sie klopft an die Tür des Chefs und stellt den Kaffee auf seinen Schreibtisch." },
+    { "fr": "Et pour la première fois de la journée, il sourit.", "de": "Und zum ersten Mal an diesem Tag lächelt er." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Was passiert in der Geschichte?",
+      "options": [
+        "Manon schickt eine Nachricht über ihren Chef aus Versehen an ihn selbst.",
+        "Manon bekommt einen neuen Chef.",
+        "Manon streitet mit ihrer Freundin Sarah."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was schreibt Manon über ihren Chef?",
+      "options": [
+        "Dass er zu viel Kaffee trinkt",
+        "Dass er heute unfreundlich ist und schreit",
+        "Dass er nie im Büro ist"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum ist der Chef so müde?",
+      "options": [
+        "Er arbeitet jede Nacht bis vier Uhr.",
+        "Sein Hund ist krank.",
+        "Sein kleiner Sohn weckt ihn jede Nacht."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht Manon am Ende?",
+      "options": ["Sie schreibt ihm eine lange Antwort.", "Sie bringt ihm einen starken Kaffee.", "Sie geht früh nach Hause."],
+      "correct": 1
+    }
+  ]
+}

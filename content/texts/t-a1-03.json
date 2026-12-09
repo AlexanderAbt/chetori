@@ -1,0 +1,67 @@
+{
+  "id": "t-a1-03",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "Dans le train",
+  "titleDe": "Im Zug",
+  "rankLimit": 250,
+  "lines": [
+    { "who": "Monsieur", "fr": "Bonjour ! Vous allez à Lyon, vous aussi ?", "de": "Guten Tag! Fahren Sie auch nach Lyon?" },
+    { "who": "Léa", "fr": "Oui, pour le travail.", "de": "Ja, beruflich." },
+    { "who": "Monsieur", "fr": "Moi, j'habite à Lyon depuis 30 ans. C'est une très belle ville, vous allez voir !", "de": "Ich wohne seit dreißig Jahren in Lyon. Es ist eine sehr schöne Stadt, Sie werden sehen!" },
+    { "who": "Monsieur", "fr": "Il y a les vieilles rues, les belles places, et on mange très bien.", "de": "Es gibt die alten Gassen, die schönen Plätze, und man isst sehr gut." },
+    { "who": "Léa", "fr": "Oui, oui… Monsieur, je voudrais dormir un peu. Demain, j'ai une journée importante.", "de": "Ja, ja … Monsieur, ich würde gern ein bisschen schlafen. Morgen habe ich einen wichtigen Tag." },
+    { "who": "Monsieur", "fr": "Bien sûr ! Dormez, dormez.", "de": "Natürlich! Schlafen Sie, schlafen Sie." },
+    { "who": "Monsieur", "fr": "… Vous dormez ?", "de": "… Schlafen Sie?" },
+    { "who": "Léa", "fr": "Non.", "de": "Nein." },
+    { "who": "Monsieur", "fr": "Pourquoi est-ce que c'est important, demain ?", "de": "Warum ist morgen wichtig?" },
+    { "who": "Léa", "fr": "Je commence un nouveau travail. Je vais rencontrer Monsieur Roux.", "de": "Ich fange eine neue Arbeit an. Ich lerne Monsieur Roux kennen." },
+    { "who": "Monsieur", "fr": "Monsieur Roux ? Vous le connaissez ?", "de": "Monsieur Roux? Kennen Sie ihn?" },
+    { "who": "Léa", "fr": "Non. Mais on dit qu'il parle beaucoup.", "de": "Nein. Aber man sagt, dass er viel redet." },
+    { "who": "Monsieur", "fr": "Beaucoup ? Comme moi ?", "de": "Viel? So wie ich?" },
+    { "who": "Léa", "fr": "Non, je ne crois pas. Personne ne parle comme vous !", "de": "Nein, ich glaube nicht. Niemand redet so wie Sie!" },
+    { "who": "Monsieur", "fr": "Vous avez peut-être raison… Je m'appelle Paul Roux. À demain, Léa !", "de": "Vielleicht haben Sie recht … Ich heiße Paul Roux. Bis morgen, Léa!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Eine Frau sucht im Zug ihren Platz.",
+        "Ein Mann redet im Zug viel mit einer Frau – und ist ihr neuer Chef.",
+        "Zwei alte Freunde fahren zusammen nach Lyon."
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum möchte Léa schlafen?",
+      "options": [
+        "Morgen hat sie einen wichtigen Tag.",
+        "Sie hat die Nacht gearbeitet.",
+        "Sie ist krank."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was hat Léa über Monsieur Roux gehört?",
+      "options": [
+        "Dass er sehr streng ist",
+        "Dass er in Paris wohnt",
+        "Dass er viel redet"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Seit wann wohnt der Mann in Lyon?",
+      "options": [
+        "Seit drei Jahren",
+        "Seit dreißig Jahren",
+        "Seit seiner Kindheit"
+      ],
+      "correct": 1
+    }
+  ]
+}

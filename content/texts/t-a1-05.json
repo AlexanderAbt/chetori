@@ -1,0 +1,104 @@
+{
+  "id": "t-a1-05",
+  "level": "A1",
+  "kind": "story",
+  "title": "Les lettres du lundi",
+  "titleDe": "Die Montagsbriefe",
+  "rankLimit": 350,
+  "lines": [
+    {
+      "fr": "Tous les lundis, Madame Dupont reçoit une lettre.",
+      "de": "Jeden Montag bekommt Madame Dupont einen Brief."
+    },
+    {
+      "fr": "Dans la lettre, il y a toujours quelques mots gentils : « Bonne semaine ! » ou « Je pense à vous. »",
+      "de": "Im Brief stehen immer ein paar nette Worte: „Schöne Woche!“ oder „Ich denke an Sie.“"
+    },
+    {
+      "fr": "Mais il n'y a pas de nom.",
+      "de": "Aber es steht kein Name darunter."
+    },
+    {
+      "fr": "Madame Dupont a 80 ans et elle vit seule. Qui écrit ces lettres ?",
+      "de": "Madame Dupont ist 80 Jahre alt und lebt allein. Wer schreibt diese Briefe?"
+    },
+    {
+      "fr": "Le vieux monsieur du café, peut-être ?",
+      "de": "Vielleicht der alte Herr aus dem Café?"
+    },
+    {
+      "fr": "Un lundi matin, elle se cache à côté de la porte et attend.",
+      "de": "An einem Montagmorgen versteckt sie sich neben der Tür und wartet."
+    },
+    {
+      "fr": "À huit heures, quelqu'un arrive : c'est Léo, le petit garçon de la maison d'à côté.",
+      "de": "Um acht Uhr kommt jemand: Es ist Léo, der kleine Junge aus dem Haus nebenan."
+    },
+    {
+      "fr": "« Léo ! Pourquoi est-ce que tu m'écris ? »",
+      "de": "„Léo! Warum schreibst du mir?“"
+    },
+    {
+      "fr": "Le garçon regarde ses pieds.",
+      "de": "Der Junge schaut auf seine Füße."
+    },
+    {
+      "fr": "« À l'école, j'apprends à écrire. Et maman dit que vous êtes seule. »",
+      "de": "„In der Schule lerne ich schreiben. Und Mama sagt, dass Sie allein sind.“"
+    },
+    {
+      "fr": "Elle ne répond pas tout de suite.",
+      "de": "Sie antwortet nicht sofort."
+    },
+    {
+      "fr": "Puis elle dit : « Merci, Léo. Maintenant, c'est mon tour : moi aussi, je vais t'écrire. »",
+      "de": "Dann sagt sie: „Danke, Léo. Jetzt bin ich dran: Ich werde dir auch schreiben.“"
+    },
+    {
+      "fr": "Depuis, il y a deux lettres chaque lundi : une pour elle et une pour lui.",
+      "de": "Seitdem gibt es jeden Montag zwei Briefe: einen für sie und einen für ihn."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Eine alte Frau bekommt Briefe und findet heraus, wer sie schreibt.",
+        "Eine alte Frau schreibt ihrem verstorbenen Mann Briefe.",
+        "Ein Junge sucht eine Brieffreundin im Ausland."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wen hat Madame Dupont zuerst im Verdacht?",
+      "options": [
+        "Ihre Nachbarin",
+        "Den alten Herrn aus dem Café",
+        "Den Briefträger"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum schreibt Léo die Briefe?",
+      "options": [
+        "Er will Madame Dupont einen Streich spielen.",
+        "Er möchte Geld verdienen.",
+        "Er lernt schreiben, und seine Mutter sagt, dass Madame Dupont allein ist."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was ändert sich am Ende?",
+      "options": [
+        "Léo hört auf zu schreiben.",
+        "Jeden Montag gibt es jetzt zwei Briefe.",
+        "Madame Dupont zieht zu Léos Familie."
+      ],
+      "correct": 1
+    }
+  ]
+}

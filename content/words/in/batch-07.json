@@ -1,0 +1,1589 @@
+[
+ {
+  "id": "parmi__prep",
+  "lemma": "parmi",
+  "pos": "prep",
+  "level": "A2",
+  "ipa": "paʁmi"
+ },
+ {
+  "id": "engager__v",
+  "lemma": "engager",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɑ̃ɡaʒe"
+ },
+ {
+  "id": "voleur__n",
+  "lemma": "voleur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "volœʁ"
+ },
+ {
+  "id": "haut__adj",
+  "lemma": "haut",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "o"
+ },
+ {
+  "id": "tel__pro",
+  "lemma": "tel",
+  "pos": "pro",
+  "level": "A2",
+  "ipa": "tɛl"
+ },
+ {
+  "id": "décision__n",
+  "lemma": "décision",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "desizjɔ̃"
+ },
+ {
+  "id": "juge__n",
+  "lemma": "juge",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʒyʒ"
+ },
+ {
+  "id": "séparer__v",
+  "lemma": "séparer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "sepaʁe"
+ },
+ {
+  "id": "combat__n",
+  "lemma": "combat",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kɔ̃ba"
+ },
+ {
+  "id": "américain__adj",
+  "lemma": "américain",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ameʁikɛ̃"
+ },
+ {
+  "id": "gouvernement__n",
+  "lemma": "gouvernement",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɡuvɛʁnəmɑ̃"
+ },
+ {
+  "id": "nettoyer__v",
+  "lemma": "nettoyer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "netwaje"
+ },
+ {
+  "id": "occasion__n",
+  "lemma": "occasion",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "okazjɔ̃"
+ },
+ {
+  "id": "position__n",
+  "lemma": "position",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "pozisjɔ̃"
+ },
+ {
+  "id": "avouer__v",
+  "lemma": "avouer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "avwe"
+ },
+ {
+  "id": "remplir__v",
+  "lemma": "remplir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁɑ̃pliʁ"
+ },
+ {
+  "id": "lune__n",
+  "lemma": "lune",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "lyn"
+ },
+ {
+  "id": "personnel__adj",
+  "lemma": "personnel",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pɛʁsonɛl"
+ },
+ {
+  "id": "dépendre__v",
+  "lemma": "dépendre",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "depɑ̃dʁ"
+ },
+ {
+  "id": "camion__n",
+  "lemma": "camion",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kamjɔ̃"
+ },
+ {
+  "id": "base__n",
+  "lemma": "base",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "baz"
+ },
+ {
+  "id": "enfermer__v",
+  "lemma": "enfermer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɑ̃fɛʁme"
+ },
+ {
+  "id": "enquête__n",
+  "lemma": "enquête",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ɑ̃kɛt"
+ },
+ {
+  "id": "marre__adv",
+  "lemma": "marre",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "maʁ"
+ },
+ {
+  "id": "champ__n",
+  "lemma": "champ",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃɑ̃"
+ },
+ {
+  "id": "convaincre__v",
+  "lemma": "convaincre",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɔ̃vɛ̃kʁ"
+ },
+ {
+  "id": "environ__adv",
+  "lemma": "environ",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "ɑ̃viʁɔ̃"
+ },
+ {
+  "id": "proche__adj",
+  "lemma": "proche",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pʁɔʃ"
+ },
+ {
+  "id": "chapeau__n",
+  "lemma": "chapeau",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃapo"
+ },
+ {
+  "id": "présent__adj",
+  "lemma": "présent",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pʁezɑ̃"
+ },
+ {
+  "id": "étonner__v",
+  "lemma": "étonner",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "etone"
+ },
+ {
+  "id": "déposer__v",
+  "lemma": "déposer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "depoze"
+ },
+ {
+  "id": "placer__v",
+  "lemma": "placer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "plase"
+ },
+ {
+  "id": "terrain__n",
+  "lemma": "terrain",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "tɛʁɛ̃"
+ },
+ {
+  "id": "nécessaire__adj",
+  "lemma": "nécessaire",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "nesesɛʁ"
+ },
+ {
+  "id": "coller__v",
+  "lemma": "coller",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kole"
+ },
+ {
+  "id": "code__n",
+  "lemma": "code",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kɔd"
+ },
+ {
+  "id": "justice__n",
+  "lemma": "justice",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "ʒystis"
+ },
+ {
+  "id": "niveau__n",
+  "lemma": "niveau",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "nivo"
+ },
+ {
+  "id": "entraîner__v",
+  "lemma": "entraîner",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɑ̃tʁene"
+ },
+ {
+  "id": "nerveux__adj",
+  "lemma": "nerveux",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "nɛʁvø"
+ },
+ {
+  "id": "crise__n",
+  "lemma": "crise",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kʁiz"
+ },
+ {
+  "id": "lorsque__conj",
+  "lemma": "lorsque",
+  "pos": "conj",
+  "level": "A2",
+  "ipa": "lɔʁskə"
+ },
+ {
+  "id": "concerner__v",
+  "lemma": "concerner",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɔ̃sɛʁne"
+ },
+ {
+  "id": "allemand__n",
+  "lemma": "allemand",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "aləmɑ̃"
+ },
+ {
+  "id": "montre__n",
+  "lemma": "montre",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "mɔ̃tʁ"
+ },
+ {
+  "id": "louer__v",
+  "lemma": "louer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "lwe"
+ },
+ {
+  "id": "condition__n",
+  "lemma": "condition",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kɔ̃disjɔ̃"
+ },
+ {
+  "id": "lui-même__pro",
+  "lemma": "lui-même",
+  "pos": "pro",
+  "level": "A2",
+  "ipa": "lɥimɛm"
+ },
+ {
+  "id": "presse__n",
+  "lemma": "presse",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "pʁɛs"
+ },
+ {
+  "id": "larme__n",
+  "lemma": "larme",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "laʁm"
+ },
+ {
+  "id": "valeur__n",
+  "lemma": "valeur",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "valœʁ"
+ },
+ {
+  "id": "utile__adj",
+  "lemma": "utile",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ytil"
+ },
+ {
+  "id": "nourriture__n",
+  "lemma": "nourriture",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "nuʁityʁ"
+ },
+ {
+  "id": "jaloux__adj",
+  "lemma": "jaloux",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ʒalu"
+ },
+ {
+  "id": "sommeil__n",
+  "lemma": "sommeil",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "somɛj"
+ },
+ {
+  "id": "article__n",
+  "lemma": "article",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "aʁtikl"
+ },
+ {
+  "id": "ramasser__v",
+  "lemma": "ramasser",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁamase"
+ },
+ {
+  "id": "énergie__n",
+  "lemma": "énergie",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "enɛʁʒi"
+ },
+ {
+  "id": "discours__n",
+  "lemma": "discours",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "diskuʁ"
+ },
+ {
+  "id": "fonctionner__v",
+  "lemma": "fonctionner",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "fɔ̃ksjone"
+ },
+ {
+  "id": "conversation__n",
+  "lemma": "conversation",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kɔ̃vɛʁsasjɔ̃"
+ },
+ {
+  "id": "insister__v",
+  "lemma": "insister",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛ̃siste"
+ },
+ {
+  "id": "blessure__n",
+  "lemma": "blessure",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "blesyʁ"
+ },
+ {
+  "id": "déclarer__v",
+  "lemma": "déclarer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "deklaʁe"
+ },
+ {
+  "id": "queue__n",
+  "lemma": "queue",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kø"
+ },
+ {
+  "id": "leçon__n",
+  "lemma": "leçon",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ləsɔ̃"
+ },
+ {
+  "id": "titre__n",
+  "lemma": "titre",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "titʁ"
+ },
+ {
+  "id": "alcool__n",
+  "lemma": "alcool",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "alkɔl"
+ },
+ {
+  "id": "poulet__n",
+  "lemma": "poulet",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pulɛ"
+ },
+ {
+  "id": "malade__n",
+  "lemma": "malade",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "malad"
+ },
+ {
+  "id": "porc__n",
+  "lemma": "porc",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pɔʁ"
+ },
+ {
+  "id": "allonger__v",
+  "lemma": "allonger",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "alɔ̃ʒe"
+ },
+ {
+  "id": "appuyer__v",
+  "lemma": "appuyer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "apɥije"
+ },
+ {
+  "id": "artiste__n",
+  "lemma": "artiste",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "aʁtist"
+ },
+ {
+  "id": "marque__n",
+  "lemma": "marque",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "maʁk"
+ },
+ {
+  "id": "chaise__n",
+  "lemma": "chaise",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʃɛz"
+ },
+ {
+  "id": "naturel__adj",
+  "lemma": "naturel",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "natyʁɛl"
+ },
+ {
+  "id": "naissance__n",
+  "lemma": "naissance",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "nɛsɑ̃s"
+ },
+ {
+  "id": "infirmier__n",
+  "lemma": "infirmier",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɛ̃fiʁmje"
+ },
+ {
+  "id": "français__n",
+  "lemma": "français",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fʁɑ̃sɛ"
+ },
+ {
+  "id": "retraite__n",
+  "lemma": "retraite",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʁətʁɛt"
+ },
+ {
+  "id": "bêtise__n",
+  "lemma": "bêtise",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "betiz"
+ },
+ {
+  "id": "innocent__adj",
+  "lemma": "innocent",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "inosɑ̃"
+ },
+ {
+  "id": "lapin__n",
+  "lemma": "lapin",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "lapɛ̃"
+ },
+ {
+  "id": "sage__adj",
+  "lemma": "sage",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "saʒ"
+ },
+ {
+  "id": "contacter__v",
+  "lemma": "contacter",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɔ̃takte"
+ },
+ {
+  "id": "rire__n",
+  "lemma": "rire",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʁiʁ"
+ },
+ {
+  "id": "chaîne__n",
+  "lemma": "chaîne",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʃɛn"
+ },
+ {
+  "id": "rattraper__v",
+  "lemma": "rattraper",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁatʁape"
+ },
+ {
+  "id": "planter__v",
+  "lemma": "planter",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "plɑ̃te"
+ },
+ {
+  "id": "prisonnier__n",
+  "lemma": "prisonnier",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pʁizonje"
+ },
+ {
+  "id": "malheureux__adj",
+  "lemma": "malheureux",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "maløʁø"
+ },
+ {
+  "id": "léger__adj",
+  "lemma": "léger",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "leʒe"
+ },
+ {
+  "id": "veste__n",
+  "lemma": "veste",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "vɛst"
+ },
+ {
+  "id": "esclave__n",
+  "lemma": "esclave",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "ɛsklav"
+ },
+ {
+  "id": "responsabilité__n",
+  "lemma": "responsabilité",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʁɛspɔ̃sabilite"
+ },
+ {
+  "id": "fer__n",
+  "lemma": "fer",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fɛʁ"
+ },
+ {
+  "id": "amitié__n",
+  "lemma": "amitié",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "amitje"
+ },
+ {
+  "id": "faveur__n",
+  "lemma": "faveur",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "favœʁ"
+ },
+ {
+  "id": "carrière__n",
+  "lemma": "carrière",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "kaʁjɛʁ"
+ },
+ {
+  "id": "perdu__adj",
+  "lemma": "perdu",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pɛʁdy"
+ },
+ {
+  "id": "douche__n",
+  "lemma": "douche",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "duʃ"
+ },
+ {
+  "id": "peindre__v",
+  "lemma": "peindre",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "pɛ̃dʁ"
+ },
+ {
+  "id": "fatigué__adj",
+  "lemma": "fatigué",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "fatiɡe"
+ },
+ {
+  "id": "marrant__adj",
+  "lemma": "marrant",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "maʁɑ̃"
+ },
+ {
+  "id": "malheureusement__adv",
+  "lemma": "malheureusement",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "maløʁøzəmɑ̃"
+ },
+ {
+  "id": "champion__n",
+  "lemma": "champion",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃɑ̃pjɔ̃"
+ },
+ {
+  "id": "inquiet__adj",
+  "lemma": "inquiet",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ɛ̃kjɛ"
+ },
+ {
+  "id": "glisser__v",
+  "lemma": "glisser",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɡlise"
+ },
+ {
+  "id": "social__adj",
+  "lemma": "social",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "sosjal"
+ },
+ {
+  "id": "confirmer__v",
+  "lemma": "confirmer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɔ̃fiʁme"
+ },
+ {
+  "id": "moteur__n",
+  "lemma": "moteur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "motœʁ"
+ },
+ {
+  "id": "rare__adj",
+  "lemma": "rare",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ʁaʁ"
+ },
+ {
+  "id": "décevoir__v",
+  "lemma": "décevoir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "dɛsəvwaʁ"
+ },
+ {
+  "id": "coupe__n",
+  "lemma": "coupe",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kup"
+ },
+ {
+  "id": "ballon__n",
+  "lemma": "ballon",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "balɔ̃"
+ },
+ {
+  "id": "épée__n",
+  "lemma": "épée",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "epe"
+ },
+ {
+  "id": "échange__n",
+  "lemma": "échange",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "eʃɑ̃ʒ"
+ },
+ {
+  "id": "fixer__v",
+  "lemma": "fixer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "fikse"
+ },
+ {
+  "id": "déménager__v",
+  "lemma": "déménager",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "demenaʒe"
+ },
+ {
+  "id": "style__n",
+  "lemma": "style",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "stil"
+ },
+ {
+  "id": "émission__n",
+  "lemma": "émission",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "emisjɔ̃"
+ },
+ {
+  "id": "escalier__n",
+  "lemma": "escalier",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɛskalje"
+ },
+ {
+  "id": "russe__adj",
+  "lemma": "russe",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ʁys"
+ },
+ {
+  "id": "botte__n",
+  "lemma": "botte",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "bɔt"
+ },
+ {
+  "id": "conseiller__v",
+  "lemma": "conseiller",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɔ̃seje"
+ },
+ {
+  "id": "saison__n",
+  "lemma": "saison",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "sɛzɔ̃"
+ },
+ {
+  "id": "assistant__n",
+  "lemma": "assistant",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "asistɑ̃"
+ },
+ {
+  "id": "gardien__n",
+  "lemma": "gardien",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɡaʁdjɛ̃"
+ },
+ {
+  "id": "soif__n",
+  "lemma": "soif",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "swaf"
+ },
+ {
+  "id": "précis__adj",
+  "lemma": "précis",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pʁesi"
+ },
+ {
+  "id": "emploi__n",
+  "lemma": "emploi",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɑ̃plwa"
+ },
+ {
+  "id": "brave__adj",
+  "lemma": "brave",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "bʁav"
+ },
+ {
+  "id": "double__adj",
+  "lemma": "double",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "dubl"
+ },
+ {
+  "id": "loup__n",
+  "lemma": "loup",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "lu"
+ },
+ {
+  "id": "autoriser__v",
+  "lemma": "autoriser",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "otoʁize"
+ },
+ {
+  "id": "nuage__n",
+  "lemma": "nuage",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "nɥaʒ"
+ },
+ {
+  "id": "pis__adv",
+  "lemma": "pis",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "pi"
+ },
+ {
+  "id": "hésiter__v",
+  "lemma": "hésiter",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ezite"
+ },
+ {
+  "id": "exprimer__v",
+  "lemma": "exprimer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛkspʁime"
+ },
+ {
+  "id": "fac__n",
+  "lemma": "fac",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "fak"
+ },
+ {
+  "id": "lourd__adj",
+  "lemma": "lourd",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "luʁ"
+ },
+ {
+  "id": "rassurer__v",
+  "lemma": "rassurer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁasyʁe"
+ },
+ {
+  "id": "masque__n",
+  "lemma": "masque",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "mask"
+ },
+ {
+  "id": "foyer__n",
+  "lemma": "foyer",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fwaje"
+ },
+ {
+  "id": "suivant__adj",
+  "lemma": "suivant",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "sɥivɑ̃"
+ },
+ {
+  "id": "voeu__n",
+  "lemma": "voeu",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "vø"
+ },
+ {
+  "id": "joueur__n",
+  "lemma": "joueur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʒwœʁ"
+ },
+ {
+  "id": "décrire__v",
+  "lemma": "décrire",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "dekʁiʁ"
+ },
+ {
+  "id": "maire__n",
+  "lemma": "maire",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "mɛʁ"
+ },
+ {
+  "id": "mystère__n",
+  "lemma": "mystère",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "mistɛʁ"
+ },
+ {
+  "id": "grand-chose__n",
+  "lemma": "grand-chose",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɡʁɑ̃ʃoz"
+ },
+ {
+  "id": "ouest__n",
+  "lemma": "ouest",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "wɛst"
+ },
+ {
+  "id": "royaume__n",
+  "lemma": "royaume",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʁwajom"
+ },
+ {
+  "id": "poupée__n",
+  "lemma": "poupée",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "pupe"
+ },
+ {
+  "id": "monnaie__n",
+  "lemma": "monnaie",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "monɛ"
+ },
+ {
+  "id": "chiffre__n",
+  "lemma": "chiffre",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃifʁ"
+ },
+ {
+  "id": "exagérer__v",
+  "lemma": "exagérer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛɡzaʒeʁe"
+ },
+ {
+  "id": "sensible__adj",
+  "lemma": "sensible",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "sɑ̃sibl"
+ },
+ {
+  "id": "inspirer__v",
+  "lemma": "inspirer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛ̃spiʁe"
+ },
+ {
+  "id": "secteur__n",
+  "lemma": "secteur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "sektœʁ"
+ },
+ {
+  "id": "colline__n",
+  "lemma": "colline",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kolin"
+ },
+ {
+  "id": "futur__n",
+  "lemma": "futur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fytyʁ"
+ },
+ {
+  "id": "chant__n",
+  "lemma": "chant",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃɑ̃"
+ },
+ {
+  "id": "possibilité__n",
+  "lemma": "possibilité",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "posibilite"
+ },
+ {
+  "id": "période__n",
+  "lemma": "période",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "peʁjɔd"
+ },
+ {
+  "id": "jouet__n",
+  "lemma": "jouet",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʒwɛ"
+ },
+ {
+  "id": "inscrire__v",
+  "lemma": "inscrire",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛ̃skʁiʁ"
+ },
+ {
+  "id": "garage__n",
+  "lemma": "garage",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɡaʁaʒ"
+ },
+ {
+  "id": "sable__n",
+  "lemma": "sable",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "sabl"
+ },
+ {
+  "id": "rapprocher__v",
+  "lemma": "rapprocher",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁapʁoʃe"
+ },
+ {
+  "id": "accomplir__v",
+  "lemma": "accomplir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "akɔ̃pliʁ"
+ },
+ {
+  "id": "violent__adj",
+  "lemma": "violent",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "vjolɑ̃"
+ },
+ {
+  "id": "océan__n",
+  "lemma": "océan",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "oseɑ̃"
+ },
+ {
+  "id": "musical__adj",
+  "lemma": "musical",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "myzikal"
+ },
+ {
+  "id": "religion__n",
+  "lemma": "religion",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʁəliʒjɔ̃"
+ },
+ {
+  "id": "sauvage__adj",
+  "lemma": "sauvage",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "sovaʒ"
+ },
+ {
+  "id": "précieux__adj",
+  "lemma": "précieux",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "pʁesjø"
+ },
+ {
+  "id": "avantage__n",
+  "lemma": "avantage",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "avɑ̃taʒ"
+ },
+ {
+  "id": "fidèle__adj",
+  "lemma": "fidèle",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "fidɛl"
+ },
+ {
+  "id": "poussière__n",
+  "lemma": "poussière",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "pusjɛʁ"
+ },
+ {
+  "id": "pêche__n",
+  "lemma": "pêche",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "pɛʃ"
+ },
+ {
+  "id": "élément__n",
+  "lemma": "élément",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "elemɑ̃"
+ },
+ {
+  "id": "concours__n",
+  "lemma": "concours",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kɔ̃kuʁ"
+ },
+ {
+  "id": "cérémonie__n",
+  "lemma": "cérémonie",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "seʁemoni"
+ },
+ {
+  "id": "discussion__n",
+  "lemma": "discussion",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "diskysjɔ̃"
+ },
+ {
+  "id": "auteur__n",
+  "lemma": "auteur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "otœʁ"
+ },
+ {
+  "id": "médecine__n",
+  "lemma": "médecine",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "mɛdsin"
+ },
+ {
+  "id": "foie__n",
+  "lemma": "foie",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fwa"
+ },
+ {
+  "id": "communauté__n",
+  "lemma": "communauté",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "komynote"
+ },
+ {
+  "id": "inconnu__adj",
+  "lemma": "inconnu",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ɛ̃kony"
+ },
+ {
+  "id": "danseur__n",
+  "lemma": "danseur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "dɑ̃sœʁ"
+ },
+ {
+  "id": "vif__adj",
+  "lemma": "vif",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "vif"
+ },
+ {
+  "id": "charme__n",
+  "lemma": "charme",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʃaʁm"
+ },
+ {
+  "id": "neveu__n",
+  "lemma": "neveu",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "nəvø"
+ },
+ {
+  "id": "royal__adj",
+  "lemma": "royal",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ʁwajal"
+ },
+ {
+  "id": "oublie__n",
+  "lemma": "oublie",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ubli"
+ },
+ {
+  "id": "exposer__v",
+  "lemma": "exposer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɛkspoze"
+ },
+ {
+  "id": "cave__n",
+  "lemma": "cave",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "kav"
+ },
+ {
+  "id": "indice__n",
+  "lemma": "indice",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɛ̃dis"
+ },
+ {
+  "id": "comédie__n",
+  "lemma": "comédie",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "komedi"
+ },
+ {
+  "id": "véhicule__n",
+  "lemma": "véhicule",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "veikyl"
+ },
+ {
+  "id": "phrase__n",
+  "lemma": "phrase",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "fʁaz"
+ },
+ {
+  "id": "cuire__v",
+  "lemma": "cuire",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kɥiʁ"
+ },
+ {
+  "id": "pré__n",
+  "lemma": "pré",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pʁe"
+ },
+ {
+  "id": "immense__adj",
+  "lemma": "immense",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "imɑ̃s"
+ },
+ {
+  "id": "fan__n",
+  "lemma": "fan",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "fan"
+ },
+ {
+  "id": "degré__n",
+  "lemma": "degré",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "dəɡʁe"
+ },
+ {
+  "id": "merveille__n",
+  "lemma": "merveille",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "mɛʁvɛj"
+ }
+]

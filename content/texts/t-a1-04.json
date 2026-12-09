@@ -1,0 +1,63 @@
+{
+  "id": "t-a1-04",
+  "level": "A1",
+  "kind": "info",
+  "title": "Tu ou vous ?",
+  "titleDe": "Du oder Sie?",
+  "rankLimit": 300,
+  "lines": [
+    { "fr": "Quand on parle à une personne, on peut lui dire « tu » ou « vous ».", "de": "Wenn man mit jemandem spricht, kann man „tu“ (du) oder „vous“ (Sie) zu ihm sagen." },
+    { "fr": "« Tu », c'est pour la famille, les amis et les enfants.", "de": "„Tu“ ist für die Familie, Freunde und Kinder." },
+    { "fr": "« Vous », c'est pour les gens qu'on ne connaît pas.", "de": "„Vous“ ist für Leute, die man nicht kennt." },
+    { "fr": "Au travail, c'est une autre histoire.", "de": "Bei der Arbeit ist das eine andere Geschichte." },
+    { "fr": "Souvent, les jeunes se disent « tu » tout de suite.", "de": "Junge Leute duzen sich oft sofort." },
+    { "fr": "Mais avec une personne importante, on dit « vous ».", "de": "Aber zu einer wichtigen Person sagt man „vous“." },
+    { "fr": "Et quand deux personnes se disent « vous », qui peut passer au « tu » ?", "de": "Und wenn zwei Personen sich siezen: Wer darf zum „tu“ wechseln?" },
+    { "fr": "Souvent, c'est la personne plus vieille ou plus importante qui demande : « On peut se dire tu ? »", "de": "Meistens fragt die ältere oder wichtigere Person: „Wollen wir uns duzen?“" },
+    { "fr": "Si vous dites « tu » à un vieux monsieur dans la rue, il ne va pas aimer ça !", "de": "Wenn Sie einen älteren Herrn auf der Straße duzen, wird ihm das nicht gefallen!" },
+    { "fr": "Et si vous dites « vous » à un ami, il va penser qu'il y a un problème.", "de": "Und wenn Sie einen Freund siezen, wird er denken, dass es ein Problem gibt." },
+    { "fr": "Vous n'êtes pas sûr ? Alors dites « vous » et attendez.", "de": "Sie sind nicht sicher? Dann sagen Sie „vous“ und warten Sie ab." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Darum, wann man im Französischen „tu“ und wann „vous“ sagt",
+        "Um französische Begrüßungen mit Küsschen",
+        "Um die Aussprache von „tu“ und „vous“"
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Zu wem sagt man „tu“?",
+      "options": [
+        "Zu Leuten, die man nicht kennt",
+        "Zu Familie, Freunden und Kindern",
+        "Zu wichtigen Personen"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wer schlägt meistens vor, sich zu duzen?",
+      "options": [
+        "Die jüngere Person",
+        "Immer der Mann",
+        "Die ältere oder wichtigere Person"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was soll man tun, wenn man nicht sicher ist?",
+      "options": [
+        "„Vous“ sagen und abwarten",
+        "„Tu“ sagen und lächeln",
+        "Die andere Person direkt fragen"
+      ],
+      "correct": 0
+    }
+  ]
+}

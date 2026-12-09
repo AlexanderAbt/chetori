@@ -1,0 +1,54 @@
+{
+  "id": "t-a2-08",
+  "level": "A2",
+  "kind": "story",
+  "title": "Le paquet du voisin",
+  "titleDe": "Das Paket des Nachbarn",
+  "rankLimit": 1460,
+  "lines": [
+    { "fr": "Mardi matin, quelqu'un a sonné chez Nadia : c'était un paquet pour son voisin du troisième, M. Lambert.", "de": "Am Dienstagmorgen klingelte es bei Nadia: ein Paket für ihren Nachbarn aus dem dritten Stock, Herrn Lambert." },
+    { "fr": "Nadia ne connaissait pas ce voisin. Elle habitait dans l'immeuble depuis deux ans, mais elle ne le voyait jamais dans l'escalier.", "de": "Nadia kannte diesen Nachbarn nicht. Sie wohnte seit zwei Jahren im Haus, aber sie sah ihn nie im Treppenhaus." },
+    { "fr": "Le soir, elle a monté le paquet au troisième et elle a frappé à sa porte. Personne.", "de": "Am Abend trug sie das Paket in den dritten Stock und klopfte an seine Tür. Niemand." },
+    { "fr": "Mercredi, elle a essayé encore une fois. Toujours personne.", "de": "Am Mittwoch versuchte sie es noch einmal. Wieder niemand." },
+    { "fr": "Alors le paquet est resté chez elle, sur la table du salon.", "de": "Also blieb das Paket bei ihr, auf dem Wohnzimmertisch." },
+    { "fr": "Il était petit et léger, et quand elle le tournait, il faisait un petit bruit.", "de": "Es war klein und leicht, und wenn sie es drehte, machte es ein leises Geräusch." },
+    { "fr": "Nadia a commencé à imaginer des choses. Une montre ? Des lettres d'amour ? Un secret ?", "de": "Nadia fing an, sich Dinge vorzustellen. Eine Uhr? Liebesbriefe? Ein Geheimnis?" },
+    { "fr": "Jeudi soir, elle a même regardé le paquet sous la lampe, pour mieux voir.", "de": "Am Donnerstagabend hielt sie das Paket sogar unter die Lampe, um besser sehen zu können." },
+    { "fr": "Mais elle ne l'a pas ouvert. « Ce n'est pas à moi », se disait-elle.", "de": "Aber sie öffnete es nicht. „Das gehört mir nicht“, sagte sie sich." },
+    { "fr": "Vendredi, enfin, quelqu'un a frappé à sa porte.", "de": "Am Freitag klopfte endlich jemand an ihre Tür." },
+    { "fr": "C'était un homme d'environ quarante ans, avec un sac de voyage et un grand sourire.", "de": "Es war ein Mann von etwa vierzig Jahren, mit einer Reisetasche und einem breiten Lächeln." },
+    { "fr": "« Bonjour ! Je suis votre voisin, Antoine Lambert. Vous avez un paquet pour moi, je crois ? »", "de": "„Guten Tag! Ich bin Ihr Nachbar, Antoine Lambert. Sie haben ein Paket für mich, glaube ich?“" },
+    { "fr": "« Oui, le voilà ! Vous étiez en voyage ? »", "de": "„Ja, hier ist es! Waren Sie verreist?“" },
+    { "fr": "« Trois semaines au Canada, pour mon travail. Je viens de rentrer. »", "de": "„Drei Wochen in Kanada, beruflich. Ich bin gerade erst zurückgekommen.“" },
+    { "fr": "Il a ouvert le paquet devant elle. C'était un livre.", "de": "Er öffnete das Paket vor ihr. Es war ein Buch." },
+    { "fr": "Le titre : « Comment rencontrer ses voisins ».", "de": "Der Titel: „Wie man seine Nachbarn kennenlernt“." },
+    { "fr": "Nadia a commencé à rire, et Antoine aussi.", "de": "Nadia fing an zu lachen, und Antoine auch." },
+    { "fr": "« Je crois que je n'en ai plus besoin, a-t-il dit. Vous prenez un café avec moi ? »", "de": "„Ich glaube, das brauche ich nicht mehr“, sagte er. „Trinken Sie einen Kaffee mit mir?“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Eine Frau verliert ein Paket und sucht es im ganzen Haus.", "Eine Frau nimmt ein Paket für einen unbekannten Nachbarn an und lernt ihn so kennen.", "Ein Mann schickt seiner Nachbarin ein Geschenk aus Kanada."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum kann Nadia das Paket nicht abgeben?",
+      "options": ["Der Nachbar ist auf einer Reise.", "Sie findet die richtige Wohnung nicht.", "Der Nachbar will das Paket nicht."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht Nadia mit dem Paket?",
+      "options": ["Sie öffnet es heimlich.", "Sie bringt es zur Post zurück.", "Sie öffnet es nicht, obwohl sie neugierig ist."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist im Paket?",
+      "options": ["Eine Uhr", "Ein Buch darüber, wie man Nachbarn kennenlernt", "Liebesbriefe"],
+      "correct": 1
+    }
+  ]
+}

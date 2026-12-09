@@ -1,0 +1,166 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "title": "Unterwegs",
+  "grammar": "aller und faire, à und de mit Artikel (au, aux, du, des)",
+  "goal": "Du kannst sagen, wohin du gehst, woher du kommst und was du machst, mit aller, faire und den Formen au, aux, du und des.",
+  "requires": ["a1-04"],
+  "rankLimit": 950,
+  "newWords": ["supermarché__n", "boulangerie__n", "piscine__n", "métro__n", "station__n", "centre-ville__n", "aéroport__n"],
+  "dialog": {
+    "title": "Samstagmorgen vor dem Haus",
+    "scene": "Samstagmorgen in Lyon. Léa trifft ihren Nachbarn Karim vor dem Haus. Beide sind gerade auf dem Weg nach draußen.",
+    "lines": [
+      { "who": "Karim", "fr": "Salut Léa ! Tu vas où comme ça ?", "de": "Hallo Léa! Wohin gehst du denn?" },
+      { "who": "Léa", "fr": "Je fais les courses. Je vais au supermarché et à la boulangerie. Et toi ?", "de": "Ich kaufe ein. Ich gehe zum Supermarkt und zur Bäckerei. Und du?" },
+      { "who": "Karim", "fr": "Moi, je vais à la piscine. Le samedi, je fais du sport.", "de": "Ich gehe ins Schwimmbad. Samstags mache ich Sport." },
+      { "who": "Léa", "fr": "Tu vas à la piscine à pied ?", "de": "Gehst du zu Fuß zum Schwimmbad?" },
+      { "who": "Karim", "fr": "Non, je prends le métro. La station est à côté du parc.", "de": "Nein, ich nehme die U-Bahn. Die Station ist neben dem Park." },
+      { "who": "Léa", "fr": "Et ce soir, vous faites quoi, Sophie et toi ?", "de": "Und was macht ihr heute Abend, Sophie und du?" },
+      { "who": "Karim", "fr": "Nous allons au centre-ville, au théâtre. Et toi ?", "de": "Wir fahren in die Innenstadt, ins Theater. Und du?" },
+      { "who": "Léa", "fr": "Moi, je vais à l'aéroport. Mon frère rentre des États-Unis !", "de": "Ich fahre zum Flughafen. Mein Bruder kommt aus den USA zurück!" },
+      { "who": "Karim", "fr": "C'est vrai ? Il habite aux États-Unis ?", "de": "Wirklich? Er wohnt in den USA?" },
+      { "who": "Léa", "fr": "Oui, à Chicago. Il arrive à huit heures du soir.", "de": "Ja, in Chicago. Er kommt um acht Uhr abends an." },
+      { "who": "Karim", "fr": "Super ! Bon week-end, Léa !", "de": "Super! Schönes Wochenende, Léa!" },
+      { "who": "Léa", "fr": "Merci, à toi aussi !", "de": "Danke, dir auch!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Je vais au supermarché et à la boulangerie.", "de": "Ich gehe zum Supermarkt und zur Bäckerei.", "mark": ["au", "à la"] },
+      { "fr": "La station est à côté du parc.", "de": "Die Station ist neben dem Park.", "mark": ["du"] },
+      { "fr": "Mon frère rentre des États-Unis.", "de": "Mein Bruder kommt aus den USA zurück.", "mark": ["des"] },
+      { "fr": "Il habite aux États-Unis ?", "de": "Er wohnt in den USA?", "mark": ["aux"] }
+    ],
+    "question": "Was fällt dir auf? Vergleiche „au supermarché“ mit „à la boulangerie“: Wann steht à allein, wann wird es mit dem Artikel zu einem Wort?",
+    "answer": "Vor „le“ und „les“ verschmelzen à und de mit dem Artikel: à + le = au, à + les = aux, de + le = du, de + les = des. Vor „la“ und „l'“ bleibt alles getrennt: à la boulangerie, à l'aéroport, de la piscine."
+  },
+  "rule": {
+    "id": "a1-aller-faire-au-du",
+    "level": "A1",
+    "title": "aller, faire und au, aux, du, des",
+    "summary": "aller (gehen, fahren) und faire (machen) sind unregelmäßig, ihre Formen lernst du am besten auswendig. Folgt auf à (zu, nach, in) oder de (von, aus) der Artikel le oder les, wird beides zu einem Wort: à + le = au, à + les = aux, de + le = du, de + les = des; la und l' bleiben getrennt.",
+    "table": {
+      "head": ["Person", "aller", "faire"],
+      "rows": [
+        ["je", "vais", "fais"],
+        ["tu", "vas", "fais"],
+        ["il / elle / on", "va", "fait"],
+        ["nous", "allons", "faisons"],
+        ["vous", "allez", "faites"],
+        ["ils / elles", "vont", "font"]
+      ]
+    },
+    "examples": [
+      { "fr": "Je vais au marché.", "de": "Ich gehe auf den Markt." },
+      { "fr": "Il rentre du bureau.", "de": "Er kommt aus dem Büro nach Hause." },
+      { "fr": "On joue aux cartes.", "de": "Wir spielen Karten." },
+      { "fr": "Tu fais du vélo ?", "de": "Fährst du Fahrrad?" }
+    ],
+    "notes": [
+      "Zu einer Person geht man mit chez (zu, bei): Je vais chez le médecin, je vais chez Marie.",
+      "Verkehrsmittel stehen meist mit en: en bus, en train, en métro, en voiture. Aber: à pied (zu Fuß), à vélo (mit dem Fahrrad).",
+      "Sport und Hobbys stehen mit faire de: faire du sport, faire de la musique, faire du vélo."
+    ]
+  },
+  "drills": [
+    { "verb": "aller", "tense": "present" },
+    { "verb": "faire", "tense": "present" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Je vais {au} parc.", "options": ["à le", "aux"], "de": "Ich gehe in den Park.", "hint": "„parc“ ist männlich (le parc), und davor steht à.", "explain": "à + le verschmilzt immer zu „au“: au parc." },
+    { "id": "k02", "type": "bank", "fr": "Vous {faites} du sport ?", "options": ["faisez", "font"], "de": "Macht ihr Sport?", "hint": "faire ist unregelmäßig: Die Form für „vous“ endet nicht auf -ez.", "explain": "Zu „vous“ gehört „faites“; „font“ gehört zu „ils“, und „faisez“ gibt es nicht." },
+    { "id": "k03", "type": "bank", "fr": "Je rentre {du} travail à six heures.", "options": ["de le", "des"], "de": "Ich komme um sechs Uhr von der Arbeit nach Hause.", "hint": "„rentrer de“ heißt „zurückkommen von“, und „travail“ ist männlich.", "explain": "de + le verschmilzt zu „du“: du travail. „des“ wäre de + les, also Mehrzahl." },
+    { "id": "c01", "type": "cloze", "fr": "Tu {vas} au cinéma ce soir ?", "cue": "aller", "de": "Gehst du heute Abend ins Kino?", "hint": "„tu“ ist die zweite Person Singular, also das „du“.", "explain": "Zu „tu“ gehört bei aller die Form „vas“." },
+    { "id": "c02", "type": "cloze", "fr": "Les enfants {vont} à l'école à pied.", "cue": "aller", "de": "Die Kinder gehen zu Fuß zur Schule.", "hint": "„les enfants“ sind mehrere Personen, wie „ils“.", "explain": "Zu „ils“ (hier: les enfants) gehört bei aller die Form „vont“." },
+    { "id": "c03", "type": "cloze", "fr": "Le samedi, nous {faisons} les courses.", "cue": "faire", "de": "Samstags kaufen wir ein.", "hint": "Nach „nous“ endet das Verb fast immer auf -ons.", "explain": "Zu „nous“ gehört „faisons“; „faire les courses“ heißt „einkaufen“." },
+    { "id": "c04", "type": "cloze", "fr": "Je vais {à la} poste, puis {au} café.", "de": "Ich gehe zur Post und dann ins Café.", "hint": "Achte auf das Geschlecht: la poste, le café.", "explain": "Vor „la“ bleibt à getrennt (à la poste); à + le wird „au“ (au café)." },
+    { "id": "r01", "type": "recognize", "fr": "Le bus part du centre-ville.", "question": "Was steckt in „du“?", "options": ["de + le", "de + la", "de + les"], "correct": 0, "de": "Der Bus fährt von der Innenstadt ab.", "hint": "Überleg, welcher Artikel zu „centre-ville“ gehört.", "explain": "„du“ ist de + le, denn es heißt „le centre-ville“." },
+    { "id": "c05", "type": "cloze", "fr": "Mon frère arrive {à l'}aéroport à six heures.", "de": "Mein Bruder kommt um sechs Uhr am Flughafen an.", "hint": "„aéroport“ beginnt mit einem Vokal, deshalb wird le zu l'.", "explain": "Vor l' verschmilzt nichts: à l'aéroport." },
+    { "id": "c06", "type": "cloze", "fr": "Elle sort {du} supermarché.", "de": "Sie kommt aus dem Supermarkt.", "hint": "„sortir de“ heißt „herauskommen aus“; „supermarché“ ist männlich.", "explain": "de + le verschmilzt zu „du“: du supermarché." },
+    { "id": "c07", "type": "cloze", "fr": "Je dis bonjour {aux} voisins.", "de": "Ich sage den Nachbarn guten Tag.", "hint": "Man sagt „dire bonjour à“ (jemandem guten Tag sagen); „voisins“ ist Mehrzahl.", "explain": "à + les verschmilzt zu „aux“: aux voisins." },
+    { "id": "c08", "type": "cloze", "fr": "Mon père {fait} du vélo le dimanche.", "cue": "faire", "de": "Mein Vater fährt sonntags Fahrrad.", "hint": "„mon père“ ist eine Person, wie „il“.", "explain": "Zu „il“ gehört „fait“; „faire du vélo“ heißt „Fahrrad fahren“." },
+    { "id": "r02", "type": "recognize", "fr": "Elle parle des vacances.", "question": "Was bedeutet „des“ in diesem Satz?", "options": ["einige (unbestimmter Artikel)", "über die (de + les)", "zu den (à + les)"], "correct": 1, "de": "Sie spricht über die Ferien.", "hint": "„parler de“ heißt „sprechen über“.", "explain": "Nach „parler de“ verschmelzen de + les zu „des“: über die Ferien." },
+    { "id": "s01", "type": "build", "de": "Heute ist schönes Wetter.", "answer": "Il fait beau aujourd'hui.", "extra": ["va"], "hint": "Beim Wetter benutzt man „il“ und das Verb faire.", "explain": "„Es ist schönes Wetter“ heißt „il fait beau“; die Zeitangabe steht hier am Ende." },
+    { "id": "s02", "type": "build", "de": "Wir fahren mit dem Zug nach Paris.", "answer": "Nous allons à Paris en train.", "extra": ["au"], "hint": "Vor Städten steht à ohne Artikel, vor Verkehrsmitteln meist en.", "explain": "Städte: à Paris (ohne Artikel); mit dem Zug: en train." },
+    { "id": "s03", "type": "build", "de": "Ich gehe morgen nicht ins Büro.", "answer": "Je ne vais pas au bureau demain.", "extra": ["à", "le"], "hint": "Die Verneinung umschließt das Verb; „bureau“ ist männlich.", "explain": "„ne … pas“ steht um „vais“, und à + le wird „au“: au bureau." },
+    { "id": "s04", "type": "build", "de": "Die Bäckerei ist neben dem Supermarkt.", "answer": "La boulangerie est à côté du supermarché.", "extra": ["de", "le"], "hint": "„neben“ heißt „à côté de“; „supermarché“ ist männlich.", "explain": "de + le verschmilzt zu „du“: à côté du supermarché." },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Paul", "fr": "Vous allez où ce week-end ?", "de": "Wohin fahrt ihr am Wochenende?" },
+        { "who": "Marie", "fr": "Nous {allons} {à la} mer.", "de": "Wir fahren ans Meer." },
+        { "who": "Paul", "fr": "Super ! Vous prenez le train ?", "de": "Super! Nehmt ihr den Zug?" }
+      ],
+      "hint": "Marie spricht für sich und ihre Familie (nous); „mer“ ist weiblich.",
+      "explain": "Zu „nous“ gehört „allons“, und vor „la“ bleibt à getrennt: à la mer."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Paul", "fr": "Tu fais du sport ?", "de": "Machst du Sport?" },
+        { "who": "Marie", "fr": "Oui, je {fais} {de la} danse. Et toi ?", "de": "Ja, ich tanze. Und du?" },
+        { "who": "Paul", "fr": "Moi, je vais à la piscine.", "de": "Ich gehe ins Schwimmbad." }
+      ],
+      "hint": "Hobbys stehen mit faire de; „danse“ ist weiblich.",
+      "explain": "Zu „je“ gehört „fais“, und vor „la“ bleibt de getrennt: de la danse."
+    },
+    {
+      "id": "d03",
+      "type": "dialog",
+      "lines": [
+        { "who": "Karim", "fr": "Tu rentres comment ? En bus ?", "de": "Wie kommst du nach Hause? Mit dem Bus?" },
+        { "who": "Léa", "fr": "Non, je rentre {à} pied.", "de": "Nein, ich gehe zu Fuß nach Hause." },
+        { "who": "Karim", "fr": "Moi, je prends le métro. La station est {au} coin de la rue.", "de": "Ich nehme die U-Bahn. Die Station ist an der Straßenecke." }
+      ],
+      "hint": "„zu Fuß“ ist kein Fahrzeug, darum steht hier nicht en; „coin“ (Ecke) ist männlich.",
+      "explain": "„Zu Fuß“ heißt „à pied“, und à + le coin wird „au coin“."
+    },
+    { "id": "t01", "type": "transform", "task": "Ersetze „je“ durch „Paul et Marie“.", "from": "Je fais la cuisine ce soir.", "answers": ["Paul et Marie font la cuisine ce soir."], "de": "Paul und Marie kochen heute Abend.", "hint": "Zwei Personen sind wie „ils“, und faire hat dafür eine kurze Form.", "explain": "Zu „ils“ (Paul et Marie) gehört „font“." },
+    { "id": "t02", "type": "transform", "task": "Ersetze „la piscine“ durch „le restaurant“.", "from": "On va à la piscine ?", "answers": ["On va au restaurant ?"], "de": "Gehen wir ins Restaurant?", "hint": "Vor einem männlichen Nomen verschmilzt à mit dem Artikel.", "explain": "à + le wird „au“: au restaurant." },
+    { "id": "t03", "type": "transform", "task": "Setze „l'enfant“ in die Mehrzahl.", "from": "Je parle à l'enfant.", "answers": ["Je parle aux enfants."], "de": "Ich spreche mit den Kindern.", "hint": "In der Mehrzahl wird aus l' der Artikel „les“.", "explain": "à + les verschmilzt zu „aux“: aux enfants." },
+    { "id": "t04", "type": "transform", "task": "Frag mit „vous“ statt mit „tu“.", "from": "Tu fais quoi samedi ?", "answers": ["Vous faites quoi samedi ?"], "de": "Was macht ihr am Samstag?", "hint": "faire hat bei „vous“ eine unregelmäßige Form.", "explain": "Es heißt „vous faites“, nicht „vous faisez“." },
+    { "id": "u01", "type": "translate", "de": "Meine Schwester macht Musik.", "answers": ["Ma sœur fait de la musique.", "Ma soeur fait de la musique."], "hint": "Hobbys stehen mit faire de; „musique“ ist weiblich.", "explain": "„la musique“ ist weiblich, darum „de la musique“: elle fait de la musique." },
+    { "id": "u02", "type": "translate", "de": "Gehst du zum Arzt?", "answers": ["Tu vas chez le médecin ?", "Est-ce que tu vas chez le médecin ?", "Vas-tu chez le médecin ?"], "hint": "Zu einer Person geht man nicht mit à.", "explain": "Zu Personen sagt man „chez“: chez le médecin." },
+    { "id": "u03", "type": "translate", "de": "Wir fahren mit dem Auto in die Berge.", "answers": ["Nous allons à la montagne en voiture.", "On va à la montagne en voiture.", "Nous allons en voiture à la montagne.", "On va en voiture à la montagne."], "hint": "„in die Berge“ steht im Französischen in der Einzahl (la montagne); Verkehrsmittel stehen meist mit en.", "explain": "Es heißt „à la montagne“ (in die Berge) und „en voiture“ (mit dem Auto)." },
+    { "id": "u04", "type": "translate", "de": "Ich denke an die Ferien.", "answers": ["Je pense aux vacances."], "hint": "„denken an“ heißt „penser à“; „vacances“ steht immer in der Mehrzahl.", "explain": "à + les verschmilzt zu „aux“: je pense aux vacances." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Schreib einer Freundin eine kurze Nachricht über deinen Samstag: Wohin gehst du, wie kommst du hin, was machst du dort und woher kommst du zurück?",
+    "minWords": 30,
+    "points": [
+      "mindestens drei Orte mit au, à la, à l' oder aux",
+      "ein Verkehrsmittel (en bus, en métro, à pied …)",
+      "zwei Formen von faire (je fais, nous faisons …)",
+      "einmal de mit Artikel (du, de la, des …)"
+    ],
+    "sample": "Salut Julie ! Samedi matin, je fais les courses : je vais au marché et à la boulangerie. L'après-midi, je vais à la piscine en métro. Je rentre de la piscine à cinq heures. Le soir, Paul et moi, nous faisons la cuisine, puis nous allons au cinéma. Tu viens avec nous ?",
+    "sampleDe": "Hallo Julie! Am Samstagmorgen kaufe ich ein: Ich gehe auf den Markt und zur Bäckerei. Am Nachmittag fahre ich mit der U-Bahn ins Schwimmbad. Um fünf Uhr komme ich vom Schwimmbad zurück. Am Abend kochen Paul und ich, dann gehen wir ins Kino. Kommst du mit?"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Vous {allez} au supermarché ?", "cue": "aller", "de": "Gehen Sie in den Supermarkt?", "hint": "„vous“ ist die Höflichkeitsform oder das „ihr“.", "explain": "Zu „vous“ gehört bei aller die Form „allez“." },
+    { "id": "b02", "type": "cloze", "fr": "Elles {font} du sport le matin.", "cue": "faire", "de": "Sie machen morgens Sport.", "hint": "„elles“ sind mehrere Frauen, also dritte Person Plural.", "explain": "Zu „elles“ gehört bei faire die Form „font“." },
+    { "id": "b03", "type": "cloze", "fr": "Ma sœur est {à l'}école.", "de": "Meine Schwester ist in der Schule.", "hint": "„école“ beginnt mit einem Vokal, deshalb wird la zu l'.", "explain": "Vor l' bleibt à getrennt: à l'école." },
+    {
+      "id": "b04",
+      "type": "dialog",
+      "lines": [
+        { "who": "Sophie", "fr": "On fait quoi cet après-midi ?", "de": "Was machen wir heute Nachmittag?" },
+        { "who": "Paul", "fr": "On {va} {au} théâtre ?", "de": "Gehen wir ins Theater?" },
+        { "who": "Sophie", "fr": "Bonne idée !", "de": "Gute Idee!" }
+      ],
+      "hint": "„on“ hat dieselbe Verbform wie „il“; „théâtre“ ist männlich.",
+      "explain": "Zu „on“ gehört „va“, und à + le wird „au“: au théâtre."
+    },
+    { "id": "b05", "type": "recognize", "fr": "Nous allons aux Champs-Élysées en métro.", "question": "Was steckt in „aux“?", "options": ["à + le", "à + la", "à + les"], "correct": 2, "de": "Wir fahren mit der U-Bahn zu den Champs-Élysées.", "hint": "„Champs-Élysées“ ist ein Name in der Mehrzahl.", "explain": "„aux“ ist à + les: les Champs-Élysées." },
+    { "id": "b06", "type": "build", "de": "Die Post ist gegenüber vom Kino.", "answer": "La poste est en face du cinéma.", "extra": ["de", "le"], "hint": "„gegenüber von“ heißt „en face de“; „cinéma“ ist männlich.", "explain": "de + le verschmilzt zu „du“: en face du cinéma." },
+    { "id": "b07", "type": "transform", "task": "Ersetze „l'école“ durch „les enfants“.", "from": "Il parle de l'école.", "answers": ["Il parle des enfants."], "de": "Er spricht über die Kinder.", "hint": "Mit „les“ verschmilzt de zu einem Wort.", "explain": "de + les wird „des“: il parle des enfants." },
+    { "id": "b08", "type": "transform", "task": "Ersetze „la voisine“ durch „les voisins“.", "from": "Je téléphone à la voisine.", "answers": ["Je téléphone aux voisins."], "de": "Ich rufe die Nachbarn an.", "hint": "Mit „les“ verschmilzt à zu einem Wort.", "explain": "à + les wird „aux“: je téléphone aux voisins." },
+    { "id": "b09", "type": "translate", "de": "Wir gehen zu Fuß zur Arbeit.", "answers": ["Nous allons au travail à pied.", "On va au travail à pied.", "Nous allons à pied au travail.", "On va à pied au travail."], "hint": "„travail“ ist männlich; „zu Fuß“ ist kein Fahrzeug.", "explain": "à + le wird „au“ (au travail), und „zu Fuß“ heißt „à pied“." },
+    { "id": "b10", "type": "translate", "de": "Was machst du am Wochenende?", "answers": ["Qu'est-ce que tu fais ce week-end ?", "Tu fais quoi ce week-end ?", "Que fais-tu ce week-end ?", "Qu'est-ce que tu fais le week-end ?", "Tu fais quoi le week-end ?", "Que fais-tu le week-end ?"], "hint": "faire ist unregelmäßig; die Frage geht an „du“.", "explain": "Zu „tu“ gehört „fais“: Qu'est-ce que tu fais ce week-end ?" }
+  ]
+}

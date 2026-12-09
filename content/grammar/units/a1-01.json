@@ -1,0 +1,437 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "title": "Sich vorstellen",
+  "grammar": "être und die Personalpronomen",
+  "goal": "Du kannst dich vorstellen, sagen, woher du kommst und was du machst, und alle Formen von être mit den Personalpronomen verwenden.",
+  "requires": [],
+  "rankLimit": 150,
+  "newWords": ["salut__n", "habiter__v", "étudiant__n", "allemand__adj", "français__adj", "professeur__n", "médecin__n", "content__adj"],
+  "dialog": {
+    "title": "Ein Abend in Lyon",
+    "scene": "Jonas aus Hamburg wohnt seit Kurzem in Lyon. Bei einem Abend unter Freunden lernt er Léa kennen, später kommen Hugo und Inès dazu.",
+    "lines": [
+      { "who": "Léa", "fr": "Salut ! Je suis Léa. Et toi ?", "de": "Hallo! Ich bin Léa. Und du?" },
+      { "who": "Jonas", "fr": "Salut ! Moi, je suis Jonas. Je suis allemand, de Hambourg.", "de": "Hallo! Ich bin Jonas. Ich bin Deutscher, aus Hamburg." },
+      { "who": "Léa", "fr": "Tu es allemand ! Et tu es étudiant ?", "de": "Du bist Deutscher! Und bist du Student?" },
+      { "who": "Jonas", "fr": "Oui, je suis étudiant, et j'habite à Lyon maintenant. Et toi, tu es d'ici ?", "de": "Ja, ich bin Student, und ich wohne jetzt in Lyon. Und du, bist du von hier?" },
+      { "who": "Léa", "fr": "Oui, je suis française, de Lyon. Et je suis médecin.", "de": "Ja, ich bin Französin, aus Lyon. Und ich bin Ärztin." },
+      { "who": "Hugo", "fr": "Salut, Léa ! Vous êtes amis ?", "de": "Hallo Léa! Seid ihr befreundet?" },
+      { "who": "Léa", "fr": "Oui, depuis ce soir ! Hugo, c'est Jonas. Il est allemand.", "de": "Ja, seit heute Abend! Hugo, das ist Jonas. Er ist Deutscher." },
+      { "who": "Hugo", "fr": "Salut, Jonas ! Inès et moi, nous sommes professeurs.", "de": "Hallo Jonas! Inès und ich sind Lehrer." },
+      { "who": "Inès", "fr": "Bonjour, Jonas ! Tu es seul à Lyon ?", "de": "Hallo Jonas! Bist du allein in Lyon?" },
+      { "who": "Jonas", "fr": "Non, Mia et Ben sont ici aussi. Ils sont étudiants, comme moi.", "de": "Nein, Mia und Ben sind auch hier. Sie sind Studenten, wie ich." },
+      { "who": "Inès", "fr": "Alors, on est tous amis maintenant !", "de": "Dann sind wir jetzt alle Freunde!" },
+      { "who": "Jonas", "fr": "Je suis très content !", "de": "Da freue ich mich sehr!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Je suis allemand, de Hambourg.", "de": "Ich bin Deutscher, aus Hamburg.", "mark": ["Je suis"] },
+      { "fr": "Et toi, tu es d'ici ?", "de": "Und du, bist du von hier?", "mark": ["tu es"] },
+      { "fr": "Inès et moi, nous sommes professeurs.", "de": "Inès und ich sind Lehrer.", "mark": ["nous sommes"] },
+      { "fr": "Ils sont étudiants, comme moi.", "de": "Sie sind Studenten, wie ich.", "mark": ["Ils sont"] }
+    ],
+    "question": "Was fällt dir auf? Vergleiche die Form von être nach je, tu, nous und ils.",
+    "answer": "Zu jedem Personalpronomen gehört eine eigene Form: je suis, tu es, nous sommes, ils sont. être ist unregelmäßig, genau wie ‚sein‘ im Deutschen (bin, bist, sind). Deshalb lernst du Pronomen und Verbform am besten immer zusammen."
+  },
+  "rule": {
+    "id": "a1-etre",
+    "level": "A1",
+    "title": "être (sein) und die Personalpronomen",
+    "summary": "‚être‘ (sein) ist unregelmäßig: Jede Person hat ihre eigene Form. Das Personalpronomen, also das Fürwort wie ‚je‘ (ich) oder ‚vous‘ (Sie, ihr), steht wie im Deutschen vor dem Verb.",
+    "table": {
+      "head": ["Pronomen", "être", "Deutsch"],
+      "rows": [
+        ["je", "suis", "ich bin"],
+        ["tu", "es", "du bist"],
+        ["il / elle / on", "est", "er / sie / man ist"],
+        ["nous", "sommes", "wir sind"],
+        ["vous", "êtes", "ihr seid / Sie sind"],
+        ["ils / elles", "sont", "sie sind"]
+      ]
+    },
+    "examples": [
+      { "fr": "Je suis étudiante, et toi ?", "de": "Ich bin Studentin, und du?" },
+      { "fr": "Vous êtes de Lyon ?", "de": "Sind Sie aus Lyon?" },
+      { "fr": "Elles sont médecins.", "de": "Sie sind Ärztinnen." }
+    ],
+    "notes": [
+      "‚vous‘ ist die Höflichkeitsform ‚Sie‘ für eine Person und zugleich das ‚ihr‘ für mehrere. ‚tu‘ (du) sagst du zu Freunden, zur Familie und zu Kindern.",
+      "‚ils‘ steht für Männer und für gemischte Gruppen, ‚elles‘ nur für Frauen. ‚on‘ (man, im Alltag oft ‚wir‘) hat die Form von ‚il‘: on est.",
+      "‚tu es‘ und ‚il est‘ klingen gleich, werden aber verschieden geschrieben. Nach être schreibt man Nationalitäten klein, bei Frauen meist mit -e: il est allemand, elle est allemande."
+    ]
+  },
+  "drills": [{ "verb": "être", "tense": "present" }],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Je {suis} de Berlin.",
+      "options": ["es", "sommes"],
+      "de": "Ich bin aus Berlin.",
+      "hint": "Zu ‚je‘ (ich) gehört eine eigene Form von être.",
+      "explain": "Nach ‚je‘ heißt es ‚suis‘: je suis = ich bin."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Tu {es} français ?",
+      "options": ["est", "êtes"],
+      "de": "Bist du Franzose?",
+      "hint": "‚tu‘ ist das ‚du‘, also die 2. Person Singular.",
+      "explain": "Zu ‚tu‘ gehört ‚es‘; ‚est‘ klingt gleich, gehört aber zu ‚il‘ und ‚elle‘."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Nous {sommes} ici pour le travail.",
+      "options": ["sont", "êtes"],
+      "de": "Wir sind beruflich hier.",
+      "hint": "‚nous‘ (wir) hat eine eigene Form von être.",
+      "explain": "Nach ‚nous‘ heißt es ‚sommes‘; ‚sont‘ gehört zu ‚ils‘ und ‚elles‘, ‚êtes‘ zu ‚vous‘."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Elle {est} médecin.",
+      "cue": "être",
+      "de": "Sie ist Ärztin.",
+      "hint": "‚elle‘ meint hier eine Frau, also die 3. Person Singular.",
+      "explain": "Zu ‚il‘ und ‚elle‘ gehört ‚est‘: elle est médecin."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Vous {êtes} professeur ?",
+      "cue": "être",
+      "de": "Sind Sie Lehrer?",
+      "hint": "Hier wird eine Person höflich mit ‚vous‘ (Sie) angesprochen.",
+      "explain": "Zu ‚vous‘ gehört immer ‚êtes‘, auch wenn nur eine Person gemeint ist."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Ils {sont} dans la voiture.",
+      "cue": "être",
+      "de": "Sie sind im Auto.",
+      "hint": "‚ils‘ steht für mehrere Personen, also die 3. Person Plural.",
+      "explain": "Zu ‚ils‘ und ‚elles‘ gehört ‚sont‘."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Elles sont étudiantes.",
+      "question": "Wer ist gemeint?",
+      "options": ["eine Studentin", "mehrere Studentinnen", "Studenten und Studentinnen"],
+      "correct": 1,
+      "de": "Sie sind Studentinnen.",
+      "hint": "Achte auf das Pronomen am Anfang und auf die Endung von ‚étudiantes‘.",
+      "explain": "‚elles‘ steht nur für mehrere Frauen; bei einer gemischten Gruppe hieße es ‚ils sont étudiants‘."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Ce soir, on {est} chez Marie.",
+      "cue": "être",
+      "de": "Heute Abend sind wir bei Marie.",
+      "hint": "‚on‘ bedeutet hier ‚wir‘, hat aber die Verbform von ‚il‘.",
+      "explain": "Nach ‚on‘ steht immer die Form der 3. Person Singular: on est."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Léa et moi, {nous} sommes de Lyon.",
+      "de": "Léa und ich sind aus Lyon.",
+      "hint": "‚Léa et moi‘ sind zwei Personen, und ich bin dabei.",
+      "explain": "‚Léa et moi‘ heißt ‚wir‘, und zur Form ‚sommes‘ gehört ‚nous‘."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Ich bin Studentin in Lyon.",
+      "answer": "Je suis étudiante à Lyon.",
+      "extra": ["est"],
+      "hint": "Die Wortstellung ist wie im Deutschen: Pronomen, Verb, Beruf, Ort.",
+      "explain": "‚je suis‘ heißt ‚ich bin‘; eine Frau ist ‚étudiante‘, und ‚in Lyon‘ heißt ‚à Lyon‘."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Paul et moi, on est amis.",
+      "question": "Wer ist mit ‚on‘ gemeint?",
+      "options": ["Paul allein", "Paul und ich (wir)", "die Leute allgemein (man)"],
+      "correct": 1,
+      "de": "Paul und ich sind Freunde.",
+      "hint": "‚on‘ kann ‚man‘ oder ‚wir‘ heißen; schau, wer vorher genannt wird.",
+      "explain": "Im Alltag heißt ‚on‘ oft ‚wir‘; hier sind Paul und ich gemeint, das Verb steht trotzdem in der Form von ‚il‘: on est."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "{Vous} êtes d'où ?",
+      "de": "Woher kommen Sie?",
+      "hint": "Die Verbform ‚êtes‘ passt nur zu einem einzigen Pronomen.",
+      "explain": "‚êtes‘ ist die Form zu ‚vous‘: vous êtes = Sie sind oder ihr seid."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Wir sind Freunde von Léa.",
+      "answer": "Nous sommes des amis de Léa.",
+      "extra": ["sont"],
+      "hint": "Erst Pronomen und Verb, dann ‚des amis‘ (Freunde) und ‚de Léa‘ (von Léa).",
+      "explain": "Zu ‚nous‘ gehört ‚sommes‘; ‚sont‘ wäre die Form für ‚ils‘ oder ‚elles‘."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Tom", "fr": "Bonjour ! Le professeur, c'est vous ?", "de": "Guten Tag! Sind Sie der Lehrer?" },
+        { "who": "Marc", "fr": "Oui, c'est moi. Et vous, vous {êtes} étudiant ?", "de": "Ja, das bin ich. Und Sie, sind Sie Student?" },
+        { "who": "Tom", "fr": "Oui, et je {suis} allemand.", "de": "Ja, und ich bin Deutscher." }
+      ],
+      "hint": "Marc spricht Tom höflich an, Tom antwortet über sich selbst.",
+      "explain": "Zur höflichen Anrede ‚vous‘ gehört ‚êtes‘, zu ‚je‘ gehört ‚suis‘."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Setze den Satz in die Mehrzahl (nous).",
+      "from": "Je suis étudiant.",
+      "answers": ["Nous sommes étudiants."],
+      "de": "Wir sind Studenten.",
+      "hint": "Pronomen, Verbform und Nomen ändern sich alle drei.",
+      "explain": "Aus ‚je suis‘ wird ‚nous sommes‘, und ‚étudiant‘ bekommt in der Mehrzahl ein -s."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Paul {est} allemand, mais Marie {est} française.",
+      "cue": "être",
+      "de": "Paul ist Deutscher, aber Marie ist Französin.",
+      "hint": "Paul und Marie sind hier jeweils eine Person: er und sie.",
+      "explain": "Für eine Person, über die man spricht (er, sie), heißt es ‚est‘: Paul est, Marie est."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Sprich von einer Frau: Ersetze ‚il‘ durch ‚elle‘.",
+      "from": "Il est allemand.",
+      "answers": ["Elle est allemande."],
+      "de": "Sie ist Deutsche.",
+      "hint": "Die Verbform bleibt gleich, aber die Nationalität ändert sich bei einer Frau.",
+      "explain": "‚il‘ und ‚elle‘ haben beide die Form ‚est‘; bei einer Frau heißt es ‚allemande‘ mit -e."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Vous êtes étudiants ?",
+      "question": "Wie viele Personen werden angesprochen?",
+      "options": ["eine Person (Sie)", "mehrere Personen (ihr oder Sie)"],
+      "correct": 1,
+      "de": "Seid ihr Studenten?",
+      "hint": "‚vous êtes‘ allein verrät es nicht; schau auf das Ende von ‚étudiants‘.",
+      "explain": "‚étudiants‘ mit -s steht in der Mehrzahl, also meint ‚vous‘ hier mehrere Personen."
+    },
+    {
+      "id": "c08",
+      "type": "cloze",
+      "fr": "Les enfants {sont} à la maison.",
+      "cue": "être",
+      "de": "Die Kinder sind zu Hause.",
+      "hint": "‚les enfants‘ sind mehrere Personen, man könnte auch ‚ils‘ sagen.",
+      "explain": "Mehrere Personen sind die 3. Person Plural, also ‚sont‘."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Mein Vater ist Arzt.",
+      "answer": "Mon père est médecin.",
+      "extra": ["suis"],
+      "hint": "‚mon père‘ ist eine Person, über die man spricht, wie ‚il‘.",
+      "explain": "Zu ‚mon père‘ (er) gehört ‚est‘; der Beruf steht wie im Deutschen ohne Artikel."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Sprich die Person höflich mit ‚vous‘ (Sie) an.",
+      "from": "Tu es content ?",
+      "answers": ["Vous êtes content ?", "Êtes-vous content ?", "Est-ce que vous êtes content ?"],
+      "de": "Sind Sie zufrieden?",
+      "hint": "Mit dem Pronomen ändert sich auch die Verbform.",
+      "explain": "Aus ‚tu es‘ wird in der Höflichkeitsform ‚vous êtes‘."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Hugo und Inès sind Lehrer in Lyon.",
+      "answer": "Hugo et Inès sont professeurs à Lyon.",
+      "extra": ["êtes"],
+      "hint": "Hugo und Inès sind zwei Personen, über die man spricht.",
+      "explain": "Zwei Personen sind die 3. Person Plural (ils), also ‚sont‘; der Beruf steht ohne Artikel."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Ersetze ‚Paul et Marie‘ durch ein Pronomen.",
+      "from": "Paul et Marie sont à Paris.",
+      "answers": ["Ils sont à Paris."],
+      "de": "Sie sind in Paris.",
+      "hint": "Ein Mann und eine Frau zusammen: Welches Pronomen passt zu dieser Gruppe?",
+      "explain": "Für eine gemischte Gruppe steht ‚ils‘, auch wenn nur ein Mann dabei ist."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Ich bin Deutsche.",
+      "answers": ["Je suis allemande."],
+      "hint": "Nationalitäten schreibt man klein, und bei einer Frau ändert sich die Endung.",
+      "explain": "‚ich bin‘ heißt ‚je suis‘, und eine Frau ist ‚allemande‘ mit -e."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Wir sind schon da!",
+      "answers": ["Nous sommes déjà là !", "On est déjà là !", "Nous sommes déjà ici !", "On est déjà ici !"],
+      "hint": "‚wir‘ kann ‚nous‘ oder, im Alltag, ‚on‘ heißen.",
+      "explain": "Zu ‚nous‘ gehört ‚sommes‘, zu ‚on‘ gehört ‚est‘."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Sind Sie Ärztin?",
+      "answers": ["Vous êtes médecin ?", "Êtes-vous médecin ?", "Est-ce que vous êtes médecin ?"],
+      "hint": "Die Höflichkeitsform ‚Sie‘ heißt ‚vous‘, der Beruf steht ohne Artikel.",
+      "explain": "‚Sie‘ als Anrede ist ‚vous‘, dazu gehört ‚êtes‘: Vous êtes médecin ?"
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Léa und Inès sind Freundinnen.",
+      "answers": ["Léa et Inès sont amies.", "Léa et Inès sont des amies."],
+      "hint": "Zwei Personen, über die man spricht: 3. Person Plural.",
+      "explain": "Zu ‚Léa et Inès‘ (elles) gehört ‚sont‘, und Freundinnen sind ‚amies‘ mit -e."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Marie", "fr": "Paul, tu {es} où ?", "de": "Paul, wo bist du?" },
+        { "who": "Paul", "fr": "Je {suis} chez Léa, avec les enfants.", "de": "Ich bin bei Léa, mit den Kindern." },
+        { "who": "Marie", "fr": "Vous {êtes} tous chez Léa ? Et moi, alors ?", "de": "Ihr seid alle bei Léa? Und ich?" }
+      ],
+      "hint": "Marie fragt Paul, Paul spricht über sich, dann spricht Marie alle zusammen an.",
+      "explain": "tu → es, je → suis, und für mehrere Personen (ihr) heißt es ‚vous êtes‘."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Stell dich in fünf bis sechs kurzen Sätzen vor: Name, Herkunft, Wohnort und Beruf. Stell danach eine zweite Person vor, die du kennst.",
+    "minWords": 25,
+    "points": [
+      "Name und Herkunft (je suis …, de …)",
+      "Wohnort (j'habite à …)",
+      "Beruf oder Studium (je suis étudiant, médecin …)",
+      "eine zweite Person mit il oder elle, und ein Satz mit nous"
+    ],
+    "sample": "Bonjour ! Je suis Anna. Je suis allemande, de Cologne, mais j'habite à Lyon maintenant. Je suis étudiante. Et voilà Paul, un ami. Il est français, de Paris. Il est professeur. Nous sommes très contents ici.",
+    "sampleDe": "Hallo! Ich bin Anna. Ich bin Deutsche, aus Köln, aber ich wohne jetzt in Lyon. Ich bin Studentin. Und das ist Paul, ein Freund. Er ist Franzose, aus Paris. Er ist Lehrer. Wir sind hier sehr zufrieden."
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "Tu {es} de Paris ?",
+      "cue": "être",
+      "de": "Bist du aus Paris?",
+      "hint": "Die Frage richtet sich an eine Person, die man duzt.",
+      "explain": "Zu ‚tu‘ gehört ‚es‘, ohne -t."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Mes amis {sont} français.",
+      "cue": "être",
+      "de": "Meine Freunde sind Franzosen.",
+      "hint": "‚mes amis‘ sind mehrere Personen, wie ‚ils‘.",
+      "explain": "Mehrere Personen, über die man spricht, bekommen ‚sont‘."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "La fille de Paul ? {Elle} est à Paris.",
+      "de": "Pauls Tochter? Sie ist in Paris.",
+      "hint": "Das Pronomen ersetzt ‚la fille de Paul‘.",
+      "explain": "Eine Frau oder ein Mädchen wird zu ‚elle‘: elle est à Paris."
+    },
+    {
+      "id": "b04",
+      "type": "recognize",
+      "fr": "Vous êtes de Berlin, monsieur ?",
+      "question": "Wie viele Personen werden angesprochen?",
+      "options": ["eine Person (Sie)", "mehrere Personen (ihr)"],
+      "correct": 0,
+      "de": "Sind Sie aus Berlin?",
+      "hint": "Achte auf die Anrede am Ende des Satzes.",
+      "explain": "‚monsieur‘ zeigt, dass hier ein Mann höflich mit ‚vous‘ (Sie) angesprochen wird."
+    },
+    {
+      "id": "b05",
+      "type": "transform",
+      "task": "Sprich von zwei Frauen: Ersetze ‚elle‘ durch ‚elles‘.",
+      "from": "Elle est contente.",
+      "answers": ["Elles sont contentes."],
+      "de": "Sie sind zufrieden.",
+      "hint": "Pronomen und Verb ändern sich, das Adjektiv bekommt ein -s.",
+      "explain": "Aus ‚elle est‘ wird ‚elles sont‘, und ‚contente‘ wird zu ‚contentes‘."
+    },
+    {
+      "id": "b06",
+      "type": "transform",
+      "task": "Sprich von dir selbst (je).",
+      "from": "Il est seul ce soir.",
+      "answers": ["Je suis seul ce soir.", "Je suis seule ce soir."],
+      "de": "Ich bin heute Abend allein.",
+      "hint": "Aus ‚il‘ wird ‚je‘, und das Verb ändert sich mit.",
+      "explain": "Zu ‚je‘ gehört ‚suis‘: je suis seul (als Frau: seule)."
+    },
+    {
+      "id": "b07",
+      "type": "build",
+      "de": "Wir sind seit einem Jahr in Lyon.",
+      "answer": "Nous sommes à Lyon depuis un an.",
+      "extra": ["sont"],
+      "hint": "‚seit einem Jahr‘ heißt ‚depuis un an‘ und steht am Ende.",
+      "explain": "Zu ‚nous‘ gehört ‚sommes‘; ‚à Lyon‘ steht vor ‚depuis un an‘."
+    },
+    {
+      "id": "b08",
+      "type": "translate",
+      "de": "Er ist Student, und sie ist Ärztin.",
+      "answers": ["Il est étudiant, et elle est médecin.", "Il est étudiant et elle est médecin."],
+      "hint": "Zwei Personen, über die man spricht: er und sie, beide in der Einzahl.",
+      "explain": "‚il‘ und ‚elle‘ haben dieselbe Form ‚est‘; Berufe stehen ohne Artikel."
+    },
+    {
+      "id": "b09",
+      "type": "translate",
+      "de": "Sind Sie Franzose?",
+      "answers": ["Vous êtes français ?", "Êtes-vous français ?", "Est-ce que vous êtes français ?"],
+      "hint": "Höfliche Anrede, und die Nationalität schreibt man klein.",
+      "explain": "Die Höflichkeitsform ‚Sie‘ ist ‚vous‘, dazu gehört ‚êtes‘."
+    },
+    {
+      "id": "b10",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Bonjour ! Vous {êtes} monsieur Weber ?", "de": "Guten Tag! Sind Sie Herr Weber?" },
+        { "who": "M. Weber", "fr": "Oui. Ma femme et moi, nous {sommes} de Vienne.", "de": "Ja. Meine Frau und ich sind aus Wien." },
+        { "who": "Léa", "fr": "Et les enfants, ils {sont} ici aussi ?", "de": "Und die Kinder, sind die auch hier?" }
+      ],
+      "hint": "Léa spricht Herrn Weber höflich an, dann geht es um ‚wir‘ und um die Kinder.",
+      "explain": "vous → êtes, nous → sommes, ils → sont."
+    }
+  ]
+}

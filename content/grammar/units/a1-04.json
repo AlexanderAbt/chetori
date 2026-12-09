@@ -1,0 +1,141 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "title": "Mein Alltag",
+  "grammar": "Verben auf -er im Präsens",
+  "goal": "Du kannst mit Verben auf -er erzählen, was du an einem normalen Tag machst und wann.",
+  "requires": ["a1-03"],
+  "rankLimit": 450,
+  "newWords": ["déjeuner__v", "dîner__v", "terminer__v", "étudier__v", "midi__n", "tôt__adv", "télé__n", "week-end__n"],
+  "dialog": {
+    "title": "Ein ganz normaler Tag",
+    "scene": "Nina besucht ihren Bruder Hugo in Lyon. Sie möchte wissen, wie bei ihm ein normaler Tag aussieht.",
+    "lines": [
+      { "who": "Nina", "fr": "Hugo, tu commences tôt le matin ?", "de": "Hugo, fängst du morgens früh an?" },
+      { "who": "Hugo", "fr": "Oui, je commence à 8 heures. Je travaille dans un bureau en ville.", "de": "Ja, ich fange um 8 Uhr an. Ich arbeite in einem Büro in der Stadt." },
+      { "who": "Nina", "fr": "Et à midi, tu déjeunes où ?", "de": "Und wo isst du mittags?" },
+      { "who": "Hugo", "fr": "Je déjeune au café avec Paul et Léa. Ils travaillent aussi au bureau.", "de": "Ich esse mit Paul und Léa im Café. Sie arbeiten auch im Büro." },
+      { "who": "Nina", "fr": "Et tu termines à quelle heure ?", "de": "Und wann machst du Schluss?" },
+      { "who": "Hugo", "fr": "À 17 heures. Après, je rentre et je prépare le dîner.", "de": "Um 17 Uhr. Danach gehe ich nach Hause und mache das Abendessen." },
+      { "who": "Nina", "fr": "Sophie et toi, vous dînez ensemble ?", "de": "Esst ihr zusammen zu Abend, Sophie und du?" },
+      { "who": "Hugo", "fr": "Oui, nous dînons à 20 heures. Ensuite, on regarde la télé ou on écoute de la musique.", "de": "Ja, wir essen um 20 Uhr. Danach schauen wir fern oder hören Musik." },
+      { "who": "Nina", "fr": "Et Sophie, elle travaille aussi ?", "de": "Und Sophie, arbeitet sie auch?" },
+      { "who": "Hugo", "fr": "Non, elle étudie encore.", "de": "Nein, sie studiert noch." },
+      { "who": "Nina", "fr": "Et le week-end, vous restez à la maison ?", "de": "Und am Wochenende bleibt ihr zu Hause?" },
+      { "who": "Hugo", "fr": "Non, le week-end, nous mangeons chez des amis ou nous jouons aux cartes.", "de": "Nein, am Wochenende essen wir bei Freunden oder spielen Karten." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Je travaille dans un bureau en ville.", "de": "Ich arbeite in einem Büro in der Stadt.", "mark": ["travaille"] },
+      { "fr": "Ils travaillent aussi au bureau.", "de": "Sie arbeiten auch im Büro.", "mark": ["travaillent"] },
+      { "fr": "Oui, nous dînons à 20 heures.", "de": "Ja, wir essen um 20 Uhr zu Abend.", "mark": ["dînons"] },
+      { "fr": "Sophie et toi, vous dînez ensemble ?", "de": "Esst ihr zusammen zu Abend, Sophie und du?", "mark": ["dînez"] }
+    ],
+    "question": "Was fällt dir auf? Vergleiche die Formen von „travailler“ und „dîner“: Was bleibt gleich, was ändert sich?",
+    "answer": "Vorne bleibt der Stamm gleich (travaill-, dîn-), hinten wechselt die Endung je nach Person: je travaille, ils travaillent, nous dînons, vous dînez. Die Endungen -e und -ent sind stumm, „travaille“ und „travaillent“ klingen also gleich. Hörbar sind nur -ons und -ez."
+  },
+  "rule": {
+    "id": "a1-verben-er",
+    "level": "A1",
+    "title": "Verben auf -er im Präsens",
+    "summary": "Die meisten Verben enden in der Grundform (dem Infinitiv, wie „parler“) auf -er. Für das Präsens, also die Gegenwart, streichst du -er und hängst je nach Person -e, -es, -e, -ons, -ez oder -ent an.",
+    "table": {
+      "head": ["Person", "Endung", "parler (sprechen)"],
+      "rows": [
+        ["je", "-e", "je parle"],
+        ["tu", "-es", "tu parles"],
+        ["il / elle / on", "-e", "il parle"],
+        ["nous", "-ons", "nous parlons"],
+        ["vous", "-ez", "vous parlez"],
+        ["ils / elles", "-ent", "ils parlent"]
+      ]
+    },
+    "examples": [
+      { "fr": "Je commence à 8 heures.", "de": "Ich fange um 8 Uhr an." },
+      { "fr": "Nous dînons ensemble.", "de": "Wir essen zusammen zu Abend." },
+      { "fr": "Ils écoutent de la musique.", "de": "Sie hören Musik." }
+    ],
+    "notes": [
+      "-e, -es und -ent sind stumm: parle, parles und parlent klingen gleich. Man hört nur -ons und -ez.",
+      "Vor Vokal oder stummem h wird „je“ zu „j'“: j'aime, j'écoute, j'habite.",
+      "„on“ (oft für „wir“) hat dieselbe Form wie „il“: on parle. Bei manger und commencer ändert sich die nous-Form leicht: nous mangeons, nous commençons."
+    ]
+  },
+  "drills": [
+    { "verb": "parler", "tense": "present" },
+    { "verb": "travailler", "tense": "present" },
+    { "verb": "aimer", "tense": "present" },
+    { "verb": "habiter", "tense": "present" },
+    { "verb": "regarder", "tense": "present" },
+    { "verb": "écouter", "tense": "present" },
+    { "verb": "manger", "tense": "present" },
+    { "verb": "commencer", "tense": "present" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Je {parle} un peu français.", "options": ["parles", "parlez"], "de": "Ich spreche ein bisschen Französisch.", "hint": "Nach „je“ bekommt das Verb ein stummes -e.", "explain": "Zu „je“ gehört die Endung -e: je parle." },
+    { "id": "k02", "type": "bank", "fr": "Nous {regardons} un film.", "options": ["regardez", "regardent"], "de": "Wir schauen einen Film.", "hint": "Nach „nous“ endet das Verb fast immer auf -ons.", "explain": "Zu „nous“ gehört -ons: nous regardons; -ez gehört zu „vous“, -ent zu „ils“." },
+    { "id": "k03", "type": "bank", "fr": "Vous {habitez} à Paris ?", "options": ["habitons", "habitent"], "de": "Wohnen Sie in Paris?", "hint": "Nach „vous“ endet das Verb auf -ez.", "explain": "Zu „vous“ gehört -ez: vous habitez." },
+    { "id": "c01", "type": "cloze", "fr": "Tu {travailles} le samedi ?", "cue": "travailler", "de": "Arbeitest du samstags?", "hint": "Nach „tu“ bekommt das Verb ein stummes -s.", "explain": "Zu „tu“ gehört die Endung -es: tu travailles." },
+    { "id": "c02", "type": "cloze", "fr": "Elle {écoute} de la musique.", "cue": "écouter", "de": "Sie hört Musik.", "hint": "Bei „il“, „elle“ und „on“ ist die Endung dieselbe wie bei „je“.", "explain": "Zu „elle“ gehört -e: elle écoute." },
+    { "id": "c03", "type": "cloze", "fr": "Les enfants {jouent} dans la rue.", "cue": "jouer", "de": "Die Kinder spielen auf der Straße.", "hint": "„les enfants“ sind mehrere, also wie „ils“.", "explain": "Zu „ils“ (les enfants) gehört -ent: ils jouent; das -ent hört man nicht." },
+    { "id": "r01", "type": "recognize", "fr": "Ils arrivent à 9 heures.", "question": "Wie viele Personen kommen an?", "options": ["eine Person", "mehrere Personen"], "correct": 1, "de": "Sie kommen um 9 Uhr an.", "hint": "Achte auf das Pronomen und auf die Endung des Verbs.", "explain": "„ils“ und die Endung -ent zeigen die Mehrzahl, auch wenn man -ent nicht hört." },
+    { "id": "c04", "type": "cloze", "fr": "J'{aime} le café.", "cue": "aimer", "de": "Ich mag Kaffee.", "hint": "Vor einem Vokal wird „je“ zu „j'“; die Endung bleibt dieselbe.", "explain": "Zu „je“ gehört -e: j'aime." },
+    { "id": "s01", "type": "build", "de": "Ich arbeite in Lyon.", "answer": "Je travaille à Lyon.", "extra": ["travailles"], "hint": "Vor Städten steht „à“; nach „je“ endet das Verb auf -e.", "explain": "Zu „je“ gehört „travaille“; „travailles“ gehört zu „tu“." },
+    { "id": "c05", "type": "cloze", "fr": "Nous {déjeunons} à midi.", "cue": "déjeuner", "de": "Wir essen um zwölf Uhr zu Mittag.", "hint": "Nach „nous“ kommt -ons an den Stamm, also an die Grundform ohne -er.", "explain": "déjeuner ohne -er ist „déjeun-“, dazu -ons: nous déjeunons." },
+    { "id": "r02", "type": "recognize", "fr": "Tu étudies à Lyon ?", "question": "Wer wird hier angesprochen?", "options": ["eine Person, die man duzt", "eine Person, die man siezt", "mehrere Personen"], "correct": 0, "de": "Studierst du in Lyon?", "hint": "Achte auf das Pronomen und die Endung -es.", "explain": "„tu“ mit der Endung -es: Man spricht eine Person mit „du“ an." },
+    { "id": "s02", "type": "build", "de": "Abends schauen wir fern.", "answer": "Le soir, on regarde la télé.", "extra": ["regardons"], "hint": "„on“ heißt hier „wir“, das Verb steht aber wie bei „il“.", "explain": "Nach „on“ kommt die Form der 3. Person Singular: on regarde." },
+    { "id": "t01", "type": "transform", "task": "Setze den Satz in die Mehrzahl (ils).", "from": "Il travaille au bureau.", "answers": ["Ils travaillent au bureau."], "de": "Sie arbeiten im Büro.", "hint": "Die Endung ändert sich, hören kann man den Unterschied aber nicht.", "explain": "Zu „ils“ gehört -ent: ils travaillent." },
+    { "id": "c06", "type": "cloze", "fr": "Je {rentre} à 18 heures et je {prépare} le dîner.", "cue": "rentrer, préparer", "de": "Ich komme um 18 Uhr nach Hause und mache das Abendessen.", "hint": "Beide Verben stehen nach „je“.", "explain": "Nach „je“ endet jedes Verb auf -e: je rentre, je prépare." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu habites où ?", "de": "Wo wohnst du?" },
+      { "who": "Karim", "fr": "J'{habite} à Lyon, avec mon frère.", "de": "Ich wohne in Lyon, mit meinem Bruder." },
+      { "who": "Léa", "fr": "Et vous {travaillez} ensemble ?", "de": "Und arbeitet ihr zusammen?" },
+      { "who": "Karim", "fr": "Non, il {étudie} encore.", "de": "Nein, er studiert noch." }
+    ], "hint": "Erst spricht Karim über sich, dann fragt Léa nach beiden, zuletzt geht es um den Bruder.", "explain": "Die Endung folgt der Person: j'habite (ich), vous travaillez (ihr), il étudie (er)." },
+    { "id": "t02", "type": "transform", "task": "Setze den Satz in die Mehrzahl (nous).", "from": "Je mange au café.", "answers": ["Nous mangeons au café."], "de": "Wir essen im Café.", "hint": "Bei „manger“ bleibt vor -ons ein e stehen, damit das g weich klingt.", "explain": "Zu „nous“ gehört -ons; bei manger heißt es „nous mangeons“." },
+    { "id": "r03", "type": "recognize", "fr": "Nous commençons le travail à 7 heures.", "question": "Von welchem Verb kommt „commençons“?", "options": ["commencer (anfangen)", "comprendre (verstehen)", "continuer (weitermachen)"], "correct": 0, "de": "Wir fangen um 7 Uhr mit der Arbeit an.", "hint": "Das ç, also das c mit Häkchen, spricht man wie ein s.", "explain": "„commençons“ kommt von commencer; vor -ons wird c zu ç, damit es wie s klingt." },
+    { "id": "s03", "type": "build", "de": "Paul und Léa wohnen zusammen.", "answer": "Paul et Léa habitent ensemble.", "extra": ["habitez"], "hint": "Zwei Personen sind zusammen „ils“.", "explain": "Zu „Paul et Léa“ (ils) gehört „habitent“; „habitez“ gehört zu „vous“." },
+    { "id": "c07", "type": "cloze", "fr": "Vous {terminez} à quelle heure ?", "cue": "terminer", "de": "Um wie viel Uhr machen Sie Schluss?", "hint": "„vous“ ist „ihr“ oder die höfliche Anrede „Sie“.", "explain": "Zu „vous“ gehört -ez: vous terminez." },
+    { "id": "t03", "type": "transform", "task": "Sprich die Person höflich mit „vous“ an.", "from": "Tu cherches une chambre ?", "answers": ["Vous cherchez une chambre ?"], "de": "Suchen Sie ein Zimmer?", "hint": "Statt „tu“ steht „vous“, und die Endung ändert sich.", "explain": "Zu „vous“ gehört -ez: vous cherchez." },
+    { "id": "u01", "type": "translate", "de": "Ich esse um 13 Uhr zu Mittag.", "answers": ["Je déjeune à 13 heures.", "À 13 heures, je déjeune."], "hint": "„zu Mittag essen“ ist im Französischen ein einziges Verb auf -er.", "explain": "déjeuner wird zu „je déjeune“: Je déjeune à 13 heures." },
+    { "id": "u02", "type": "translate", "de": "Sprechen Sie Französisch?", "answers": ["Vous parlez français ?", "Est-ce que vous parlez français ?", "Parlez-vous français ?"], "hint": "Die höfliche Anrede „Sie“ heißt „vous“.", "explain": "Zu „vous“ gehört -ez: Vous parlez français ?" },
+    { "id": "s04", "type": "build", "de": "Isst du heute Abend mit uns?", "answer": "Tu dînes avec nous ce soir ?", "extra": ["dînez"], "hint": "„zu Abend essen“ ist ein Verb auf -er; nach „tu“ kommt -es.", "explain": "Zu „tu“ gehört -es: tu dînes." },
+    { "id": "t04", "type": "transform", "task": "Ersetze „nous“ durch „je“.", "from": "Nous étudions le soir.", "answers": ["J'étudie le soir."], "de": "Ich lerne abends.", "hint": "Vor einem Vokal wird „je“ zu „j'“.", "explain": "Aus „nous étudions“ wird „j'étudie“: Endung -e und „j'“ vor dem Vokal." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Marie", "fr": "Qu'est-ce que vous faites le soir ?", "de": "Was macht ihr abends?" },
+      { "who": "Paul", "fr": "Nous {écoutons} de la musique ou nous {jouons} aux cartes.", "de": "Wir hören Musik oder spielen Karten." }
+    ], "hint": "Paul antwortet für sich und seine Familie, also mit „nous“.", "explain": "Zu „nous“ gehört -ons: nous écoutons, nous jouons." },
+    { "id": "u03", "type": "translate", "de": "Wir bleiben am Wochenende zu Hause.", "answers": ["Nous restons à la maison le week-end.", "On reste à la maison le week-end.", "Le week-end, nous restons à la maison.", "Le week-end, on reste à la maison."], "hint": "„zu Hause“ heißt „à la maison“; für „wir“ passt „nous“ oder „on“.", "explain": "Es heißt „nous restons“ mit -ons oder „on reste“ mit der Form wie bei „il“." },
+    { "id": "u04", "type": "translate", "de": "Meine Schwester studiert in Paris.", "answers": ["Ma sœur étudie à Paris."], "hint": "„meine Schwester“ ist „elle“; die Endung ist dieselbe wie bei „je“.", "explain": "Zu „elle“ (ma sœur) gehört -e: Ma sœur étudie à Paris." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreib in fünf bis sechs Sätzen einen normalen Tag: Wann fängst du an, wo isst du zu Mittag, wann machst du Schluss, und was machst du abends und am Wochenende?",
+    "minWords": 30,
+    "points": [
+      "Mindestens fünf verschiedene Verben auf -er",
+      "Uhrzeiten mit „à … heures“",
+      "Ein Satz mit „nous“ oder „on“, zum Beispiel über Familie oder Freunde",
+      "Was du abends oder am Wochenende machst"
+    ],
+    "sample": "Je travaille dans un bureau à Hambourg. Je commence à 8 heures. À midi, je déjeune avec deux amis. Je termine à 17 heures, puis je rentre à la maison. Le soir, mon mari et moi, nous dînons ensemble et nous regardons un film. Le week-end, je joue aux cartes avec ma famille.",
+    "sampleDe": "Ich arbeite in einem Büro in Hamburg. Ich fange um 8 Uhr an. Mittags esse ich mit zwei Freunden. Ich höre um 17 Uhr auf, dann gehe ich nach Hause. Abends essen mein Mann und ich zusammen und schauen einen Film. Am Wochenende spiele ich mit meiner Familie Karten."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Tu {parles} très bien !", "cue": "parler", "de": "Du sprichst sehr gut!", "hint": "Nach „tu“ bekommt das Verb ein stummes -s.", "explain": "Zu „tu“ gehört -es: tu parles." },
+    { "id": "b02", "type": "cloze", "fr": "Mes amis {arrivent} demain.", "cue": "arriver", "de": "Meine Freunde kommen morgen an.", "hint": "„mes amis“ sind mehrere Personen, also wie „ils“.", "explain": "Zu „ils“ (mes amis) gehört -ent: ils arrivent." },
+    { "id": "b03", "type": "cloze", "fr": "Nous {cherchons} une maison à Lyon.", "cue": "chercher", "de": "Wir suchen ein Haus in Lyon.", "hint": "Nach „nous“ kommt -ons an den Stamm.", "explain": "Zu „nous“ gehört -ons: nous cherchons." },
+    { "id": "b04", "type": "cloze", "fr": "Vous {aimez} Paris ?", "cue": "aimer", "de": "Mögen Sie Paris?", "hint": "„vous“ ist hier die höfliche Anrede.", "explain": "Zu „vous“ gehört -ez: vous aimez." },
+    { "id": "b05", "type": "recognize", "fr": "Elles rentrent tard.", "question": "Wer kommt spät nach Hause?", "options": ["eine Frau", "mehrere Frauen", "ein Mann"], "correct": 1, "de": "Sie kommen spät nach Hause.", "hint": "Achte auf das Pronomen und die Endung -ent.", "explain": "„elles“ mit der Endung -ent steht für mehrere Frauen." },
+    { "id": "b06", "type": "build", "de": "Er arbeitet mit Marie.", "answer": "Il travaille avec Marie.", "extra": ["travaillent"], "hint": "„il“ ist eine Person; die Endung ist stumm.", "explain": "Zu „il“ gehört -e: il travaille." },
+    { "id": "b07", "type": "transform", "task": "Setze den Satz in die Mehrzahl (nous).", "from": "Je reste ici.", "answers": ["Nous restons ici."], "de": "Wir bleiben hier.", "hint": "Pronomen und Endung ändern sich beide.", "explain": "Aus „je reste“ wird „nous restons“." },
+    { "id": "b08", "type": "translate", "de": "Ihr arbeitet zu viel!", "answers": ["Vous travaillez trop !"], "hint": "„ihr“ heißt „vous“, „zu viel“ heißt hier einfach „trop“.", "explain": "Zu „vous“ gehört -ez: Vous travaillez trop !" },
+    { "id": "b09", "type": "translate", "de": "Am Wochenende spielen wir mit den Kindern.", "answers": ["Le week-end, nous jouons avec les enfants.", "Le week-end, on joue avec les enfants.", "Nous jouons avec les enfants le week-end.", "On joue avec les enfants le week-end."], "hint": "Für „wir“ passt „nous“ mit -ons oder „on“ mit der Form wie bei „il“.", "explain": "Es heißt „nous jouons“ oder „on joue“: Le week-end, nous jouons avec les enfants." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Hugo", "fr": "Tes enfants {regardent} la télé ?", "de": "Schauen deine Kinder fern?" },
+      { "who": "Nina", "fr": "Non, ils {écoutent} une histoire.", "de": "Nein, sie hören eine Geschichte." }
+    ], "hint": "Es geht um mehrere Kinder, also um „ils“.", "explain": "Zu „ils“ gehört -ent: ils regardent, ils écoutent." }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "t-a1-06",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "L'hôtel du Soleil",
+  "titleDe": "Das Hotel du Soleil",
+  "rankLimit": 400,
+  "lines": [
+    { "who": "Madame Blanc", "fr": "Bonjour, monsieur ! Je peux vous aider ?", "de": "Guten Tag, Monsieur! Kann ich Ihnen helfen?" },
+    { "who": "Monsieur Weber", "fr": "Bonjour. Je voudrais ma chambre, s'il vous plaît. Au nom de Weber, pour trois nuits.", "de": "Guten Tag. Ich hätte gern mein Zimmer, bitte. Auf den Namen Weber, für drei Nächte." },
+    { "who": "Madame Blanc", "fr": "Weber… Un moment. Excusez-moi, je ne trouve pas votre nom.", "de": "Weber … Einen Moment. Entschuldigen Sie, ich finde Ihren Namen nicht." },
+    { "who": "Monsieur Weber", "fr": "Mais c'est bien l'hôtel du Soleil, non ?", "de": "Aber das ist doch das Hotel du Soleil, oder?" },
+    { "who": "Madame Blanc", "fr": "Oui, bien sûr.", "de": "Ja, natürlich." },
+    { "who": "Monsieur Weber", "fr": "Alors il y a un problème. Et je voudrais aussi une chambre avec vue sur la mer.", "de": "Dann gibt es ein Problem. Und ich hätte auch gern ein Zimmer mit Meerblick." },
+    { "who": "Madame Blanc", "fr": "Monsieur, ici, il n'y a pas de mer.", "de": "Monsieur, hier gibt es kein Meer." },
+    { "who": "Monsieur Weber", "fr": "Comment ça ? Sur la photo de votre hôtel, on voit la mer !", "de": "Wie bitte? Auf dem Foto Ihres Hotels sieht man das Meer!" },
+    { "who": "Madame Blanc", "fr": "Ah bon ? Monsieur, vous allez dans quelle ville ?", "de": "Ach ja? Monsieur, in welche Stadt wollen Sie denn?" },
+    { "who": "Monsieur Weber", "fr": "Je vais à Nice, bien sûr !", "de": "Nach Nizza natürlich!" },
+    { "who": "Madame Blanc", "fr": "Monsieur… ici, c'est l'hôtel du Soleil à Nancy.", "de": "Monsieur … hier ist das Hotel du Soleil in Nancy." },
+    { "who": "Monsieur Weber", "fr": "Nancy ? Et Nice, c'est loin ?", "de": "Nancy? Und ist Nizza weit weg?" },
+    { "who": "Madame Blanc", "fr": "Assez loin, oui. Huit heures de train.", "de": "Ziemlich weit, ja. Acht Stunden mit dem Zug." },
+    { "who": "Monsieur Weber", "fr": "Bon… Alors je voudrais une chambre pour une nuit. Sans la mer.", "de": "Na gut … Dann hätte ich gern ein Zimmer für eine Nacht. Ohne Meer." },
+    { "who": "Madame Blanc", "fr": "Avec plaisir, monsieur !", "de": "Sehr gern, Monsieur!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Gast beschwert sich über ein lautes Zimmer.",
+        "Ein Gast sucht ein Hotel am Meer und bucht einen Ausflug.",
+        "Ein Gast ist im richtigen Hotel, aber in der falschen Stadt."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Für wie viele Nächte nimmt Monsieur Weber am Ende ein Zimmer in Nancy?",
+      "options": [
+        "Für eine Nacht",
+        "Für drei Nächte",
+        "Für acht Nächte"
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was möchte Monsieur Weber außerdem?",
+      "options": [
+        "Ein Zimmer mit Frühstück",
+        "Ein Zimmer mit Meerblick",
+        "Ein Zimmer im Erdgeschoss"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie weit ist es von Nancy nach Nizza?",
+      "options": [
+        "Eine Stunde mit dem Auto",
+        "Drei Stunden mit dem Zug",
+        "Acht Stunden mit dem Zug"
+      ],
+      "correct": 2
+    }
+  ],
+  "gloss": { "mer": "das Meer", "vue": "die Aussicht" }
+}

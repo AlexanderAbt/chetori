@@ -1,0 +1,140 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 19,
+  "title": "Ich schreibe ihr",
+  "grammar": "indirekte Objektpronomen (lui, leur)",
+  "goal": "Du kannst sagen, wem du schreibst, antwortest oder etwas schenkst, ohne die Person zu wiederholen: je lui écris, je leur téléphone.",
+  "requires": ["a2-08"],
+  "rankLimit": 1710,
+  "newWords": ["belle-mère__n", "répondeur__n", "beau-frère__n", "petite-fille__n", "chaleureux__adj", "pardonner__v"],
+  "dialog": {
+    "title": "Un cadeau pour ma belle-mère",
+    "scene": "Mittagspause im Büro. Julie erzählt ihrer Kollegin Nadia, dass ihre Schwiegermutter am Sonntag Geburtstag hat und dass sie noch kein Geschenk hat.",
+    "lines": [
+      { "who": "Nadia", "fr": "Ça va, Julie ? Tu as l'air fatiguée.", "de": "Alles gut, Julie? Du siehst müde aus." },
+      { "who": "Julie", "fr": "Dimanche, c'est l'anniversaire de ma belle-mère, et je ne sais pas quoi lui offrir.", "de": "Am Sonntag hat meine Schwiegermutter Geburtstag, und ich weiß nicht, was ich ihr schenken soll." },
+      { "who": "Nadia", "fr": "Tu lui as demandé ?", "de": "Hast du sie gefragt?" },
+      { "who": "Julie", "fr": "Je lui ai téléphoné hier, mais je suis tombée sur le répondeur. Je lui ai laissé un message.", "de": "Ich habe sie gestern angerufen, aber ich bin nur beim Anrufbeantworter gelandet. Ich habe ihr eine Nachricht hinterlassen." },
+      { "who": "Nadia", "fr": "Et ton beau-frère ? Il la connaît bien, tu peux lui poser la question.", "de": "Und dein Schwager? Er kennt sie gut, du kannst ihn ja fragen." },
+      { "who": "Julie", "fr": "Je lui ai écrit ce matin. Il m'a répondu qu'elle adore les livres.", "de": "Ich habe ihm heute Morgen geschrieben. Er hat mir geantwortet, dass sie Bücher liebt." },
+      { "who": "Nadia", "fr": "Voilà une idée ! Et ta fille, qu'est-ce qu'elle lui donne ?", "de": "Das ist doch eine Idee! Und deine Tochter, was schenkt sie ihr?" },
+      { "who": "Julie", "fr": "C'est sa seule petite-fille. Elle lui écrit une carte et elle lui chante une chanson.", "de": "Sie ist ihre einzige Enkelin. Sie schreibt ihr eine Karte und singt ihr ein Lied vor." },
+      { "who": "Nadia", "fr": "C'est mignon ! Et ton père et ta mère, tu leur as parlé de la fête ?", "de": "Wie süß! Und dein Vater und deine Mutter, hast du ihnen von dem Fest erzählt?" },
+      { "who": "Julie", "fr": "Oui, je leur ai envoyé une invitation. Ma belle-mère est très chaleureuse, elle les aime beaucoup.", "de": "Ja, ich habe ihnen eine Einladung geschickt. Meine Schwiegermutter ist sehr herzlich, sie mag sie sehr." },
+      { "who": "Nadia", "fr": "Alors, un livre et des fleurs ? Ça lui fait toujours plaisir.", "de": "Also ein Buch und Blumen? Darüber freut sie sich immer." },
+      { "who": "Julie", "fr": "Tu as raison. L'année dernière, j'ai oublié son anniversaire et elle m'a pardonné. Cette année, je lui apporte un livre et un beau bouquet !", "de": "Du hast recht. Letztes Jahr habe ich ihren Geburtstag vergessen, und sie hat mir verziehen. Dieses Jahr bringe ich ihr ein Buch und einen schönen Blumenstrauß mit!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Je lui ai téléphoné hier, mais je suis tombée sur le répondeur.", "de": "Ich habe sie gestern angerufen, aber ich bin nur beim Anrufbeantworter gelandet.", "mark": ["lui ai téléphoné"] },
+      { "fr": "Elle lui écrit une carte et elle lui chante une chanson.", "de": "Sie schreibt ihr eine Karte und singt ihr ein Lied vor.", "mark": ["lui écrit", "lui chante"] },
+      { "fr": "Et ton père et ta mère, tu leur as parlé de la fête ?", "de": "Und dein Vater und deine Mutter, hast du ihnen von dem Fest erzählt?", "mark": ["leur as parlé"] },
+      { "fr": "Ma belle-mère est très chaleureuse, elle les aime beaucoup.", "de": "Meine Schwiegermutter ist sehr herzlich, sie mag sie sehr.", "mark": ["les aime"] }
+    ],
+    "question": "Was fällt dir auf? Für wen stehen ‚lui‘ und ‚leur‘, und warum heißt es im letzten Satz ‚les‘?",
+    "answer": "‚lui‘ und ‚leur‘ ersetzen eine Person, die mit ‚à‘ angeschlossen wird: téléphoner à ma belle-mère wird zu lui téléphoner, parler à mon père et à ma mère zu leur parler. ‚lui‘ steht für eine Person, egal ob Mann oder Frau, ‚leur‘ für mehrere. ‚aimer quelqu'un‘ hat kein ‚à‘, deshalb steht dort das direkte Pronomen ‚les‘."
+  },
+  "rule": {
+    "id": "a2-lui-leur",
+    "level": "A2",
+    "title": "Indirekte Objektpronomen: lui, leur",
+    "summary": "Eine Person mit ‚à‘ (à Marie, à mes amis) ersetzt man durch ein indirektes Objektpronomen, also die Antwort auf ‚wem?‘: lui (ihm, ihr) oder leur (ihnen). Es steht wie le, la, les vor dem Verb, im passé composé vor avoir.",
+    "table": {
+      "head": ["Deutsch", "Pronomen", "Beispiel"],
+      "rows": [
+        ["mir", "me (m')", "Il me parle."],
+        ["dir", "te (t')", "Je te réponds."],
+        ["ihm / ihr", "lui", "Je lui écris."],
+        ["uns", "nous", "Elle nous téléphone."],
+        ["euch / Ihnen", "vous", "Je vous donne la clé."],
+        ["ihnen", "leur", "On leur dit bonjour."]
+      ]
+    },
+    "examples": [
+      { "fr": "Paul ? Je lui ai téléphoné hier.", "de": "Paul? Ich habe ihn gestern angerufen." },
+      { "fr": "Tu leur écris une carte ?", "de": "Schreibst du ihnen eine Karte?" },
+      { "fr": "On va leur montrer la ville.", "de": "Wir werden ihnen die Stadt zeigen." }
+    ],
+    "notes": [
+      "‚lui‘ steht für einen Mann und für eine Frau (ihm und ihr). ‚leur‘ bekommt nie ein -s; ‚leurs‘ mit -s ist der Begleiter ‚ihre‘ vor einem Nomen.",
+      "Anders als im Deutschen: téléphoner à, demander à → lui (jemanden anrufen, fragen). Aber aider, remercier ohne ‚à‘ → le, la (jemandem helfen, danken).",
+      "Mit Infinitiv steht das Pronomen vor dem Infinitiv: Je vais lui écrire. Im passé composé bleibt das Partizip, also die Form ‚écrit‘, unverändert: Je lui ai écrit."
+    ]
+  },
+  "drills": [
+    { "verb": "écrire", "tense": "present" },
+    { "verb": "écrire", "tense": "passe-compose" },
+    { "verb": "offrir", "tense": "present" },
+    { "verb": "offrir", "tense": "passe-compose" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Ma mère habite à Lyon. Je {lui} téléphone tous les jours.", "options": ["la", "leur"], "de": "Meine Mutter wohnt in Lyon. Ich rufe sie jeden Tag an.", "hint": "Im Französischen telefoniert man ‚à‘ jemandem: téléphoner à ma mère.", "explain": "téléphoner à ma mère → lui téléphoner; ‚la‘ passt nicht, weil téléphoner ‚à‘ verlangt, und ‚leur‘ steht für mehrere Personen." },
+    { "id": "k02", "type": "bank", "fr": "Mes grands-parents habitent loin. Je {leur} écris souvent.", "options": ["lui", "leurs"], "de": "Meine Großeltern wohnen weit weg. Ich schreibe ihnen oft.", "hint": "Gemeint sind zwei Personen, und man schreibt ‚à‘ jemandem.", "explain": "écrire à mes grands-parents → leur écrire; das Pronomen ‚leur‘ hat nie ein -s." },
+    { "id": "k03", "type": "bank", "fr": "Paul a faim. Je {lui} donne un morceau de gâteau.", "options": ["le", "leur"], "de": "Paul hat Hunger. Ich gebe ihm ein Stück Kuchen.", "hint": "Man gibt den Kuchen ‚à Paul‘. Paul ist das indirekte Objekt, also die Person, die etwas bekommt.", "explain": "donner quelque chose à Paul → lui donner; ‚le‘ stünde für eine Person oder Sache ohne ‚à‘." },
+    { "id": "r01", "type": "recognize", "fr": "Je lui ai envoyé un message.", "question": "Wer hat die Nachricht bekommen?", "options": ["ein Mann", "eine Frau", "ein Mann oder eine Frau, beides ist möglich", "mehrere Personen"], "correct": 2, "de": "Ich habe ihm (oder ihr) eine Nachricht geschickt.", "hint": "Überleg, ob es für ‚ihm‘ und ‚ihr‘ im Französischen zwei verschiedene Formen gibt.", "explain": "‚lui‘ steht für ‚ihm‘ und für ‚ihr‘; erst der Zusammenhang zeigt, wer gemeint ist." },
+    { "id": "c01", "type": "cloze", "fr": "Tu vois Marie demain ? Tu {lui} donnes la clé ?", "de": "Siehst du Marie morgen? Gibst du ihr den Schlüssel?", "hint": "Den Schlüssel gibt man ‚à Marie‘, also an eine Person.", "explain": "donner la clé à Marie → lui donner la clé; ‚lui‘ steht auch für eine Frau." },
+    { "id": "c02", "type": "cloze", "fr": "Mon frère m'a écrit hier, et je {lui} ai répondu ce matin.", "de": "Mein Bruder hat mir gestern geschrieben, und ich habe ihm heute Morgen geantwortet.", "hint": "Im passé composé steht das Pronomen vor der Form von avoir.", "explain": "répondre à mon frère → lui répondre; im passé composé: je lui ai répondu." },
+    { "id": "c03", "type": "cloze", "fr": "Mes voisins ne sont pas sympas. Je ne {leur} parle pas.", "de": "Meine Nachbarn sind nicht nett. Ich rede nicht mit ihnen.", "hint": "Bei der Verneinung steht das Pronomen zwischen ‚ne‘ und dem Verb.", "explain": "parler à mes voisins → leur parler; verneint: je ne leur parle pas." },
+    { "id": "s01", "type": "build", "de": "Ich schreibe ihr eine E-Mail.", "answer": "Je lui écris un mail.", "extra": ["la"], "hint": "Man schreibt ‚à‘ jemandem; das Pronomen steht vor dem Verb.", "explain": "écrire à quelqu'un → lui écrire: Je lui écris un mail." },
+    { "id": "c04", "type": "cloze", "fr": "C'est l'anniversaire de Sophie. Je vais {lui} offrir des fleurs.", "de": "Sophie hat Geburtstag. Ich werde ihr Blumen schenken.", "hint": "Bei ‚aller + Infinitiv‘ gehört das Pronomen zum Infinitiv, also zur Grundform des Verbs.", "explain": "offrir des fleurs à Sophie → lui offrir; es steht direkt vor ‚offrir‘, nicht vor ‚vais‘." },
+    { "id": "c05", "type": "cloze", "fr": "C'est mon anniversaire ! Mes amis {m'}ont écrit des messages.", "de": "Ich habe Geburtstag! Meine Freunde haben mir Nachrichten geschrieben.", "hint": "Es ist dein Geburtstag: Wem schreiben die Freunde? Achte auch auf den Vokal danach.", "explain": "écrire à moi → me; vor einem Vokal wird ‚me‘ zu ‚m'‘: ils m'ont écrit." },
+    { "id": "t01", "type": "transform", "task": "Ersetze ‚à mes amis‘ durch ein Pronomen.", "from": "J'ai montré les photos à mes amis.", "answers": ["Je leur ai montré les photos."], "de": "Ich habe ihnen die Fotos gezeigt.", "hint": "Mehrere Personen mit ‚à‘ werden zu einem Pronomen, das vor ‚avoir‘ steht.", "explain": "à mes amis → leur; im passé composé: je leur ai montré les photos." },
+    { "id": "s02", "type": "build", "de": "Wir haben ihnen ein Geschenk gekauft.", "answer": "Nous leur avons acheté un cadeau.", "extra": ["leurs"], "hint": "Im passé composé steht das Pronomen vor ‚avons‘.", "explain": "Für mehrere Personen mit ‚à‘ steht leur; ‚leurs‘ mit -s ist der Begleiter vor einem Nomen." },
+    { "id": "r02", "type": "recognize", "fr": "Marc ? Je l'appelle ce soir et je lui explique tout.", "question": "Warum steht einmal ‚l'‘ und einmal ‚lui‘?", "options": ["‚appeler‘ hat ein direktes Objekt, bei ‚expliquer‘ steht die Person mit ‚à‘.", "‚l'‘ steht vor einem Vokal, ‚lui‘ vor einem Konsonanten.", "Es gibt keinen Unterschied, beide Formen gehen."], "correct": 0, "de": "Marc? Ich rufe ihn heute Abend an und erkläre ihm alles.", "hint": "Frag dich bei jedem Verb, ob die Person mit ‚à‘ angeschlossen wird.", "explain": "Man sagt appeler quelqu'un (ohne à → l') und expliquer quelque chose à quelqu'un (mit à → lui)." },
+    { "id": "c06", "type": "cloze", "fr": "Je vois Paul ce soir. Je {lui} rends son livre et je {l'}invite au restaurant.", "de": "Ich sehe Paul heute Abend. Ich gebe ihm sein Buch zurück und lade ihn ins Restaurant ein.", "hint": "Bei ‚rendre‘ bekommt Paul etwas zurück, bei ‚inviter‘ ist er selbst das Objekt.", "explain": "rendre son livre à Paul → lui rends; inviter Paul (ohne à) → l'invite." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léo", "fr": "Tu as écrit à Claire et Marc ?", "de": "Hast du Claire und Marc geschrieben?" },
+      { "who": "Anna", "fr": "Oui, je {leur} ai écrit hier.", "de": "Ja, ich habe ihnen gestern geschrieben." },
+      { "who": "Léo", "fr": "Et ils t'ont répondu ?", "de": "Und haben sie dir geantwortet?" },
+      { "who": "Anna", "fr": "Claire, oui. Mais Marc ne {m'}a pas encore répondu.", "de": "Claire schon. Aber Marc hat mir noch nicht geantwortet." }
+    ], "hint": "Claire und Marc sind zwei Personen; am Ende spricht Anna über sich selbst.", "explain": "écrire à Claire et Marc → leur; répondre à moi → me, vor einem Vokal m'." },
+    { "id": "t02", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Je leur envoie une carte.", "answers": ["Je leur ai envoyé une carte."], "de": "Ich habe ihnen eine Karte geschickt.", "hint": "Das Pronomen bleibt vor dem Verb, jetzt also vor der Form von avoir.", "explain": "Im passé composé steht ‚leur‘ vor ‚ai‘: je leur ai envoyé une carte." },
+    { "id": "s03", "type": "build", "de": "Ich habe ihm nicht geantwortet.", "answer": "Je ne lui ai pas répondu.", "extra": ["le"], "hint": "Die Verneinung umschließt Pronomen und ‚ai‘ zusammen.", "explain": "répondre à quelqu'un → lui; Reihenfolge: je ne lui ai pas répondu." },
+    { "id": "c07", "type": "cloze", "fr": "Mes amis ont vu ce film. Il {leur} a beaucoup plu.", "de": "Meine Freunde haben diesen Film gesehen. Er hat ihnen sehr gefallen.", "hint": "‚plaire‘ funktioniert wie ‚gefallen‘: Etwas gefällt jemandem.", "explain": "plaire à mes amis → leur plaire; im passé composé: il leur a plu." },
+    { "id": "u01", "type": "translate", "de": "Wir schenken ihm ein Buch.", "answers": ["Nous lui offrons un livre.", "On lui offre un livre.", "Nous lui donnons un livre.", "On lui donne un livre."], "hint": "‚ihm‘ ist eine Person mit ‚à‘; das Pronomen steht vor dem Verb.", "explain": "offrir un livre à quelqu'un → lui offrir: Nous lui offrons un livre." },
+    { "id": "t03", "type": "transform", "task": "Ersetze ‚à ta sœur‘ durch ein Pronomen.", "from": "Tu vas écrire à ta sœur ?", "answers": ["Tu vas lui écrire ?"], "de": "Wirst du ihr schreiben?", "hint": "Bei ‚aller + Infinitiv‘ steht das Pronomen vor dem Infinitiv.", "explain": "à ta sœur → lui; es steht vor ‚écrire‘: tu vas lui écrire." },
+    { "id": "s04", "type": "build", "de": "Du musst ihnen das Problem erklären.", "answer": "Tu dois leur expliquer le problème.", "extra": ["les"], "hint": "Nach ‚devoir‘ folgt ein Infinitiv; das Pronomen gehört zu ihm.", "explain": "expliquer quelque chose à quelqu'un → leur expliquer; das Pronomen steht vor dem Infinitiv." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Paul", "fr": "Allô, maman ? Tu as parlé au médecin ?", "de": "Hallo, Mama? Hast du mit dem Arzt gesprochen?" },
+      { "who": "Maman", "fr": "Oui, je {lui} ai parlé ce matin.", "de": "Ja, ich habe heute Morgen mit ihm gesprochen." },
+      { "who": "Paul", "fr": "Et qu'est-ce qu'il t'a dit ?", "de": "Und was hat er dir gesagt?" },
+      { "who": "Maman", "fr": "Il {m'}a conseillé de rester au lit.", "de": "Er hat mir geraten, im Bett zu bleiben." }
+    ], "hint": "Der Arzt ist eine Person mit ‚à‘ (parler au médecin); im letzten Satz spricht die Mutter über sich.", "explain": "parler au médecin → lui parler; conseiller à moi → me, vor einem Vokal m'." },
+    { "id": "u02", "type": "translate", "de": "Hast du ihnen geantwortet?", "answers": ["Tu leur as répondu ?", "Est-ce que tu leur as répondu ?", "Leur as-tu répondu ?"], "hint": "‚ihnen‘ sind mehrere Personen, und man antwortet ‚à‘ jemandem.", "explain": "Man antwortet ‚à‘ jemandem, für mehrere Personen steht leur; im passé composé vor ‚as‘: tu leur as répondu." },
+    { "id": "e01", "type": "error", "fr": "Mon voisin m'a aidé, alors je lui remercie.", "wrong": "lui", "fix": "le", "de": "Mein Nachbar hat mir geholfen, also danke ich ihm.", "hint": "Im Deutschen dankt man ‚jemandem‘, im Französischen hat ‚remercier‘ kein ‚à‘.", "explain": "remercier quelqu'un hat ein direktes Objekt: je le remercie." },
+    { "id": "u03", "type": "translate", "de": "Ich rufe meine Mutter an und erzähle ihr alles.", "answers": ["J'appelle ma mère et je lui raconte tout.", "Je téléphone à ma mère et je lui raconte tout.", "J'appelle ma mère et lui raconte tout.", "Je téléphone à ma mère et lui raconte tout.", "J'appelle ma mère et je lui dis tout.", "Je téléphone à ma mère et je lui dis tout."], "hint": "‚erzählen‘ heißt raconter à quelqu'un: Die Mutter wird mit ‚à‘ angeschlossen.", "explain": "raconter quelque chose à ma mère → lui raconter: je lui raconte tout." },
+    { "id": "e02", "type": "error", "fr": "Mon frère et ma sœur sont à Lyon, je les ai téléphoné hier.", "wrong": "les", "fix": "leur", "de": "Mein Bruder und meine Schwester sind in Lyon, ich habe sie gestern angerufen.", "hint": "Im Deutschen ruft man ‚jemanden‘ an, aber im Französischen heißt es téléphoner à quelqu'un.", "explain": "téléphoner à mon frère et à ma sœur → leur téléphoner: je leur ai téléphoné hier." },
+    { "id": "u04", "type": "translate", "de": "Meine Nachbarn sind alt. Ich helfe ihnen oft.", "answers": ["Mes voisins sont vieux. Je les aide souvent.", "Mes voisins sont âgés. Je les aide souvent.", "Mes voisines sont vieilles. Je les aide souvent.", "Mes voisines sont âgées. Je les aide souvent."], "hint": "Vorsicht: Im Deutschen hilft man ‚jemandem‘, im Französischen hat ‚aider‘ kein ‚à‘.", "explain": "aider quelqu'un hat ein direktes Objekt, deshalb ‚les‘ und nicht ‚leur‘: je les aide." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Schreib einer Freundin eine kurze Nachricht: Jemand aus deiner Familie hat bald Geburtstag. Erzähl, was du ihm oder ihr schenkst und wem du schon geschrieben oder mit wem du schon telefoniert hast.",
+    "minWords": 40,
+    "points": [
+      "Sag, wer Geburtstag hat und was du ihm oder ihr schenkst (offrir, donner).",
+      "Erzähl im passé composé, wem du schon geschrieben oder telefoniert hast (je lui ai …, je leur ai …).",
+      "Benutze mindestens einmal ‚lui‘ und einmal ‚leur‘."
+    ],
+    "sample": "Salut Nadia ! Samedi, c'est l'anniversaire de mon frère. Je vais lui offrir un livre, parce qu'il adore lire. Hier, je lui ai téléphoné, mais je suis tombée sur le répondeur. Alors je lui ai écrit un message. J'ai aussi parlé à ma mère et à ma sœur : je leur ai proposé un dîner au restaurant. Ma sœur va lui faire un gâteau. Tu veux venir ? Bisous, Julie",
+    "sampleDe": "Hallo Nadia! Am Samstag hat mein Bruder Geburtstag. Ich werde ihm ein Buch schenken, weil er sehr gern liest. Gestern habe ich ihn angerufen, aber ich bin nur beim Anrufbeantworter gelandet. Also habe ich ihm eine Nachricht geschrieben. Ich habe auch mit meiner Mutter und meiner Schwester gesprochen: Ich habe ihnen ein Abendessen im Restaurant vorgeschlagen. Meine Schwester backt ihm einen Kuchen. Willst du kommen? Küsschen, Julie"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Ton grand-père est malade ? Tu {lui} as rendu visite ?", "de": "Dein Großvater ist krank? Hast du ihn besucht?", "hint": "Bei ‚rendre visite‘ wird die Person mit ‚à‘ angeschlossen.", "explain": "rendre visite à ton grand-père → lui rendre visite: tu lui as rendu visite." },
+    { "id": "b02", "type": "cloze", "fr": "Les clients attendent. Le serveur {leur} apporte le menu.", "de": "Die Gäste warten. Der Kellner bringt ihnen die Speisekarte.", "hint": "Der Kellner bringt den Gästen etwas: mehrere Personen mit ‚à‘.", "explain": "apporter le menu aux clients → leur apporter le menu." },
+    { "id": "b03", "type": "recognize", "fr": "Vous leur avez parlé ?", "question": "Was ist ‚leur‘ in diesem Satz?", "options": ["das Pronomen ‚ihnen‘", "der Begleiter ‚ihr, ihre‘ vor einem Nomen", "das Pronomen ‚sie‘ für eine Frau"], "correct": 0, "de": "Haben Sie mit ihnen gesprochen?", "hint": "Schau, was direkt nach ‚leur‘ kommt: ein Nomen oder ein Verb?", "explain": "Vor einem Verb ist ‚leur‘ das Pronomen ‚ihnen‘; vor einem Nomen wäre es der Begleiter (leur fille, leurs amis)." },
+    { "id": "b04", "type": "error", "fr": "Les enfants sont contents : je leurs ai fait un gâteau.", "wrong": "leurs", "fix": "leur", "de": "Die Kinder freuen sich: Ich habe ihnen einen Kuchen gebacken.", "hint": "Vor einem Verb steht das Pronomen, nicht der Begleiter.", "explain": "Das Pronomen ‚leur‘ (ihnen) bekommt nie ein -s; ‚leurs‘ steht nur vor einem Nomen im Plural." },
+    { "id": "b05", "type": "transform", "task": "Ersetze ‚à Julie‘ durch ein Pronomen.", "from": "Je n'ai pas encore écrit à Julie.", "answers": ["Je ne lui ai pas encore écrit."], "de": "Ich habe ihr noch nicht geschrieben.", "hint": "Das Pronomen steht zwischen ‚ne‘ und ‚ai‘.", "explain": "à Julie → lui; verneint im passé composé: je ne lui ai pas encore écrit." },
+    { "id": "b06", "type": "translate", "de": "Er hat mir eine Karte geschickt.", "answers": ["Il m'a envoyé une carte."], "hint": "‚mir‘ ist hier ‚me‘, und vor einem Vokal wird es verkürzt.", "explain": "Die Karte geht an mich, also me; vor dem Vokal wird es zu m': il m'a envoyé une carte." },
+    { "id": "b07", "type": "translate", "de": "Was hast du ihr gesagt?", "answers": ["Qu'est-ce que tu lui as dit ?", "Tu lui as dit quoi ?", "Que lui as-tu dit ?"], "hint": "Man sagt etwas ‚à‘ jemandem: ‚ihr‘ ist eine Person mit ‚à‘.", "explain": "dire quelque chose à quelqu'un → lui dire; im passé composé vor ‚as‘: tu lui as dit." },
+    { "id": "b08", "type": "build", "de": "Wir werden ihnen ein Foto schicken.", "answer": "Nous allons leur envoyer une photo.", "extra": ["les"], "hint": "Bei ‚aller + Infinitiv‘ gehört das Pronomen zum Infinitiv.", "explain": "Für mehrere Personen mit ‚à‘ steht leur, und zwar vor dem Infinitiv: nous allons leur envoyer une photo." },
+    { "id": "b09", "type": "dialog", "lines": [
+      { "who": "Sophie", "fr": "Ta fille ressemble à ton mari ?", "de": "Sieht deine Tochter deinem Mann ähnlich?" },
+      { "who": "Anne", "fr": "Oui, elle {lui} ressemble beaucoup.", "de": "Ja, sie sieht ihm sehr ähnlich." },
+      { "who": "Sophie", "fr": "Et à toi ?", "de": "Und dir?" },
+      { "who": "Anne", "fr": "Non, elle ne {me} ressemble pas du tout !", "de": "Nein, sie sieht mir überhaupt nicht ähnlich!" }
+    ], "hint": "‚ressembler‘ verbindet man mit ‚à‘, wie ‚jemandem ähnlich sehen‘.", "explain": "ressembler à ton mari → lui ressembler; ressembler à moi → me ressembler." },
+    { "id": "b10", "type": "cloze", "fr": "Ma sœur ? Je {la} vois samedi et je {lui} donne son cadeau.", "de": "Meine Schwester? Ich sehe sie am Samstag und gebe ihr ihr Geschenk.", "hint": "‚voir‘ hat ein direktes Objekt; bei ‚donner‘ bekommt die Person etwas mit ‚à‘.", "explain": "voir ma sœur → je la vois; donner à ma sœur → je lui donne." }
+  ]
+}

@@ -1,0 +1,3477 @@
+{
+  "miniDialogs": [
+    {
+      "id": "md-01",
+      "level": "A1",
+      "title": "Sich vorstellen",
+      "scene": "Auf einer Feier in Lyon spricht dich eine Frau an, die du noch nicht kennst.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour ! Je m'appelle Claire. Et toi, tu t'appelles comment ?",
+          "de": "Hallo! Ich heiße Claire. Und du, wie heißt du?"
+        },
+        {
+          "who": "B",
+          "fr": "Salut, Claire ! Moi, c'est Alex.",
+          "de": "Hallo, Claire! Ich bin Alex."
+        },
+        {
+          "who": "A",
+          "fr": "Tu viens d'où, Alex ?",
+          "de": "Woher kommst du, Alex?"
+        },
+        {
+          "who": "B",
+          "fr": "Je viens d'Allemagne, de Hambourg. Et toi ?",
+          "de": "Ich komme aus Deutschland, aus Hamburg. Und du?"
+        },
+        {
+          "who": "A",
+          "fr": "Moi, je suis de Lyon. Qu'est-ce que tu fais dans la vie ?",
+          "de": "Ich bin aus Lyon. Was machst du beruflich?"
+        },
+        {
+          "who": "B",
+          "fr": "Je travaille dans une banque. Et toi ?",
+          "de": "Ich arbeite in einer Bank. Und du?"
+        },
+        {
+          "who": "A",
+          "fr": "Je suis prof de musique. Bienvenue à Lyon !",
+          "de": "Ich bin Musiklehrerin. Willkommen in Lyon!"
+        },
+        {
+          "who": "B",
+          "fr": "Merci, c'est très gentil !",
+          "de": "Danke, das ist sehr nett!"
+        }
+      ]
+    },
+    {
+      "id": "md-02",
+      "level": "A1",
+      "title": "Im Café bestellen",
+      "scene": "Du sitzt in einem Café in Paris. Der Kellner kommt an deinen Tisch.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour ! Qu'est-ce que je vous sers ?",
+          "de": "Guten Tag! Was darf ich Ihnen bringen?"
+        },
+        {
+          "who": "B",
+          "fr": "Bonjour ! Un café et un croissant, s'il vous plaît.",
+          "de": "Guten Tag! Einen Kaffee und ein Croissant, bitte."
+        },
+        {
+          "who": "A",
+          "fr": "Très bien. Autre chose ?",
+          "de": "Sehr gern. Sonst noch etwas?"
+        },
+        {
+          "who": "B",
+          "fr": "Un verre d'eau aussi, s'il vous plaît.",
+          "de": "Auch ein Glas Wasser, bitte."
+        },
+        {
+          "who": "A",
+          "fr": "Voilà votre café, votre croissant et votre eau.",
+          "de": "Hier sind Ihr Kaffee, Ihr Croissant und Ihr Wasser."
+        },
+        {
+          "who": "B",
+          "fr": "Merci ! C'est combien ?",
+          "de": "Danke! Was macht das?"
+        },
+        {
+          "who": "A",
+          "fr": "Ça fait quatre euros cinquante.",
+          "de": "Das macht vier Euro fünfzig."
+        },
+        {
+          "who": "B",
+          "fr": "Voilà. Bonne journée !",
+          "de": "Bitte schön. Einen schönen Tag noch!"
+        }
+      ]
+    },
+    {
+      "id": "md-03",
+      "level": "A1",
+      "title": "Nach dem Weg fragen",
+      "scene": "Du stehst in Bordeaux mit einem Stadtplan auf der Straße und suchst den Bahnhof. Eine Frau spricht dich an.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour ! Vous cherchez quelque chose ?",
+          "de": "Guten Tag! Suchen Sie etwas?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, je cherche la gare, s'il vous plaît.",
+          "de": "Ja, ich suche den Bahnhof."
+        },
+        {
+          "who": "A",
+          "fr": "La gare ? C'est facile. Vous allez tout droit, puis vous tournez à gauche.",
+          "de": "Den Bahnhof? Das ist einfach. Sie gehen geradeaus und biegen dann links ab."
+        },
+        {
+          "who": "B",
+          "fr": "Tout droit, puis à gauche. C'est loin ?",
+          "de": "Geradeaus, dann links. Ist es weit?"
+        },
+        {
+          "who": "A",
+          "fr": "Non, c'est à dix minutes à pied.",
+          "de": "Nein, zu Fuß sind es zehn Minuten."
+        },
+        {
+          "who": "B",
+          "fr": "Merci beaucoup, madame !",
+          "de": "Vielen Dank!"
+        },
+        {
+          "who": "A",
+          "fr": "De rien. Bonne journée !",
+          "de": "Gern geschehen. Einen schönen Tag!"
+        }
+      ]
+    },
+    {
+      "id": "md-04",
+      "level": "A1",
+      "title": "Auf dem Markt",
+      "scene": "Du kaufst auf dem Markt in Aix-en-Provence Obst und Gemüse ein.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour ! Qu'est-ce qu'il vous faut aujourd'hui ?",
+          "de": "Guten Tag! Was brauchen Sie heute?"
+        },
+        {
+          "who": "B",
+          "fr": "Bonjour ! Je voudrais un kilo de tomates, s'il vous plaît.",
+          "de": "Guten Tag! Ich hätte gern ein Kilo Tomaten, bitte."
+        },
+        {
+          "who": "A",
+          "fr": "Voilà. Et avec ça ?",
+          "de": "Bitte schön. Sonst noch etwas?"
+        },
+        {
+          "who": "B",
+          "fr": "Six pommes, s'il vous plaît. Elles coûtent combien ?",
+          "de": "Sechs Äpfel, bitte. Was kosten sie?"
+        },
+        {
+          "who": "A",
+          "fr": "Deux euros le kilo.",
+          "de": "Zwei Euro das Kilo."
+        },
+        {
+          "who": "B",
+          "fr": "Très bien. C'est tout, merci.",
+          "de": "Gut. Das ist alles, danke."
+        },
+        {
+          "who": "A",
+          "fr": "Alors, ça fait cinq euros vingt.",
+          "de": "Also, das macht fünf Euro zwanzig."
+        },
+        {
+          "who": "B",
+          "fr": "Voilà. Merci et au revoir !",
+          "de": "Bitte schön. Danke und auf Wiedersehen!"
+        }
+      ]
+    },
+    {
+      "id": "md-05",
+      "level": "A1",
+      "title": "Im Hotel ankommen",
+      "scene": "Du kommst am Abend in einem kleinen Hotel in Nizza an. Die Frau an der Rezeption begrüßt dich.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonsoir ! Bienvenue à l'hôtel du Port.",
+          "de": "Guten Abend! Willkommen im Hotel du Port."
+        },
+        {
+          "who": "B",
+          "fr": "Bonsoir ! J'ai une réservation au nom de Weber.",
+          "de": "Guten Abend! Ich habe eine Reservierung auf den Namen Weber."
+        },
+        {
+          "who": "A",
+          "fr": "Oui, une chambre pour deux nuits. Votre passeport, s'il vous plaît.",
+          "de": "Ja, ein Zimmer für zwei Nächte. Ihren Reisepass, bitte."
+        },
+        {
+          "who": "B",
+          "fr": "Voilà. Le petit-déjeuner est à quelle heure ?",
+          "de": "Bitte. Um wie viel Uhr gibt es Frühstück?"
+        },
+        {
+          "who": "A",
+          "fr": "De sept heures à dix heures.",
+          "de": "Von sieben bis zehn Uhr."
+        },
+        {
+          "who": "B",
+          "fr": "Et vous avez le wifi ?",
+          "de": "Und haben Sie WLAN?"
+        },
+        {
+          "who": "A",
+          "fr": "Oui, le code est sur cette carte. Et voici votre clé : chambre douze.",
+          "de": "Ja, der Code steht auf dieser Karte. Und hier ist Ihr Schlüssel: Zimmer zwölf."
+        },
+        {
+          "who": "B",
+          "fr": "Merci beaucoup. Bonne soirée !",
+          "de": "Vielen Dank. Schönen Abend noch!"
+        }
+      ]
+    },
+    {
+      "id": "md-06",
+      "level": "A1",
+      "title": "Sich verabreden",
+      "scene": "Deine Kollegin Julie fragt dich, ob du am Wochenende Zeit hast.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Salut ! Dis, tu es libre samedi ?",
+          "de": "Hallo! Sag mal, hast du am Samstag Zeit?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, samedi après-midi, je suis libre. Pourquoi ?",
+          "de": "Ja, am Samstagnachmittag habe ich Zeit. Warum?"
+        },
+        {
+          "who": "A",
+          "fr": "On va au cinéma ? Il y a un très bon film.",
+          "de": "Gehen wir ins Kino? Es läuft ein sehr guter Film."
+        },
+        {
+          "who": "B",
+          "fr": "Bonne idée ! À quelle heure ?",
+          "de": "Gute Idee! Um wie viel Uhr?"
+        },
+        {
+          "who": "A",
+          "fr": "À quatre heures, devant le cinéma ?",
+          "de": "Um vier Uhr, vor dem Kino?"
+        },
+        {
+          "who": "B",
+          "fr": "D'accord. À samedi !",
+          "de": "Einverstanden. Bis Samstag!"
+        }
+      ]
+    },
+    {
+      "id": "md-07",
+      "level": "A2",
+      "title": "Am Telefon: einen Tisch reservieren",
+      "scene": "Du rufst im Restaurant „Le Petit Zinc“ an, um für Freitagabend einen Tisch zu reservieren.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Restaurant Le Petit Zinc, bonjour !",
+          "de": "Restaurant Le Petit Zinc, guten Tag!"
+        },
+        {
+          "who": "B",
+          "fr": "Bonjour ! Je voudrais réserver une table pour vendredi soir, s'il vous plaît.",
+          "de": "Guten Tag! Ich möchte bitte einen Tisch für Freitagabend reservieren."
+        },
+        {
+          "who": "A",
+          "fr": "Oui, pour combien de personnes et à quelle heure ?",
+          "de": "Gern, für wie viele Personen und um wie viel Uhr?"
+        },
+        {
+          "who": "B",
+          "fr": "Pour quatre personnes, vers vingt heures.",
+          "de": "Für vier Personen, gegen 20 Uhr."
+        },
+        {
+          "who": "A",
+          "fr": "Désolé, à vingt heures, c'est complet. Vingt heures trente, ça vous va ?",
+          "de": "Tut mir leid, um 20 Uhr sind wir ausgebucht. Passt Ihnen 20:30 Uhr?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, c'est parfait.",
+          "de": "Ja, das passt perfekt."
+        },
+        {
+          "who": "A",
+          "fr": "Très bien. C'est à quel nom ?",
+          "de": "Sehr gut. Auf welchen Namen?"
+        },
+        {
+          "who": "B",
+          "fr": "Schneider. Je vous l'épelle : S-C-H-N-E-I-D-E-R. Merci et à vendredi !",
+          "de": "Schneider. Ich buchstabiere: S-C-H-N-E-I-D-E-R. Danke und bis Freitag!"
+        }
+      ]
+    },
+    {
+      "id": "md-08",
+      "level": "A2",
+      "title": "Beim Arzt",
+      "scene": "Du bist seit zwei Tagen krank und gehst zu einer Ärztin in deinem Viertel.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour, asseyez-vous. Qu'est-ce qui ne va pas ?",
+          "de": "Guten Tag, setzen Sie sich. Was fehlt Ihnen?"
+        },
+        {
+          "who": "B",
+          "fr": "J'ai mal à la gorge et j'ai de la fièvre.",
+          "de": "Ich habe Halsschmerzen und Fieber."
+        },
+        {
+          "who": "A",
+          "fr": "Depuis quand ?",
+          "de": "Seit wann?"
+        },
+        {
+          "who": "B",
+          "fr": "Depuis deux jours. Et je dors très mal.",
+          "de": "Seit zwei Tagen. Und ich schlafe sehr schlecht."
+        },
+        {
+          "who": "A",
+          "fr": "Vous toussez aussi ?",
+          "de": "Husten Sie auch?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, un peu, surtout la nuit.",
+          "de": "Ja, ein bisschen, vor allem nachts."
+        },
+        {
+          "who": "A",
+          "fr": "Bon, ce n'est pas grave, c'est un gros rhume. Je vous fais une ordonnance et vous vous reposez quelques jours.",
+          "de": "Gut, das ist nicht schlimm, es ist eine starke Erkältung. Ich schreibe Ihnen ein Rezept, und Sie ruhen sich ein paar Tage aus."
+        },
+        {
+          "who": "B",
+          "fr": "D'accord. Merci beaucoup, docteur !",
+          "de": "In Ordnung. Vielen Dank, Frau Doktor!"
+        }
+      ]
+    },
+    {
+      "id": "md-09",
+      "level": "A2",
+      "title": "Im Zug",
+      "scene": "Du sitzt im TGV nach Marseille. Eine Frau mit einer Fahrkarte in der Hand spricht dich an.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Excusez-moi, je crois que c'est ma place.",
+          "de": "Entschuldigung, ich glaube, das ist mein Platz."
+        },
+        {
+          "who": "B",
+          "fr": "Ah bon ? J'ai la place quarante-cinq, voiture huit.",
+          "de": "Ach ja? Ich habe Platz 45, Wagen 8."
+        },
+        {
+          "who": "A",
+          "fr": "Mais ici, c'est la voiture sept !",
+          "de": "Aber hier ist Wagen 7!"
+        },
+        {
+          "who": "B",
+          "fr": "Oh, pardon ! C'est une erreur. La voiture huit, c'est par où ?",
+          "de": "Oh, Entschuldigung! Das ist ein Irrtum. Wo geht es zu Wagen 8?"
+        },
+        {
+          "who": "A",
+          "fr": "C'est la voiture suivante, par là.",
+          "de": "Das ist der nächste Wagen, da entlang."
+        },
+        {
+          "who": "B",
+          "fr": "Merci ! Et vous savez à quelle heure on arrive à Marseille ?",
+          "de": "Danke! Und wissen Sie, wann wir in Marseille ankommen?"
+        },
+        {
+          "who": "A",
+          "fr": "À quatorze heures dix, normalement. Bon voyage !",
+          "de": "Normalerweise um 14:10 Uhr. Gute Reise!"
+        },
+        {
+          "who": "B",
+          "fr": "Merci, à vous aussi !",
+          "de": "Danke, Ihnen auch!"
+        }
+      ]
+    },
+    {
+      "id": "md-10",
+      "level": "A2",
+      "title": "Eine Einladung annehmen",
+      "scene": "Dein Nachbar Marc lädt dich zu seiner Geburtstagsfeier ein.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Salut ! Samedi, je fête mon anniversaire. Tu veux venir ?",
+          "de": "Hallo! Am Samstag feiere ich meinen Geburtstag. Willst du kommen?"
+        },
+        {
+          "who": "B",
+          "fr": "Avec plaisir ! C'est à quelle heure ?",
+          "de": "Sehr gern! Um wie viel Uhr?"
+        },
+        {
+          "who": "A",
+          "fr": "À partir de dix-neuf heures, chez moi.",
+          "de": "Ab 19 Uhr, bei mir."
+        },
+        {
+          "who": "B",
+          "fr": "Super ! Je peux apporter quelque chose ?",
+          "de": "Super! Kann ich etwas mitbringen?"
+        },
+        {
+          "who": "A",
+          "fr": "Si tu veux, un dessert ou une bouteille de vin.",
+          "de": "Wenn du willst, einen Nachtisch oder eine Flasche Wein."
+        },
+        {
+          "who": "B",
+          "fr": "D'accord, je vais faire une tarte aux pommes.",
+          "de": "Gut, dann mache ich einen Apfelkuchen."
+        },
+        {
+          "who": "A",
+          "fr": "Génial ! Alors, à samedi !",
+          "de": "Toll! Also dann, bis Samstag!"
+        },
+        {
+          "who": "B",
+          "fr": "À samedi ! Et merci pour l'invitation !",
+          "de": "Bis Samstag! Und danke für die Einladung!"
+        }
+      ]
+    },
+    {
+      "id": "md-11",
+      "level": "A2",
+      "title": "Eine Einladung ablehnen",
+      "scene": "Eine Kollegin lädt dich zum Abendessen ein, aber an dem Abend hast du schon etwas vor.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Dis, tu veux venir dîner chez nous jeudi soir ?",
+          "de": "Sag mal, willst du am Donnerstagabend zum Essen zu uns kommen?"
+        },
+        {
+          "who": "B",
+          "fr": "C'est très gentil, mais jeudi, je ne peux pas.",
+          "de": "Das ist sehr nett, aber am Donnerstag kann ich nicht."
+        },
+        {
+          "who": "A",
+          "fr": "Ah, dommage ! Tu as déjà quelque chose de prévu ?",
+          "de": "Ach, schade! Hast du schon etwas vor?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, j'ai un cours de français le jeudi soir.",
+          "de": "Ja, donnerstagabends habe ich Französischkurs."
+        },
+        {
+          "who": "A",
+          "fr": "Je comprends. Et la semaine prochaine ?",
+          "de": "Verstehe. Und nächste Woche?"
+        },
+        {
+          "who": "B",
+          "fr": "Mardi prochain, ça te va ?",
+          "de": "Passt dir nächster Dienstag?"
+        },
+        {
+          "who": "A",
+          "fr": "Mardi, c'est parfait !",
+          "de": "Dienstag ist perfekt!"
+        },
+        {
+          "who": "B",
+          "fr": "Super, alors à mardi. Et merci encore !",
+          "de": "Super, dann bis Dienstag. Und nochmals danke!"
+        }
+      ]
+    },
+    {
+      "id": "md-12",
+      "level": "A2",
+      "title": "Einen Pullover kaufen",
+      "scene": "Du suchst in einem Bekleidungsgeschäft in Straßburg einen warmen Pullover.",
+      "lines": [
+        {
+          "who": "A",
+          "fr": "Bonjour ! Je peux vous aider ?",
+          "de": "Guten Tag! Kann ich Ihnen helfen?"
+        },
+        {
+          "who": "B",
+          "fr": "Oui, je cherche un pull chaud pour l'hiver.",
+          "de": "Ja, ich suche einen warmen Pullover für den Winter."
+        },
+        {
+          "who": "A",
+          "fr": "Vous faites quelle taille ?",
+          "de": "Welche Größe haben Sie?"
+        },
+        {
+          "who": "B",
+          "fr": "Du M, je crois.",
+          "de": "M, glaube ich."
+        },
+        {
+          "who": "A",
+          "fr": "Alors, nous avons ce modèle en bleu et en gris. Il est à quarante-neuf euros.",
+          "de": "Also, dieses Modell haben wir in Blau und in Grau. Es kostet 49 Euro."
+        },
+        {
+          "who": "B",
+          "fr": "Il est joli. Je peux l'essayer en gris ?",
+          "de": "Der ist schön. Kann ich ihn in Grau anprobieren?"
+        },
+        {
+          "who": "A",
+          "fr": "Bien sûr, les cabines sont au fond, à droite.",
+          "de": "Natürlich, die Umkleidekabinen sind hinten rechts."
+        },
+        {
+          "who": "B",
+          "fr": "Merci, j'y vais tout de suite.",
+          "de": "Danke, ich gehe gleich hin."
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "rp-01",
+      "level": "A2",
+      "title": "Im Restaurant",
+      "scene": "Du isst am Abend in einer Brasserie in Lyon. Der Kellner kommt an deinen Tisch, um die Bestellung aufzunehmen.",
+      "aiRole": "Tu es serveur dans une brasserie à Lyon. Tu es aimable et tu parles simplement. Tu proposes le plat du jour et tu réponds aux questions du client.",
+      "tasks": [
+        "Bestell ein Gericht und ein Getränk.",
+        "Frag nach einem Gericht ohne Fleisch.",
+        "Bitte um die Rechnung."
+      ],
+      "taskKeys": [
+        [
+          "je voudrais",
+          "je prends",
+          "je vais prendre",
+          "pour moi",
+          "comme boisson"
+        ],
+        [
+          "sans viande",
+          "végétarien",
+          "vegetarien",
+          "végé",
+          "vege"
+        ],
+        [
+          "addition",
+          "payer",
+          "la note"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonsoir ! Vous avez choisi ? Aujourd'hui, le plat du jour, c'est un bœuf bourguignon.",
+        "de": "Guten Abend! Haben Sie schon gewählt? Das Tagesgericht ist heute Bœuf bourguignon (Rindfleisch in Rotweinsoße)."
+      },
+      "helps": [
+        {
+          "fr": "Je voudrais le plat du jour, s'il vous plaît.",
+          "de": "Ich hätte gern das Tagesgericht, bitte."
+        },
+        {
+          "fr": "Qu'est-ce que vous avez sans viande ?",
+          "de": "Was haben Sie ohne Fleisch?"
+        },
+        {
+          "fr": "Comme boisson, une carafe d'eau, s'il vous plaît.",
+          "de": "Zum Trinken eine Karaffe Wasser, bitte."
+        },
+        {
+          "fr": "L'addition, s'il vous plaît.",
+          "de": "Die Rechnung, bitte."
+        },
+        {
+          "fr": "Je peux payer par carte ?",
+          "de": "Kann ich mit Karte zahlen?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "D'accord. Si vous préférez, nous avons aussi des lasagnes aux légumes, sans viande. Et comme boisson, qu'est-ce que je vous apporte ?",
+          "de": "In Ordnung. Wenn Sie möchten, haben wir auch Gemüselasagne, ohne Fleisch. Und was darf ich Ihnen zu trinken bringen?"
+        },
+        {
+          "fr": "Parfait, c'est noté. Je vous apporte ça tout de suite.",
+          "de": "Perfekt, ist notiert. Ich bringe es Ihnen sofort."
+        },
+        {
+          "fr": "Voilà, bon appétit ! Tout va bien ? Vous voulez autre chose, un dessert peut-être ?",
+          "de": "Bitte schön, guten Appetit! Ist alles in Ordnung? Möchten Sie noch etwas, vielleicht einen Nachtisch?"
+        },
+        {
+          "fr": "Très bien. Quand vous voulez, je vous apporte l'addition.",
+          "de": "Sehr gut. Wenn Sie möchten, bringe ich Ihnen die Rechnung."
+        },
+        {
+          "fr": "Voilà l'addition : vingt-huit euros. Vous pouvez payer par carte ou en espèces. Merci et bonne soirée !",
+          "de": "Hier ist die Rechnung: 28 Euro. Sie können mit Karte oder bar zahlen. Danke und schönen Abend noch!"
+        }
+      ]
+    },
+    {
+      "id": "rp-02",
+      "level": "A2",
+      "title": "Problem mit dem Hotelzimmer",
+      "scene": "Du übernachtest in einem Hotel in Marseille. In deinem Zimmer funktioniert etwas nicht. Du gehst zur Rezeption.",
+      "aiRole": "Tu es réceptionniste dans un hôtel à Marseille. Un client vient te voir avec un problème dans sa chambre. Tu es poli et tu cherches une solution.",
+      "tasks": [
+        "Sag, welches Problem es in deinem Zimmer gibt.",
+        "Bitte um ein anderes Zimmer.",
+        "Frag, bis wann du morgen das Zimmer verlassen musst."
+      ],
+      "taskKeys": [
+        [
+          "ne marche pas",
+          "ne fonctionne pas",
+          "problème",
+          "probleme",
+          "bruit",
+          "sale",
+          "froid",
+          "cassé"
+        ],
+        [
+          "autre chambre",
+          "changer",
+          "nouvelle chambre"
+        ],
+        [
+          "quelle heure",
+          "libérer",
+          "liberer",
+          "départ",
+          "depart",
+          "quitter",
+          "partir"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonsoir ! Je peux vous aider ?",
+        "de": "Guten Abend! Kann ich Ihnen helfen?"
+      },
+      "helps": [
+        {
+          "fr": "J'ai un problème dans ma chambre.",
+          "de": "Ich habe ein Problem in meinem Zimmer."
+        },
+        {
+          "fr": "La douche ne marche pas.",
+          "de": "Die Dusche funktioniert nicht."
+        },
+        {
+          "fr": "Il y a beaucoup de bruit dans la rue.",
+          "de": "Auf der Straße ist es sehr laut."
+        },
+        {
+          "fr": "Est-ce que je peux changer de chambre ?",
+          "de": "Kann ich das Zimmer wechseln?"
+        },
+        {
+          "fr": "À quelle heure est-ce que je dois libérer la chambre ?",
+          "de": "Bis wann muss ich das Zimmer räumen?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Oh, je suis désolé. Qu'est-ce qui se passe exactement ? Et c'est quelle chambre ?",
+          "de": "Oh, das tut mir leid. Was ist denn genau los? Und welches Zimmer ist es?"
+        },
+        {
+          "fr": "Je comprends, ce n'est pas normal. Je peux envoyer un technicien demain matin, ou vous préférez changer de chambre ?",
+          "de": "Verstehe, das ist nicht in Ordnung. Ich kann morgen früh einen Techniker schicken, oder möchten Sie lieber das Zimmer wechseln?"
+        },
+        {
+          "fr": "Pas de problème. J'ai une autre chambre au troisième étage, elle est plus calme. Voici la clé.",
+          "de": "Kein Problem. Ich habe ein anderes Zimmer im dritten Stock, es ist ruhiger. Hier ist der Schlüssel."
+        },
+        {
+          "fr": "Je vous en prie. Vous avez encore une question ?",
+          "de": "Gern geschehen. Haben Sie noch eine Frage?"
+        },
+        {
+          "fr": "Le départ, c'est avant onze heures. Et le petit-déjeuner est servi jusqu'à dix heures.",
+          "de": "Auschecken bis 11 Uhr. Und Frühstück gibt es bis 10 Uhr."
+        },
+        {
+          "fr": "Avec plaisir. Bonne nuit, et encore désolé pour le problème !",
+          "de": "Sehr gern. Gute Nacht, und nochmals Entschuldigung für das Problem!"
+        }
+      ]
+    },
+    {
+      "id": "rp-03",
+      "level": "A2",
+      "title": "Am Fahrkartenschalter",
+      "scene": "Du bist am Bahnhof Lyon Part-Dieu und möchtest morgen früh nach Paris fahren. Du gehst zum Schalter.",
+      "aiRole": "Tu travailles au guichet de la gare de Lyon Part-Dieu. Tu vends des billets de train et tu donnes des informations sur les horaires.",
+      "tasks": [
+        "Kauf eine Fahrkarte nach Paris für morgen früh.",
+        "Frag nach dem Preis.",
+        "Frag, von welchem Gleis der Zug abfährt."
+      ],
+      "taskKeys": [
+        [
+          "billet",
+          "aller simple",
+          "aller-retour",
+          "pour paris"
+        ],
+        [
+          "combien",
+          "prix",
+          "coût",
+          "cout",
+          "tarif"
+        ],
+        [
+          "voie",
+          "quai"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour ! C'est pour quelle destination ?",
+        "de": "Guten Tag! Wohin möchten Sie fahren?"
+      },
+      "helps": [
+        {
+          "fr": "Je voudrais un billet pour Paris, s'il vous plaît.",
+          "de": "Ich hätte gern eine Fahrkarte nach Paris, bitte."
+        },
+        {
+          "fr": "Un aller simple pour demain matin.",
+          "de": "Eine einfache Fahrt für morgen früh."
+        },
+        {
+          "fr": "Un aller-retour, s'il vous plaît.",
+          "de": "Hin und zurück, bitte."
+        },
+        {
+          "fr": "Combien coûte le billet ?",
+          "de": "Wie viel kostet die Fahrkarte?"
+        },
+        {
+          "fr": "Le train part de quelle voie ?",
+          "de": "Von welchem Gleis fährt der Zug ab?"
+        },
+        {
+          "fr": "Il y a un train direct ?",
+          "de": "Gibt es einen direkten Zug?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "D'accord. Vous voulez partir quel jour et vers quelle heure ?",
+          "de": "In Ordnung. An welchem Tag und um wie viel Uhr möchten Sie ungefähr fahren?"
+        },
+        {
+          "fr": "Il y a un TGV direct demain à huit heures douze. Il arrive à Paris à dix heures et quart. Aller simple ou aller-retour ?",
+          "de": "Morgen gibt es einen direkten TGV um 8:12 Uhr. Er kommt um Viertel nach zehn in Paris an. Einfach oder hin und zurück?"
+        },
+        {
+          "fr": "Très bien. En deuxième classe, ça fait soixante-cinq euros. Vous payez comment ?",
+          "de": "Sehr gut. In der zweiten Klasse macht das 65 Euro. Wie möchten Sie bezahlen?"
+        },
+        {
+          "fr": "Voilà votre billet. Vous avez une autre question ?",
+          "de": "Hier ist Ihre Fahrkarte. Haben Sie noch eine Frage?"
+        },
+        {
+          "fr": "La voie est affichée sur les écrans vingt minutes avant le départ. Regardez bien le panneau des départs.",
+          "de": "Das Gleis wird zwanzig Minuten vor der Abfahrt auf den Bildschirmen angezeigt. Achten Sie auf die Abfahrtstafel."
+        },
+        {
+          "fr": "Je vous en prie. Bon voyage !",
+          "de": "Gern geschehen. Gute Reise!"
+        }
+      ]
+    },
+    {
+      "id": "rp-04",
+      "level": "A2",
+      "title": "In der Apotheke",
+      "scene": "Du bist auf Reisen in Nantes und hast dich erkältet. Du gehst in eine Apotheke.",
+      "aiRole": "Tu es pharmacien dans une petite pharmacie à Nantes. Tu poses des questions sur les symptômes et tu conseilles des médicaments simples.",
+      "tasks": [
+        "Beschreib deine Beschwerden.",
+        "Frag, wie oft du das Medikament nehmen sollst.",
+        "Frag, ob du ein Rezept brauchst."
+      ],
+      "taskKeys": [
+        [
+          "mal",
+          "tousse",
+          "fièvre",
+          "fievre",
+          "rhume",
+          "fatigu",
+          "malade"
+        ],
+        [
+          "combien de fois",
+          "fois par jour",
+          "comment",
+          "quand",
+          "prendre"
+        ],
+        [
+          "ordonnance",
+          "médecin",
+          "medecin"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour ! Qu'est-ce que je peux faire pour vous ?",
+        "de": "Guten Tag! Was kann ich für Sie tun?"
+      },
+      "helps": [
+        {
+          "fr": "J'ai mal à la gorge depuis hier.",
+          "de": "Ich habe seit gestern Halsschmerzen."
+        },
+        {
+          "fr": "Je tousse beaucoup, surtout la nuit.",
+          "de": "Ich huste viel, vor allem nachts."
+        },
+        {
+          "fr": "Vous avez quelque chose contre le rhume ?",
+          "de": "Haben Sie etwas gegen Schnupfen?"
+        },
+        {
+          "fr": "Je dois le prendre combien de fois par jour ?",
+          "de": "Wie oft am Tag muss ich es nehmen?"
+        },
+        {
+          "fr": "Il faut une ordonnance ?",
+          "de": "Braucht man dafür ein Rezept?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Je vois. Depuis quand est-ce que vous avez ces symptômes ? Vous avez de la fièvre ?",
+          "de": "Verstehe. Seit wann haben Sie diese Beschwerden? Haben Sie Fieber?"
+        },
+        {
+          "fr": "D'accord. Je vous conseille ce sirop contre la toux et ces pastilles pour la gorge. Vous avez des questions ?",
+          "de": "In Ordnung. Ich empfehle Ihnen diesen Hustensaft und diese Lutschtabletten für den Hals. Haben Sie Fragen?"
+        },
+        {
+          "fr": "Prenez une cuillère de sirop trois fois par jour, après les repas. Les pastilles, quand vous avez mal, mais pas plus de six par jour.",
+          "de": "Nehmen Sie dreimal täglich einen Löffel Saft, nach dem Essen. Die Lutschtabletten bei Schmerzen, aber höchstens sechs am Tag."
+        },
+        {
+          "fr": "Pour ces médicaments, vous n'avez pas besoin d'ordonnance. Autre chose ?",
+          "de": "Für diese Medikamente brauchen Sie kein Rezept. Sonst noch etwas?"
+        },
+        {
+          "fr": "Alors, ça fait douze euros quarante. Si ça ne va pas mieux dans trois jours, allez voir un médecin.",
+          "de": "Also, das macht 12,40 Euro. Wenn es in drei Tagen nicht besser ist, gehen Sie zum Arzt."
+        },
+        {
+          "fr": "Merci à vous. Bon rétablissement !",
+          "de": "Ich danke Ihnen. Gute Besserung!"
+        }
+      ]
+    },
+    {
+      "id": "rp-05",
+      "level": "A2",
+      "title": "Eine Ferienwohnung anfragen",
+      "scene": "Du hast im Internet eine Ferienwohnung in Saint-Malo gefunden und rufst den Vermieter an.",
+      "aiRole": "Tu loues un appartement de vacances à Saint-Malo, en Bretagne, près de la mer. Un touriste t'appelle. Tu réponds à ses questions avec gentillesse.",
+      "tasks": [
+        "Frag, ob die Wohnung im August frei ist.",
+        "Frag, wie viele Personen dort schlafen können.",
+        "Frag nach dem Preis für eine Woche."
+      ],
+      "taskKeys": [
+        [
+          "libre",
+          "disponible",
+          "août",
+          "aout"
+        ],
+        [
+          "combien de personnes",
+          "personnes",
+          "chambres",
+          "lits",
+          "dormir"
+        ],
+        [
+          "prix",
+          "tarif",
+          "coût",
+          "cout",
+          "combien ça",
+          "combien ca"
+        ]
+      ],
+      "opener": {
+        "fr": "Allô, oui, bonjour ! Vous appelez pour l'appartement à Saint-Malo ?",
+        "de": "Hallo, ja, guten Tag! Rufen Sie wegen der Wohnung in Saint-Malo an?"
+      },
+      "helps": [
+        {
+          "fr": "Oui, je voudrais louer l'appartement en août.",
+          "de": "Ja, ich möchte die Wohnung im August mieten."
+        },
+        {
+          "fr": "Il est libre du trois au dix-sept août ?",
+          "de": "Ist sie vom 3. bis 17. August frei?"
+        },
+        {
+          "fr": "Il y a combien de chambres ?",
+          "de": "Wie viele Schlafzimmer gibt es?"
+        },
+        {
+          "fr": "On peut dormir à combien ?",
+          "de": "Wie viele Personen können dort schlafen?"
+        },
+        {
+          "fr": "Quel est le prix pour une semaine ?",
+          "de": "Was kostet eine Woche?"
+        },
+        {
+          "fr": "Est-ce qu'il y a un parking ?",
+          "de": "Gibt es einen Parkplatz?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Très bien. Vous voulez venir à quelle période ?",
+          "de": "Sehr gut. In welchem Zeitraum möchten Sie kommen?"
+        },
+        {
+          "fr": "Alors, je regarde… En août, l'appartement est encore libre la première et la troisième semaine. Vous êtes combien ?",
+          "de": "Also, ich schaue nach … Im August ist die Wohnung in der ersten und der dritten Woche noch frei. Wie viele Personen sind Sie?"
+        },
+        {
+          "fr": "L'appartement a deux chambres, avec un grand lit et deux petits lits. Il y a aussi un canapé-lit dans le salon. Donc, ça va jusqu'à six personnes.",
+          "de": "Die Wohnung hat zwei Schlafzimmer, mit einem Doppelbett und zwei Einzelbetten. Im Wohnzimmer gibt es außerdem ein Schlafsofa. Also passen bis zu sechs Personen hinein."
+        },
+        {
+          "fr": "En août, c'est six cent cinquante euros la semaine, ménage compris.",
+          "de": "Im August kostet es 650 Euro pro Woche, Endreinigung inklusive."
+        },
+        {
+          "fr": "Si vous voulez réserver, je vous envoie le contrat par e-mail. Vous pouvez me donner votre adresse ?",
+          "de": "Wenn Sie buchen möchten, schicke ich Ihnen den Vertrag per E-Mail. Können Sie mir Ihre Adresse geben?"
+        },
+        {
+          "fr": "Parfait, merci. Je vous envoie tout ça aujourd'hui. Bonne journée !",
+          "de": "Perfekt, danke. Ich schicke Ihnen alles heute noch. Einen schönen Tag!"
+        }
+      ]
+    },
+    {
+      "id": "rp-06",
+      "level": "A2",
+      "title": "Eine Jacke umtauschen",
+      "scene": "Du hast letzte Woche in Bordeaux eine Jacke gekauft, aber sie passt nicht richtig. Mit dem Kassenbon gehst du zurück ins Geschäft.",
+      "aiRole": "Tu es vendeur dans un magasin de vêtements à Bordeaux. Un client veut rendre ou échanger un article. Tu demandes le ticket de caisse et tu proposes des solutions.",
+      "tasks": [
+        "Erklär, was mit der Jacke nicht stimmt.",
+        "Bitte darum, sie umzutauschen oder das Geld zurückzubekommen.",
+        "Frag nach einer anderen Größe oder Farbe."
+      ],
+      "taskKeys": [
+        [
+          "trop petit",
+          "trop grand",
+          "trop court",
+          "trop long",
+          "défaut",
+          "defaut",
+          "fermeture",
+          "ne me va pas"
+        ],
+        [
+          "échanger",
+          "echanger",
+          "échange",
+          "echange",
+          "rembours",
+          "rendre"
+        ],
+        [
+          "taille",
+          "couleur",
+          "plus grand",
+          "plus petit",
+          "en noir",
+          "en bleu"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour ! Qu'est-ce que je peux faire pour vous ?",
+        "de": "Guten Tag! Was kann ich für Sie tun?"
+      },
+      "helps": [
+        {
+          "fr": "J'ai acheté cette veste samedi, mais elle est trop petite.",
+          "de": "Ich habe diese Jacke am Samstag gekauft, aber sie ist zu klein."
+        },
+        {
+          "fr": "La fermeture éclair ne marche pas.",
+          "de": "Der Reißverschluss funktioniert nicht."
+        },
+        {
+          "fr": "Est-ce que je peux l'échanger ?",
+          "de": "Kann ich sie umtauschen?"
+        },
+        {
+          "fr": "Est-ce que vous pouvez me rembourser ?",
+          "de": "Können Sie mir das Geld zurückgeben?"
+        },
+        {
+          "fr": "Vous l'avez en L ?",
+          "de": "Haben Sie sie in L?"
+        },
+        {
+          "fr": "Vous l'avez dans une autre couleur ?",
+          "de": "Haben Sie sie in einer anderen Farbe?"
+        },
+        {
+          "fr": "Voici le ticket de caisse.",
+          "de": "Hier ist der Kassenbon."
+        }
+      ],
+      "script": [
+        {
+          "fr": "Je comprends. Vous avez acheté l'article quand ? Et vous avez le ticket de caisse ?",
+          "de": "Verstehe. Wann haben Sie den Artikel gekauft? Und haben Sie den Kassenbon?"
+        },
+        {
+          "fr": "Merci. Pas de problème, vous avez trente jours. On peut l'échanger contre une autre taille ou une autre couleur, ou bien vous rembourser. Qu'est-ce que vous préférez ?",
+          "de": "Danke. Kein Problem, Sie haben dreißig Tage Zeit. Wir können sie gegen eine andere Größe oder Farbe umtauschen oder Ihnen das Geld zurückgeben. Was ist Ihnen lieber?"
+        },
+        {
+          "fr": "D'accord. Regardez, ce modèle existe aussi en bleu marine et en noir, du S au XL.",
+          "de": "In Ordnung. Schauen Sie, dieses Modell gibt es auch in Marineblau und in Schwarz, von S bis XL."
+        },
+        {
+          "fr": "Très bien, je vais voir en réserve. Un instant, s'il vous plaît… Voilà, je l'ai trouvé.",
+          "de": "Sehr gut, ich schaue im Lager nach. Einen Moment, bitte … So, ich habe es gefunden."
+        },
+        {
+          "fr": "Les cabines sont là-bas, si vous voulez l'essayer avant.",
+          "de": "Die Umkleidekabinen sind dort drüben, falls Sie es vorher anprobieren möchten."
+        },
+        {
+          "fr": "Parfait, tout est en ordre. Merci et bonne journée !",
+          "de": "Perfekt, alles erledigt. Danke und einen schönen Tag!"
+        }
+      ]
+    },
+    {
+      "id": "rp-07",
+      "level": "B1",
+      "title": "Wohnungsbesichtigung",
+      "scene": "Du suchst eine Wohnung in Toulouse und besichtigst eine Dreizimmerwohnung. Die Vermieterin führt dich herum.",
+      "aiRole": "Tu es propriétaire d'un appartement à louer à Toulouse. Tu fais visiter l'appartement à un candidat. Tu es sympathique, mais tu veux un locataire sérieux.",
+      "tasks": [
+        "Frag nach den Nebenkosten.",
+        "Erkundige dich, ab wann du einziehen könntest.",
+        "Erklär, warum du eine gute Mieterin oder ein guter Mieter wärst."
+      ],
+      "taskKeys": [
+        [
+          "charges",
+          "chauffage",
+          "électricité",
+          "electricite",
+          "compris"
+        ],
+        [
+          "emménager",
+          "emmenager",
+          "à partir de quand",
+          "a partir de quand",
+          "libre",
+          "disponible"
+        ],
+        [
+          "je travaille",
+          "calme",
+          "sérieu",
+          "serieu",
+          "salaire",
+          "garant",
+          "cdi",
+          "fumeu"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour, entrez ! Voilà, c'est ici : un trois-pièces de soixante-cinq mètres carrés, avec un balcon.",
+        "de": "Guten Tag, kommen Sie herein! Hier ist es: eine Dreizimmerwohnung mit 65 Quadratmetern und Balkon."
+      },
+      "helps": [
+        {
+          "fr": "Le loyer est de combien, charges comprises ?",
+          "de": "Wie hoch ist die Miete einschließlich Nebenkosten?"
+        },
+        {
+          "fr": "Qu'est-ce qui est compris dans les charges ?",
+          "de": "Was ist in den Nebenkosten enthalten?"
+        },
+        {
+          "fr": "L'appartement est libre à partir de quand ?",
+          "de": "Ab wann ist die Wohnung frei?"
+        },
+        {
+          "fr": "Est-ce que je pourrais emménager début mars ?",
+          "de": "Könnte ich Anfang März einziehen?"
+        },
+        {
+          "fr": "J'ai un CDI dans une entreprise d'informatique.",
+          "de": "Ich habe eine unbefristete Stelle bei einer IT-Firma."
+        },
+        {
+          "fr": "Je suis quelqu'un de calme et je ne fume pas.",
+          "de": "Ich bin ein ruhiger Mensch und rauche nicht."
+        },
+        {
+          "fr": "Je peux vous envoyer mon dossier par e-mail.",
+          "de": "Ich kann Ihnen meine Unterlagen per E-Mail schicken."
+        }
+      ],
+      "script": [
+        {
+          "fr": "Ici, vous avez le salon. Il est très lumineux le matin. La cuisine est équipée, avec un four et un lave-vaisselle. Qu'est-ce que vous en pensez ?",
+          "de": "Hier ist das Wohnzimmer. Morgens ist es sehr hell. Die Küche ist ausgestattet, mit Backofen und Spülmaschine. Was halten Sie davon?"
+        },
+        {
+          "fr": "Le loyer est de huit cent cinquante euros, plus cent euros de charges. Les charges comprennent l'eau et le chauffage, mais pas l'électricité.",
+          "de": "Die Miete beträgt 850 Euro plus 100 Euro Nebenkosten. Die Nebenkosten umfassen Wasser und Heizung, aber keinen Strom."
+        },
+        {
+          "fr": "L'appartement est libre à partir du premier mars. Vous cherchez pour quand, exactement ?",
+          "de": "Die Wohnung ist ab dem 1. März frei. Ab wann suchen Sie genau?"
+        },
+        {
+          "fr": "D'accord. Vous pouvez me parler un peu de vous ? Vous travaillez dans la région ?",
+          "de": "In Ordnung. Können Sie mir ein bisschen von sich erzählen? Arbeiten Sie in der Gegend?"
+        },
+        {
+          "fr": "C'est bien. Pour le dossier, il me faut aussi vos trois dernières fiches de paie et une pièce d'identité.",
+          "de": "Gut. Für die Unterlagen brauche ich außerdem Ihre letzten drei Gehaltsabrechnungen und einen Ausweis."
+        },
+        {
+          "fr": "Très bien. J'ai encore deux visites cette semaine, je vous donne une réponse lundi. Merci pour votre visite !",
+          "de": "Sehr gut. Ich habe diese Woche noch zwei Besichtigungen und gebe Ihnen am Montag Bescheid. Danke für Ihren Besuch!"
+        }
+      ]
+    },
+    {
+      "id": "rp-08",
+      "level": "B1",
+      "title": "Einen Termin verschieben",
+      "scene": "Du hast am Donnerstag einen Termin beim Zahnarzt in Lille, kannst aber nicht hingehen. Du rufst in der Praxis an.",
+      "aiRole": "Tu es l'assistante du docteur Morel, dentiste à Lille. Un patient appelle pour changer son rendez-vous. Tu restes aimable et tu proposes d'autres dates.",
+      "tasks": [
+        "Erklär, warum du am Donnerstag nicht kommen kannst.",
+        "Vereinbare einen neuen Termin.",
+        "Frag, ob du etwas mitbringen musst."
+      ],
+      "taskKeys": [
+        [
+          "ne peux pas",
+          "pas possible",
+          "empêché",
+          "empeche",
+          "malade",
+          "réunion",
+          "reunion",
+          "travail"
+        ],
+        [
+          "ça me va",
+          "ca me va",
+          "me convient",
+          "parfait",
+          "plutôt",
+          "plutot",
+          "nouveau rendez-vous",
+          "d'accord pour"
+        ],
+        [
+          "apporter",
+          "amener",
+          "documents",
+          "carte vitale",
+          "besoin de"
+        ]
+      ],
+      "opener": {
+        "fr": "Cabinet du docteur Morel, bonjour !",
+        "de": "Praxis Dr. Morel, guten Tag!"
+      },
+      "helps": [
+        {
+          "fr": "J'ai rendez-vous jeudi à dix heures, mais je ne peux pas venir.",
+          "de": "Ich habe am Donnerstag um zehn Uhr einen Termin, kann aber nicht kommen."
+        },
+        {
+          "fr": "J'ai une réunion importante au travail.",
+          "de": "Ich habe eine wichtige Besprechung bei der Arbeit."
+        },
+        {
+          "fr": "Est-ce que je pourrais changer de rendez-vous ?",
+          "de": "Könnte ich den Termin verschieben?"
+        },
+        {
+          "fr": "Vous auriez quelque chose en fin de journée ?",
+          "de": "Hätten Sie etwas am späten Nachmittag?"
+        },
+        {
+          "fr": "Mardi à dix-sept heures, ça me va très bien.",
+          "de": "Dienstag um 17 Uhr passt mir sehr gut."
+        },
+        {
+          "fr": "Est-ce que je dois apporter quelque chose ?",
+          "de": "Muss ich etwas mitbringen?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Bonjour. Oui, c'est à quel nom, s'il vous plaît ?",
+          "de": "Guten Tag. Ja, auf welchen Namen, bitte?"
+        },
+        {
+          "fr": "Je vois votre rendez-vous, jeudi à dix heures. Il y a un problème ?",
+          "de": "Ich sehe Ihren Termin, Donnerstag um zehn Uhr. Gibt es ein Problem?"
+        },
+        {
+          "fr": "Pas de souci. Je peux vous proposer mardi prochain à dix-sept heures, ou vendredi à huit heures et demie. Qu'est-ce qui vous arrange ?",
+          "de": "Kein Problem. Ich kann Ihnen nächsten Dienstag um 17 Uhr oder Freitag um halb neun anbieten. Was passt Ihnen besser?"
+        },
+        {
+          "fr": "C'est noté. Vous recevrez un SMS de confirmation la veille.",
+          "de": "Ist notiert. Sie bekommen am Vortag eine SMS zur Bestätigung."
+        },
+        {
+          "fr": "Apportez simplement votre carte Vitale et, si vous en avez, vos anciennes radios.",
+          "de": "Bringen Sie einfach Ihre Krankenversicherungskarte (carte Vitale) mit und, falls vorhanden, Ihre alten Röntgenbilder."
+        },
+        {
+          "fr": "Je vous en prie. Au revoir et bonne journée !",
+          "de": "Gern geschehen. Auf Wiederhören und einen schönen Tag!"
+        }
+      ]
+    },
+    {
+      "id": "rp-09",
+      "level": "B1",
+      "title": "Paket nicht angekommen",
+      "scene": "Du hast bei einem französischen Onlineshop eine Lampe bestellt. Laut Website wurde sie geliefert, aber du hast nichts bekommen. Du rufst den Kundenservice an.",
+      "aiRole": "Tu travailles au service client d'une boutique en ligne. Un client appelle parce que sa commande n'est pas arrivée. Tu restes polie et tu cherches une solution.",
+      "tasks": [
+        "Erklär, dass dein Paket nicht angekommen ist.",
+        "Gib deine Bestellnummer an.",
+        "Verlange eine Lösung: neue Lieferung oder Erstattung."
+      ],
+      "taskKeys": [
+        [
+          "pas arrivé",
+          "pas arrive",
+          "pas reçu",
+          "pas recu",
+          "rien reçu",
+          "rien recu",
+          "colis",
+          "livraison"
+        ],
+        [
+          "numéro",
+          "numero",
+          "référence",
+          "reference"
+        ],
+        [
+          "rembours",
+          "renvoyer",
+          "nouvel envoi",
+          "nouveau colis",
+          "solution"
+        ]
+      ],
+      "opener": {
+        "fr": "Service client, bonjour ! Je m'appelle Sophie. Comment est-ce que je peux vous aider ?",
+        "de": "Kundenservice, guten Tag! Mein Name ist Sophie. Wie kann ich Ihnen helfen?"
+      },
+      "helps": [
+        {
+          "fr": "J'ai commandé une lampe il y a deux semaines, mais je n'ai rien reçu.",
+          "de": "Ich habe vor zwei Wochen eine Lampe bestellt, aber nichts bekommen."
+        },
+        {
+          "fr": "Sur le site, il est écrit que le colis a été livré, mais ce n'est pas vrai.",
+          "de": "Auf der Website steht, dass das Paket geliefert wurde, aber das stimmt nicht."
+        },
+        {
+          "fr": "Mon numéro de commande, c'est le 48127.",
+          "de": "Meine Bestellnummer ist 48127."
+        },
+        {
+          "fr": "Qu'est-ce que vous pouvez faire pour moi ?",
+          "de": "Was können Sie für mich tun?"
+        },
+        {
+          "fr": "Je préférerais un remboursement.",
+          "de": "Mir wäre eine Erstattung lieber."
+        },
+        {
+          "fr": "Vous pouvez m'envoyer un nouveau colis ?",
+          "de": "Können Sie mir ein neues Paket schicken?"
+        },
+        {
+          "fr": "J'aimerais une confirmation par e-mail.",
+          "de": "Ich hätte gern eine Bestätigung per E-Mail."
+        }
+      ],
+      "script": [
+        {
+          "fr": "Je suis désolée de l'apprendre. Vous pouvez me donner votre numéro de commande, s'il vous plaît ?",
+          "de": "Das tut mir leid. Können Sie mir bitte Ihre Bestellnummer geben?"
+        },
+        {
+          "fr": "Merci. Un instant, je regarde… D'après le transporteur, le colis a été livré mardi. Vous avez vérifié chez vos voisins ou dans votre boîte aux lettres ?",
+          "de": "Danke. Einen Moment, ich schaue nach … Laut Paketdienst wurde das Paket am Dienstag zugestellt. Haben Sie bei Ihren Nachbarn oder im Briefkasten nachgesehen?"
+        },
+        {
+          "fr": "Je comprends, c'est très désagréable. Je vais ouvrir une réclamation auprès du transporteur. Qu'est-ce que vous préférez : un nouvel envoi ou un remboursement ?",
+          "de": "Verstehe, das ist sehr ärgerlich. Ich lege beim Paketdienst eine Beschwerde ein. Was ist Ihnen lieber: eine neue Lieferung oder eine Erstattung?"
+        },
+        {
+          "fr": "Très bien, c'est noté. En général, cela prend cinq à sept jours ouvrés.",
+          "de": "Sehr gut, ist notiert. In der Regel dauert das fünf bis sieben Werktage."
+        },
+        {
+          "fr": "Je vous envoie une confirmation par e-mail tout de suite. Est-ce que je peux faire autre chose pour vous ?",
+          "de": "Ich schicke Ihnen sofort eine Bestätigung per E-Mail. Kann ich sonst noch etwas für Sie tun?"
+        },
+        {
+          "fr": "Merci de votre patience et bonne journée !",
+          "de": "Danke für Ihre Geduld und einen schönen Tag!"
+        }
+      ]
+    },
+    {
+      "id": "rp-10",
+      "level": "B1",
+      "title": "Vorstellungsgespräch",
+      "scene": "Du hast dich bei einem Reiseunternehmen in Nizza für eine Stelle im Kundenservice beworben. Heute ist das Vorstellungsgespräch.",
+      "aiRole": "Tu es responsable des ressources humaines dans une entreprise de tourisme à Nice. Tu fais passer un entretien d'embauche pour un poste au service client. Tu poses des questions précises.",
+      "tasks": [
+        "Stell dich vor und sprich über deine Berufserfahrung.",
+        "Erklär, warum dich die Stelle interessiert.",
+        "Frag nach den Arbeitszeiten oder dem Gehalt."
+      ],
+      "taskKeys": [
+        [
+          "j'ai travaillé",
+          "j'ai travaille",
+          "expérience",
+          "experience",
+          "je travaille",
+          "diplôme",
+          "diplome",
+          "études"
+        ],
+        [
+          "intéress",
+          "interess",
+          "motiv",
+          "parce que",
+          "j'aime",
+          "envie"
+        ],
+        [
+          "horaire",
+          "heures",
+          "salaire",
+          "rémunération",
+          "remuneration",
+          "télétravail",
+          "teletravail",
+          "congés"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour, asseyez-vous, je vous en prie. Alors, pour commencer, présentez-vous en quelques mots.",
+        "de": "Guten Tag, setzen Sie sich bitte. Also, stellen Sie sich zu Beginn kurz vor."
+      },
+      "helps": [
+        {
+          "fr": "J'ai travaillé cinq ans dans un hôtel à Munich.",
+          "de": "Ich habe fünf Jahre in einem Hotel in München gearbeitet."
+        },
+        {
+          "fr": "J'ai l'habitude de travailler avec des clients internationaux.",
+          "de": "Ich bin es gewohnt, mit internationalen Kunden zu arbeiten."
+        },
+        {
+          "fr": "Je parle allemand, anglais et un peu français.",
+          "de": "Ich spreche Deutsch, Englisch und etwas Französisch."
+        },
+        {
+          "fr": "Ce poste m'intéresse parce que j'aime le contact avec les gens.",
+          "de": "Die Stelle interessiert mich, weil ich gern mit Menschen zu tun habe."
+        },
+        {
+          "fr": "J'aimerais vivre et travailler en France.",
+          "de": "Ich würde gern in Frankreich leben und arbeiten."
+        },
+        {
+          "fr": "Quels sont les horaires de travail ?",
+          "de": "Wie sind die Arbeitszeiten?"
+        },
+        {
+          "fr": "Est-ce qu'il y a des possibilités de télétravail ?",
+          "de": "Gibt es Möglichkeiten für Homeoffice?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Merci. Et qu'est-ce que vous faisiez exactement dans votre dernier poste ?",
+          "de": "Danke. Und was genau haben Sie in Ihrer letzten Stelle gemacht?"
+        },
+        {
+          "fr": "Très intéressant. Pourquoi est-ce que vous voulez travailler chez nous, et pourquoi en France ?",
+          "de": "Sehr interessant. Warum möchten Sie bei uns arbeiten, und warum in Frankreich?"
+        },
+        {
+          "fr": "D'accord. À votre avis, quelles sont vos qualités ? Et un défaut, peut-être ?",
+          "de": "In Ordnung. Was sind Ihrer Meinung nach Ihre Stärken? Und vielleicht eine Schwäche?"
+        },
+        {
+          "fr": "Merci pour votre franchise. Est-ce que vous avez des questions sur le poste ?",
+          "de": "Danke für Ihre Offenheit. Haben Sie Fragen zur Stelle?"
+        },
+        {
+          "fr": "C'est un poste à temps plein, trente-cinq heures par semaine, du lundi au vendredi. Le salaire dépend de l'expérience ; nous en parlerons au deuxième entretien.",
+          "de": "Es ist eine Vollzeitstelle, 35 Stunden pro Woche, Montag bis Freitag. Das Gehalt hängt von der Erfahrung ab; darüber sprechen wir im zweiten Gespräch."
+        },
+        {
+          "fr": "Très bien. Nous vous donnerons une réponse d'ici la fin de la semaine. Merci pour cet entretien !",
+          "de": "Sehr gut. Wir geben Ihnen bis Ende der Woche Bescheid. Danke für das Gespräch!"
+        }
+      ]
+    },
+    {
+      "id": "rp-11",
+      "level": "B1",
+      "title": "Ärger mit dem Nachbarn",
+      "scene": "Dein Nachbar von oben feiert oft bis spät in die Nacht und hört laute Musik. Du klingelst bei ihm, um höflich mit ihm zu sprechen.",
+      "aiRole": "Tu es un voisin un peu bruyant : tu fais souvent la fête le soir. Ta voisine ou ton voisin du dessous vient se plaindre. D'abord, tu es surpris, puis tu acceptes de trouver un compromis.",
+      "tasks": [
+        "Erklär höflich, was dich stört.",
+        "Sag, warum du nachts Ruhe brauchst.",
+        "Schlag einen Kompromiss vor."
+      ],
+      "taskKeys": [
+        [
+          "bruit",
+          "musique",
+          "fort",
+          "fête",
+          "fete",
+          "dérange",
+          "derange"
+        ],
+        [
+          "dormir",
+          "dors",
+          "me lève",
+          "me leve",
+          "tôt",
+          "tot",
+          "fatigu",
+          "sommeil"
+        ],
+        [
+          "je propose",
+          "on pourrait",
+          "vous pourriez",
+          "moins fort",
+          "baisser",
+          "prévenir",
+          "prevenir",
+          "minuit"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonsoir ! Ah, vous habitez juste en dessous, c'est ça ? Qu'est-ce qui se passe ?",
+        "de": "Guten Abend! Ah, Sie wohnen direkt unter mir, oder? Was ist los?"
+      },
+      "helps": [
+        {
+          "fr": "Excusez-moi de vous déranger, mais…",
+          "de": "Entschuldigen Sie die Störung, aber …"
+        },
+        {
+          "fr": "La musique est vraiment très forte le soir.",
+          "de": "Die Musik ist abends wirklich sehr laut."
+        },
+        {
+          "fr": "Je n'arrive pas à dormir.",
+          "de": "Ich kann nicht schlafen."
+        },
+        {
+          "fr": "Je me lève à cinq heures pour aller travailler.",
+          "de": "Ich stehe um fünf Uhr auf, um zur Arbeit zu gehen."
+        },
+        {
+          "fr": "Est-ce que vous pourriez baisser le son après vingt-deux heures ?",
+          "de": "Könnten Sie die Musik nach 22 Uhr leiser machen?"
+        },
+        {
+          "fr": "Vous pourriez me prévenir quand vous faites une fête ?",
+          "de": "Könnten Sie mir Bescheid sagen, wenn Sie eine Party feiern?"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Ah bon ? Ça s'entend autant que ça ? Je suis vraiment surpris, personne ne m'a jamais rien dit.",
+          "de": "Ach ja? Hört man das so stark? Da bin ich wirklich überrascht, mir hat noch nie jemand etwas gesagt."
+        },
+        {
+          "fr": "Je comprends. Mais vous savez, le samedi soir, c'est normal de s'amuser un peu, non ?",
+          "de": "Verstehe. Aber wissen Sie, am Samstagabend ist es doch normal, ein bisschen Spaß zu haben, oder?"
+        },
+        {
+          "fr": "Bon, d'accord, vous avez raison, tout le monde a besoin de dormir. Qu'est-ce que vous proposez ?",
+          "de": "Na gut, Sie haben recht, jeder muss schlafen. Was schlagen Sie vor?"
+        },
+        {
+          "fr": "Ça me semble raisonnable. Et de mon côté, je vous préviendrai avant une fête, avec un petit mot dans la boîte aux lettres.",
+          "de": "Das klingt vernünftig. Und ich sage Ihnen vor einer Party Bescheid, mit einem kleinen Zettel im Briefkasten."
+        },
+        {
+          "fr": "Alors, c'est d'accord. Désolé pour le dérangement, et merci de m'en avoir parlé directement.",
+          "de": "Dann sind wir uns einig. Entschuldigen Sie die Störung, und danke, dass Sie direkt mit mir gesprochen haben."
+        }
+      ]
+    },
+    {
+      "id": "rp-12",
+      "level": "B1",
+      "title": "Im Fundbüro",
+      "scene": "Du hast gestern deinen Rucksack im Zug von Paris nach Straßburg liegen lassen. Du gehst zum Fundbüro am Bahnhof.",
+      "aiRole": "Tu travailles au service des objets trouvés de la gare de Strasbourg. Une personne a perdu un sac. Tu poses des questions pour le retrouver.",
+      "tasks": [
+        "Erklär, wann und wo du den Rucksack verloren hast.",
+        "Beschreib den Rucksack und seinen Inhalt.",
+        "Frag, wie man dich benachrichtigt."
+      ],
+      "taskKeys": [
+        [
+          "perdu",
+          "oublié",
+          "oublie",
+          "dans le train",
+          "hier",
+          "voiture"
+        ],
+        [
+          "noir",
+          "bleu",
+          "rouge",
+          "gris",
+          "vert",
+          "cuir",
+          "ordinateur",
+          "dedans"
+        ],
+        [
+          "prévenir",
+          "prevenir",
+          "contacter",
+          "appeler",
+          "téléphone",
+          "telephone",
+          "mail",
+          "sms"
+        ]
+      ],
+      "opener": {
+        "fr": "Bonjour ! Service des objets trouvés. Qu'est-ce que vous avez perdu ?",
+        "de": "Guten Tag! Fundbüro. Was haben Sie verloren?"
+      },
+      "helps": [
+        {
+          "fr": "J'ai oublié mon sac à dos dans le train de Paris, hier soir.",
+          "de": "Ich habe gestern Abend meinen Rucksack im Zug aus Paris vergessen."
+        },
+        {
+          "fr": "J'étais dans la voiture cinq, à la place trente-deux.",
+          "de": "Ich saß in Wagen 5, auf Platz 32."
+        },
+        {
+          "fr": "C'est un sac à dos noir, assez grand.",
+          "de": "Es ist ein schwarzer, ziemlich großer Rucksack."
+        },
+        {
+          "fr": "Dedans, il y a un ordinateur portable et un livre.",
+          "de": "Darin sind ein Laptop und ein Buch."
+        },
+        {
+          "fr": "Comment est-ce que vous allez me contacter ?",
+          "de": "Wie werden Sie mich benachrichtigen?"
+        },
+        {
+          "fr": "Voici mon numéro de portable.",
+          "de": "Hier ist meine Handynummer."
+        }
+      ],
+      "script": [
+        {
+          "fr": "D'accord. Où et quand est-ce que ça s'est passé exactement ? Dans quel train ?",
+          "de": "In Ordnung. Wo und wann ist das genau passiert? In welchem Zug?"
+        },
+        {
+          "fr": "Je vois. Vous pouvez me décrire le sac ? La couleur, la taille, la matière ?",
+          "de": "Verstehe. Können Sie mir den Rucksack beschreiben? Farbe, Größe, Material?"
+        },
+        {
+          "fr": "Et qu'est-ce qu'il y avait à l'intérieur ? Des papiers, des clés, un ordinateur ?",
+          "de": "Und was war darin? Papiere, Schlüssel, ein Computer?"
+        },
+        {
+          "fr": "Merci. Pour l'instant, nous n'avons rien de semblable ici, mais les objets arrivent souvent avec un ou deux jours de retard.",
+          "de": "Danke. Im Moment haben wir nichts Ähnliches hier, aber Fundsachen kommen oft erst ein, zwei Tage später an."
+        },
+        {
+          "fr": "Je remplis une déclaration de perte. Laissez-moi votre numéro de téléphone et votre adresse e-mail, s'il vous plaît.",
+          "de": "Ich fülle eine Verlustmeldung aus. Geben Sie mir bitte Ihre Telefonnummer und Ihre E-Mail-Adresse."
+        },
+        {
+          "fr": "C'est noté. Si on le retrouve, on vous envoie un SMS. Vous aurez ensuite trois mois pour venir le chercher. Bon courage !",
+          "de": "Ist notiert. Wenn wir ihn finden, schicken wir Ihnen eine SMS. Sie haben dann drei Monate Zeit, ihn abzuholen. Viel Glück!"
+        }
+      ]
+    }
+  ],
+  "monologs": [
+    {
+      "id": "mo-01",
+      "level": "A2",
+      "topic": "Mein Tagesablauf: Erzähl, wie ein ganz normaler Tag bei dir aussieht.",
+      "prompts": [
+        "Wann du aufstehst und was du morgens machst",
+        "Wie du zur Arbeit, zur Uni oder zum Einkaufen kommst",
+        "Was und wo du mittags isst",
+        "Was du abends machst und wann du ins Bett gehst"
+      ],
+      "useful": [
+        {
+          "fr": "Le matin, je me lève à…",
+          "de": "Morgens stehe ich um … auf."
+        },
+        {
+          "fr": "D'habitude, je prends…",
+          "de": "Normalerweise nehme ich …"
+        },
+        {
+          "fr": "À midi, je mange…",
+          "de": "Mittags esse ich …"
+        },
+        {
+          "fr": "Après le travail, je…",
+          "de": "Nach der Arbeit …"
+        },
+        {
+          "fr": "Le soir, j'aime bien…",
+          "de": "Abends mache ich gern …"
+        },
+        {
+          "fr": "Je me couche vers…",
+          "de": "Ich gehe gegen … ins Bett."
+        }
+      ]
+    },
+    {
+      "id": "mo-02",
+      "level": "A2",
+      "topic": "Mein letztes Wochenende: Erzähl, was du gemacht hast.",
+      "prompts": [
+        "Was du am Samstag gemacht hast",
+        "Mit wem du Zeit verbracht hast",
+        "Was am Sonntag passiert ist",
+        "Wie dir das Wochenende gefallen hat"
+      ],
+      "useful": [
+        {
+          "fr": "Samedi matin, j'ai…",
+          "de": "Am Samstagmorgen habe ich …"
+        },
+        {
+          "fr": "Ensuite, nous sommes allés…",
+          "de": "Danach sind wir … gegangen / gefahren."
+        },
+        {
+          "fr": "Le soir, on a mangé…",
+          "de": "Am Abend haben wir … gegessen."
+        },
+        {
+          "fr": "Dimanche, je suis resté(e) à la maison.",
+          "de": "Am Sonntag bin ich zu Hause geblieben."
+        },
+        {
+          "fr": "C'était vraiment sympa.",
+          "de": "Es war wirklich schön."
+        },
+        {
+          "fr": "Le meilleur moment, c'était…",
+          "de": "Der schönste Moment war …"
+        }
+      ]
+    },
+    {
+      "id": "mo-03",
+      "level": "A2",
+      "topic": "Mein Wohnort: Stell deine Stadt oder dein Dorf vor.",
+      "prompts": [
+        "Wo du wohnst und wie groß der Ort ist",
+        "Was es dort gibt (Geschäfte, Parks, Verkehr)",
+        "Was dir gefällt und was nicht",
+        "Was man dort am Wochenende machen kann"
+      ],
+      "useful": [
+        {
+          "fr": "J'habite à…, une ville d'environ… habitants.",
+          "de": "Ich wohne in …, einer Stadt mit etwa … Einwohnern."
+        },
+        {
+          "fr": "Dans mon quartier, il y a…",
+          "de": "In meinem Viertel gibt es …"
+        },
+        {
+          "fr": "Ce que j'aime, c'est…",
+          "de": "Was mir gefällt, ist …"
+        },
+        {
+          "fr": "Le problème, c'est que…",
+          "de": "Das Problem ist, dass …"
+        },
+        {
+          "fr": "Le week-end, on peut…",
+          "de": "Am Wochenende kann man …"
+        }
+      ]
+    },
+    {
+      "id": "mo-04",
+      "level": "A2",
+      "topic": "Ein wichtiger Mensch: Beschreib eine Person, die dir viel bedeutet.",
+      "prompts": [
+        "Wer die Person ist und woher du sie kennst",
+        "Wie sie aussieht und was sie macht",
+        "Wie sie als Mensch ist",
+        "Was ihr zusammen macht"
+      ],
+      "useful": [
+        {
+          "fr": "Je voudrais vous parler de…",
+          "de": "Ich möchte euch von … erzählen."
+        },
+        {
+          "fr": "Je la connais depuis… / Je le connais depuis…",
+          "de": "Ich kenne sie / ihn seit …"
+        },
+        {
+          "fr": "Elle est grande et elle a les cheveux…",
+          "de": "Sie ist groß und hat … Haare."
+        },
+        {
+          "fr": "C'est quelqu'un de très…",
+          "de": "Sie / Er ist ein sehr … Mensch."
+        },
+        {
+          "fr": "Ensemble, on aime…",
+          "de": "Zusammen machen wir gern …"
+        },
+        {
+          "fr": "Elle est importante pour moi parce que…",
+          "de": "Sie ist mir wichtig, weil …"
+        }
+      ]
+    },
+    {
+      "id": "mo-05",
+      "level": "A2",
+      "topic": "Mein letzter Urlaub: Erzähl von einer Reise.",
+      "prompts": [
+        "Wohin du gefahren bist und mit wem",
+        "Wie du gereist bist und wo du gewohnt hast",
+        "Was du gesehen und gemacht hast",
+        "Was dir am besten gefallen hat"
+      ],
+      "useful": [
+        {
+          "fr": "L'été dernier, je suis parti(e) à…",
+          "de": "Letzten Sommer bin ich nach … gefahren."
+        },
+        {
+          "fr": "On a pris le train / la voiture.",
+          "de": "Wir haben den Zug / das Auto genommen."
+        },
+        {
+          "fr": "On a dormi dans…",
+          "de": "Wir haben in … übernachtet."
+        },
+        {
+          "fr": "Il faisait très beau.",
+          "de": "Das Wetter war sehr schön."
+        },
+        {
+          "fr": "J'ai adoré…",
+          "de": "Ich fand … total toll."
+        },
+        {
+          "fr": "Le plus beau moment, c'était…",
+          "de": "Der schönste Moment war …"
+        }
+      ]
+    },
+    {
+      "id": "mo-06",
+      "level": "B1",
+      "topic": "Ein unvergessliches Erlebnis: Erzähl von etwas, das dir in Erinnerung geblieben ist.",
+      "prompts": [
+        "Wann und wo es passiert ist",
+        "Wie die Situation am Anfang war",
+        "Was dann plötzlich passiert ist",
+        "Wie es ausgegangen ist und was du daraus gelernt hast"
+      ],
+      "useful": [
+        {
+          "fr": "Il y a quelques années, …",
+          "de": "Vor ein paar Jahren …"
+        },
+        {
+          "fr": "C'était un jour où…",
+          "de": "Es war an einem Tag, an dem …"
+        },
+        {
+          "fr": "Tout à coup, …",
+          "de": "Plötzlich …"
+        },
+        {
+          "fr": "Au début, je ne savais pas quoi faire.",
+          "de": "Am Anfang wusste ich nicht, was ich tun sollte."
+        },
+        {
+          "fr": "Finalement, …",
+          "de": "Schließlich …"
+        },
+        {
+          "fr": "Depuis ce jour-là, …",
+          "de": "Seit diesem Tag …"
+        }
+      ]
+    },
+    {
+      "id": "mo-07",
+      "level": "B1",
+      "topic": "Meine Arbeit: Erzähl von deinem Beruf oder deiner Ausbildung.",
+      "prompts": [
+        "Was du machst und wo",
+        "Wie ein typischer Arbeitstag aussieht",
+        "Was dir gefällt und was weniger",
+        "Was du in Zukunft gern machen würdest"
+      ],
+      "useful": [
+        {
+          "fr": "Je travaille comme… depuis…",
+          "de": "Ich arbeite seit … als …"
+        },
+        {
+          "fr": "Mon travail consiste à…",
+          "de": "Meine Arbeit besteht darin, …"
+        },
+        {
+          "fr": "Une journée typique commence par…",
+          "de": "Ein typischer Tag beginnt mit …"
+        },
+        {
+          "fr": "Ce qui me plaît le plus, c'est…",
+          "de": "Was mir am meisten gefällt, ist …"
+        },
+        {
+          "fr": "Ce qui est parfois difficile, c'est…",
+          "de": "Was manchmal schwierig ist, ist …"
+        },
+        {
+          "fr": "Plus tard, j'aimerais…",
+          "de": "Später würde ich gern …"
+        }
+      ]
+    },
+    {
+      "id": "mo-08",
+      "level": "B1",
+      "topic": "Warum ich Französisch lerne: Erzähl von deinem Weg mit der Sprache.",
+      "prompts": [
+        "Seit wann und wie du Französisch lernst",
+        "Warum du die Sprache lernst",
+        "Was dir leichtfällt und was schwer",
+        "Was du mit Französisch erreichen möchtest"
+      ],
+      "useful": [
+        {
+          "fr": "J'apprends le français depuis…",
+          "de": "Ich lerne seit … Französisch."
+        },
+        {
+          "fr": "J'ai commencé parce que…",
+          "de": "Ich habe angefangen, weil …"
+        },
+        {
+          "fr": "Ce que je trouve facile, c'est…",
+          "de": "Was ich leicht finde, ist …"
+        },
+        {
+          "fr": "J'ai encore du mal avec…",
+          "de": "Mit … tue ich mich noch schwer."
+        },
+        {
+          "fr": "Mon objectif, c'est de…",
+          "de": "Mein Ziel ist es, …"
+        },
+        {
+          "fr": "Un jour, j'aimerais…",
+          "de": "Eines Tages würde ich gern …"
+        }
+      ]
+    },
+    {
+      "id": "mo-09",
+      "level": "B1",
+      "topic": "Eine Empfehlung: Stell ein Buch, einen Film oder eine Serie vor, die dir gefallen hat.",
+      "prompts": [
+        "Worum es geht, ohne das Ende zu verraten",
+        "Wer die Hauptfiguren sind",
+        "Was dir besonders gefallen hat",
+        "Wem du es empfiehlst und warum"
+      ],
+      "useful": [
+        {
+          "fr": "C'est l'histoire de…",
+          "de": "Es ist die Geschichte von …"
+        },
+        {
+          "fr": "Le personnage principal est…",
+          "de": "Die Hauptfigur ist …"
+        },
+        {
+          "fr": "Ça se passe à… / en…",
+          "de": "Es spielt in …"
+        },
+        {
+          "fr": "Ce qui m'a plu, c'est…",
+          "de": "Was mir gefallen hat, ist …"
+        },
+        {
+          "fr": "Je l'ai trouvé très…",
+          "de": "Ich fand es sehr …"
+        },
+        {
+          "fr": "Je le conseille à tous ceux qui…",
+          "de": "Ich empfehle es allen, die …"
+        }
+      ]
+    },
+    {
+      "id": "mo-10",
+      "level": "B1",
+      "topic": "Früher und heute: Erzähl, wie sich dein Leben in den letzten zehn Jahren verändert hat.",
+      "prompts": [
+        "Wie dein Leben vor zehn Jahren aussah",
+        "Was sich seitdem verändert hat",
+        "Was du vermisst und was besser geworden ist",
+        "Wie du dir die nächsten Jahre vorstellst"
+      ],
+      "useful": [
+        {
+          "fr": "Il y a dix ans, j'habitais…",
+          "de": "Vor zehn Jahren wohnte ich …"
+        },
+        {
+          "fr": "À l'époque, je…",
+          "de": "Damals …"
+        },
+        {
+          "fr": "Aujourd'hui, par contre, …",
+          "de": "Heute dagegen …"
+        },
+        {
+          "fr": "Ce qui a surtout changé, c'est…",
+          "de": "Was sich vor allem verändert hat, ist …"
+        },
+        {
+          "fr": "Ce qui me manque, c'est…",
+          "de": "Was mir fehlt, ist …"
+        },
+        {
+          "fr": "Dans quelques années, j'espère…",
+          "de": "In ein paar Jahren hoffe ich, …"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-a1-01",
+      "level": "A1",
+      "title": "Sich vorstellen",
+      "task": "Über eine Tandem-Website hast du eine französische Brieffreundin gefunden. Schreib ihr eine erste E-Mail: Stell dich vor und erzähl von deiner Familie, deiner Arbeit und deinen Hobbys. Stell ihr am Ende auch eine Frage.",
+      "minWords": 40,
+      "points": [
+        "Begrüßung und Name",
+        "Alter, Wohnort und Beruf",
+        "Familie",
+        "Hobbys",
+        "Eine Frage an die Brieffreundin und ein Gruß"
+      ],
+      "useful": [
+        {
+          "fr": "Je m'appelle…",
+          "de": "Ich heiße …"
+        },
+        {
+          "fr": "J'ai trente ans.",
+          "de": "Ich bin dreißig Jahre alt."
+        },
+        {
+          "fr": "J'habite à…, en Allemagne.",
+          "de": "Ich wohne in …, in Deutschland."
+        },
+        {
+          "fr": "Je travaille dans…",
+          "de": "Ich arbeite in / bei …"
+        },
+        {
+          "fr": "J'aime beaucoup…",
+          "de": "Ich mag … sehr."
+        },
+        {
+          "fr": "Et toi, qu'est-ce que tu fais ?",
+          "de": "Und du, was machst du?"
+        },
+        {
+          "fr": "À bientôt !",
+          "de": "Bis bald!"
+        }
+      ],
+      "sample": "Bonjour Camille,\n\nJe m'appelle Jana. J'ai trente-quatre ans et j'habite à Cologne, en Allemagne. Je suis infirmière dans un grand hôpital. Je suis mariée et j'ai un fils, Max. Il a six ans. Le week-end, j'aime faire du vélo avec ma famille. J'aime aussi la cuisine française et la musique. J'apprends le français parce que j'adore la France. Et toi, qu'est-ce que tu fais ? Tu as des enfants ?\n\nÀ bientôt !\nJana"
+    },
+    {
+      "id": "w-a1-02",
+      "level": "A1",
+      "title": "Eine Postkarte aus dem Urlaub",
+      "task": "Du machst Urlaub in Frankreich. Schreib einer französischen Freundin eine Postkarte: Wo bist du und mit wem? Wie ist das Wetter? Was machst du jeden Tag und was gefällt dir?",
+      "minWords": 40,
+      "points": [
+        "Ort und Begleitung",
+        "Unterkunft und Wetter",
+        "Was du jeden Tag machst",
+        "Was dir gefällt",
+        "Gruß zum Schluss"
+      ],
+      "useful": [
+        {
+          "fr": "Je suis en vacances à…",
+          "de": "Ich mache Urlaub in …"
+        },
+        {
+          "fr": "Il fait beau et chaud.",
+          "de": "Das Wetter ist schön und warm."
+        },
+        {
+          "fr": "Le matin, nous allons à la plage.",
+          "de": "Morgens gehen wir an den Strand."
+        },
+        {
+          "fr": "Le soir, nous mangeons au restaurant.",
+          "de": "Abends essen wir im Restaurant."
+        },
+        {
+          "fr": "J'adore cette ville !",
+          "de": "Ich liebe diese Stadt!"
+        },
+        {
+          "fr": "Grosses bises,",
+          "de": "Liebe Grüße,"
+        }
+      ],
+      "sample": "Chère Sophie,\n\nJe suis en vacances à Biarritz avec mon amie Lena. Notre hôtel est petit, mais très joli, et il est près de la mer. Il fait beau et chaud. Le matin, nous allons à la plage et l'après-midi, nous visitons la ville. Le soir, nous mangeons du poisson au restaurant. J'adore Biarritz et les gens sont très sympas. Nous rentrons samedi.\n\nGrosses bises,\nPaul"
+    },
+    {
+      "id": "w-a1-03",
+      "level": "A1",
+      "title": "Eine Einladung schreiben",
+      "task": "Du machst am Samstag ein Abendessen bei dir zu Hause. Schreib deinen französischen Kolleginnen und Kollegen eine Nachricht: Lade sie ein, nenne Tag, Uhrzeit und Adresse und sag, was sie mitbringen können.",
+      "minWords": 40,
+      "points": [
+        "Anlass der Einladung",
+        "Tag und Uhrzeit",
+        "Adresse und Weg",
+        "Was die Gäste mitbringen können",
+        "Bitte um Antwort"
+      ],
+      "useful": [
+        {
+          "fr": "Je vous invite à dîner chez moi.",
+          "de": "Ich lade euch zum Abendessen zu mir ein."
+        },
+        {
+          "fr": "C'est samedi, à dix-neuf heures.",
+          "de": "Es ist am Samstag um 19 Uhr."
+        },
+        {
+          "fr": "Mon adresse, c'est…",
+          "de": "Meine Adresse ist …"
+        },
+        {
+          "fr": "Vous pouvez apporter…",
+          "de": "Ihr könnt … mitbringen."
+        },
+        {
+          "fr": "Répondez-moi avant jeudi, s'il vous plaît.",
+          "de": "Bitte antwortet mir bis Donnerstag."
+        },
+        {
+          "fr": "À samedi !",
+          "de": "Bis Samstag!"
+        }
+      ],
+      "sample": "Bonjour à tous,\n\nSamedi prochain, je fais un dîner chez moi pour fêter mon nouvel appartement. Je vous invite ! C'est à dix-neuf heures. Mon adresse, c'est 12, rue des Lilas, au troisième étage. Le bus numéro 5 s'arrête juste devant l'immeuble. Je prépare un plat allemand. Vous pouvez apporter une boisson ou un dessert. Répondez-moi avant jeudi, s'il vous plaît.\n\nÀ samedi !\nMarie"
+    },
+    {
+      "id": "w-a1-04",
+      "level": "A1",
+      "title": "Meine neue Wohnung",
+      "task": "Du bist umgezogen. Schreib einem französischen Freund eine E-Mail über deine neue Wohnung: Wo liegt sie, wie viele Zimmer hat sie, wie sind die Zimmer und was gibt es im Viertel? Lade ihn zum Schluss ein.",
+      "minWords": 40,
+      "points": [
+        "Lage der Wohnung",
+        "Zimmer und wie sie sind",
+        "Was dir besonders gefällt",
+        "Was es im Viertel gibt",
+        "Einladung zu einem Besuch"
+      ],
+      "useful": [
+        {
+          "fr": "J'ai un nouvel appartement à…",
+          "de": "Ich habe eine neue Wohnung in …"
+        },
+        {
+          "fr": "Il y a trois pièces.",
+          "de": "Es gibt drei Zimmer."
+        },
+        {
+          "fr": "La cuisine est petite, mais moderne.",
+          "de": "Die Küche ist klein, aber modern."
+        },
+        {
+          "fr": "Dans le quartier, il y a…",
+          "de": "Im Viertel gibt es …"
+        },
+        {
+          "fr": "C'est près de…",
+          "de": "Es ist in der Nähe von …"
+        },
+        {
+          "fr": "Tu veux venir en mai ?",
+          "de": "Willst du im Mai kommen?"
+        }
+      ],
+      "sample": "Salut Hugo,\n\nJ'ai un nouvel appartement ! Il est à Munich, dans un quartier calme, près d'un grand parc. Il y a trois pièces : un salon, une chambre et un petit bureau. La cuisine est neuve et la salle de bains est blanche. J'aime beaucoup le balcon : il est grand et il y a du soleil le matin. Dans le quartier, il y a une boulangerie, un supermarché et une station de métro. Tu veux venir en mai ?\n\nBises,\nAnna"
+    },
+    {
+      "id": "w-a2-01",
+      "level": "A2",
+      "title": "Mein Wochenende",
+      "task": "Eine französische Freundin fragt dich in einer E-Mail, wie dein Wochenende war. Antworte ihr: Erzähl, was du am Samstag und am Sonntag gemacht hast, mit wem du unterwegs warst und wie es dir gefallen hat.",
+      "minWords": 60,
+      "points": [
+        "Dank für ihre Nachricht",
+        "Was du am Samstag gemacht hast",
+        "Was du am Sonntag gemacht hast",
+        "Wie du das Wochenende fandest",
+        "Eine Frage an die Freundin"
+      ],
+      "useful": [
+        {
+          "fr": "Merci pour ton message !",
+          "de": "Danke für deine Nachricht!"
+        },
+        {
+          "fr": "J'ai passé un très bon week-end.",
+          "de": "Ich hatte ein sehr schönes Wochenende."
+        },
+        {
+          "fr": "Samedi matin, j'ai…",
+          "de": "Am Samstagmorgen habe ich …"
+        },
+        {
+          "fr": "L'après-midi, nous sommes allés…",
+          "de": "Am Nachmittag sind wir … gegangen / gefahren."
+        },
+        {
+          "fr": "Il faisait très beau, alors…",
+          "de": "Das Wetter war sehr schön, also …"
+        },
+        {
+          "fr": "C'était simple, mais vraiment agréable.",
+          "de": "Es war einfach, aber wirklich schön."
+        },
+        {
+          "fr": "Et toi, qu'est-ce que tu as fait ?",
+          "de": "Und du, was hast du gemacht?"
+        }
+      ],
+      "sample": "Salut Léa,\n\nMerci pour ton message ! J'ai passé un très bon week-end. Samedi matin, j'ai fait les courses au marché avec mon frère. L'après-midi, nous sommes allés au lac à vélo. Il faisait très beau, alors nous avons nagé et nous avons pique-niqué au bord de l'eau. Le soir, j'étais fatiguée, donc je suis restée à la maison et j'ai regardé un film. Dimanche, j'ai rendu visite à mes parents. Ma mère a préparé un gâteau délicieux. C'était un week-end simple, mais vraiment agréable. Et toi, qu'est-ce que tu as fait ?\n\nBisous,\nJulia"
+    },
+    {
+      "id": "w-a2-02",
+      "level": "A2",
+      "title": "Eine Einladung absagen",
+      "task": "Dein französischer Kollege Nicolas lädt dich zu seiner Abschiedsfeier am Freitagabend ein. Du kannst nicht kommen. Schreib ihm eine Nachricht: Bedank dich, entschuldige dich, erklär den Grund und schlag ein anderes Treffen vor.",
+      "minWords": 60,
+      "points": [
+        "Dank für die Einladung",
+        "Entschuldigung und Grund",
+        "Vorschlag für ein anderes Treffen",
+        "Gute Wünsche zum Schluss"
+      ],
+      "useful": [
+        {
+          "fr": "Merci beaucoup pour ton invitation !",
+          "de": "Vielen Dank für deine Einladung!"
+        },
+        {
+          "fr": "Malheureusement, je ne peux pas venir parce que…",
+          "de": "Leider kann ich nicht kommen, weil …"
+        },
+        {
+          "fr": "Je suis vraiment désolé(e).",
+          "de": "Es tut mir wirklich leid."
+        },
+        {
+          "fr": "Est-ce qu'on pourrait déjeuner ensemble… ?",
+          "de": "Könnten wir … zusammen zu Mittag essen?"
+        },
+        {
+          "fr": "Mardi ou mercredi, ça m'irait très bien.",
+          "de": "Dienstag oder Mittwoch würde mir gut passen."
+        },
+        {
+          "fr": "Je te souhaite bonne chance pour…",
+          "de": "Ich wünsche dir viel Glück für …"
+        },
+        {
+          "fr": "Tu vas nous manquer !",
+          "de": "Du wirst uns fehlen!"
+        }
+      ],
+      "sample": "Salut Nicolas,\n\nMerci beaucoup pour ton invitation à ta fête de départ ! Malheureusement, je ne peux pas venir vendredi soir. Ma sœur se marie samedi à Hambourg et je dois partir vendredi après-midi. Je suis vraiment désolé. Est-ce qu'on pourrait déjeuner ensemble la semaine prochaine ? Mardi ou mercredi, ça m'irait très bien. Je connais un petit restaurant italien près du bureau. Je te souhaite déjà bonne chance pour ton nouveau travail à Montréal. Tu vas beaucoup nous manquer !\n\nÀ bientôt,\nStefan"
+    },
+    {
+      "id": "w-a2-03",
+      "level": "A2",
+      "title": "Eine Hotelbewertung",
+      "task": "Du hast drei Nächte in einem Hotel in Montpellier verbracht. Schreib auf einer Reise-Website eine kurze Bewertung: Was war gut, was war nicht so gut, und empfiehlst du das Hotel weiter?",
+      "minWords": 60,
+      "points": [
+        "Wann und mit wem du dort warst",
+        "Was dir gefallen hat (Lage, Zimmer, Personal …)",
+        "Was dir nicht gefallen hat",
+        "Deine Empfehlung"
+      ],
+      "useful": [
+        {
+          "fr": "Nous avons passé trois nuits dans cet hôtel.",
+          "de": "Wir haben drei Nächte in diesem Hotel verbracht."
+        },
+        {
+          "fr": "L'hôtel est très bien situé.",
+          "de": "Das Hotel liegt sehr gut."
+        },
+        {
+          "fr": "La chambre était propre et assez grande.",
+          "de": "Das Zimmer war sauber und ziemlich groß."
+        },
+        {
+          "fr": "Le personnel a été très gentil.",
+          "de": "Das Personal war sehr freundlich."
+        },
+        {
+          "fr": "Par contre, …",
+          "de": "Dagegen … / Allerdings …"
+        },
+        {
+          "fr": "Je recommande cet hôtel.",
+          "de": "Ich empfehle dieses Hotel."
+        }
+      ],
+      "sample": "Nous avons passé trois nuits dans cet hôtel en octobre, mon mari et moi. L'hôtel est très bien situé : la vieille ville et la place de la Comédie sont à cinq minutes à pied. La chambre était propre et assez grande, avec une jolie vue sur les toits. Le personnel a été très gentil et nous a donné de bonnes adresses de restaurants. Par contre, le petit-déjeuner était un peu cher, et la nuit, on entendait le bruit de la rue. Mais dans l'ensemble, nous avons passé un très bon séjour. Je recommande cet hôtel pour un week-end en ville !"
+    },
+    {
+      "id": "w-a2-04",
+      "level": "A2",
+      "title": "Anfrage an eine Sprachschule",
+      "task": "Du möchtest im Sommer zwei Wochen lang einen Französischkurs in Nizza besuchen. Schreib der Sprachschule eine formelle E-Mail: Stell dich kurz vor und frag nach Kursdaten, Preis und Unterkunft.",
+      "minWords": 60,
+      "points": [
+        "Formelle Anrede und Grußformel",
+        "Kurze Vorstellung (Niveau, Wunsch)",
+        "Fragen nach Kursdaten und Preis",
+        "Frage nach der Unterkunft"
+      ],
+      "useful": [
+        {
+          "fr": "Madame, Monsieur,",
+          "de": "Sehr geehrte Damen und Herren,"
+        },
+        {
+          "fr": "Je voudrais suivre un cours intensif.",
+          "de": "Ich möchte einen Intensivkurs besuchen."
+        },
+        {
+          "fr": "Pourriez-vous me donner… ?",
+          "de": "Könnten Sie mir … nennen?"
+        },
+        {
+          "fr": "Je voudrais aussi savoir…",
+          "de": "Ich möchte auch wissen, …"
+        },
+        {
+          "fr": "Est-ce qu'il est possible de… ?",
+          "de": "Ist es möglich, …?"
+        },
+        {
+          "fr": "Je vous remercie d'avance pour votre réponse.",
+          "de": "Vielen Dank im Voraus für Ihre Antwort."
+        },
+        {
+          "fr": "Cordialement,",
+          "de": "Mit freundlichen Grüßen"
+        }
+      ],
+      "sample": "Madame, Monsieur,\n\nJe m'appelle Thomas Berger et j'habite à Vienne, en Autriche. J'apprends le français depuis deux ans et j'ai un niveau A2. Je voudrais suivre un cours intensif de deux semaines dans votre école en juillet ou en août.\n\nPourriez-vous me donner les dates des prochains cours et leur prix ? Je voudrais aussi savoir combien d'heures de cours il y a par jour. Est-ce qu'il est possible de loger dans une famille d'accueil ? J'aimerais beaucoup parler français tous les jours.\n\nJe vous remercie d'avance pour votre réponse.\n\nCordialement,\nThomas Berger"
+    },
+    {
+      "id": "w-b1-01",
+      "level": "B1",
+      "title": "Forumsbeitrag: Homeoffice",
+      "task": "In einem französischen Forum lautet die Frage der Woche: „Le télétravail : vous êtes pour ou contre ?“ Schreib einen Beitrag: Beschreib deine eigene Erfahrung (oder die von Bekannten), nenne Vor- und Nachteile und sag deine Meinung.",
+      "minWords": 160,
+      "points": [
+        "Eigene Erfahrung mit Homeoffice",
+        "Mindestens zwei Vorteile",
+        "Mindestens zwei Nachteile",
+        "Klare eigene Meinung zum Schluss",
+        "Verbindungswörter (d'abord, ensuite, par contre …)"
+      ],
+      "useful": [
+        {
+          "fr": "Je voudrais partager mon expérience.",
+          "de": "Ich möchte meine Erfahrung teilen."
+        },
+        {
+          "fr": "D'abord, … Ensuite, … Enfin, …",
+          "de": "Zuerst … Dann … Schließlich …"
+        },
+        {
+          "fr": "Le principal avantage, c'est que…",
+          "de": "Der größte Vorteil ist, dass …"
+        },
+        {
+          "fr": "Par contre, …",
+          "de": "Dagegen … / Allerdings …"
+        },
+        {
+          "fr": "On a tendance à…",
+          "de": "Man neigt dazu, … zu …"
+        },
+        {
+          "fr": "À mon avis, la meilleure solution, c'est…",
+          "de": "Meiner Meinung nach ist die beste Lösung …"
+        },
+        {
+          "fr": "Et vous, qu'en pensez-vous ?",
+          "de": "Und was denken Sie / denkt ihr darüber?"
+        }
+      ],
+      "sample": "Bonjour à tous,\n\nJe travaille dans une agence de communication et, depuis deux ans, je fais du télétravail trois jours par semaine. Je voudrais partager mon expérience.\n\nD'abord, il y a beaucoup d'avantages. Je ne perds plus une heure dans les transports le matin, donc je dors plus et je suis moins stressée. Ensuite, je me concentre mieux à la maison, parce qu'il n'y a pas de collègues qui me parlent toutes les cinq minutes. Enfin, j'ai plus de temps pour ma famille et pour faire du sport. Je peux aussi organiser mes journées plus librement, par exemple aller chez le médecin le matin et travailler un peu plus tard.\n\nPar contre, le télétravail a aussi des inconvénients. Au début, je me sentais un peu seule et les discussions autour de la machine à café me manquaient. Il est aussi parfois difficile de s'arrêter le soir : comme l'ordinateur est toujours là, on a tendance à travailler trop longtemps.\n\nÀ mon avis, la meilleure solution, c'est un mélange. Deux ou trois jours à la maison, c'est idéal, mais il faut aussi voir ses collègues pour garder un bon esprit d'équipe. Et vous, qu'en pensez-vous ?\n\nClaudia"
+    },
+    {
+      "id": "w-b1-02",
+      "level": "B1",
+      "title": "Beschwerdebrief an ein Reisebüro",
+      "task": "Du hast über ein Reisebüro eine Woche in einem Ferienclub auf Korsika gebucht. Vieles entsprach nicht der Beschreibung im Katalog. Schreib dem Reisebüro einen formellen Brief: Beschreib die Probleme und verlange eine Entschädigung.",
+      "minWords": 160,
+      "points": [
+        "Formelle Anrede, Betreff und Grußformel",
+        "Angaben zur Reise (Datum, Buchungsnummer)",
+        "Mindestens drei konkrete Probleme",
+        "Eine klare Forderung",
+        "Höflicher, aber bestimmter Ton"
+      ],
+      "useful": [
+        {
+          "fr": "Objet : réclamation concernant…",
+          "de": "Betreff: Beschwerde über …"
+        },
+        {
+          "fr": "Je me permets de vous écrire au sujet de…",
+          "de": "Ich erlaube mir, Ihnen wegen … zu schreiben."
+        },
+        {
+          "fr": "Ce séjour ne correspondait pas du tout à la description.",
+          "de": "Diese Reise entsprach überhaupt nicht der Beschreibung."
+        },
+        {
+          "fr": "Tout d'abord, … Ensuite, … Enfin, …",
+          "de": "Zunächst … Außerdem … Schließlich …"
+        },
+        {
+          "fr": "Personne ne nous avait prévenus.",
+          "de": "Niemand hatte uns Bescheid gesagt."
+        },
+        {
+          "fr": "Je vous demande donc de…",
+          "de": "Ich bitte Sie daher, …"
+        },
+        {
+          "fr": "Dans l'attente de votre réponse, …",
+          "de": "In Erwartung Ihrer Antwort …"
+        },
+        {
+          "fr": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+          "de": "Mit freundlichen Grüßen (formelle Schlussformel)"
+        }
+      ],
+      "sample": "Objet : réclamation concernant mon séjour du 12 au 19 juillet (réservation n° 45821)\n\nMadame, Monsieur,\n\nJe me permets de vous écrire au sujet du séjour que j'ai réservé dans votre agence au club « Les Pins », à Porto-Vecchio.\n\nMalheureusement, ce séjour ne correspondait pas du tout à la description de votre catalogue. Tout d'abord, on nous avait promis une chambre avec vue sur la mer. En réalité, notre chambre donnait sur le parking et elle était très bruyante. Ensuite, la piscine est restée fermée toute la semaine à cause de travaux, et personne ne nous avait prévenus. Enfin, les activités pour les enfants, présentées comme gratuites, étaient en fait payantes.\n\nNous avons signalé ces problèmes à la réception dès le premier jour, mais on ne nous a proposé aucune solution. On nous a simplement répondu que ce n'était pas de la responsabilité de l'hôtel. Mes enfants étaient très déçus et nos vacances ont été gâchées.\n\nJe vous demande donc de me rembourser au moins trente pour cent du prix du séjour, soit 750 euros.\n\nDans l'attente de votre réponse, je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.\n\nMartin Keller"
+    },
+    {
+      "id": "w-b1-03",
+      "level": "B1",
+      "title": "Eine Begegnung, die mein Leben verändert hat",
+      "task": "Eine französische Zeitschrift sammelt Erfahrungsberichte zum Thema „Une rencontre qui a changé ma vie“. Erzähl von einem Menschen, der für dich wichtig geworden ist: Wie habt ihr euch kennengelernt, was ist dann passiert und was hat sich für dich verändert?",
+      "minWords": 160,
+      "points": [
+        "Situation der Begegnung (wann, wo, wie)",
+        "Beschreibung der Person",
+        "Was danach passiert ist",
+        "Was sich für dich verändert hat",
+        "Passé composé und imparfait richtig verwenden"
+      ],
+      "useful": [
+        {
+          "fr": "C'était en…, j'avais… ans.",
+          "de": "Das war im Jahr …, ich war … Jahre alt."
+        },
+        {
+          "fr": "Je ne savais pas encore que…",
+          "de": "Ich wusste noch nicht, dass …"
+        },
+        {
+          "fr": "Un soir, …",
+          "de": "Eines Abends …"
+        },
+        {
+          "fr": "C'est devenu une habitude.",
+          "de": "Das wurde zur Gewohnheit."
+        },
+        {
+          "fr": "Grâce à elle, …",
+          "de": "Dank ihr …"
+        },
+        {
+          "fr": "J'ai pris confiance en moi.",
+          "de": "Ich habe Selbstvertrauen gewonnen."
+        },
+        {
+          "fr": "Sans cette rencontre, …",
+          "de": "Ohne diese Begegnung …"
+        }
+      ],
+      "sample": "C'était en 2015. J'avais vingt-deux ans et je faisais un stage dans un hôtel à Annecy. Je ne parlais presque pas français et je me sentais souvent perdu. Un soir, à l'arrêt de bus, une vieille dame m'a demandé l'heure. Comme je cherchais mes mots, elle a souri et m'a dit : « Prenez votre temps, jeune homme. »\n\nElle s'appelait Madeleine et elle était professeure de lettres à la retraite. Nous avons commencé à discuter, et elle m'a invité à prendre un café chez elle le dimanche suivant. Ensuite, c'est devenu une habitude : chaque dimanche, nous parlions pendant deux heures de livres, de films et de la vie en France. Elle corrigeait mes fautes avec beaucoup de patience et me prêtait des romans. Et il y avait toujours un gâteau qui m'attendait sur la table.\n\nGrâce à elle, j'ai fait d'énormes progrès en français, mais surtout, j'ai pris confiance en moi. À la fin de mon stage, j'ai décidé de rester en France et de faire des études de tourisme.\n\nMadeleine est morte il y a trois ans, mais je pense souvent à elle. Sans cette rencontre, ma vie serait très différente aujourd'hui."
+    },
+    {
+      "id": "w-b1-04",
+      "level": "B1",
+      "title": "Leserbrief: Autofreie Innenstadt",
+      "task": "Deine Stadt plant, das Stadtzentrum ab dem nächsten Jahr für Autos zu sperren. Die Lokalzeitung bittet ihre Leserinnen und Leser um ihre Meinung. Schreib einen Leserbrief, in dem du deine Meinung begründest.",
+      "minWords": 160,
+      "points": [
+        "Bezug auf das Projekt",
+        "Deine Meinung, klar formuliert",
+        "Mindestens zwei Argumente mit Beispielen",
+        "Ein Gegenargument und deine Antwort darauf",
+        "Schluss mit Zusammenfassung oder Vorschlag"
+      ],
+      "useful": [
+        {
+          "fr": "J'ai lu avec intérêt votre article sur…",
+          "de": "Ich habe Ihren Artikel über … mit Interesse gelesen."
+        },
+        {
+          "fr": "Je suis tout à fait favorable à ce projet.",
+          "de": "Ich bin ganz für dieses Projekt."
+        },
+        {
+          "fr": "Premièrement, … Deuxièmement, …",
+          "de": "Erstens … Zweitens …"
+        },
+        {
+          "fr": "Par exemple, …",
+          "de": "Zum Beispiel …"
+        },
+        {
+          "fr": "Certains diront que…, mais…",
+          "de": "Manche werden sagen, dass …, aber …"
+        },
+        {
+          "fr": "C'est pourquoi je pense que…",
+          "de": "Deshalb denke ich, dass …"
+        },
+        {
+          "fr": "Veuillez agréer, Madame, Monsieur, mes salutations distinguées.",
+          "de": "Mit freundlichen Grüßen (formelle Schlussformel)"
+        }
+      ],
+      "sample": "Madame, Monsieur,\n\nJ'ai lu avec intérêt votre article sur le projet de fermer le centre-ville aux voitures. Je voudrais donner mon avis en tant qu'habitante du quartier.\n\nJe suis tout à fait favorable à ce projet. Premièrement, l'air sera plus propre. Aujourd'hui, dans certaines rues, il y a tellement de circulation qu'on a du mal à respirer, surtout en été. Deuxièmement, le centre deviendra plus agréable et plus sûr. Les enfants pourront jouer dans la rue et les personnes âgées pourront se promener sans avoir peur. D'autres villes européennes l'ont déjà fait : à Pontevedra, en Espagne, par exemple, le centre piéton est devenu très vivant. De plus, beaucoup de trajets en ville sont si courts qu'on pourrait facilement les faire à pied ou à vélo.\n\nCertains diront que les personnes qui habitent loin auront du mal à venir faire leurs courses. C'est vrai, mais la ville peut proposer des parkings à l'entrée du centre, des bus plus fréquents et des vélos en libre-service.\n\nC'est pourquoi je pense que ce projet est une chance pour notre ville. Il faut seulement bien l'organiser et bien informer les habitants.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n\nSabine Roth"
+    },
+    {
+      "id": "w-b2-01",
+      "level": "B2",
+      "title": "Formeller Brief: Die Bibliothek soll schließen",
+      "task": "Die Gemeinde in Frankreich, in der du lebst, will aus Spargründen die Mediathek (Stadtbibliothek) schließen. Schreib dem Bürgermeister einen formellen Brief: Erkläre, warum die Mediathek wichtig ist, setz dich mit dem Sparargument auseinander und mach konstruktive Vorschläge.",
+      "minWords": 250,
+      "points": [
+        "Formeller Brief mit Betreff, Anrede und Grußformel",
+        "Klare Position gleich zu Beginn",
+        "Mindestens drei begründete Argumente",
+        "Auseinandersetzung mit dem Sparargument",
+        "Konkrete Vorschläge als Alternative"
+      ],
+      "useful": [
+        {
+          "fr": "Objet : projet de fermeture de…",
+          "de": "Betreff: Geplante Schließung von …"
+        },
+        {
+          "fr": "C'est avec une profonde inquiétude que j'ai appris…",
+          "de": "Mit großer Sorge habe ich erfahren, …"
+        },
+        {
+          "fr": "Je souhaiterais vous faire part de mon désaccord.",
+          "de": "Ich möchte Ihnen mitteilen, dass ich nicht einverstanden bin."
+        },
+        {
+          "fr": "Il convient tout d'abord de rappeler que…",
+          "de": "Zunächst sollte man daran erinnern, dass …"
+        },
+        {
+          "fr": "Certes, … Néanmoins, …",
+          "de": "Zwar … Dennoch …"
+        },
+        {
+          "fr": "Ne serait-il pas possible d'envisager… ?",
+          "de": "Wäre es nicht möglich, … in Betracht zu ziehen?"
+        },
+        {
+          "fr": "Je me tiens à votre disposition pour…",
+          "de": "Ich stehe Ihnen gern für … zur Verfügung."
+        },
+        {
+          "fr": "Je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.",
+          "de": "Hochachtungsvoll (formelle Schlussformel an einen Bürgermeister)"
+        }
+      ],
+      "sample": "Objet : projet de fermeture de la médiathèque municipale\n\nMonsieur le Maire,\n\nC'est avec une profonde inquiétude que j'ai appris votre intention de fermer la médiathèque municipale à la fin de l'année. Habitant de la commune depuis six ans et usager régulier de ce lieu, je souhaiterais vous faire part de mon désaccord.\n\nIl convient tout d'abord de rappeler que la médiathèque n'est pas un simple lieu de prêt de livres. C'est l'un des rares espaces gratuits et ouverts à tous dans notre ville. Des lycéens y font leurs devoirs, des demandeurs d'emploi y utilisent les ordinateurs pour rédiger leur CV, et de nombreuses personnes âgées y trouvent un lien social précieux. Elle accueille aussi chaque mois des expositions, des lectures pour les enfants et des rencontres avec des auteurs, qui attirent un public bien au-delà des lecteurs habituels.\n\nPar ailleurs, elle joue un rôle essentiel dans l'intégration. J'en suis moi-même la preuve : c'est grâce à ses ateliers de conversation que j'ai pu améliorer mon français et rencontrer mes voisins.\n\nCertes, je comprends que la commune doive faire des économies. Néanmoins, fermer la médiathèque reviendrait à économiser à court terme au détriment de la cohésion sociale à long terme. Ne serait-il pas possible d'envisager d'autres solutions ? On pourrait, par exemple, réduire légèrement les horaires d'ouverture, partager certains services avec les communes voisines, faire appel à des bénévoles pour animer les ateliers ou encore chercher des partenaires parmi les entreprises locales.\n\nJe reste convaincu qu'une solution peut être trouvée en concertation avec les habitants, et je me tiens à votre disposition pour participer à une réunion publique sur ce sujet.\n\nJe vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération.\n\nJonas Weber"
+    },
+    {
+      "id": "w-b2-02",
+      "level": "B2",
+      "title": "Artikel: Pflichtdienst für junge Menschen?",
+      "task": "Eine französische Zeitschrift für junge Erwachsene veröffentlicht Meinungsbeiträge zur Frage: „Faut-il rendre obligatoire un service civique de six mois pour tous les jeunes ?“ Schreib einen argumentierenden Artikel mit Titel, in dem du Vor- und Nachteile abwägst und eine begründete Position beziehst.",
+      "minWords": 250,
+      "points": [
+        "Titel und Einleitung, die das Thema vorstellt",
+        "Argumente dafür, mit Beispielen",
+        "Argumente dagegen, mit Beispielen",
+        "Begründete eigene Position im Schluss",
+        "Abwechslungsreiche Konnektoren (en revanche, par ailleurs, ainsi …)"
+      ],
+      "useful": [
+        {
+          "fr": "L'idée séduit une partie de l'opinion, mais…",
+          "de": "Die Idee gefällt einem Teil der Öffentlichkeit, aber …"
+        },
+        {
+          "fr": "Les partisans de ce projet affirment que…",
+          "de": "Die Befürworter dieses Vorhabens behaupten, dass …"
+        },
+        {
+          "fr": "En revanche, les opposants rappellent que…",
+          "de": "Die Gegner dagegen erinnern daran, dass …"
+        },
+        {
+          "fr": "Par ailleurs, …",
+          "de": "Außerdem …"
+        },
+        {
+          "fr": "Ce qui pèserait surtout sur…",
+          "de": "Was vor allem … belasten würde"
+        },
+        {
+          "fr": "Tout bien considéré, …",
+          "de": "Alles in allem …"
+        },
+        {
+          "fr": "Il serait plus judicieux de…",
+          "de": "Es wäre sinnvoller, … zu …"
+        }
+      ],
+      "sample": "Service civique obligatoire : une bonne idée, mais pas à n'importe quel prix\n\nRégulièrement, des responsables politiques proposent de rendre obligatoire un service civique de six mois pour tous les jeunes. L'idée séduit une partie de l'opinion, mais elle soulève aussi de nombreuses questions.\n\nLes partisans de ce projet affirment d'abord qu'il renforcerait la cohésion sociale. Pendant six mois, des jeunes de milieux très différents travailleraient ensemble dans des associations, des hôpitaux ou des écoles. Ils découvriraient ainsi des réalités qu'ils ne connaissent pas. De plus, cette expérience pourrait les aider à s'orienter : beaucoup de jeunes ne savent pas quel métier choisir, et un engagement concret leur permettrait de mieux connaître leurs goûts et leurs talents. Enfin, certains y voient un moyen de redonner confiance aux jeunes en leur montrant qu'ils peuvent être utiles à la société.\n\nEn revanche, les opposants rappellent qu'un engagement imposé n'est plus vraiment un engagement. Un jeune qui s'investit dans une association par obligation sera-t-il aussi motivé qu'un volontaire ? Par ailleurs, ce service retarderait de six mois l'entrée dans les études ou dans la vie active, ce qui pèserait surtout sur les jeunes issus de familles modestes. Enfin, il coûterait très cher à l'État, car il faudrait encadrer, loger et rémunérer des centaines de milliers de personnes chaque année. Sans compter qu'il serait difficile de trouver assez de missions intéressantes : personne n'a envie de passer six mois à faire des photocopies.\n\nTout bien considéré, je pense qu'il serait plus judicieux de développer le service civique volontaire plutôt que de l'imposer. Il faudrait mieux le faire connaître, mieux le rémunérer et mieux le reconnaître dans les parcours scolaires et professionnels. On garderait ainsi ses avantages sans en subir les inconvénients."
+    },
+    {
+      "id": "w-b2-03",
+      "level": "B2",
+      "title": "Artikel: Massentourismus",
+      "task": "Ein französisches Online-Magazin sucht Beiträge zur Frage: „Faut-il limiter le nombre de visiteurs dans les villes les plus touristiques ?“ Schreib einen Artikel mit Titel, in dem du das Problem beschreibst, die Folgen für die Bewohner erklärst und mögliche Lösungen bewertest.",
+      "minWords": 250,
+      "points": [
+        "Titel und Einleitung mit einem anschaulichen Beispiel",
+        "Folgen für Bewohner und Umwelt",
+        "Mindestens zwei Lösungsansätze mit Bewertung",
+        "Begründete Schlussfolgerung"
+      ],
+      "useful": [
+        {
+          "fr": "Il suffit de se promener à… pour comprendre que…",
+          "de": "Man muss nur durch … spazieren, um zu verstehen, dass …"
+        },
+        {
+          "fr": "Cette situation entraîne des conséquences lourdes pour…",
+          "de": "Diese Lage hat schwere Folgen für …"
+        },
+        {
+          "fr": "À cela s'ajoutent…",
+          "de": "Hinzu kommen …"
+        },
+        {
+          "fr": "Parmi les solutions envisagées, …",
+          "de": "Unter den diskutierten Lösungen …"
+        },
+        {
+          "fr": "Cette mesure présente l'avantage de…, mais elle risque de…",
+          "de": "Diese Maßnahme hat den Vorteil, dass …, aber sie könnte …"
+        },
+        {
+          "fr": "Il ne s'agit pas de…, mais plutôt de…",
+          "de": "Es geht nicht darum, … zu …, sondern eher darum, … zu …"
+        },
+        {
+          "fr": "En définitive, …",
+          "de": "Letztlich …"
+        }
+      ],
+      "sample": "Tourisme de masse : protéger les villes sans fermer les portes\n\nIl suffit de se promener à Venise un samedi d'août pour comprendre le problème : les ruelles sont si encombrées qu'on avance à peine, et les habitants semblent avoir disparu derrière les groupes de visiteurs. Venise n'est pas un cas isolé : Barcelone, Amsterdam ou Dubrovnik connaissent les mêmes difficultés.\n\nCette situation entraîne des conséquences lourdes pour les habitants. Dans les centres historiques, de nombreux logements sont transformés en locations de courte durée, ce qui fait grimper les loyers et pousse les familles à partir. Les commerces de proximité disparaissent au profit des boutiques de souvenirs. À cela s'ajoutent le bruit, les déchets et la pollution liée aux bateaux de croisière. Certains habitants finissent même par éviter leur propre quartier pendant l'été.\n\nParmi les solutions envisagées, la plus radicale consiste à limiter le nombre de visiteurs, par exemple grâce à un système de réservation ou à une taxe d'entrée, comme Venise l'a testé. Cette mesure présente l'avantage de réduire la foule aux heures de pointe, mais elle risque de transformer la ville en musée réservé à ceux qui peuvent payer. Une autre piste consiste à encadrer strictement les locations touristiques afin de rendre les logements aux habitants. Amsterdam, par exemple, a fortement limité le nombre de nuits qu'on peut louer chaque année à des touristes. Enfin, on pourrait mieux répartir les touristes en leur faisant découvrir d'autres quartiers ou d'autres régions, moins connus mais tout aussi intéressants.\n\nEn définitive, il ne s'agit pas d'empêcher les gens de voyager, mais plutôt de trouver un équilibre entre l'accueil des visiteurs et la qualité de vie des habitants. Une ville qui perd ses habitants perd aussi son âme, c'est-à-dire précisément ce qui attirait les touristes."
+    },
+    {
+      "id": "w-b2-04",
+      "level": "B2",
+      "title": "Forumsbeitrag: Sprachen lernen trotz Übersetzungs-Apps?",
+      "task": "In einem Forum für Sprachlernende lautet die Frage: „À l'heure de la traduction automatique, est-il encore utile d'apprendre des langues étrangères ?“ Schreib einen gut aufgebauten Beitrag, in dem du auf die Frage eingehst, Gegenargumente berücksichtigst und deine Meinung mit eigenen Erfahrungen belegst.",
+      "minWords": 250,
+      "points": [
+        "Einleitung, die die Frage aufgreift",
+        "Anerkennung der Stärken von Übersetzungsprogrammen",
+        "Mindestens zwei Argumente für das Sprachenlernen",
+        "Ein persönliches Beispiel",
+        "Klarer Schluss"
+      ],
+      "useful": [
+        {
+          "fr": "La question est légitime.",
+          "de": "Die Frage ist berechtigt."
+        },
+        {
+          "fr": "Il est indéniable que…",
+          "de": "Es ist unbestreitbar, dass …"
+        },
+        {
+          "fr": "Pourtant, je suis convaincue que…",
+          "de": "Trotzdem bin ich überzeugt, dass …"
+        },
+        {
+          "fr": "Ce qu'aucune machine ne peut remplacer, c'est…",
+          "de": "Was keine Maschine ersetzen kann, ist …"
+        },
+        {
+          "fr": "J'en ai fait l'expérience lorsque…",
+          "de": "Diese Erfahrung habe ich gemacht, als …"
+        },
+        {
+          "fr": "Non seulement…, mais aussi…",
+          "de": "Nicht nur …, sondern auch …"
+        },
+        {
+          "fr": "Pour toutes ces raisons, …",
+          "de": "Aus all diesen Gründen …"
+        }
+      ],
+      "sample": "Bonjour à tous,\n\nLa question est légitime : aujourd'hui, une application sur notre téléphone peut traduire un menu, un panneau ou même une conversation en quelques secondes. Pourquoi passer des années à apprendre une langue étrangère ?\n\nIl est indéniable que les outils de traduction ont fait des progrès impressionnants. Pour comprendre un mode d'emploi ou réserver une chambre d'hôtel, ils sont très pratiques, et je les utilise moi-même régulièrement.\n\nPourtant, je suis convaincue qu'ils ne remplaceront jamais l'apprentissage d'une langue. D'abord, une langue n'est pas seulement un code : elle transmet une culture, un humour, une façon de voir le monde. Ce qu'aucune machine ne peut remplacer, c'est le plaisir de comprendre une plaisanterie ou une chanson sans intermédiaire. Ensuite, la communication passe aussi par le ton, les gestes et le contexte. Parler à quelqu'un à travers un écran crée une distance, alors qu'un simple « bonjour » bien prononcé ouvre souvent des portes. Une traduction, même parfaite, ne remplace pas un regard complice ou une réponse spontanée.\n\nJ'en ai fait l'expérience lorsque je me suis installée à Lyon il y a deux ans. Au début, je dépendais complètement de mon téléphone et je me sentais exclue des discussions. Depuis que je parle français, non seulement ma vie quotidienne est plus simple, mais j'ai aussi noué de véritables amitiés. Au travail aussi, tout a changé : je participe enfin aux réunions sans attendre qu'on me traduise ce qui se dit.\n\nEnfin, apprendre une langue fait travailler la mémoire et donne confiance en soi, ce qui n'est pas négligeable.\n\nPour toutes ces raisons, je pense que la traduction automatique est un excellent outil, mais qu'elle reste un complément. Elle peut nous aider à voyager, mais pas à vraiment rencontrer les autres.\n\nLisa"
+    }
+  ],
+  "mediation": [
+    {
+      "id": "me-01",
+      "level": "B1",
+      "direction": "fr-de",
+      "title": "Die Mittagspause in Frankreich verändert sich",
+      "text": "En France, la pause déjeuner a longtemps été un moment sacré. Il y a quelques dizaines d'années, beaucoup de salariés rentraient manger chez eux ou passaient plus d'une heure au restaurant avec leurs collègues, avec une entrée, un plat et un dessert. Aujourd'hui, les habitudes changent. Selon plusieurs enquêtes, la pause déjeuner dure de plus en plus souvent moins de quarante-cinq minutes. Beaucoup de salariés mangent un sandwich ou une salade devant leur ordinateur pour pouvoir partir plus tôt le soir. Le télétravail a aussi modifié les habitudes : à la maison, on prépare un repas rapide, souvent seul.\n\nPourtant, les médecins et les psychologues conseillent de faire une vraie pause. Manger trop vite en travaillant n'est pas bon pour la digestion, et on a besoin de se reposer pour rester concentré l'après-midi. De plus, le déjeuner avec les collègues est important pour l'ambiance au travail : c'est souvent à table qu'on apprend à se connaître et qu'on règle des petits problèmes.\n\nCertaines entreprises réagissent. Elles aménagent des cuisines agréables, organisent des déjeuners d'équipe ou interdisent les réunions entre midi et quatorze heures. Leur but : que la pause déjeuner reste un vrai moment de détente.",
+      "points": [
+        "Früher war die Mittagspause in Frankreich lang und wichtig: Man aß zu Hause oder ausgiebig mit Kollegen im Restaurant.",
+        "Heute ist sie oft kürzer als 45 Minuten; viele essen schnell am Computer, um früher Feierabend zu machen.",
+        "Auch das Homeoffice führt dazu, dass man schnell und allein isst.",
+        "Fachleute raten zu einer echten Pause: besser für die Verdauung, die Konzentration und das Arbeitsklima.",
+        "Manche Firmen fördern die Pause, z. B. mit schönen Küchen, Teamessen oder ohne Meetings zwischen 12 und 14 Uhr."
+      ],
+      "sample": "Der Text beschreibt, wie sich die Mittagspause in Frankreich verändert. Früher war sie fast heilig: Viele gingen zum Essen nach Hause oder saßen über eine Stunde mit Kollegen im Restaurant. Heute dauert sie oft weniger als 45 Minuten, und viele essen ein Sandwich am Computer, um abends früher gehen zu können. Im Homeoffice isst man außerdem meist schnell und allein. Ärzte und Psychologen empfehlen jedoch eine richtige Pause, weil hastiges Essen schlecht für die Verdauung ist und man sich nachmittags sonst schlechter konzentriert. Zudem stärkt das gemeinsame Essen das Arbeitsklima. Einige Unternehmen reagieren deshalb: mit schönen Küchen, Teamessen oder einem Besprechungsverbot zwischen 12 und 14 Uhr."
+    },
+    {
+      "id": "me-02",
+      "level": "B1",
+      "direction": "de-fr",
+      "title": "Reparieren statt wegwerfen: Repair-Cafés",
+      "text": "Ein Toaster, der nicht mehr warm wird, eine Hose mit einem Loch, ein Fahrrad mit kaputtem Licht: Früher landeten solche Dinge oft im Müll. Heute bringen immer mehr Menschen sie ins Repair-Café. Die Idee kommt aus den Niederlanden, wo 2009 das erste Repair-Café eröffnet wurde. Inzwischen gibt es solche Treffpunkte in vielen Ländern, auch in fast jeder größeren deutschen Stadt.\n\nDas Prinzip ist einfach. Meist einmal im Monat treffen sich Freiwillige, zum Beispiel Elektriker im Ruhestand, Schneiderinnen oder Fahrradfans, in einem Gemeindezentrum oder einer Bibliothek. Die Besucher bringen ihre kaputten Gegenstände mit und reparieren sie gemeinsam mit den Helfern. Die Reparatur ist kostenlos, man kann aber etwas spenden. Während man wartet, gibt es Kaffee und Kuchen.\n\nNicht alles lässt sich retten, aber oft klappt es. Die Organisatoren betonen, dass es dabei nicht nur ums Geld geht. Wer repariert, produziert weniger Müll und spart Rohstoffe. Außerdem lernen die Besucher, wie ihre Geräte funktionieren, und kommen mit ihren Nachbarn ins Gespräch. Viele fordern deshalb, dass Hersteller ihre Produkte so bauen, dass man sie leichter reparieren kann, und dass Ersatzteile länger erhältlich sind.",
+      "points": [
+        "Dans les repair cafés, on répare des objets cassés au lieu de les jeter.",
+        "L'idée vient des Pays-Bas (premier repair café en 2009) et existe aujourd'hui dans de nombreux pays.",
+        "En général une fois par mois, des bénévoles aident gratuitement les visiteurs à réparer leurs objets ; on peut faire un don.",
+        "Avantages : moins de déchets, moins de matières premières utilisées, on apprend comment fonctionnent les appareils et on rencontre ses voisins.",
+        "Beaucoup demandent des produits plus faciles à réparer et des pièces de rechange disponibles plus longtemps."
+      ],
+      "sample": "Le texte présente les repair cafés, des lieux où l'on répare des objets cassés au lieu de les jeter. Le premier a ouvert aux Pays-Bas en 2009 ; aujourd'hui, il en existe dans de nombreux pays, et presque toutes les grandes villes allemandes en ont un. En général une fois par mois, des bénévoles, par exemple des électriciens à la retraite ou des couturières, aident les visiteurs à réparer leurs grille-pain, leurs vêtements ou leurs vélos. La réparation est gratuite, mais on peut faire un don. Selon les organisateurs, l'intérêt n'est pas seulement financier : on produit moins de déchets, on économise des matières premières, on comprend mieux ses appareils et on discute avec ses voisins. C'est pourquoi beaucoup de gens demandent aux fabricants des produits plus faciles à réparer et des pièces de rechange disponibles plus longtemps."
+    },
+    {
+      "id": "me-03",
+      "level": "B1",
+      "direction": "fr-de",
+      "title": "Eine kleine Firma testet die Vier-Tage-Woche",
+      "text": "Depuis un an, les vingt-cinq salariés d'une entreprise de logiciels près de Nantes ne travaillent plus que quatre jours par semaine. Le vendredi, les bureaux sont fermés, mais les salaires n'ont pas baissé. « Au début, beaucoup de gens pensaient que c'était impossible, raconte la directrice. Nous avons dû revoir toute notre organisation. »\n\nPour y arriver, l'entreprise a réduit le nombre de réunions et les a raccourcies : elles ne durent jamais plus de trente minutes. Les salariés ont aussi appris à mieux protéger leur temps de concentration, par exemple en coupant leur messagerie pendant deux heures le matin.\n\nLe bilan est plutôt positif. Les salariés disent qu'ils sont moins fatigués et qu'ils ont plus de temps pour leur famille, leurs loisirs ou leurs démarches administratives. Les arrêts maladie ont diminué et l'entreprise reçoit beaucoup plus de candidatures qu'avant. Le chiffre d'affaires, lui, est resté stable.\n\nTout n'est pas parfait pour autant. Certains salariés trouvent que les journées sont devenues plus intenses et plus stressantes. Et pour les clients, il a fallu organiser une permanence téléphonique le vendredi. La directrice reconnaît que ce modèle ne convient pas à toutes les entreprises, mais elle n'a aucune envie de revenir en arrière.",
+      "points": [
+        "Eine Softwarefirma mit 25 Beschäftigten bei Nantes arbeitet seit einem Jahr nur vier Tage pro Woche, bei gleichem Gehalt.",
+        "Dafür wurde die Organisation geändert: weniger und kürzere Meetings, geschützte Zeiten zum konzentrierten Arbeiten.",
+        "Positiv: Die Beschäftigten sind weniger müde und haben mehr Freizeit; weniger Krankmeldungen, mehr Bewerbungen, gleicher Umsatz.",
+        "Negativ: Die Arbeitstage sind intensiver und stressiger, und freitags braucht es einen Telefondienst für Kunden.",
+        "Die Chefin will nicht zurück, hält das Modell aber nicht für jede Firma geeignet."
+      ],
+      "sample": "In dem Text geht es um eine Softwarefirma bei Nantes, deren 25 Beschäftigte seit einem Jahr nur noch vier Tage pro Woche arbeiten, ohne weniger zu verdienen. Damit das funktioniert, hat die Firma ihre Organisation umgestellt: Es gibt weniger Meetings, die höchstens 30 Minuten dauern, und die Mitarbeitenden schalten morgens zum Beispiel zwei Stunden lang ihre Nachrichten aus, um konzentriert zu arbeiten. Die Bilanz ist überwiegend positiv: Die Beschäftigten sind weniger müde und haben mehr Zeit für Familie und Freizeit, es gibt weniger Krankmeldungen und mehr Bewerbungen, und der Umsatz ist gleich geblieben. Allerdings empfinden manche die Arbeitstage als anstrengender, und für die Kunden musste ein Telefondienst am Freitag eingerichtet werden. Die Chefin gibt zu, dass das Modell nicht für jede Firma passt, will aber nicht zurück."
+    },
+    {
+      "id": "me-04",
+      "level": "B2",
+      "direction": "de-fr",
+      "title": "Wohnen für Hilfe: Wenn Jung und Alt zusammenziehen",
+      "text": "In vielen Universitätsstädten ist es für Studierende fast unmöglich geworden, ein bezahlbares Zimmer zu finden. Gleichzeitig leben zahlreiche ältere Menschen allein in großen Wohnungen, in denen Zimmer leer stehen, seit die Kinder ausgezogen sind. Das Projekt „Wohnen für Hilfe“, das es inzwischen in zahlreichen deutschen Städten gibt, bringt beide Gruppen zusammen.\n\nDas Prinzip: Die Studierenden zahlen keine oder nur eine geringe Miete. Stattdessen helfen sie im Haushalt, kaufen ein, gehen mit dem Hund spazieren oder erklären, wie man ein Smartphone bedient. Als Faustregel gilt eine Stunde Hilfe pro Monat für jeden Quadratmeter Wohnfläche. Pflege ist ausdrücklich ausgeschlossen, denn sie gehört in die Hände von Fachleuten.\n\nDie Erfahrungen sind überwiegend positiv. Die Seniorinnen und Senioren schätzen nicht nur die praktische Unterstützung, sondern vor allem die Gesellschaft. Viele fühlen sich weniger einsam und sicherer, weil nachts jemand im Haus ist. Die Studierenden wiederum sparen Geld und bekommen Einblick in ein Leben, das sich oft stark von ihrem eigenen unterscheidet.\n\nGanz ohne Konflikte geht es allerdings nicht. Unterschiedliche Vorstellungen von Ordnung, Lärm oder Besuch können zu Spannungen führen. Deshalb begleiten die Organisatoren jede Wohnpartnerschaft: Sie führen vorab ausführliche Gespräche und schließen einen schriftlichen Vertrag ab, in dem die Aufgaben genau festgelegt sind.",
+      "points": [
+        "Le projet « Wohnen für Hilfe » réunit des étudiants qui cherchent un logement abordable et des personnes âgées qui ont des chambres libres.",
+        "Les étudiants paient peu ou pas de loyer, mais rendent des services (courses, ménage, aide avec le smartphone) : environ une heure par mois et par mètre carré.",
+        "Les soins sont exclus, car ils relèvent de professionnels.",
+        "Avantages : moins de solitude et plus de sécurité pour les seniors, des économies et une ouverture sur une autre génération pour les étudiants.",
+        "Des conflits sont possibles ; les organisateurs accompagnent donc chaque binôme et établissent un contrat écrit."
+      ],
+      "sample": "Le texte présente « Wohnen für Hilfe », un projet qui existe dans de nombreuses villes allemandes. Il répond à deux problèmes : les étudiants ont du mal à trouver une chambre abordable, tandis que beaucoup de personnes âgées vivent seules dans de grands logements. L'étudiant ne paie pas ou presque pas de loyer ; en échange, il rend des services, comme faire les courses, aider au ménage ou expliquer le fonctionnement d'un smartphone. La règle générale est d'une heure d'aide par mois et par mètre carré. Les soins, en revanche, sont exclus. Le bilan est largement positif : les seniors se sentent moins seuls et plus en sécurité, et les étudiants économisent de l'argent tout en découvrant une autre façon de vivre. Comme des tensions peuvent apparaître, par exemple à propos du rangement ou du bruit, les organisateurs accompagnent chaque cohabitation et font signer un contrat qui précise les tâches de chacun."
+    },
+    {
+      "id": "me-05",
+      "level": "B2",
+      "direction": "fr-de",
+      "title": "Das Recht auf Nichterreichbarkeit",
+      "text": "Courriels à vingt-deux heures, messages le dimanche, appels pendant les vacances : avec les smartphones, la frontière entre vie professionnelle et vie privée s'est peu à peu effacée. Pour lutter contre cette dérive, la France a introduit en 2017 un « droit à la déconnexion ». Les entreprises d'au moins cinquante salariés doivent depuis négocier avec les représentants du personnel des règles permettant aux salariés de ne pas être joignables en dehors de leurs heures de travail.\n\nConcrètement, certaines entreprises ont opté pour des mesures radicales : leurs serveurs ne transmettent plus les courriels le soir et le week-end. D'autres se contentent de chartes de bonnes pratiques, qui recommandent par exemple de programmer l'envoi des messages pour le lendemain matin.\n\nPlusieurs années plus tard, le bilan reste mitigé. Si la loi a eu le mérite de lancer le débat, elle ne prévoit pas de sanction spécifique lorsqu'une entreprise ne joue pas le jeu. Surtout, la pression vient souvent moins des employeurs que des salariés eux-mêmes : beaucoup consultent leurs messages par habitude ou par peur de manquer une information importante. Pour les spécialistes, la déconnexion n'est donc pas seulement une question de droit, mais aussi de culture d'entreprise et d'exemplarité des managers. Tant que les chefs enverront des courriels à minuit, il sera difficile de convaincre les équipes d'éteindre leur téléphone.",
+      "points": [
+        "Durch Smartphones sind die Grenzen zwischen Arbeit und Privatleben verschwommen.",
+        "Seit 2017 gibt es in Frankreich ein „Recht auf Nichterreichbarkeit“: Firmen ab 50 Beschäftigten müssen dazu Regeln mit der Arbeitnehmervertretung aushandeln.",
+        "Die Umsetzung reicht von abgeschalteten Mailservern am Abend bis zu bloßen Empfehlungen in einer Charta.",
+        "Die Bilanz ist gemischt: Es gibt keine besonderen Sanktionen, und oft setzen sich die Beschäftigten selbst unter Druck.",
+        "Entscheidend sind die Unternehmenskultur und das Vorbild der Führungskräfte."
+      ],
+      "sample": "Der Text behandelt das französische „Recht auf Nichterreichbarkeit“. Weil Smartphones die Grenze zwischen Beruf und Privatleben verwischt haben, müssen Unternehmen mit mindestens 50 Beschäftigten seit 2017 mit der Arbeitnehmervertretung Regeln aushandeln, damit niemand außerhalb der Arbeitszeit erreichbar sein muss. Manche Firmen leiten abends und am Wochenende keine E-Mails mehr weiter, andere begnügen sich mit Empfehlungen, etwa Nachrichten erst für den nächsten Morgen zu planen. Die Bilanz fällt gemischt aus: Das Gesetz hat zwar eine Debatte angestoßen, sieht aber keine besonderen Sanktionen vor. Zudem kommt der Druck oft von den Beschäftigten selbst, die aus Gewohnheit oder aus Angst, etwas zu verpassen, ihre Nachrichten lesen. Fachleute sehen deshalb vor allem die Unternehmenskultur und das Vorbild der Vorgesetzten in der Pflicht."
+    },
+    {
+      "id": "me-06",
+      "level": "B2",
+      "direction": "de-fr",
+      "title": "Unsichtbare Emissionen: Wie klimaschädlich ist das Internet?",
+      "text": "Wer an Klimaschutz denkt, denkt meist an Autos, Flugzeuge oder Heizungen. Dass auch das Internet erhebliche Mengen an Energie verbraucht, ist vielen nicht bewusst. Jedes Video, das wir streamen, jede E-Mail und jedes Foto in der Cloud wird in riesigen Rechenzentren gespeichert und verarbeitet, die rund um die Uhr laufen und gekühlt werden müssen. Hinzu kommt die Herstellung der Geräte selbst: Für Smartphones, Laptops und Fernseher werden Rohstoffe abgebaut, oft unter problematischen Bedingungen.\n\nFachleute weisen darauf hin, dass gerade die Herstellung der Geräte einen großen Teil des digitalen Fußabdrucks ausmacht. Der wirksamste Beitrag, den Einzelne leisten können, besteht deshalb darin, ihre Geräte möglichst lange zu nutzen, statt jedes Jahr ein neues Modell zu kaufen. Auch kleinere Gewohnheiten spielen eine Rolle: Videos in geringerer Auflösung anzusehen, wenn man ohnehin nur nebenbei zuhört, oder das WLAN statt des Mobilfunknetzes zu nutzen, spart Energie.\n\nGleichzeitig warnen Experten davor, die Verantwortung allein auf die Verbraucher abzuwälzen. Entscheidend sei, dass Rechenzentren mit erneuerbarer Energie betrieben werden und ihre Abwärme sinnvoll genutzt wird, etwa zum Heizen von Wohnungen. Einige Länder schreiben das bereits vor. Und nicht zuletzt kann die Digitalisierung auch Emissionen einsparen, zum Beispiel wenn eine Videokonferenz eine Dienstreise ersetzt.",
+      "points": [
+        "Internet consomme beaucoup d'énergie : les centres de données fonctionnent jour et nuit et doivent être refroidis.",
+        "La fabrication des appareils représente une grande partie de l'empreinte numérique.",
+        "Le geste individuel le plus efficace est de garder ses appareils le plus longtemps possible ; regarder les vidéos en qualité réduite et utiliser le wifi aide aussi.",
+        "La responsabilité ne doit pas reposer uniquement sur les consommateurs : il faut des centres de données alimentés en énergie renouvelable et une récupération de leur chaleur.",
+        "Le numérique peut aussi réduire les émissions, par exemple quand une visioconférence remplace un voyage d'affaires."
+      ],
+      "sample": "Le texte rappelle qu'Internet a un impact important sur le climat, même s'il est peu visible. Les vidéos, les courriels et les photos stockées dans le cloud passent par d'immenses centres de données qui fonctionnent en permanence et doivent être refroidis. De plus, la fabrication des smartphones, des ordinateurs et des téléviseurs exige des matières premières et représente une grande partie de notre empreinte numérique. Le meilleur geste individuel consiste donc à garder ses appareils longtemps ; on peut aussi réduire la qualité des vidéos ou préférer le wifi au réseau mobile. Mais selon les experts, ce n'est pas seulement aux consommateurs d'agir : les centres de données devraient fonctionner à l'énergie renouvelable et leur chaleur devrait être réutilisée, par exemple pour chauffer des logements. Enfin, le numérique peut aussi faire baisser les émissions, quand une visioconférence remplace un déplacement professionnel."
+    }
+  ],
+  "debates": [
+    {
+      "id": "db-01",
+      "level": "B2",
+      "thesis": {
+        "fr": "Le télétravail devrait devenir la règle pour tous les emplois de bureau.",
+        "de": "Homeoffice sollte für alle Bürojobs zur Regel werden."
+      },
+      "pro": [
+        {
+          "fr": "On gagne du temps et de l'énergie en évitant les trajets quotidiens.",
+          "de": "Man spart Zeit und Kraft, weil der tägliche Arbeitsweg wegfällt."
+        },
+        {
+          "fr": "Moins de trajets, c'est aussi moins d'embouteillages et de pollution.",
+          "de": "Weniger Fahrten bedeuten auch weniger Staus und weniger Abgase."
+        },
+        {
+          "fr": "Beaucoup de salariés sont plus concentrés et plus efficaces chez eux.",
+          "de": "Viele Beschäftigte sind zu Hause konzentrierter und effizienter."
+        },
+        {
+          "fr": "Les entreprises peuvent réduire leurs dépenses de bureaux.",
+          "de": "Unternehmen können ihre Kosten für Büroräume senken."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Le contact direct entre collègues favorise la créativité et l'esprit d'équipe.",
+          "de": "Der direkte Kontakt unter Kollegen fördert Kreativität und Teamgeist."
+        },
+        {
+          "fr": "Tout le monde n'a pas un logement adapté pour travailler au calme.",
+          "de": "Nicht jeder hat eine Wohnung, in der man in Ruhe arbeiten kann."
+        },
+        {
+          "fr": "La frontière entre vie professionnelle et vie privée devient floue.",
+          "de": "Die Grenze zwischen Beruf und Privatleben verschwimmt."
+        },
+        {
+          "fr": "Les débutants apprennent moins bien sans contact quotidien avec des collègues expérimentés.",
+          "de": "Berufseinsteiger lernen schlechter ohne täglichen Kontakt zu erfahrenen Kollegen."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "À mon sens, …",
+          "de": "Meiner Ansicht nach …"
+        },
+        {
+          "fr": "Je ne partage pas du tout cet avis.",
+          "de": "Diese Meinung teile ich überhaupt nicht."
+        },
+        {
+          "fr": "Certes, …, mais il ne faut pas oublier que…",
+          "de": "Sicher, …, aber man darf nicht vergessen, dass …"
+        },
+        {
+          "fr": "Prenons un exemple concret : …",
+          "de": "Nehmen wir ein konkretes Beispiel: …"
+        },
+        {
+          "fr": "Cela dépend largement de…",
+          "de": "Das hängt stark von … ab."
+        },
+        {
+          "fr": "Vous avez raison sur un point : …",
+          "de": "In einem Punkt haben Sie recht: …"
+        },
+        {
+          "fr": "Le vrai problème, c'est plutôt…",
+          "de": "Das eigentliche Problem ist eher …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Je vois votre point de vue, mais je reste sceptique. Comment voulez-vous créer un vrai esprit d'équipe si les gens ne se voient presque jamais ?",
+          "de": "Ich verstehe Ihren Standpunkt, aber ich bleibe skeptisch. Wie wollen Sie echten Teamgeist schaffen, wenn sich die Leute fast nie sehen?"
+        },
+        {
+          "fr": "Admettons. Mais pensez aux jeunes qui commencent leur carrière : comment est-ce qu'ils apprennent le métier, seuls devant un écran ?",
+          "de": "Angenommen. Aber denken Sie an junge Leute am Anfang ihrer Laufbahn: Wie sollen sie den Beruf lernen, allein vor einem Bildschirm?"
+        },
+        {
+          "fr": "Et puis, tout le monde n'a pas un grand appartement avec un bureau. Vous trouvez ça juste pour quelqu'un qui vit dans un studio avec deux enfants ?",
+          "de": "Außerdem hat nicht jeder eine große Wohnung mit Arbeitszimmer. Finden Sie das gerecht für jemanden, der mit zwei Kindern in einer Einzimmerwohnung lebt?"
+        },
+        {
+          "fr": "D'accord, mais beaucoup de gens disent aussi qu'ils n'arrivent plus à décrocher le soir. Ce n'est pas un risque pour la santé ?",
+          "de": "Gut, aber viele sagen auch, dass sie abends nicht mehr abschalten können. Ist das nicht ein Gesundheitsrisiko?"
+        },
+        {
+          "fr": "Vous défendez bien votre position. Alors, pour conclure : quelle serait, selon vous, la meilleure solution pour tout le monde ?",
+          "de": "Sie verteidigen Ihre Position gut. Also, zum Schluss: Was wäre Ihrer Meinung nach die beste Lösung für alle?"
+        }
+      ]
+    },
+    {
+      "id": "db-02",
+      "level": "B2",
+      "thesis": {
+        "fr": "Il faudrait interdire les voitures dans le centre des villes.",
+        "de": "Autos sollten aus den Innenstädten verbannt werden."
+      },
+      "pro": [
+        {
+          "fr": "L'air serait plus propre et la santé des habitants s'améliorerait.",
+          "de": "Die Luft wäre sauberer, und die Gesundheit der Bewohner würde sich verbessern."
+        },
+        {
+          "fr": "Les rues deviendraient plus calmes et plus sûres pour les piétons et les cyclistes.",
+          "de": "Die Straßen würden ruhiger und sicherer für Fußgänger und Radfahrer."
+        },
+        {
+          "fr": "On libérerait de l'espace pour des arbres, des terrasses et des aires de jeux.",
+          "de": "Es würde Platz frei für Bäume, Terrassen und Spielplätze."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Les personnes âgées ou handicapées ont parfois besoin de leur voiture.",
+          "de": "Ältere Menschen oder Menschen mit Behinderung brauchen manchmal ihr Auto."
+        },
+        {
+          "fr": "Les commerçants craignent de perdre des clients.",
+          "de": "Die Geschäftsleute fürchten, Kunden zu verlieren."
+        },
+        {
+          "fr": "Les transports en commun ne sont pas assez développés, surtout pour ceux qui viennent de la campagne.",
+          "de": "Der öffentliche Nahverkehr ist nicht gut genug ausgebaut, vor allem für Menschen vom Land."
+        },
+        {
+          "fr": "Les livreurs et les artisans ont besoin d'accéder au centre.",
+          "de": "Lieferdienste und Handwerker müssen ins Zentrum fahren können."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "Il est évident que…",
+          "de": "Es ist offensichtlich, dass …"
+        },
+        {
+          "fr": "Encore faut-il que…",
+          "de": "Vorausgesetzt allerdings, dass …"
+        },
+        {
+          "fr": "Ce n'est pas réaliste tant que…",
+          "de": "Das ist nicht realistisch, solange …"
+        },
+        {
+          "fr": "Si l'on regarde ce qui se fait ailleurs, …",
+          "de": "Wenn man sich ansieht, was anderswo gemacht wird, …"
+        },
+        {
+          "fr": "Cette mesure aurait pour conséquence de…",
+          "de": "Diese Maßnahme hätte zur Folge, dass …"
+        },
+        {
+          "fr": "Je vous accorde que…, néanmoins…",
+          "de": "Ich gebe Ihnen zu, dass …, dennoch …"
+        },
+        {
+          "fr": "Il faudrait plutôt…",
+          "de": "Man müsste eher …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "C'est joli sur le papier, mais concrètement, comment fait une personne âgée qui ne peut plus marcher longtemps pour aller chez son médecin en centre-ville ?",
+          "de": "Auf dem Papier klingt das schön, aber wie kommt eine ältere Person, die nicht mehr lange laufen kann, konkret zu ihrem Arzt in der Innenstadt?"
+        },
+        {
+          "fr": "Et les commerçants ? Beaucoup ont peur que leurs clients aillent faire leurs courses dans les centres commerciaux en périphérie.",
+          "de": "Und die Geschäftsleute? Viele haben Angst, dass ihre Kunden dann in den Einkaufszentren am Stadtrand einkaufen."
+        },
+        {
+          "fr": "Pour ceux qui habitent à la campagne, il y a parfois un bus toutes les deux heures. Comment est-ce qu'ils viendraient en ville, eux ?",
+          "de": "Für Menschen auf dem Land fährt manchmal nur alle zwei Stunden ein Bus. Wie sollen die in die Stadt kommen?"
+        },
+        {
+          "fr": "Et les artisans, les livreurs, les ambulances ? Une interdiction totale me paraît difficile à mettre en place.",
+          "de": "Und die Handwerker, die Lieferdienste, die Krankenwagen? Ein komplettes Verbot scheint mir schwer umsetzbar."
+        },
+        {
+          "fr": "Bon, vous avez de bons arguments. Mais une interdiction totale est-elle vraiment nécessaire, ou existe-t-il une solution intermédiaire ?",
+          "de": "Na gut, Sie haben gute Argumente. Aber ist ein komplettes Verbot wirklich nötig, oder gibt es eine Zwischenlösung?"
+        }
+      ]
+    },
+    {
+      "id": "db-03",
+      "level": "B2",
+      "thesis": {
+        "fr": "Les réseaux sociaux font plus de mal que de bien à la société.",
+        "de": "Soziale Netzwerke schaden der Gesellschaft mehr, als sie ihr nützen."
+      },
+      "pro": [
+        {
+          "fr": "Ils favorisent la diffusion de fausses informations.",
+          "de": "Sie fördern die Verbreitung von Falschinformationen."
+        },
+        {
+          "fr": "Ils enferment les utilisateurs dans des bulles où ils ne voient que des opinions proches des leurs.",
+          "de": "Sie sperren Nutzer in Blasen ein, in denen sie nur Meinungen sehen, die ihrer eigenen ähneln."
+        },
+        {
+          "fr": "Ils sont conçus pour nous rendre dépendants et nuisent à la concentration.",
+          "de": "Sie sind darauf ausgelegt, uns abhängig zu machen, und schaden der Konzentration."
+        },
+        {
+          "fr": "Le harcèlement en ligne touche de nombreux jeunes.",
+          "de": "Viele Jugendliche sind von Mobbing im Netz betroffen."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Ils permettent de rester en contact avec des proches qui vivent loin.",
+          "de": "Sie ermöglichen es, mit Angehörigen in Kontakt zu bleiben, die weit weg leben."
+        },
+        {
+          "fr": "Ils donnent la parole à des personnes et à des mouvements qu'on n'entendait pas avant.",
+          "de": "Sie geben Menschen und Bewegungen eine Stimme, die man früher nicht hörte."
+        },
+        {
+          "fr": "Ils sont un outil précieux pour les petites entreprises et les artistes.",
+          "de": "Sie sind ein wertvolles Werkzeug für kleine Unternehmen und Künstler."
+        },
+        {
+          "fr": "En cas de catastrophe, ils permettent de diffuser rapidement des informations utiles.",
+          "de": "Bei Katastrophen lassen sich über sie schnell nützliche Informationen verbreiten."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "On ne peut pas nier que…",
+          "de": "Man kann nicht leugnen, dass …"
+        },
+        {
+          "fr": "Ce n'est pas l'outil qui pose problème, mais l'usage qu'on en fait.",
+          "de": "Nicht das Werkzeug ist das Problem, sondern wie man es benutzt."
+        },
+        {
+          "fr": "Il serait exagéré de dire que…",
+          "de": "Es wäre übertrieben zu sagen, dass …"
+        },
+        {
+          "fr": "Tout dépend de…",
+          "de": "Alles hängt von … ab."
+        },
+        {
+          "fr": "D'après mon expérience, …",
+          "de": "Nach meiner Erfahrung …"
+        },
+        {
+          "fr": "Je vous l'accorde, mais…",
+          "de": "Das gebe ich zu, aber …"
+        },
+        {
+          "fr": "En fin de compte, …",
+          "de": "Letzten Endes …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Vous êtes bien sévère. Grâce aux réseaux sociaux, des millions de personnes restent en contact avec leur famille à l'autre bout du monde. Ce n'est pas positif, ça ?",
+          "de": "Sie sind ganz schön streng. Dank sozialer Netzwerke bleiben Millionen Menschen mit ihrer Familie am anderen Ende der Welt in Kontakt. Ist das etwa nicht positiv?"
+        },
+        {
+          "fr": "Mais les fausses informations existaient bien avant Internet ! Ce n'est pas plutôt une question d'éducation aux médias ?",
+          "de": "Aber Falschinformationen gab es doch schon lange vor dem Internet! Ist das nicht eher eine Frage der Medienbildung?"
+        },
+        {
+          "fr": "Pensez aussi aux petits commerces et aux jeunes artistes : sans les réseaux sociaux, beaucoup n'auraient jamais trouvé leur public.",
+          "de": "Denken Sie auch an kleine Läden und junge Künstler: Ohne soziale Netzwerke hätten viele nie ihr Publikum gefunden."
+        },
+        {
+          "fr": "Et puis, plusieurs mouvements sociaux importants sont nés sur les réseaux. Ils ont donné la parole à des gens qu'on n'écoutait pas.",
+          "de": "Außerdem sind mehrere wichtige soziale Bewegungen in den Netzwerken entstanden. Sie haben Menschen eine Stimme gegeben, denen man nicht zuhörte."
+        },
+        {
+          "fr": "Je vous l'accorde, il y a des dérives. Mais alors, qu'est-ce qu'il faudrait faire concrètement : réguler, interdire, éduquer ?",
+          "de": "Ich gebe zu, es gibt Fehlentwicklungen. Aber was sollte man dann konkret tun: regulieren, verbieten, aufklären?"
+        }
+      ]
+    },
+    {
+      "id": "db-04",
+      "level": "B2",
+      "thesis": {
+        "fr": "L'école devrait supprimer les notes.",
+        "de": "Die Schule sollte die Noten abschaffen."
+      },
+      "pro": [
+        {
+          "fr": "Les notes créent du stress et la peur de l'échec.",
+          "de": "Noten erzeugen Stress und Angst vor dem Scheitern."
+        },
+        {
+          "fr": "Elles poussent les élèves à se comparer au lieu d'apprendre.",
+          "de": "Sie bringen Schüler dazu, sich zu vergleichen, statt zu lernen."
+        },
+        {
+          "fr": "Une évaluation par compétences montre mieux ce que l'élève sait faire ou non.",
+          "de": "Eine Bewertung nach Kompetenzen zeigt besser, was ein Schüler kann und was nicht."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Les notes sont simples à comprendre pour les élèves et les parents.",
+          "de": "Noten sind für Schüler und Eltern leicht verständlich."
+        },
+        {
+          "fr": "Elles motivent certains élèves à faire des efforts.",
+          "de": "Sie motivieren manche Schüler, sich anzustrengen."
+        },
+        {
+          "fr": "Elles sont utiles pour la sélection, par exemple à l'entrée des études supérieures.",
+          "de": "Sie sind nützlich für die Auswahl, zum Beispiel beim Zugang zum Studium."
+        },
+        {
+          "fr": "Sans notes, l'évaluation risque de devenir plus subjective.",
+          "de": "Ohne Noten könnte die Bewertung subjektiver werden."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "Du point de vue des élèves, …",
+          "de": "Aus Sicht der Schüler …"
+        },
+        {
+          "fr": "Il me semble essentiel de…",
+          "de": "Es scheint mir wesentlich, … zu …"
+        },
+        {
+          "fr": "Cela ne veut pas dire que…",
+          "de": "Das heißt nicht, dass …"
+        },
+        {
+          "fr": "Au contraire, …",
+          "de": "Im Gegenteil …"
+        },
+        {
+          "fr": "On pourrait imaginer un système où…",
+          "de": "Man könnte sich ein System vorstellen, in dem …"
+        },
+        {
+          "fr": "Le risque, c'est que…",
+          "de": "Die Gefahr ist, dass …"
+        },
+        {
+          "fr": "Je maintiens que…",
+          "de": "Ich bleibe dabei, dass …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Pourtant, une note, c'est clair et simple. Un parent voit tout de suite si son enfant a des difficultés. Comment ferait-il sans notes ?",
+          "de": "Dabei ist eine Note klar und einfach. Eltern sehen sofort, ob ihr Kind Schwierigkeiten hat. Wie sollen sie das ohne Noten erkennen?"
+        },
+        {
+          "fr": "Et la motivation ? Beaucoup d'élèves travaillent justement pour avoir une bonne note. Sans cet objectif, feraient-ils autant d'efforts ?",
+          "de": "Und die Motivation? Viele Schüler lernen gerade, um eine gute Note zu bekommen. Würden sie sich ohne dieses Ziel genauso anstrengen?"
+        },
+        {
+          "fr": "Il faudra bien sélectionner les élèves à un moment, par exemple pour entrer à l'université. Sur quelle base, si ce n'est pas les notes ?",
+          "de": "Irgendwann muss man doch auswählen, zum Beispiel für die Zulassung zur Uni. Auf welcher Grundlage, wenn nicht nach Noten?"
+        },
+        {
+          "fr": "Les appréciations écrites, c'est bien, mais elles sont aussi très subjectives. Une note sur vingt, au moins, c'est plus objectif, non ?",
+          "de": "Schriftliche Beurteilungen sind schön und gut, aber auch sehr subjektiv. Eine Note ist doch wenigstens objektiver, oder?"
+        },
+        {
+          "fr": "Bon, imaginons que vous ayez raison. Par quoi remplaceriez-vous les notes, concrètement ?",
+          "de": "Gut, nehmen wir an, Sie haben recht. Wodurch würden Sie die Noten konkret ersetzen?"
+        }
+      ]
+    },
+    {
+      "id": "db-05",
+      "level": "B2",
+      "thesis": {
+        "fr": "Les vols intérieurs devraient être interdits lorsqu'on peut faire le trajet en train.",
+        "de": "Inlandsflüge sollten verboten werden, wenn man die Strecke mit dem Zug fahren kann."
+      },
+      "pro": [
+        {
+          "fr": "L'avion émet beaucoup plus de CO2 par passager que le train.",
+          "de": "Das Flugzeug stößt pro Fahrgast viel mehr CO2 aus als der Zug."
+        },
+        {
+          "fr": "Sur les courtes distances, le train est souvent presque aussi rapide, de centre-ville à centre-ville.",
+          "de": "Auf kurzen Strecken ist der Zug von Innenstadt zu Innenstadt oft fast genauso schnell."
+        },
+        {
+          "fr": "La France a déjà supprimé certaines lignes aériennes quand le trajet en train dure moins de deux heures et demie.",
+          "de": "Frankreich hat bereits einige Flugverbindungen gestrichen, wenn die Zugfahrt weniger als zweieinhalb Stunden dauert."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Le billet de train est souvent plus cher que le billet d'avion.",
+          "de": "Die Zugfahrkarte ist oft teurer als das Flugticket."
+        },
+        {
+          "fr": "Certaines liaisons en train sont lentes ou peu fréquentes.",
+          "de": "Manche Zugverbindungen sind langsam oder fahren selten."
+        },
+        {
+          "fr": "Une interdiction toucherait surtout ceux qui voyagent pour leur travail.",
+          "de": "Ein Verbot würde vor allem Menschen treffen, die beruflich reisen."
+        },
+        {
+          "fr": "Les vols intérieurs ne représentent qu'une petite partie des émissions totales.",
+          "de": "Inlandsflüge machen nur einen kleinen Teil der Gesamtemissionen aus."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "Sur le plan écologique, …",
+          "de": "Aus ökologischer Sicht …"
+        },
+        {
+          "fr": "Sur le plan économique, …",
+          "de": "Aus wirtschaftlicher Sicht …"
+        },
+        {
+          "fr": "Ce serait une mesure symbolique plutôt qu'efficace.",
+          "de": "Das wäre eher eine symbolische als eine wirksame Maßnahme."
+        },
+        {
+          "fr": "Il faudrait d'abord…",
+          "de": "Zuerst müsste man …"
+        },
+        {
+          "fr": "À condition que…",
+          "de": "Unter der Bedingung, dass …"
+        },
+        {
+          "fr": "Le problème ne se limite pas à…",
+          "de": "Das Problem beschränkt sich nicht auf …"
+        },
+        {
+          "fr": "En définitive, …",
+          "de": "Letztlich …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "C'est une belle idée, mais le train coûte souvent bien plus cher que l'avion. Vous trouvez normal de pénaliser ceux qui ont peu de moyens ?",
+          "de": "Schöne Idee, aber der Zug ist oft viel teurer als das Flugzeug. Finden Sie es normal, Menschen mit wenig Geld zu benachteiligen?"
+        },
+        {
+          "fr": "Et dans beaucoup de régions, les trains sont lents, en retard ou peu fréquents. Il faudrait d'abord améliorer le réseau, non ?",
+          "de": "Und in vielen Regionen sind die Züge langsam, verspätet oder fahren selten. Müsste man nicht zuerst das Netz verbessern?"
+        },
+        {
+          "fr": "Les vols intérieurs, c'est une toute petite partie des émissions. Ce ne serait pas une mesure surtout symbolique ?",
+          "de": "Inlandsflüge sind nur ein ganz kleiner Teil der Emissionen. Wäre das nicht vor allem eine symbolische Maßnahme?"
+        },
+        {
+          "fr": "Pensez aussi aux gens qui voyagent pour leur travail : sans avion, un aller-retour dans la journée devient parfois impossible.",
+          "de": "Denken Sie auch an Menschen, die beruflich reisen: Ohne Flugzeug ist eine Hin- und Rückreise am selben Tag manchmal unmöglich."
+        },
+        {
+          "fr": "D'accord, vos arguments sont solides. Mais plutôt qu'une interdiction, ne vaudrait-il pas mieux rendre le train moins cher ?",
+          "de": "Gut, Ihre Argumente sind stichhaltig. Aber wäre es statt eines Verbots nicht besser, den Zug billiger zu machen?"
+        }
+      ]
+    },
+    {
+      "id": "db-06",
+      "level": "B2",
+      "thesis": {
+        "fr": "Les enfants ne devraient pas avoir de smartphone avant quinze ans.",
+        "de": "Kinder sollten vor ihrem fünfzehnten Geburtstag kein Smartphone haben."
+      },
+      "pro": [
+        {
+          "fr": "Les écrans nuisent au sommeil et à la concentration des enfants.",
+          "de": "Bildschirme schaden dem Schlaf und der Konzentration von Kindern."
+        },
+        {
+          "fr": "Les réseaux sociaux exposent les enfants au harcèlement et à des contenus choquants.",
+          "de": "Soziale Netzwerke setzen Kinder Mobbing und verstörenden Inhalten aus."
+        },
+        {
+          "fr": "Sans smartphone, les enfants passent plus de temps à jouer dehors et à lire.",
+          "de": "Ohne Smartphone verbringen Kinder mehr Zeit mit Spielen draußen und mit Lesen."
+        },
+        {
+          "fr": "Un simple téléphone sans Internet suffit pour joindre les parents.",
+          "de": "Ein einfaches Handy ohne Internet reicht, um die Eltern zu erreichen."
+        }
+      ],
+      "contra": [
+        {
+          "fr": "Les enfants sans smartphone risquent d'être exclus par leurs camarades.",
+          "de": "Kinder ohne Smartphone laufen Gefahr, von ihren Mitschülern ausgeschlossen zu werden."
+        },
+        {
+          "fr": "Un smartphone peut rassurer les parents, par exemple grâce à la localisation.",
+          "de": "Ein Smartphone kann Eltern beruhigen, zum Beispiel durch die Ortungsfunktion."
+        },
+        {
+          "fr": "Il vaut mieux apprendre aux enfants à utiliser les écrans de façon responsable que de les leur interdire.",
+          "de": "Es ist besser, Kindern einen verantwortungsvollen Umgang mit Bildschirmen beizubringen, als sie ihnen zu verbieten."
+        },
+        {
+          "fr": "Le smartphone est aussi un outil pour apprendre.",
+          "de": "Das Smartphone ist auch ein Werkzeug zum Lernen."
+        }
+      ],
+      "useful": [
+        {
+          "fr": "Il me paraît indispensable de…",
+          "de": "Es scheint mir unerlässlich, … zu …"
+        },
+        {
+          "fr": "Interdire n'est pas toujours la meilleure solution.",
+          "de": "Verbieten ist nicht immer die beste Lösung."
+        },
+        {
+          "fr": "Ce qui compte, c'est…",
+          "de": "Worauf es ankommt, ist …"
+        },
+        {
+          "fr": "Mettez-vous à la place de…",
+          "de": "Versetzen Sie sich in die Lage von …"
+        },
+        {
+          "fr": "Il faut trouver un juste milieu entre… et…",
+          "de": "Man muss einen Mittelweg zwischen … und … finden."
+        },
+        {
+          "fr": "Je comprends votre inquiétude, mais…",
+          "de": "Ich verstehe Ihre Sorge, aber …"
+        },
+        {
+          "fr": "Le danger, c'est que…",
+          "de": "Die Gefahr ist, dass …"
+        }
+      ],
+      "script": [
+        {
+          "fr": "Je comprends l'idée, mais imaginez un enfant de douze ans qui est le seul de sa classe sans smartphone. Il risque d'être complètement exclu, non ?",
+          "de": "Ich verstehe die Idee, aber stellen Sie sich einen Zwölfjährigen vor, der als Einziger in seiner Klasse kein Smartphone hat. Er läuft doch Gefahr, völlig ausgeschlossen zu werden, oder?"
+        },
+        {
+          "fr": "Et pour les parents, c'est rassurant de pouvoir joindre leur enfant à tout moment. Vous leur enlèveriez cette sécurité ?",
+          "de": "Und für Eltern ist es beruhigend, ihr Kind jederzeit erreichen zu können. Würden Sie ihnen diese Sicherheit nehmen?"
+        },
+        {
+          "fr": "Le problème, ce n'est pas l'appareil, c'est l'usage. Ne vaut-il pas mieux apprendre aux enfants à s'en servir correctement ?",
+          "de": "Das Problem ist nicht das Gerät, sondern die Nutzung. Ist es nicht besser, Kindern den richtigen Umgang damit beizubringen?"
+        },
+        {
+          "fr": "Et puis, à quinze ans, ils l'auront quand même. Sans aucune expérience, est-ce qu'ils ne seront pas encore plus vulnérables ?",
+          "de": "Außerdem bekommen sie es mit fünfzehn sowieso. Sind sie dann ohne jede Erfahrung nicht noch verletzlicher?"
+        },
+        {
+          "fr": "Vous défendez votre position avec conviction. Alors, pour finir : comment feriez-vous respecter cette règle concrètement ?",
+          "de": "Sie vertreten Ihre Position mit Überzeugung. Also, zum Schluss: Wie würden Sie diese Regel konkret durchsetzen?"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "ln-01",
+      "level": "B1",
+      "kind": "news",
+      "title": "RFI – Français facile",
+      "url": "https://francaisfacile.rfi.fr/",
+      "note": "Angebot von Radio France Internationale für Lernende: aktuelle Nachrichten in einfachem Französisch, langsam gesprochen und mit Transkript. Übung: eine Meldung erst ohne Text hören, dann mitlesen."
+    },
+    {
+      "id": "ln-02",
+      "level": "B1",
+      "kind": "podcast",
+      "title": "InnerFrench",
+      "url": "https://innerfrench.com/podcast/",
+      "note": "Podcast für Lernende ab B1: Gesellschaft, Kultur und Alltag in klarem, etwas langsamerem Französisch. Übung: eine Folge pro Woche hören und die wichtigsten Gedanken danach laut zusammenfassen."
+    },
+    {
+      "id": "ln-03",
+      "level": "B1",
+      "kind": "video",
+      "title": "TV5MONDE – Apprendre le français",
+      "url": "https://apprendre.tv5monde.com/fr",
+      "note": "Lernplattform des Senders TV5MONDE: kurze Videos aus Nachrichten und Kultur mit Übungen, nach Niveau sortiert. Übung: Niveau B1 wählen, Video ansehen, Fragen lösen, dann noch einmal mit Untertiteln ansehen."
+    },
+    {
+      "id": "ln-04",
+      "level": "B1",
+      "kind": "news",
+      "title": "1jour1actu – Nachrichten in einfacher Sprache",
+      "url": "https://www.1jour1actu.com/",
+      "note": "Nachrichtenseite für Kinder: aktuelle Themen kurz und einfach erklärt, oft mit Erklärvideo. Gut für Erwachsene ab B1, die Nachrichten ohne schwierige Sprache lesen wollen. Übung: täglich einen Artikel lesen."
+    },
+    {
+      "id": "ln-05",
+      "level": "B1",
+      "kind": "podcast",
+      "title": "Français Authentique",
+      "url": "https://www.francaisauthentique.com/",
+      "note": "Podcast und Videos eines französischen Muttersprachlers rund ums Lernen und den Alltag, in natürlichem, gut verständlichem Französisch. Übung: eine Folge mehrmals hören und Wendungen laut nachsprechen."
+    },
+    {
+      "id": "ln-06",
+      "level": "B2",
+      "kind": "video",
+      "title": "ARTE auf Französisch",
+      "url": "https://www.arte.tv/fr/",
+      "note": "Deutsch-französischer Kultursender: Dokumentationen, Reportagen und Filme in der Mediathek, viele mit französischen Untertiteln. Übung ab B2: eine Doku zu einem Lieblingsthema wählen und mit Untertiteln ansehen."
+    }
+  ]
+}

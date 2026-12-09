@@ -1,0 +1,372 @@
+[
+  {
+    "id": "b1-passe-compose-imparfait",
+    "level": "B1",
+    "title": "passé composé oder imparfait",
+    "summary": "Beim Erzählen beschreibt das imparfait den Hintergrund (Zustände, Gewohnheiten, laufende Handlungen), das passé composé die abgeschlossenen Ereignisse, die die Geschichte voranbringen. Frag dich: ‚Wie war es?‘ verlangt imparfait, ‚Was ist dann passiert?‘ verlangt passé composé.",
+    "table": {
+      "head": ["imparfait: Hintergrund", "passé composé: Ereignis"],
+      "rows": [
+        ["Zustand: Il faisait beau.", "einmalige Handlung: Je suis sorti."],
+        ["Gewohnheit: Le dimanche, on allait au marché.", "Abfolge: Il a payé, puis il est parti."],
+        ["laufende Handlung: Je lisais …", "Unterbrechung: … quand le téléphone a sonné."],
+        ["Beschreibung: Elle était fatiguée.", "begrenzte Dauer: J'ai attendu deux heures."],
+        ["Signal: d'habitude, tous les jours, pendant que", "Signal: soudain, tout à coup, un jour, ensuite"]
+      ]
+    },
+    "examples": [
+      { "fr": "Il pleuvait et j'étais fatigué, alors je suis resté à la maison.", "de": "Es regnete und ich war müde, also bin ich zu Hause geblieben." },
+      { "fr": "Je prenais ma douche quand quelqu'un a sonné à la porte.", "de": "Ich stand gerade unter der Dusche, als jemand an der Tür klingelte." },
+      { "fr": "Quand j'étais enfant, je passais mes vacances chez ma grand-mère.", "de": "Als ich ein Kind war, verbrachte ich meine Ferien bei meiner Großmutter." },
+      { "fr": "Hier, j'ai travaillé jusqu'à 20 heures, puis j'ai dîné avec Paul.", "de": "Gestern habe ich bis 20 Uhr gearbeitet, dann habe ich mit Paul zu Abend gegessen." }
+    ],
+    "notes": [
+      "Feste Dauer oder genaue Anzahl verlangt das passé composé, auch bei langen Zeiträumen: ‚J'ai habité à Lyon pendant dix ans.‘, ‚Je suis allé trois fois à Rome.‘",
+      "Das Deutsche unterscheidet hier nicht: ‚Ich war krank‘ ist ‚J'étais malade‘ (Hintergrund) oder ‚J'ai été malade pendant une semaine‘ (abgeschlossene Episode). Entscheide nach der Rolle im Text."
+    ]
+  },
+  {
+    "id": "b1-futur-simple",
+    "level": "B1",
+    "title": "futur simple: die einfache Zukunft",
+    "summary": "Das futur simple (einfache Zukunftsform, wie ‚ich werde arbeiten‘) bildest du aus dem Infinitiv und den Endungen -ai, -as, -a, -ons, -ez, -ont; bei Verben auf -re fällt das End-e weg. Einige häufige Verben haben einen eigenen Stamm, die Endungen bleiben aber immer gleich.",
+    "table": {
+      "head": ["Infinitiv", "Stamm", "Beispiel"],
+      "rows": [
+        ["parler", "parler-", "je parlerai"],
+        ["finir", "finir-", "nous finirons"],
+        ["prendre", "prendr-", "ils prendront"],
+        ["être", "ser-", "tu seras"],
+        ["avoir", "aur-", "j'aurai"],
+        ["aller", "ir-", "elle ira"],
+        ["faire", "fer-", "vous ferez"],
+        ["pouvoir", "pourr-", "on pourra"],
+        ["venir", "viendr-", "ils viendront"],
+        ["voir", "verr-", "je verrai"]
+      ]
+    },
+    "examples": [
+      { "fr": "Demain, il fera beau dans le sud.", "de": "Morgen wird es im Süden schön." },
+      { "fr": "Je te promets que je serai à l'heure.", "de": "Ich verspreche dir, dass ich pünktlich sein werde." },
+      { "fr": "Quand j'aurai mon diplôme, je partirai au Canada.", "de": "Wenn ich meinen Abschluss habe, gehe ich nach Kanada." },
+      { "fr": "Nous verrons bien.", "de": "Wir werden ja sehen." }
+    ],
+    "notes": [
+      "Weitere eigene Stämme: vouloir → voudr-, savoir → saur-, devoir → devr-, envoyer → enverr-, courir → courr-; il faut → il faudra, il pleut → il pleuvra.",
+      "Nach ‚quand‘ steht für die Zukunft das futur, im Deutschen meist das Präsens: ‚Quand je serai à Paris, je t'appellerai.‘ (Wenn ich in Paris bin, rufe ich dich an.)",
+      "futur proche (‚je vais partir‘) für Nahes und schon Beschlossenes, futur simple für Vorhersagen, Versprechen und fernere Pläne. Im Alltag sind die Grenzen fließend."
+    ]
+  },
+  {
+    "id": "b1-conditionnel",
+    "level": "B1",
+    "title": "conditionnel: Wünsche, Bitten und Ratschläge",
+    "summary": "Das conditionnel (Möglichkeitsform, entspricht ‚würde‘, ‚hätte gern‘, ‚könnte‘) bildest du aus dem Stamm des futur simple und den Endungen des imparfait: -ais, -ais, -ait, -ions, -iez, -aient. Damit klingen Wünsche, Bitten und Ratschläge höflich und weniger direkt.",
+    "table": {
+      "head": ["Wozu", "Ausdruck", "Bedeutung"],
+      "rows": [
+        ["Wunsch", "J'aimerais …", "Ich würde gern …"],
+        ["Wunsch", "Je voudrais …", "Ich möchte …"],
+        ["Bitte", "Pourriez-vous … ?", "Könnten Sie …?"],
+        ["Bitte", "Ça vous dérangerait de … ?", "Würde es Ihnen etwas ausmachen, …?"],
+        ["Vorschlag", "On pourrait …", "Wir könnten …"],
+        ["Rat", "Tu devrais …", "Du solltest …"],
+        ["Rat", "À ta place, je …", "An deiner Stelle würde ich …"],
+        ["Rat", "Il vaudrait mieux …", "Es wäre besser, …"]
+      ]
+    },
+    "examples": [
+      { "fr": "J'aimerais réserver une table pour deux personnes.", "de": "Ich würde gern einen Tisch für zwei Personen reservieren." },
+      { "fr": "Pourriez-vous parler un peu plus lentement ?", "de": "Könnten Sie etwas langsamer sprechen?" },
+      { "fr": "Tu devrais voir un médecin.", "de": "Du solltest zum Arzt gehen." },
+      { "fr": "À ta place, je prendrais le train.", "de": "An deiner Stelle würde ich den Zug nehmen." }
+    ],
+    "notes": [
+      "Häufige Formen mit futur-Stamm: je serais, j'aurais, j'irais, je ferais, je pourrais, je voudrais, je devrais, il faudrait.",
+      "‚je voudrai‘ (futur: ich werde wollen) und ‚je voudrais‘ (conditionnel: ich möchte) klingen fast gleich. Für Wünsche und Bitten schreibst du immer -ais.",
+      "Nach ‚si‘ steht nie das conditionnel: nicht ‚si j'aurais‘, sondern ‚si j'avais‘ (siehe si-Sätze)."
+    ]
+  },
+  {
+    "id": "b1-si-reel",
+    "level": "B1",
+    "title": "si-Sätze: reale Bedingung",
+    "summary": "Für eine erfüllbare Bedingung steht nach ‚si‘ (wenn, falls) das Präsens, im Hauptsatz Präsens, futur simple oder Imperativ. Nach ‚si‘ steht dabei nie futur oder conditionnel, auch wenn es um die Zukunft geht.",
+    "table": {
+      "head": ["si-Satz", "Hauptsatz", "Beispiel"],
+      "rows": [
+        ["si + présent", "présent", "S'il pleut, je reste à la maison."],
+        ["si + présent", "futur simple", "Si tu viens, on ira au cinéma."],
+        ["si + présent", "impératif", "Si tu as faim, prends une pomme."]
+      ]
+    },
+    "examples": [
+      { "fr": "Si tu as le temps ce soir, passe me voir.", "de": "Wenn du heute Abend Zeit hast, komm bei mir vorbei." },
+      { "fr": "S'il fait beau demain, nous irons à la plage.", "de": "Wenn morgen schönes Wetter ist, fahren wir an den Strand." },
+      { "fr": "Si on part maintenant, on arrive avant la nuit.", "de": "Wenn wir jetzt losfahren, kommen wir vor Einbruch der Dunkelheit an." },
+      { "fr": "Je te prête mon vélo si tu veux.", "de": "Ich leihe dir mein Fahrrad, wenn du willst." }
+    ],
+    "notes": [
+      "‚si‘ wird nur vor ‚il‘ und ‚ils‘ zu ‚s'‘: s'il, s'ils. Vor ‚elle‘ und ‚on‘ bleibt es: si elle, si on.",
+      "Vorsicht beim deutschen ‚wenn‘: Nach ‚quand‘ (sobald, zu dem Zeitpunkt) steht für die Zukunft das futur, nach ‚si‘ (falls) nie: ‚Quand il viendra …‘, aber ‚S'il vient …‘.",
+      "Steht der si-Satz hinten, fällt das Komma meist weg: ‚Je t'appelle si j'ai le temps.‘"
+    ]
+  },
+  {
+    "id": "b1-si-irreel",
+    "level": "B1",
+    "title": "si-Sätze: irreale Bedingung in der Gegenwart",
+    "summary": "Für eine nur gedachte oder unwahrscheinliche Bedingung steht nach ‚si‘ das imparfait und im Hauptsatz das conditionnel. Das entspricht dem deutschen ‚Wenn ich Zeit hätte, würde ich kommen‘.",
+    "table": {
+      "head": ["si + imparfait", "conditionnel", "Bedeutung"],
+      "rows": [
+        ["Si j'avais le temps,", "je lirais plus.", "Wenn ich Zeit hätte, würde ich mehr lesen."],
+        ["Si j'étais riche,", "je voyagerais.", "Wenn ich reich wäre, würde ich reisen."],
+        ["Si tu habitais ici,", "on se verrait souvent.", "Wenn du hier wohnen würdest, sähen wir uns oft."],
+        ["S'il faisait moins froid,", "on sortirait.", "Wenn es weniger kalt wäre, gingen wir raus."]
+      ]
+    },
+    "examples": [
+      { "fr": "Si j'avais plus d'argent, j'achèterais une maison à la campagne.", "de": "Wenn ich mehr Geld hätte, würde ich ein Haus auf dem Land kaufen." },
+      { "fr": "Qu'est-ce que tu ferais si tu gagnais au loto ?", "de": "Was würdest du machen, wenn du im Lotto gewinnen würdest?" },
+      { "fr": "Si elle parlait français, elle trouverait plus facilement du travail.", "de": "Wenn sie Französisch sprechen würde, fände sie leichter Arbeit." },
+      { "fr": "Ce serait plus simple si tu venais avec nous.", "de": "Es wäre einfacher, wenn du mitkommen würdest." }
+    ],
+    "notes": [
+      "Häufigster Fehler: ‚Si j'aurais …‘. Nach ‚si‘ steht nie das conditionnel, auch wenn das Deutsche ‚würde‘ oder ‚hätte‘ hat.",
+      "Vergleich: ‚S'il fait beau, je sors.‘ (real, das kann passieren) und ‚S'il faisait beau, je sortirais.‘ (irreal, es ist aber nicht schön).",
+      "Ein Rat beginnt oft mit ‚Si j'étais toi‘ oder ‚Si j'étais à ta place‘: ‚Si j'étais à ta place, j'accepterais.‘"
+    ]
+  },
+  {
+    "id": "b1-pronom-y",
+    "level": "B1",
+    "title": "Das Pronomen y",
+    "summary": "‚y‘ ersetzt einen Ort mit à, en, dans, chez oder sur (dort, dorthin) und eine Sache nach Verben mit ‚à‘ (daran, darauf). Es steht wie die Objektpronomen vor dem konjugierten Verb, bei einem Infinitiv vor dem Infinitiv.",
+    "table": {
+      "head": ["Ohne y", "Mit y", "Bedeutung"],
+      "rows": [
+        ["Je vais à Lyon.", "J'y vais.", "Ich fahre dorthin."],
+        ["Elle habite en France.", "Elle y habite.", "Sie wohnt dort."],
+        ["On dîne chez Marie ce soir.", "On y dîne ce soir.", "Wir essen heute Abend dort."],
+        ["Je pense à mon examen.", "J'y pense.", "Ich denke daran."],
+        ["Tu as répondu à son mail ?", "Tu y as répondu ?", "Hast du darauf geantwortet?"],
+        ["Nous allons aller au musée.", "Nous allons y aller.", "Wir werden hingehen."],
+        ["Va à la poste !", "Vas-y !", "Geh hin!"]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu connais Marseille ? – Oui, j'y suis allé l'été dernier.", "de": "Kennst du Marseille? – Ja, ich war letzten Sommer dort." },
+      { "fr": "Tu as pensé à acheter du pain ? – Non, je n'y ai pas pensé.", "de": "Hast du daran gedacht, Brot zu kaufen? – Nein, daran habe ich nicht gedacht." },
+      { "fr": "On va au marché ? – Oui, allons-y !", "de": "Gehen wir auf den Markt? – Ja, gehen wir hin!" }
+    ],
+    "notes": [
+      "Bei Personen nach ‚à‘ steht nicht y, sondern ‚lui‘/‚leur‘ oder ‚à‘ + betontes Pronomen: ‚Je pense à Marie.‘ → ‚Je pense à elle.‘",
+      "Im bejahten Imperativ steht y hinter dem Verb, und Verben auf -er behalten dann ihr -s: ‚Vas-y !‘, ‚Penses-y !‘",
+      "Feste Wendungen: ‚Ça y est !‘ (Geschafft!), ‚On y va !‘ (Los geht's!), ‚il y a‘ (es gibt)."
+    ]
+  },
+  {
+    "id": "b1-pronom-en",
+    "level": "B1",
+    "title": "Das Pronomen en",
+    "summary": "‚en‘ ersetzt eine Ergänzung mit ‚de‘: Mengen (davon, welche), die Herkunft (von dort) und Sachen nach Verben mit ‚de‘ (davon, darüber). Es steht vor dem konjugierten Verb, Zahlen und Mengenwörter bleiben dabei stehen: ‚j'en ai deux‘.",
+    "table": {
+      "head": ["Ohne en", "Mit en", "Bedeutung"],
+      "rows": [
+        ["Tu veux du café ?", "Tu en veux ?", "Willst du welchen?"],
+        ["J'ai deux enfants.", "J'en ai deux.", "Ich habe zwei."],
+        ["Elle achète un kilo de pommes.", "Elle en achète un kilo.", "Sie kauft ein Kilo davon."],
+        ["Il n'a pas de voiture.", "Il n'en a pas.", "Er hat keins."],
+        ["Il revient de Paris.", "Il en revient.", "Er kommt von dort zurück."],
+        ["On parle de ce film.", "On en parle.", "Wir sprechen darüber."],
+        ["J'ai besoin de mon stylo.", "J'en ai besoin.", "Ich brauche ihn."]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu veux encore de la soupe ? – Non merci, j'en ai assez.", "de": "Willst du noch Suppe? – Nein danke, ich habe genug." },
+      { "fr": "Combien de frères as-tu ? – J'en ai trois.", "de": "Wie viele Brüder hast du? – Ich habe drei." },
+      { "fr": "Ce projet, on en parlera demain.", "de": "Über dieses Projekt sprechen wir morgen." },
+      { "fr": "Il y a encore des billets ? – Non, il n'y en a plus.", "de": "Gibt es noch Karten? – Nein, es gibt keine mehr." }
+    ],
+    "notes": [
+      "Typischer Fehler: Im Deutschen fällt ‚davon‘ meist weg (‚Ich habe zwei‘), im Französischen ist en Pflicht: ‚J'en ai deux.‘, nicht ‚J'ai deux.‘",
+      "Bei Personen nach ‚de‘ steht meist ‚de‘ + betontes Pronomen: ‚Je parle de Paul.‘ → ‚Je parle de lui.‘",
+      "Mit y zusammen: ‚il y en a‘ (es gibt welche), ‚il n'y en a plus‘ (es gibt keine mehr)."
+    ]
+  },
+  {
+    "id": "b1-deux-pronoms",
+    "level": "B1",
+    "title": "Zwei Objektpronomen in einem Satz",
+    "summary": "Stehen zwei Objektpronomen (Wörter wie ‚le‘ oder ‚lui‘, die ein Objekt ersetzen) vor dem Verb, gilt eine feste Reihenfolge: me/te/se/nous/vous, dann le/la/les, dann lui/leur, dann y, zuletzt en. Im bejahten Imperativ stehen sie hinter dem Verb, das direkte Objekt zuerst.",
+    "table": {
+      "head": ["Kombination", "Beispiel", "Bedeutung"],
+      "rows": [
+        ["me + le", "Il me le donne.", "Er gibt es mir."],
+        ["le + lui", "Je le lui donne.", "Ich gebe es ihm."],
+        ["les + leur", "Tu les leur envoies ?", "Schickst du sie ihnen?"],
+        ["vous + y", "Je vous y attends.", "Ich erwarte Sie dort."],
+        ["lui + en", "Je lui en ai parlé.", "Ich habe mit ihm darüber gesprochen."],
+        ["y + en", "Il y en a trois.", "Es gibt drei davon."],
+        ["Imperativ bejaht", "Donne-le-moi !", "Gib es mir!"],
+        ["Imperativ verneint", "Ne me le donne pas !", "Gib es mir nicht!"]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu as rendu le livre à Sophie ? – Oui, je le lui ai rendu hier.", "de": "Hast du Sophie das Buch zurückgegeben? – Ja, ich habe es ihr gestern zurückgegeben." },
+      { "fr": "Tes clés ? Je te les apporte tout de suite.", "de": "Deine Schlüssel? Ich bringe sie dir sofort." },
+      { "fr": "Il nous en a parlé pendant le repas.", "de": "Er hat beim Essen mit uns darüber gesprochen." },
+      { "fr": "Ce document, envoie-le-leur avant midi.", "de": "Dieses Dokument, schick es ihnen vor Mittag." }
+    ],
+    "notes": [
+      "Merkhilfe: le, la, les stehen hinter me, te, nous, vous, aber vor lui, leur. Daher ‚il me le dit‘, aber ‚il le lui dit‘.",
+      "Im bejahten Imperativ werden ‚me‘ und ‚te‘ zu ‚moi‘ und ‚toi‘ und alles wird mit Bindestrichen verbunden: ‚Donne-le-moi !‘ Verneint gilt die normale Reihenfolge.",
+      "Im passé composé stehen beide vor dem Hilfsverb, das Partizip richtet sich nach einem vorangehenden direkten Objekt: ‚Ces photos ? Je te les ai montrées.‘"
+    ]
+  },
+  {
+    "id": "b1-relatif-ou",
+    "level": "B1",
+    "title": "Relativpronomen où",
+    "summary": "‚où‘ leitet einen Relativsatz ein und steht für einen Ort (wo, in dem) oder einen Zeitpunkt (an dem, als). Nach Zeitangaben wie ‚le jour‘ oder ‚le moment‘ heißt es also ‚où‘, nicht ‚quand‘.",
+    "table": {
+      "head": ["Bezug", "Beispiel", "Bedeutung"],
+      "rows": [
+        ["Ort", "la ville où j'habite", "die Stadt, in der ich wohne"],
+        ["Ort", "le café où nous nous sommes rencontrés", "das Café, in dem wir uns kennengelernt haben"],
+        ["Zeit", "le jour où il est né", "der Tag, an dem er geboren wurde"],
+        ["Zeit", "l'année où j'ai eu 20 ans", "das Jahr, in dem ich 20 wurde"],
+        ["Zeit", "au moment où le train partait", "in dem Moment, als der Zug abfuhr"],
+        ["Präposition + où", "le pays d'où il vient", "das Land, aus dem er kommt"],
+        ["Präposition + où", "la porte par où ils sont sortis", "die Tür, durch die sie hinausgingen"]
+      ]
+    },
+    "examples": [
+      { "fr": "C'est le restaurant où nous avons fêté nos dix ans de mariage.", "de": "Das ist das Restaurant, in dem wir unseren zehnten Hochzeitstag gefeiert haben." },
+      { "fr": "Je me souviens du jour où tu es arrivé.", "de": "Ich erinnere mich an den Tag, an dem du angekommen bist." },
+      { "fr": "Au moment où je suis sorti, il a commencé à pleuvoir.", "de": "In dem Moment, als ich hinausging, fing es an zu regnen." }
+    ],
+    "notes": [
+      "Typischer Fehler nach dem deutschen ‚als‘ oder ‚wann‘: ‚le jour quand …‘. Richtig ist ‚le jour où …‘.",
+      "Steht kein Nomen davor, sagt man ‚là où‘ (dort, wo): ‚Reste là où tu es.‘",
+      "Achte auf den Akzent: ‚où‘ (wo) mit Akzent, ‚ou‘ (oder) ohne."
+    ]
+  },
+  {
+    "id": "b1-relatif-dont",
+    "level": "B1",
+    "title": "Relativpronomen dont",
+    "summary": "‚dont‘ leitet einen Relativsatz ein und ersetzt eine Ergänzung mit ‚de‘: nach Verben und Ausdrücken mit ‚de‘ (parler de, avoir besoin de) und beim Besitz (dessen, deren). Es steht für Personen und Sachen und bleibt immer unverändert.",
+    "table": {
+      "head": ["Ausdruck mit de", "Relativsatz mit dont", "Bedeutung"],
+      "rows": [
+        ["parler de", "le film dont je parle", "der Film, von dem ich spreche"],
+        ["avoir besoin de", "le livre dont j'ai besoin", "das Buch, das ich brauche"],
+        ["avoir peur de", "le chien dont il a peur", "der Hund, vor dem er Angst hat"],
+        ["être fier de", "le travail dont elle est fière", "die Arbeit, auf die sie stolz ist"],
+        ["se souvenir de", "l'homme dont je me souviens", "der Mann, an den ich mich erinnere"],
+        ["Besitz", "l'amie dont le frère est médecin", "die Freundin, deren Bruder Arzt ist"],
+        ["Besitz", "la maison dont le toit est rouge", "das Haus, dessen Dach rot ist"]
+      ]
+    },
+    "examples": [
+      { "fr": "C'est exactement l'appartement dont nous rêvions.", "de": "Das ist genau die Wohnung, von der wir geträumt haben." },
+      { "fr": "Voici le collègue dont je t'ai parlé.", "de": "Das ist der Kollege, von dem ich dir erzählt habe." },
+      { "fr": "J'ai une voisine dont le fils joue dans un orchestre.", "de": "Ich habe eine Nachbarin, deren Sohn in einem Orchester spielt." }
+    ],
+    "notes": [
+      "Die deutsche Präposition hilft nicht weiter: ‚das Buch, das ich brauche‘ hat keine, trotzdem steht dont, weil es ‚avoir besoin de‘ heißt. Entscheidend ist das französische Verb.",
+      "Beim Besitz folgt die normale Satzstellung, mit Artikel statt Possessivbegleiter: ‚l'auteur dont j'ai lu tous les livres‘ (der Autor, von dem ich alle Bücher gelesen habe), nicht ‚dont ses livres‘.",
+      "Nach Präpositionsgruppen wie ‚près de‘ oder ‚à côté de‘ geht dont nicht, dort steht ‚duquel‘ oder ‚de laquelle‘ (siehe B2)."
+    ]
+  },
+  {
+    "id": "b1-discours-indirect",
+    "level": "B1",
+    "title": "Indirekte Rede in der Gegenwart",
+    "summary": "Gibst du eine Aussage wieder (indirekte Rede) und steht das einleitende Verb im Präsens (‚il dit que‘), bleiben die Zeiten unverändert, nur Pronomen und Possessivbegleiter passen sich an. Fragen leitest du mit ‚si‘, ‚ce que‘, ‚ce qui‘ oder dem Fragewort ein, Aufforderungen mit ‚de‘ und Infinitiv.",
+    "table": {
+      "head": ["Direkte Rede", "Indirekte Rede"],
+      "rows": [
+        ["« Je suis fatigué. »", "Il dit qu'il est fatigué."],
+        ["« Tu viens ? »", "Elle demande si tu viens."],
+        ["« Qu'est-ce que tu fais ? »", "Il demande ce que tu fais."],
+        ["« Qu'est-ce qui se passe ? »", "Elle demande ce qui se passe."],
+        ["« Où est la gare ? »", "Il demande où est la gare."],
+        ["« Quand partez-vous ? »", "Elle demande quand vous partez."],
+        ["« Ferme la porte ! »", "Il me dit de fermer la porte."]
+      ]
+    },
+    "examples": [
+      { "fr": "Marie dit qu'elle ne peut pas venir ce soir.", "de": "Marie sagt, dass sie heute Abend nicht kommen kann." },
+      { "fr": "Le client demande si le magasin est ouvert dimanche.", "de": "Der Kunde fragt, ob das Geschäft am Sonntag geöffnet ist." },
+      { "fr": "Je ne sais pas ce qu'il veut.", "de": "Ich weiß nicht, was er will." },
+      { "fr": "Le médecin me conseille de faire plus de sport.", "de": "Der Arzt rät mir, mehr Sport zu treiben." }
+    ],
+    "notes": [
+      "Kein Konjunktiv wie im Deutschen (‚er sagt, er sei müde‘): Das Französische bleibt im Indikativ, und ‚que‘ darf nie fehlen.",
+      "In der indirekten Frage keine Umstellung und kein ‚est-ce que‘: ‚Il demande où tu habites.‘, nicht ‚où habites-tu‘.",
+      "‚si‘ wird vor ‚il‘ und ‚ils‘ zu ‚s'‘: ‚Je me demande s'il viendra.‘"
+    ]
+  },
+  {
+    "id": "b1-gerondif",
+    "level": "B1",
+    "title": "gérondif: en + Form auf -ant",
+    "summary": "Das gérondif (‚en‘ + Verbform auf -ant) zeigt, dass jemand zwei Dinge gleichzeitig tut oder wodurch etwas geschieht (beim, indem, dadurch dass). Du bildest es aus der nous-Form des Präsens, ersetzt -ons durch -ant und setzt ‚en‘ davor: ‚nous parlons‘ wird ‚en parlant‘.",
+    "table": {
+      "head": ["Infinitiv", "nous-Form", "gérondif"],
+      "rows": [
+        ["parler", "nous parlons", "en parlant"],
+        ["finir", "nous finissons", "en finissant"],
+        ["prendre", "nous prenons", "en prenant"],
+        ["faire", "nous faisons", "en faisant"],
+        ["lire", "nous lisons", "en lisant"],
+        ["manger", "nous mangeons", "en mangeant"],
+        ["être", "nous sommes", "en étant (unregelmäßig)"],
+        ["avoir", "nous avons", "en ayant (unregelmäßig)"],
+        ["savoir", "nous savons", "en sachant (unregelmäßig)"]
+      ]
+    },
+    "examples": [
+      { "fr": "Je chante souvent en faisant la cuisine.", "de": "Ich singe oft beim Kochen." },
+      { "fr": "En prenant le train de 8 heures, tu arriveras à midi.", "de": "Wenn du den Zug um 8 Uhr nimmst, kommst du mittags an." },
+      { "fr": "Il s'est cassé la jambe en faisant du ski.", "de": "Er hat sich beim Skifahren das Bein gebrochen." },
+      { "fr": "C'est en forgeant qu'on devient forgeron.", "de": "Übung macht den Meister (wörtlich: Durch Schmieden wird man Schmied)." }
+    ],
+    "notes": [
+      "Das gérondif bezieht sich immer auf das Subjekt des Hauptsatzes: ‚J'ai vu Paul en sortant.‘ heißt ‚Ich habe Paul gesehen, als ich hinausging‘ (ich, nicht Paul).",
+      "Das Deutsche hat keine feste Entsprechung: Übersetze je nach Sinn mit ‚beim‘, ‚indem‘, ‚während‘ oder ‚wenn‘.",
+      "‚tout en‘ betont Gleichzeitigkeit oder Gegensatz: ‚Tout en étant riche, il vit très simplement.‘ (Obwohl er reich ist, lebt er sehr einfach.)"
+    ]
+  },
+  {
+    "id": "b1-subjonctif-il-faut",
+    "level": "B1",
+    "title": "subjonctif nach il faut que",
+    "summary": "Der subjonctif ist eine Verbform für Wunsch, Notwendigkeit, Gefühl und Zweifel; nach ‚il faut que‘ (es ist nötig, dass, man muss) steht er immer. Du bildest ihn aus der ils-Form des Präsens ohne -ent und den Endungen -e, -es, -e, -ions, -iez, -ent.",
+    "table": {
+      "head": ["Person", "parler (ils parlent)", "finir (ils finissent)", "prendre (ils prennent)"],
+      "rows": [
+        ["que je", "parle", "finisse", "prenne"],
+        ["que tu", "parles", "finisses", "prennes"],
+        ["qu'il / qu'elle", "parle", "finisse", "prenne"],
+        ["que nous", "parlions", "finissions", "prenions"],
+        ["que vous", "parliez", "finissiez", "preniez"],
+        ["qu'ils / qu'elles", "parlent", "finissent", "prennent"]
+      ]
+    },
+    "examples": [
+      { "fr": "Il faut que je parte avant 18 heures.", "de": "Ich muss vor 18 Uhr gehen." },
+      { "fr": "Il faut que vous remplissiez ce formulaire.", "de": "Sie müssen dieses Formular ausfüllen." },
+      { "fr": "Il faut qu'on fasse les courses ce soir.", "de": "Wir müssen heute Abend einkaufen." },
+      { "fr": "Il ne faut pas que tu sois en retard.", "de": "Du darfst nicht zu spät kommen." }
+    ],
+    "notes": [
+      "Eigene Formen: être (que je sois, que nous soyons), avoir (que j'aie, que nous ayons), aller (que j'aille), faire (que je fasse), pouvoir (que je puisse), savoir (que je sache), vouloir (que je veuille).",
+      "Verben mit zwei Stämmen nehmen für nous und vous die nous-Form des Präsens: que nous prenions, que vous veniez.",
+      "Vorsicht: ‚Il ne faut pas que tu partes.‘ heißt ‚Du darfst nicht gehen‘, nicht ‚Du musst nicht gehen‘. Ohne bestimmte Person reicht der Infinitiv: ‚Il faut partir.‘"
+    ]
+  }
+]

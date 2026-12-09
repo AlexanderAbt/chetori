@@ -1,0 +1,133 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "order": 17,
+  "title": "Einkaufen",
+  "grammar": "Mengenangaben und Teilungsartikel",
+  "goal": "Du kannst auf dem Markt und im Geschäft sagen, was und wie viel du kaufen möchtest: du pain, un kilo de tomates, pas de viande.",
+  "requires": ["a2-01"],
+  "rankLimit": 1570,
+  "newWords": ["oignon__n", "abricot__n", "gramme__n", "concombre__n", "olive__n", "saucisson__n", "croissant__n", "boulangerie__n"],
+  "dialog": {
+    "title": "Au marché",
+    "scene": "Samstagmorgen auf dem Markt in Lyon. Léa kauft für ein Abendessen mit Freunden ein. Gérard verkauft Obst, Gemüse und ein paar andere Sachen.",
+    "lines": [
+      { "who": "Gérard", "fr": "Bonjour madame ! Vous désirez ?", "de": "Guten Tag! Was darf es sein?" },
+      { "who": "Léa", "fr": "Bonjour ! Je voudrais un kilo de tomates et trois oignons, s'il vous plaît.", "de": "Guten Tag! Ich hätte gern ein Kilo Tomaten und drei Zwiebeln, bitte." },
+      { "who": "Gérard", "fr": "Voilà. Et avec ça ? Aujourd'hui, j'ai des abricots excellents.", "de": "Bitte schön. Darf es noch etwas sein? Heute habe ich ausgezeichnete Aprikosen." },
+      { "who": "Léa", "fr": "Alors 500 grammes d'abricots. Vous avez aussi des concombres ?", "de": "Dann 500 Gramm Aprikosen. Haben Sie auch Gurken?" },
+      { "who": "Gérard", "fr": "Non, je n'ai pas de concombres cette semaine. Mais j'ai de la salade et des olives.", "de": "Nein, diese Woche habe ich keine Gurken. Aber ich habe Salat und Oliven." },
+      { "who": "Léa", "fr": "Parfait ! Une salade et un peu d'olives, alors.", "de": "Perfekt! Dann einen Salat und ein paar Oliven." },
+      { "who": "Gérard", "fr": "Vous voulez du saucisson ou du fromage avec ça ?", "de": "Möchten Sie Salami oder Käse dazu?" },
+      { "who": "Léa", "fr": "Du saucisson, oui, mais pas de fromage. On a beaucoup de fromage à la maison.", "de": "Salami ja, aber keinen Käse. Wir haben zu Hause viel Käse." },
+      { "who": "Gérard", "fr": "Très bien. Ça fait 18 euros, s'il vous plaît.", "de": "Sehr gut. Das macht 18 Euro, bitte." },
+      { "who": "Léa", "fr": "Voilà. Maintenant, il me faut encore du pain et des croissants.", "de": "Bitte schön. Jetzt brauche ich noch Brot und Croissants." },
+      { "who": "Gérard", "fr": "La boulangerie ? Elle est juste à côté.", "de": "Die Bäckerei? Die ist gleich nebenan." },
+      { "who": "Léa", "fr": "Merci beaucoup ! Au revoir !", "de": "Vielen Dank! Auf Wiedersehen!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Vous voulez du saucisson ou du fromage avec ça ?", "de": "Möchten Sie Salami oder Käse dazu?", "mark": ["du saucisson", "du fromage"] },
+      { "fr": "Mais j'ai de la salade et des olives.", "de": "Aber ich habe Salat und Oliven.", "mark": ["de la salade", "des olives"] },
+      { "fr": "On a beaucoup de fromage à la maison.", "de": "Wir haben zu Hause viel Käse.", "mark": ["beaucoup de fromage"] },
+      { "fr": "Du saucisson, oui, mais pas de fromage.", "de": "Salami ja, aber keinen Käse.", "mark": ["pas de fromage"] }
+    ],
+    "question": "Im Deutschen steht vor „Käse“ kein Artikel. Was steht im Französischen davor? Und wann bleibt nur „de“ übrig?",
+    "answer": "Für eine unbestimmte Menge braucht das Französische einen Artikel, wo das Deutsche keinen hat: du (männlich), de la (weiblich), des (Mehrzahl). Nach Mengenwörtern wie beaucoup und nach der Verneinung bleibt davon nur de übrig: beaucoup de fromage, pas de fromage."
+  },
+  "rule": {
+    "id": "a2-teilungsartikel",
+    "level": "A2",
+    "title": "Teilungsartikel und Mengenangaben",
+    "summary": "Für eine unbestimmte Menge (Brot, Wasser, Oliven) steht der Teilungsartikel, also ein Artikel für „etwas von“: du, de la, de l' oder des. Nach Mengenangaben wie un kilo oder beaucoup und nach der Verneinung bleibt davon nur de, vor einem Vokal d'.",
+    "table": {
+      "head": ["Nomen", "unbestimmte Menge", "nach Mengenangabe", "verneint"],
+      "rows": [
+        ["le pain (männlich)", "du pain", "un morceau de pain", "pas de pain"],
+        ["la viande (weiblich)", "de la viande", "un kilo de viande", "pas de viande"],
+        ["l'eau (Vokal)", "de l'eau", "une bouteille d'eau", "pas d'eau"],
+        ["les olives (Mehrzahl)", "des olives", "beaucoup d'olives", "pas d'olives"]
+      ]
+    },
+    "examples": [
+      { "fr": "J'achète de la viande et des tomates.", "de": "Ich kaufe Fleisch und Tomaten." },
+      { "fr": "Il me faut 200 grammes de beurre.", "de": "Ich brauche 200 Gramm Butter." },
+      { "fr": "Nous ne mangeons pas de poisson.", "de": "Wir essen keinen Fisch." }
+    ],
+    "notes": [
+      "Im Deutschen steht oft gar kein Artikel („Ich kaufe Brot“), im Französischen muss einer stehen: J'achète du pain.",
+      "Nach Mengenwörtern (beaucoup, un peu, trop, assez, combien) steht nur de: beaucoup de lait, nicht: beaucoup du lait.",
+      "Bei Vorlieben (aimer, adorer, préférer, détester) steht le, la, les: J'aime le fromage, aber: J'achète du fromage."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Le matin, je mange {du} pain.", "options": ["de la", "des"], "de": "Morgens esse ich Brot.", "hint": "‚pain‘ ist männlich (le pain), und gemeint ist eine unbestimmte Menge.", "explain": "Vor einem männlichen Nomen heißt der Teilungsartikel ‚du‘: du pain." },
+    { "id": "k02", "type": "bank", "fr": "Tu veux {de l'}eau ?", "options": ["du", "de la"], "de": "Möchtest du Wasser?", "hint": "‚eau‘ ist weiblich und beginnt mit einem Vokal.", "explain": "Vor einem Vokal steht ‚de l'‘, egal ob das Nomen männlich oder weiblich ist: de l'eau." },
+    { "id": "k03", "type": "bank", "fr": "Pour le gâteau, il faut {des} pommes.", "options": ["du", "de la"], "de": "Für den Kuchen braucht man Äpfel.", "hint": "‚pommes‘ steht in der Mehrzahl.", "explain": "In der Mehrzahl heißt der Artikel für eine unbestimmte Menge ‚des‘: des pommes." },
+    { "id": "c01", "type": "cloze", "fr": "Le soir, nous mangeons souvent {de la} soupe.", "de": "Abends essen wir oft Suppe.", "hint": "‚soupe‘ ist weiblich (la soupe).", "explain": "Vor einem weiblichen Nomen steht für eine unbestimmte Menge ‚de la‘: de la soupe." },
+    { "id": "c02", "type": "cloze", "fr": "Il reste {du} lait ?", "de": "Ist noch Milch da?", "hint": "‚lait‘ ist männlich (le lait), gemeint ist eine unbestimmte Menge.", "explain": "Unbestimmte Menge vor einem männlichen Nomen: du lait." },
+    { "id": "c03", "type": "cloze", "fr": "Je ne bois pas {de} café le soir.", "de": "Abends trinke ich keinen Kaffee.", "hint": "Der Satz ist verneint.", "explain": "Nach ‚ne … pas‘ wird ‚du‘ zu ‚de‘: pas de café." },
+    { "id": "r01", "type": "recognize", "fr": "J'achète du fromage.", "question": "Was bedeutet ‚du‘ hier?", "options": ["den (einen bestimmten Käse)", "eine unbestimmte Menge Käse", "von dem Käse"], "correct": 1, "de": "Ich kaufe Käse.", "hint": "Im Deutschen steht hier gar kein Artikel.", "explain": "‚du‘ ist hier der Teilungsartikel: eine unbestimmte Menge Käse, im Deutschen ohne Artikel." },
+    { "id": "c04", "type": "cloze", "fr": "Elle achète un kilo {de} tomates au marché.", "de": "Sie kauft auf dem Markt ein Kilo Tomaten.", "hint": "‚un kilo‘ ist eine Mengenangabe.", "explain": "Nach einer Mengenangabe steht nur ‚de‘, ohne Artikel: un kilo de tomates." },
+    { "id": "c05", "type": "cloze", "fr": "Tu mets trop {de} sucre dans ton café !", "de": "Du tust zu viel Zucker in deinen Kaffee!", "hint": "‚trop‘ ist ein Mengenwort wie ‚beaucoup‘.", "explain": "Nach ‚trop‘ steht nur ‚de‘: trop de sucre." },
+    { "id": "r02", "type": "recognize", "fr": "Paul adore le café.", "question": "Warum steht hier ‚le‘ und nicht ‚du‘?", "options": ["Paul trinkt gerade eine Tasse.", "Es geht um eine Vorliebe, um Kaffee allgemein.", "‚café‘ ist weiblich."], "correct": 1, "de": "Paul liebt Kaffee.", "hint": "Achte auf das Verb ‚adorer‘.", "explain": "Nach Verben der Vorliebe wie ‚adorer‘ steht der bestimmte Artikel: le café." },
+    { "id": "c06", "type": "cloze", "fr": "Dans la soupe, il y a {des} oignons et {de la} viande.", "de": "In der Suppe sind Zwiebeln und Fleisch.", "hint": "‚oignons‘ steht in der Mehrzahl, ‚viande‘ ist weiblich.", "explain": "Mehrzahl: des oignons; weibliches Nomen: de la viande." },
+    { "id": "c07", "type": "cloze", "fr": "Je n'ai pas {d'}argent sur moi.", "de": "Ich habe kein Geld dabei.", "hint": "Der Satz ist verneint, und ‚argent‘ beginnt mit einem Vokal.", "explain": "Nach ‚ne … pas‘ steht ‚de‘, vor einem Vokal ‚d'‘: pas d'argent." },
+    { "id": "r03", "type": "recognize", "fr": "Je ne mange pas de viande.", "question": "Was bedeutet der Satz?", "options": ["Ich esse kein Fleisch.", "Ich esse das Fleisch nicht.", "Ich esse wenig Fleisch."], "correct": 0, "de": "Ich esse kein Fleisch.", "hint": "‚pas de‘ verneint eine Menge.", "explain": "‚ne … pas de‘ entspricht dem deutschen ‚kein‘: pas de viande heißt ‚kein Fleisch‘." },
+    { "id": "s01", "type": "build", "de": "Ich nehme ein Stück Käse.", "answer": "Je prends un morceau de fromage.", "extra": ["du"], "hint": "‚un morceau‘ ist eine Mengenangabe.", "explain": "Nach einer Mengenangabe steht nur ‚de‘: un morceau de fromage." },
+    { "id": "s02", "type": "build", "de": "Wir trinken keinen Wein.", "answer": "Nous ne buvons pas de vin.", "extra": ["du"], "hint": "Die Verneinung umschließt das Verb, danach folgt die Menge.", "explain": "Nach ‚ne … pas‘ steht ‚de‘ statt ‚du‘: pas de vin." },
+    { "id": "s03", "type": "build", "de": "Wie viele Flaschen Wasser kaufen wir?", "answer": "On achète combien de bouteilles d'eau ?", "extra": ["des"], "hint": "‚combien‘ fragt nach einer Menge, ‚bouteille‘ ist selbst eine Mengenangabe.", "explain": "Nach ‚combien‘ und nach ‚bouteilles‘ steht nur ‚de‘: combien de bouteilles d'eau." },
+    { "id": "s04", "type": "build", "de": "Ich hätte gern ein bisschen Brot.", "answer": "Je voudrais un peu de pain.", "extra": ["du"], "hint": "‚un peu‘ ist eine Mengenangabe.", "explain": "Nach ‚un peu‘ steht nur ‚de‘, ohne Artikel: un peu de pain." },
+    { "id": "t01", "type": "transform", "task": "Verneine den Satz.", "from": "J'achète du pain.", "answers": ["Je n'achète pas de pain."], "de": "Ich kaufe kein Brot.", "hint": "Bei der Verneinung ändert sich auch der Artikel.", "explain": "Nach ‚ne … pas‘ wird ‚du‘ zu ‚de‘: je n'achète pas de pain." },
+    { "id": "t02", "type": "transform", "task": "Ersetze ‚des‘ durch ‚beaucoup‘.", "from": "Il y a des gens au marché.", "answers": ["Il y a beaucoup de gens au marché."], "de": "Auf dem Markt sind viele Leute.", "hint": "‚beaucoup‘ ist ein Mengenwort.", "explain": "Nach ‚beaucoup‘ steht nur ‚de‘: beaucoup de gens." },
+    { "id": "t03", "type": "transform", "task": "Verneine den Satz.", "from": "Nous avons des oignons.", "answers": ["Nous n'avons pas d'oignons."], "de": "Wir haben keine Zwiebeln.", "hint": "Nach der Verneinung bleibt vom Artikel nur ‚de‘, und ‚oignons‘ beginnt mit einem Vokal.", "explain": "In der Verneinung wird ‚des‘ zu ‚de‘, vor einem Vokal zu ‚d'‘: pas d'oignons." },
+    { "id": "u01", "type": "translate", "de": "Ich trinke Kaffee mit Milch.", "answers": ["Je bois du café avec du lait.", "Je bois du café au lait."], "hint": "Für Kaffee und für Milch braucht man jeweils einen Artikel.", "explain": "‚café‘ und ‚lait‘ sind männlich: du café, du lait." },
+    { "id": "u02", "type": "translate", "de": "Wir haben keine Eier.", "answers": ["Nous n'avons pas d'œufs.", "On n'a pas d'œufs.", "Nous n'avons pas d'oeufs.", "On n'a pas d'oeufs."], "hint": "Nach der Verneinung bleibt von ‚des‘ nur ‚de‘.", "explain": "‚keine Eier‘ heißt ‚pas d'œufs‘: ‚de‘ wird vor einem Vokal zu ‚d'‘." },
+    { "id": "u03", "type": "translate", "de": "Ich hätte gern eine Flasche Wasser, bitte.", "answers": ["Je voudrais une bouteille d'eau, s'il vous plaît.", "Je voudrais une bouteille d'eau, s'il te plaît."], "hint": "‚eine Flasche‘ ist eine Mengenangabe.", "explain": "Nach ‚une bouteille‘ steht nur ‚de‘, vor einem Vokal ‚d'‘: une bouteille d'eau." },
+    { "id": "u04", "type": "translate", "de": "Mein Bruder isst viel Fleisch, aber keinen Fisch.", "answers": ["Mon frère mange beaucoup de viande, mais pas de poisson.", "Mon frère mange beaucoup de viande, mais il ne mange pas de poisson."], "hint": "Hier stehen ein Mengenwort und eine Verneinung.", "explain": "Nach ‚beaucoup‘ und nach ‚pas‘ steht nur ‚de‘: beaucoup de viande, pas de poisson." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Qu'est-ce qu'il faut pour ce soir ?", "de": "Was brauchen wir für heute Abend?" },
+      { "who": "Hugo", "fr": "Il faut {du} poisson et {de la} salade.", "de": "Wir brauchen Fisch und Salat." },
+      { "who": "Léa", "fr": "Et du vin ?", "de": "Und Wein?" },
+      { "who": "Hugo", "fr": "Non, on a encore trois bouteilles {de} vin.", "de": "Nein, wir haben noch drei Flaschen Wein." }
+    ], "hint": "Achte darauf, ob eine unbestimmte Menge oder eine Mengenangabe gemeint ist.", "explain": "‚poisson‘ ist männlich (du), ‚salade‘ weiblich (de la); nach ‚trois bouteilles‘ steht nur ‚de‘." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Gérard", "fr": "Et avec ça, madame ?", "de": "Darf es noch etwas sein?" },
+      { "who": "Léa", "fr": "Je voudrais 300 grammes {d'}olives.", "de": "Ich hätte gern 300 Gramm Oliven." },
+      { "who": "Gérard", "fr": "Je regrette, je n'ai pas {d'}olives aujourd'hui.", "de": "Tut mir leid, heute habe ich keine Oliven." },
+      { "who": "Léa", "fr": "Alors {des} abricots, s'il vous plaît.", "de": "Dann Aprikosen, bitte." }
+    ], "hint": "Erst eine Mengenangabe, dann eine Verneinung, dann eine unbestimmte Menge in der Mehrzahl.", "explain": "300 grammes d'olives und pas d'olives: nur ‚d'‘ vor Vokal; ohne Mengenangabe heißt es in der Mehrzahl ‚des abricots‘." },
+    { "id": "e01", "type": "error", "fr": "Je voudrais un kilo des pommes.", "wrong": "des", "fix": "de", "de": "Ich hätte gern ein Kilo Äpfel.", "hint": "Nach einer Mengenangabe steht kein Artikel.", "explain": "Nach ‚un kilo‘ steht nur ‚de‘: un kilo de pommes." },
+    { "id": "e02", "type": "error", "fr": "Je n'aime pas du poisson.", "wrong": "du", "fix": "le", "de": "Ich mag keinen Fisch.", "hint": "Bei Vorlieben mit ‚aimer‘ steht der bestimmte Artikel, auch in der Verneinung.", "explain": "Nach ‚aimer‘ steht ‚le‘, auch verneint: je n'aime pas le poisson." }
+  ],
+  "apply": {
+    "kind": "roleplay",
+    "task": "Rollenspiel auf dem Markt: Du kaufst für ein Picknick am Wochenende ein. Sag dem Verkäufer, was und wie viel du möchtest, und frag am Ende nach dem Preis.",
+    "minWords": 45,
+    "points": [
+      "mindestens drei Lebensmittel mit du, de la, de l' oder des",
+      "mindestens zwei Mengenangaben (un kilo de, une bouteille de, un peu de …)",
+      "einmal die Verneinung mit pas de",
+      "nach dem Preis fragen und dich verabschieden"
+    ],
+    "sample": "Vendeur : Bonjour, vous désirez ?\nMoi : Bonjour ! Je voudrais un kilo de tomates et des abricots, s'il vous plaît.\nVendeur : Combien d'abricots ?\nMoi : 500 grammes. Vous avez aussi du fromage ?\nVendeur : Oui, j'ai du fromage de chèvre.\nMoi : Parfait, un morceau, alors. Et une bouteille d'eau.\nVendeur : Et des olives ?\nMoi : Non merci, pas d'olives. Ça fait combien ?\nVendeur : Ça fait 15 euros.\nMoi : Voilà. Merci, au revoir !",
+    "sampleDe": "Verkäufer: Guten Tag, was darf es sein?\nIch: Guten Tag! Ich hätte gern ein Kilo Tomaten und Aprikosen, bitte.\nVerkäufer: Wie viele Aprikosen?\nIch: 500 Gramm. Haben Sie auch Käse?\nVerkäufer: Ja, ich habe Ziegenkäse.\nIch: Perfekt, dann ein Stück. Und eine Flasche Wasser.\nVerkäufer: Und Oliven?\nIch: Nein danke, keine Oliven. Was macht das?\nVerkäufer: Das macht 15 Euro.\nIch: Bitte schön. Danke, auf Wiedersehen!"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Le dimanche, nous achetons {des} croissants.", "de": "Sonntags kaufen wir Croissants.", "hint": "‚croissants‘ steht in der Mehrzahl.", "explain": "Unbestimmte Menge in der Mehrzahl: des croissants." },
+    { "id": "b02", "type": "cloze", "fr": "Tu reprends {de la} soupe ?", "de": "Nimmst du noch Suppe?", "hint": "‚soupe‘ ist weiblich (la soupe), gemeint ist eine unbestimmte Menge.", "explain": "Vor einem weiblichen Nomen steht für eine unbestimmte Menge ‚de la‘: de la soupe." },
+    { "id": "b03", "type": "cloze", "fr": "Il n'y a pas {de} beurre dans la cuisine.", "de": "In der Küche ist keine Butter.", "hint": "Der Satz ist verneint.", "explain": "Nach ‚ne … pas‘ steht nur ‚de‘: pas de beurre." },
+    { "id": "b04", "type": "cloze", "fr": "Elle boit beaucoup {d'}eau.", "de": "Sie trinkt viel Wasser.", "hint": "‚beaucoup‘ ist ein Mengenwort, und ‚eau‘ beginnt mit einem Vokal.", "explain": "Nach ‚beaucoup‘ steht nur ‚de‘, vor einem Vokal ‚d'‘: beaucoup d'eau." },
+    { "id": "b05", "type": "transform", "task": "Verneine den Satz.", "from": "Elles prennent de la salade.", "answers": ["Elles ne prennent pas de salade."], "de": "Sie nehmen keinen Salat.", "hint": "Bei der Verneinung ändert sich auch der Artikel.", "explain": "Nach ‚ne … pas‘ wird ‚de la‘ zu ‚de‘: pas de salade." },
+    { "id": "b06", "type": "translate", "de": "Ich kaufe Käse und eine Flasche Wein.", "answers": ["J'achète du fromage et une bouteille de vin."], "hint": "Erst eine unbestimmte Menge, dann eine Mengenangabe.", "explain": "Unbestimmte Menge: du fromage; nach ‚une bouteille‘ nur ‚de‘: une bouteille de vin." },
+    { "id": "b07", "type": "translate", "de": "Wie viel Zucker willst du?", "answers": ["Tu veux combien de sucre ?", "Combien de sucre est-ce que tu veux ?", "Combien de sucre veux-tu ?"], "hint": "‚combien‘ fragt nach einer Menge.", "explain": "Nach ‚combien‘ steht nur ‚de‘: combien de sucre." },
+    { "id": "b08", "type": "error", "fr": "Elle mange beaucoup des légumes.", "wrong": "des", "fix": "de", "de": "Sie isst viel Gemüse.", "hint": "Nach einem Mengenwort steht kein Artikel.", "explain": "Nach ‚beaucoup‘ steht nur ‚de‘: beaucoup de légumes." },
+    { "id": "b09", "type": "recognize", "fr": "Je voudrais un verre de vin.", "question": "Warum steht hier ‚de‘ und nicht ‚du‘?", "options": ["wegen der Mengenangabe ‚un verre‘", "weil ‚vin‘ weiblich ist", "wegen einer Verneinung"], "correct": 0, "de": "Ich hätte gern ein Glas Wein.", "hint": "Schau, was direkt vor ‚de vin‘ steht.", "explain": "‚un verre‘ ist eine Mengenangabe, danach steht nur ‚de‘: un verre de vin." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Hugo", "fr": "Tu as acheté {du} pain ?", "de": "Hast du Brot gekauft?" },
+      { "who": "Léa", "fr": "Oui, mais je n'ai pas acheté {de} lait.", "de": "Ja, aber ich habe keine Milch gekauft." }
+    ], "hint": "Die erste Frage meint eine unbestimmte Menge, die Antwort ist verneint.", "explain": "‚pain‘ ist männlich: du pain; nach ‚ne … pas‘ steht nur ‚de‘: pas de lait." }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "exam-a1",
+  "level": "A1",
+  "title": "Probeprüfung A1",
+  "listening": [
+    {
+      "intro": "Sie hören eine Nachricht auf dem Anrufbeantworter von Thomas. Seine Freundin Julie ruft an.",
+      "lines": [
+        { "who": "Julie", "fr": "Salut Thomas, c'est Julie ! Samedi, c'est mon anniversaire et je fais une petite fête chez moi, à sept heures du soir." },
+        { "who": "Julie", "fr": "Attention, j'ai une nouvelle adresse : maintenant, j'habite au 12, rue Victor-Hugo, au troisième étage." },
+        { "who": "Julie", "fr": "Est-ce que tu peux apporter une salade ou un dessert ? Moi, je fais les pizzas." },
+        { "who": "Julie", "fr": "Tu peux me répondre par SMS ? À samedi, bisous !" }
+      ],
+      "questions": [
+        {
+          "q": "Warum ruft Julie an?",
+          "options": ["Sie lädt Thomas zu ihrem Geburtstag ein.", "Sie sagt eine Party ab.", "Sie sucht eine neue Wohnung."],
+          "correct": 0
+        },
+        {
+          "q": "Um wie viel Uhr beginnt die Feier?",
+          "options": ["Um 17 Uhr", "Um 19 Uhr", "Um 21 Uhr"],
+          "correct": 1
+        },
+        {
+          "q": "Was ist neu bei Julie?",
+          "options": ["Ihre Telefonnummer", "Ihre Arbeit", "Ihre Adresse"],
+          "correct": 2
+        },
+        {
+          "q": "Was soll Thomas mitbringen?",
+          "options": ["Pizza", "Einen Salat oder einen Nachtisch", "Getränke"],
+          "correct": 1
+        },
+        {
+          "q": "Wie soll Thomas antworten?",
+          "options": ["Mit einer SMS", "Mit einem Anruf", "Mit einer E-Mail"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "intro": "Sie sind in einem Supermarkt in Frankreich und hören eine Durchsage.",
+      "lines": [
+        { "fr": "Chers clients, bonjour et bienvenue dans votre supermarché !" },
+        { "fr": "Aujourd'hui, au rayon fruits et légumes, les fraises sont à deux euros le kilo." },
+        { "fr": "À la boulangerie, pour deux baguettes achetées, la troisième est gratuite." },
+        { "fr": "Attention : ce soir, le magasin ferme à dix-neuf heures, et pas à vingt heures. Merci et bonnes courses !" }
+      ],
+      "questions": [
+        {
+          "q": "Was kosten die Erdbeeren heute?",
+          "options": ["1 € pro Kilo", "3 € pro Kilo", "2 € pro Kilo"],
+          "correct": 2
+        },
+        {
+          "q": "Welches Angebot gibt es heute in der Bäckerei?",
+          "options": ["Wer zwei Baguettes kauft, bekommt das dritte gratis.", "Alle Baguettes kosten nur einen Euro.", "Die Croissants sind heute billiger."],
+          "correct": 0
+        },
+        {
+          "q": "Wann schließt der Supermarkt heute?",
+          "options": ["Um 20 Uhr", "Um 19 Uhr", "Um 21 Uhr"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Ein Tourist fragt eine Frau auf der Straße nach dem Weg.",
+      "lines": [
+        { "who": "Touriste", "fr": "Pardon, madame. Où est la poste, s'il vous plaît ?" },
+        { "who": "Passante", "fr": "La poste ? C'est facile. Vous allez tout droit, et vous prenez la deuxième rue à gauche." },
+        { "who": "Touriste", "fr": "La deuxième rue à gauche… C'est loin ?" },
+        { "who": "Passante", "fr": "Non, c'est à cinq minutes à pied. La poste est à côté de la pharmacie, en face du parc." },
+        { "who": "Touriste", "fr": "Merci beaucoup ! Elle est ouverte le samedi ?" },
+        { "who": "Passante", "fr": "Oui, le samedi matin, de neuf heures à midi." },
+        { "who": "Touriste", "fr": "Parfait. Merci et bonne journée !" }
+      ],
+      "questions": [
+        {
+          "q": "Was sucht der Tourist?",
+          "options": ["Die Apotheke", "Den Park", "Die Post"],
+          "correct": 2
+        },
+        {
+          "q": "Wie kommt er dorthin?",
+          "options": ["Die erste Straße links, dann geradeaus", "Geradeaus, dann die zweite Straße links", "Geradeaus, dann die zweite Straße rechts"],
+          "correct": 1
+        },
+        {
+          "q": "Wo genau ist das Gebäude, das er sucht?",
+          "options": ["Neben der Apotheke, gegenüber dem Park", "Neben dem Park, gegenüber der Apotheke", "Neben der Bank, gegenüber der Apotheke"],
+          "correct": 0
+        },
+        {
+          "q": "Wann ist es am Samstag geöffnet?",
+          "options": ["Am Nachmittag", "Den ganzen Tag", "Von 9 bis 12 Uhr"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Eine Frau bestellt in einem Café.",
+      "lines": [
+        { "who": "Serveur", "fr": "Bonjour, madame. Vous désirez ?" },
+        { "who": "Cliente", "fr": "Bonjour. Un thé au citron, s'il vous plaît. Vous avez des sandwichs ?" },
+        { "who": "Serveur", "fr": "Oui, nous avons un sandwich jambon-fromage et un sandwich au poulet." },
+        { "who": "Cliente", "fr": "Je prends le sandwich au poulet. Et une petite bouteille d'eau aussi." },
+        { "who": "Serveur", "fr": "Très bien. Alors, un thé au citron, un sandwich au poulet et une bouteille d'eau… Ça fait onze euros cinquante." },
+        { "who": "Cliente", "fr": "Je peux payer par carte ?" },
+        { "who": "Serveur", "fr": "Oui, bien sûr." }
+      ],
+      "questions": [
+        {
+          "q": "Welchen Tee bestellt die Frau?",
+          "options": ["Tee mit Milch", "Tee mit Zitrone", "Pfefferminztee"],
+          "correct": 1
+        },
+        {
+          "q": "Welches Sandwich nimmt sie?",
+          "options": ["Mit Hähnchen", "Mit Schinken und Käse", "Mit Thunfisch"],
+          "correct": 0
+        },
+        {
+          "q": "Wie viel muss sie bezahlen?",
+          "options": ["12,50 €", "15,50 €", "11,50 €"],
+          "correct": 2
+        },
+        {
+          "q": "Wie möchte sie bezahlen?",
+          "options": ["Mit Karte", "Bar", "Später"],
+          "correct": 0
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "intro": "Sie lesen eine Nachricht von Claire an ihre Freundin Anna.",
+      "text": "Salut Anna !\nDésolée, ce soir, je ne peux pas aller au cinéma avec toi : ma fille est malade, elle a de la fièvre. On y va dimanche ? Le film commence à 18 heures, au cinéma Rex, place de la Mairie. Je réserve les places sur Internet. Après, on peut manger une pizza !\nBisous,\nClaire",
+      "questions": [
+        {
+          "q": "Warum kann Claire heute Abend nicht ins Kino gehen?",
+          "options": ["Sie muss arbeiten.", "Ihre Tochter ist krank.", "Sie hat kein Geld."],
+          "correct": 1
+        },
+        {
+          "q": "Was schlägt Claire vor?",
+          "options": ["Am Sonntag ins Kino zu gehen", "Morgen Abend zu telefonieren", "Den Film zu Hause anzusehen"],
+          "correct": 0
+        },
+        {
+          "q": "Was macht Claire für den Kinobesuch?",
+          "options": ["Sie kauft die Karten an der Kasse.", "Sie ruft im Kino an.", "Sie reserviert die Plätze im Internet."],
+          "correct": 2
+        },
+        {
+          "q": "Was möchten die beiden nach dem Film machen?",
+          "options": ["Pizza essen", "Spazieren gehen", "Etwas trinken"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "intro": "Sophie schreibt ihren Freunden Paul und Marie eine Postkarte aus dem Urlaub.",
+      "text": "Chers Paul et Marie,\nJe suis à Nice avec ma sœur depuis lundi. Il fait beau et chaud, c'est super ! Notre hôtel est petit mais très joli, près de la mer. Le matin, nous allons à la plage. L'après-midi, nous visitons la vieille ville et les musées. Le soir, nous mangeons du poisson dans un petit restaurant. Je rentre à Paris samedi.\nGrosses bises,\nSophie",
+      "questions": [
+        {
+          "q": "Mit wem ist Sophie in Nizza?",
+          "options": ["Mit Paul und Marie", "Mit ihrer Schwester", "Mit ihrer Mutter"],
+          "correct": 1
+        },
+        {
+          "q": "Wie ist das Wetter?",
+          "options": ["Schön und warm", "Kalt, aber sonnig", "Es regnet oft."],
+          "correct": 0
+        },
+        {
+          "q": "Was machen Sophie und ihre Schwester am Nachmittag?",
+          "options": ["Sie gehen an den Strand.", "Sie essen Fisch.", "Sie besichtigen die Altstadt und Museen."],
+          "correct": 2
+        },
+        {
+          "q": "Wann fährt Sophie nach Hause?",
+          "options": ["Am Montag", "Am Sonntag", "Am Samstag"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Sie lesen eine Anzeige am Schwarzen Brett in einem Supermarkt.",
+      "text": "COURS DE YOGA POUR DÉBUTANTS\nVous êtes stressé ? Vous aimez le calme ?\nLe centre Lotus propose des cours de yoga pour adultes.\nQuand ? Le mardi et le jeudi, de 18 h 30 à 19 h 30.\nOù ? 8, place de la République, au premier étage.\nPrix : 30 euros par mois. Le premier cours est gratuit !\nApportez un tapis et une bouteille d'eau.\nInformations : 04 78 52 63 90",
+      "questions": [
+        {
+          "q": "Für wen ist der Kurs?",
+          "options": ["Für Kinder und Jugendliche", "Für Fortgeschrittene", "Für erwachsene Anfänger"],
+          "correct": 2
+        },
+        {
+          "q": "Wann findet der Kurs statt?",
+          "options": ["Dienstags und donnerstags am Abend", "Montags und mittwochs am Morgen", "Jeden Samstag"],
+          "correct": 0
+        },
+        {
+          "q": "Was kostet die erste Stunde?",
+          "options": ["30 Euro", "Nichts", "8 Euro"],
+          "correct": 1
+        },
+        {
+          "q": "Was soll man mitbringen?",
+          "options": ["Sportschuhe und ein Handtuch", "Eine Matte und eine Flasche Wasser", "Ein Foto und 30 Euro"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie wohnen in Frankreich und lesen einen Aushang im Eingang Ihres Wohnhauses.",
+      "text": "Information pour les habitants\nLe 14 mars, de 9 heures à 16 heures, il n'y a pas d'eau chaude dans l'immeuble : des techniciens réparent le chauffage.\nCe jour-là, l'ascenseur ne marche pas. Merci de prendre l'escalier.\nAttention : les poubelles jaunes (papier et plastique) sont maintenant dans la cour, à côté des vélos.\nUne question ? Appelez le gardien, M. Benali, au 01 42 36 75 10.\nMerci !",
+      "questions": [
+        {
+          "q": "Was gibt es am 14. März von 9 bis 16 Uhr im Haus nicht?",
+          "options": ["Strom", "Warmes Wasser", "Internet"],
+          "correct": 1
+        },
+        {
+          "q": "Was sollen die Bewohner an diesem Tag benutzen?",
+          "options": ["Den Aufzug", "Den Hinterausgang", "Die Treppe"],
+          "correct": 2
+        },
+        {
+          "q": "Wo stehen die gelben Mülltonnen jetzt?",
+          "options": ["Im Hof neben den Fahrrädern", "Im Keller", "Vor dem Haus auf der Straße"],
+          "correct": 0
+        },
+        {
+          "q": "Wer ist Herr Benali?",
+          "options": ["Ein Techniker", "Der Hausmeister", "Ein Nachbar"],
+          "correct": 1
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "task": "Sie möchten sich in einem Sportverein in Frankreich anmelden. Füllen Sie das Anmeldeformular auf Französisch aus: Nom, Prénom, Âge, Nationalité, Adresse, Profession, Sport préféré, Jours libres (an welchen Tagen Sie Zeit haben). Schreiben Sie bei „Sport préféré“ und „Jours libres“ je einen kurzen Satz.",
+      "minWords": 20,
+      "points": [
+        "Alle Felder vollständig und passend ausgefüllt",
+        "Nationalität und Beruf in der richtigen Form (allemand / allemande, employé / employée)",
+        "Zahlen, Wochentage und Adresse richtig geschrieben",
+        "Kurze, korrekte Sätze im Präsens"
+      ]
+    },
+    {
+      "task": "Sie wohnen seit einem Monat in einer neuen Stadt. Schreiben Sie Ihrer französischen Freundin Camille eine Nachricht (mindestens 40 Wörter). Erzählen Sie, wie die Stadt und Ihre Wohnung sind, was Sie jeden Tag machen und was Sie am Wochenende gern machen.",
+      "minWords": 40,
+      "points": [
+        "Alle drei Inhaltspunkte: Stadt und Wohnung, Alltag, Wochenende",
+        "Passende Anrede und Gruß (Salut Camille ! … Bisous)",
+        "Einfache, verständliche Sätze im Präsens, verbunden mit et und mais",
+        "Grundwortschatz und Rechtschreibung"
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "task": "Gespräch mit der Prüferin: Stellen Sie sich vor. Sagen Sie Ihren Namen, Ihr Alter, woher Sie kommen, wo Sie wohnen, was Sie beruflich machen und was Sie in der Freizeit gern machen. Die Prüferin stellt Ihnen danach einfache Fragen, zum Beispiel „Vous avez des enfants ?“",
+      "seconds": 60,
+      "points": [
+        "Wichtige persönliche Angaben verständlich",
+        "Einfache Sätze im Präsens (je m'appelle, j'habite, je travaille)",
+        "Einfache Fragen der Prüferin verstehen und beantworten",
+        "Aussprache verständlich"
+      ]
+    },
+    {
+      "task": "Fragen stellen: Sie bekommen Karten mit Stichwörtern: travail, famille, sport, week-end, cuisine, vacances. Stellen Sie der Prüferin zu jedem Stichwort eine Frage, zum Beispiel zu „sport“: „Est-ce que vous faites du sport ?“",
+      "seconds": 120,
+      "points": [
+        "Zu jedem Stichwort eine passende Frage",
+        "Verschiedene Frageformen (Satzmelodie, est-ce que, où, quand, combien)",
+        "Die Prüferin höflich siezen (vous)",
+        "Die Antworten verstehen und kurz reagieren"
+      ]
+    },
+    {
+      "task": "Rollenspiel: Sie sind auf einem Markt in Frankreich und kaufen Obst und Gemüse für ein Abendessen mit vier Personen. Sagen Sie, was Sie möchten und wie viel, fragen Sie nach den Preisen und bezahlen Sie. Die Prüferin spielt die Verkäuferin.",
+      "seconds": 120,
+      "points": [
+        "Begrüßen und sich verabschieden",
+        "Waren und Mengen nennen (un kilo de …, trois …)",
+        "Nach dem Preis fragen und Preise verstehen",
+        "Höflichkeitsformen (je voudrais, s'il vous plaît, merci)"
+      ]
+    }
+  ]
+}

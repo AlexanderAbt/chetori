@@ -1,0 +1,52 @@
+{
+  "id": "t-a2-06",
+  "level": "A2",
+  "kind": "info",
+  "title": "Les Français en vacances",
+  "titleDe": "Die Franzosen im Urlaub",
+  "rankLimit": 1370,
+  "lines": [
+    { "fr": "Pour les Français, les vacances d'été sont très importantes.", "de": "Für die Franzosen sind die Sommerferien sehr wichtig." },
+    { "fr": "Beaucoup de gens qui travaillent ont cinq semaines de vacances par an, et ils en prennent souvent trois en été.", "de": "Viele Berufstätige haben fünf Wochen Urlaub im Jahr, und oft nehmen sie drei davon im Sommer." },
+    { "fr": "Fin juillet et début août, des millions de voitures quittent les villes en même temps.", "de": "Ende Juli und Anfang August verlassen Millionen Autos gleichzeitig die Städte." },
+    { "fr": "Les journalistes appellent ça « le grand départ ».", "de": "Die Journalisten nennen das „die große Abreise“." },
+    { "fr": "Sur les routes du sud, on attend parfois des heures au soleil, avec des enfants qui demandent : « On arrive quand ? »", "de": "Auf den Straßen in den Süden wartet man manchmal stundenlang in der Sonne, mit Kindern, die fragen: „Wann sind wir da?“" },
+    { "fr": "Où vont les Français ? Beaucoup restent en France.", "de": "Wohin fahren die Franzosen? Viele bleiben in Frankreich." },
+    { "fr": "Ils aiment la mer, en Bretagne ou sur la Côte d'Azur, mais aussi la montagne et la campagne.", "de": "Sie lieben das Meer, in der Bretagne oder an der Côte d'Azur, aber auch die Berge und das Land." },
+    { "fr": "Souvent, on va chez les grands-parents, ou on loue une maison avec des amis.", "de": "Oft fährt man zu den Großeltern oder mietet mit Freunden ein Haus." },
+    { "fr": "Le camping a aussi beaucoup de succès : c'est moins cher que l'hôtel, et on rencontre facilement des gens.", "de": "Auch Camping ist sehr beliebt: Es ist billiger als ein Hotel, und man lernt leicht Leute kennen." },
+    { "fr": "Pendant ce temps, beaucoup de Parisiens partent, et de nombreux restaurants et petits magasins ferment pendant deux ou trois semaines.", "de": "In dieser Zeit fahren viele Pariser weg, und zahlreiche Restaurants und kleine Geschäfte schließen für zwei oder drei Wochen." },
+    { "fr": "Sur la porte, on peut lire : « Fermé jusqu'au 25 août ».", "de": "An der Tür steht dann: „Geschlossen bis 25. August“." },
+    { "fr": "Les rues sont plus calmes, il y a moins de voitures, et on trouve enfin une place dans le métro.", "de": "Die Straßen sind ruhiger, es gibt weniger Autos, und man findet endlich einen Sitzplatz in der Metro." },
+    { "fr": "Certains Parisiens adorent rester en ville en août : c'est le meilleur moment de l'année !", "de": "Manche Pariser bleiben im August sehr gern in der Stadt: Das ist die schönste Zeit des Jahres!" },
+    { "fr": "Depuis 2002, il y a même une plage à Paris, au bord de la Seine, avec des chaises longues.", "de": "Seit 2002 gibt es in Paris sogar einen Strand, am Ufer der Seine, mit Liegestühlen." },
+    { "fr": "À la fin du mois d'août, tout le monde rentre : c'est « la rentrée ».", "de": "Ende August kommen alle zurück: Das ist „la rentrée“, der Neustart nach den Ferien." },
+    { "fr": "Les enfants retournent à l'école, les adultes au travail... et tout le monde parle de ses vacances.", "de": "Die Kinder gehen wieder zur Schule, die Erwachsenen zur Arbeit … und alle erzählen von ihrem Urlaub." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Um die Geschichte der Pariser Strände", "Um die Arbeitszeiten in Frankreich", "Um die Sommerferien der Franzosen"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viele Wochen Urlaub im Jahr haben viele Berufstätige in Frankreich?",
+      "options": ["Drei", "Fünf", "Sieben"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert in Paris im August?",
+      "options": ["Viele Restaurants und kleine Geschäfte schließen.", "Die Metro fährt nicht.", "Die Stadt ist voller Pariser, die nicht wegfahren können."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist „la rentrée“?",
+      "options": ["Der erste Ferientag im Juli", "Ein Fest am Seineufer", "Die Rückkehr zu Schule und Arbeit Ende August"],
+      "correct": 2
+    }
+  ]
+}

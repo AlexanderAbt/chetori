@@ -1,0 +1,7 @@
+[
+ {"id":"merci__n","set":{"ex":{"fr":"Merci beaucoup pour ton aide.","de":"Vielen Dank für deine Hilfe."}}},
+ {"id":"coeur__n","set":{"fr":"le cœur","alt":["le coeur"]}},
+ {"id":"soeur__n","set":{"fr":"la sœur","alt":["la soeur"]}},
+ {"id":"boeuf__n","set":{"fr":"le bœuf","alt":["le boeuf"]}},
+ {"id":"hors-d'oeuvre__n","set":{"fr":"le hors-d'œuvre","alt":["le hors-d'oeuvre"]}}
+]

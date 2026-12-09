@@ -1,0 +1,52 @@
+{
+  "id": "t-a2-02",
+  "level": "A2",
+  "kind": "info",
+  "title": "Deux, trois ou quatre bises ?",
+  "titleDe": "Zwei, drei oder vier Küsschen?",
+  "rankLimit": 1190,
+  "lines": [
+    { "fr": "En France, quand on rencontre des amis, on ne dit pas seulement bonjour : on se fait la bise.", "de": "Wenn man in Frankreich Freunde trifft, sagt man nicht nur Hallo: Man gibt sich Küsschen." },
+    { "fr": "On touche la joue de l'autre personne avec sa joue, et on fait un petit bruit.", "de": "Man berührt mit der eigenen Wange die Wange der anderen Person und macht ein kleines Geräusch." },
+    { "fr": "Mais attention : combien de bises faut-il faire ? Ça change selon la région !", "de": "Aber Vorsicht: Wie viele Küsschen muss man geben? Das ist je nach Region verschieden!" },
+    { "fr": "À Paris, on en fait deux, en général.", "de": "In Paris gibt man im Allgemeinen zwei." },
+    { "fr": "Dans le sud, par exemple à Montpellier, on en fait souvent trois.", "de": "Im Süden, zum Beispiel in Montpellier, sind es oft drei." },
+    { "fr": "Et dans certains villages du nord, c'est quatre !", "de": "Und in manchen Dörfern im Norden sind es vier!" },
+    { "fr": "Il y a aussi la question du côté : on commence à gauche ou à droite ?", "de": "Dann gibt es noch die Frage der Seite: Fängt man links oder rechts an?" },
+    { "fr": "Si les deux personnes ne choisissent pas le même côté, les nez se touchent. Pas très romantique !", "de": "Wenn die beiden Personen nicht dieselbe Seite wählen, stoßen die Nasen zusammen. Nicht sehr romantisch!" },
+    { "fr": "Qui fait la bise ? Les amis, la famille, et souvent aussi les collègues.", "de": "Wer gibt sich Küsschen? Freunde, Familie und oft auch Kollegen." },
+    { "fr": "Au bureau, beaucoup de gens font la bise le matin à leurs collègues, mais pas au directeur !", "de": "Im Büro geben viele morgens ihren Kollegen Küsschen, aber nicht dem Chef!" },
+    { "fr": "Entre deux hommes, c'est moins normal, mais dans la famille ou entre bons copains, ça arrive.", "de": "Zwischen zwei Männern ist es weniger üblich, aber in der Familie oder unter guten Kumpels kommt es vor." },
+    { "fr": "Avec une personne qu'on ne connaît pas, on dit seulement bonjour.", "de": "Bei einer Person, die man nicht kennt, sagt man einfach nur Guten Tag." },
+    { "fr": "Pendant le Covid, beaucoup de Français ont arrêté de faire la bise.", "de": "Während Corona haben viele Franzosen aufgehört, sich Küsschen zu geben." },
+    { "fr": "Certains pensaient que c'était la fin de cette tradition. Mais aujourd'hui, la bise est revenue presque partout.", "de": "Manche dachten, das sei das Ende dieser Tradition. Aber heute ist das Küsschen fast überall zurück." },
+    { "fr": "Un conseil pour les étrangers : quand vous ne savez pas quoi faire, regardez l'autre personne et faites comme elle !", "de": "Ein Tipp für Ausländer: Wenn Sie nicht wissen, was Sie tun sollen, beobachten Sie die andere Person und machen Sie es wie sie!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Um Tischmanieren bei einem französischen Essen", "Um die Begrüßung mit Küsschen in Frankreich", "Um Feste in verschiedenen französischen Regionen"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viele Küsschen gibt man in Paris normalerweise?",
+      "options": ["Zwei", "Drei", "Vier"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert, wenn beide Personen eine andere Seite wählen?",
+      "options": ["Man muss von vorn anfangen.", "Man gibt sich stattdessen die Hand.", "Die Nasen stoßen zusammen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was rät der Text Ausländern?",
+      "options": ["Immer drei Küsschen zu geben", "Die andere Person zu beobachten und es ihr nachzumachen", "Nur Guten Tag zu sagen"],
+      "correct": 1
+    }
+  ],
+  "gloss": { "joue": "die Wange" }
+}

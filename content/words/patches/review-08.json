@@ -1,0 +1,22 @@
+[
+ { "id": "tarte__n", "set": { "de": ["die Tarte", "der Obstkuchen"] }, "reason": "„die Torte“ ist falscher Freund (das ist ein „gâteau“)" },
+ { "id": "artifice__n", "set": { "fr": "le feu d'artifice", "de": ["das Feuerwerk"] }, "unset": ["note"], "reason": "„artifice“ kommt im Alltag fast nur in „feu d'artifice“ vor; „Kunstgriff“ ist selten (wie „en avoir marre“)" },
+ { "id": "guitare__n", "set": { "ex": { "fr": "Il joue très bien de la guitare.", "de": "Er spielt sehr gut Gitarre." } }, "reason": "Wortstellung „joue de la guitare très bien“ unnatürlich" },
+ { "id": "mesurer__v", "set": { "ex": { "fr": "Je mesure la table avant de l'acheter.", "de": "Ich messe den Tisch aus, bevor ich ihn kaufe." } }, "reason": "„bevor ich kaufe“ ohne Objekt ist kein gutes Deutsch" },
+ { "id": "polonais__adj", "set": { "ex": { "fr": "Cette ville polonaise est très belle.", "de": "Diese polnische Stadt ist sehr schön." } }, "reason": "Satz zeigte die Sprache (Polnisch), nicht das Adjektiv" },
+ { "id": "comédien__n", "set": { "note": "oft am Theater", "ex": { "fr": "Ce comédien joue au théâtre ce soir.", "de": "Dieser Schauspieler spielt heute Abend im Theater." } }, "reason": "„der Schauspieler“ führt zu „acteur“" },
+ { "id": "motif__n", "set": { "note": "Beweggrund, Anlass" }, "reason": "„der Grund“ führt zu „raison“" },
+ { "id": "angle__n", "set": { "note": "förmlicher; auch: Winkel" }, "reason": "„die Ecke“ führt zu „coin“" },
+ { "id": "célébrer__v", "set": { "note": "feierlich begehen" }, "reason": "„feiern“ führt zu „fêter“" },
+ { "id": "élire__v", "set": { "note": "durch Abstimmung" }, "reason": "„wählen“ führt zu „choisir“" },
+ { "id": "logement__n", "set": { "note": "Wohnraum, Unterkunft" }, "reason": "„die Wohnung“ führt zu „appartement“" },
+ { "id": "diviser__v", "set": { "note": "zerlegen; Mathe: dividieren" }, "reason": "„teilen“ führt zu „partager“" },
+ { "id": "profession__n", "set": { "note": "förmlich, z. B. im Formular" }, "reason": "„der Beruf“ führt zu „métier“" },
+ { "id": "soulier__n", "set": { "note": "veraltet, in Kanada üblich" }, "reason": "„der Schuh“ führt zu „chaussure“" },
+ { "id": "remporter__v", "set": { "note": "einen Sieg, einen Preis" }, "reason": "„gewinnen“ führt zu „gagner“" },
+ { "id": "évolution__n", "set": { "note": "Wandel, Veränderung" }, "reason": "„die Entwicklung“ steht auch bei „développement“ im selben Stapel" },
+ { "id": "développement__n", "set": { "note": "Wachstum, Ausbau" }, "reason": "„die Entwicklung“ steht auch bei „évolution“ im selben Stapel" },
+ { "id": "football__n", "set": { "alt": ["le foot"] }, "reason": "„der Fußball“ führt auch zu „foot“, das ist eine echte Variante" },
+ { "id": "vexer__v", "set": { "ex": { "fr": "Tu as vexé ma sœur.", "de": "Du hast meine Schwester gekränkt." } }, "reason": "Ligatur œ" },
+ { "id": "laboratoire__n", "set": { "ex": { "fr": "Ma sœur travaille dans un laboratoire.", "de": "Meine Schwester arbeitet in einem Labor." } }, "reason": "Ligatur œ" }
+]

@@ -1,0 +1,146 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 12,
+  "title": "Unterwegs gewesen",
+  "grammar": "passé composé mit être",
+  "goal": "Du kannst von einer Reise oder einem Ausflug erzählen: wohin du gefahren bist, wann du angekommen bist und wo du geblieben bist.",
+  "requires": ["a2-01"],
+  "rankLimit": 1220,
+  "newWords": ["auberge__n", "cathédrale__n", "colline__n", "escalier__n", "bistrot__n"],
+  "dialog": {
+    "title": "Zurück aus Lyon",
+    "scene": "Montagmorgen im Treppenhaus. Julie kommt von einem Wochenende in Lyon zurück, ihr Nachbar Paul fragt, wie die Reise war.",
+    "lines": [
+      { "who": "Paul", "fr": "Salut Julie ! Tu es rentrée quand ?", "de": "Hallo Julie! Wann bist du zurückgekommen?" },
+      { "who": "Julie", "fr": "Hier soir. Ma sœur et moi, nous sommes parties trois jours à Lyon.", "de": "Gestern Abend. Meine Schwester und ich sind für drei Tage nach Lyon gefahren." },
+      { "who": "Paul", "fr": "Super ! Vous êtes allées comment ? En train ?", "de": "Super! Wie seid ihr hingefahren? Mit dem Zug?" },
+      { "who": "Julie", "fr": "Oui, mais le train est arrivé avec deux heures de retard !", "de": "Ja, aber der Zug ist mit zwei Stunden Verspätung angekommen!" },
+      { "who": "Paul", "fr": "Pas de chance ! Et vous êtes restées où ?", "de": "So ein Pech! Und wo seid ihr untergekommen?" },
+      { "who": "Julie", "fr": "Dans une auberge de jeunesse, près de la cathédrale. Le premier soir, nous sommes sorties dîner dans un petit bistrot.", "de": "In einer Jugendherberge, in der Nähe der Kathedrale. Am ersten Abend sind wir in einem kleinen Bistro essen gegangen." },
+      { "who": "Paul", "fr": "Et samedi ?", "de": "Und am Samstag?" },
+      { "who": "Julie", "fr": "Nous sommes montées sur la colline de Fourvière par un long escalier. Mais au retour, ma sœur est tombée !", "de": "Wir sind über eine lange Treppe auf den Hügel von Fourvière gestiegen. Aber auf dem Rückweg ist meine Schwester hingefallen!" },
+      { "who": "Paul", "fr": "Elle est tombée dans l'escalier ? C'est grave ?", "de": "Ist sie auf der Treppe hingefallen? Ist es schlimm?" },
+      { "who": "Julie", "fr": "Non, heureusement. Et toi, tu es sorti ce week-end ?", "de": "Nein, zum Glück nicht. Und du, bist du am Wochenende ausgegangen?" },
+      { "who": "Paul", "fr": "Non, je suis resté à la maison. Mais un ami est venu dîner.", "de": "Nein, ich bin zu Hause geblieben. Aber ein Freund ist zum Abendessen gekommen." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Ma sœur et moi, nous sommes parties trois jours à Lyon.", "de": "Meine Schwester und ich sind für drei Tage nach Lyon gefahren.", "mark": ["sommes parties"] },
+      { "fr": "Le train est arrivé avec deux heures de retard.", "de": "Der Zug ist mit zwei Stunden Verspätung angekommen.", "mark": ["est arrivé"] },
+      { "fr": "Mais au retour, ma sœur est tombée !", "de": "Aber auf dem Rückweg ist meine Schwester hingefallen!", "mark": ["est tombée"] },
+      { "fr": "Non, je suis resté à la maison.", "de": "Nein, ich bin zu Hause geblieben.", "mark": ["suis resté"] }
+    ],
+    "question": "Was fällt dir auf? Welches Hilfsverb steht hier statt avoir, und warum enden manche Partizipien auf -e oder -es?",
+    "answer": "Diese Verben bilden das passé composé mit être, ähnlich wie das deutsche ‚ich bin geblieben‘. Dabei richtet sich das Partizip wie ein Adjektiv nach dem Subjekt: Bei einer Frau kommt -e dazu (tombée), bei mehreren Frauen -es (parties), bei mehreren Männern oder einer gemischten Gruppe -s. Bei einem Mann bleibt es ohne Endung (resté)."
+  },
+  "rule": {
+    "id": "a2-passe-compose-etre",
+    "level": "A2",
+    "title": "Passé composé mit être",
+    "summary": "Einige Verben, vor allem Verben der Bewegung wie aller, partir oder rester, bilden das passé composé mit être statt avoir. Das Partizip richtet sich dann wie ein Adjektiv nach dem Subjekt: -e für weiblich, -s für Mehrzahl.",
+    "table": {
+      "head": ["Person", "männlich", "weiblich"],
+      "rows": [
+        ["je", "je suis allé", "je suis allée"],
+        ["tu", "tu es allé", "tu es allée"],
+        ["il / elle", "il est allé", "elle est allée"],
+        ["nous", "nous sommes allés", "nous sommes allées"],
+        ["vous", "vous êtes allé(s)", "vous êtes allée(s)"],
+        ["ils / elles", "ils sont allés", "elles sont allées"]
+      ]
+    },
+    "examples": [
+      { "fr": "Elle est partie à 8 heures.", "de": "Sie ist um 8 Uhr losgefahren." },
+      { "fr": "Nous sommes restés une semaine à la mer.", "de": "Wir sind eine Woche am Meer geblieben." },
+      { "fr": "Mes sœurs sont nées à Lyon.", "de": "Meine Schwestern sind in Lyon geboren." },
+      { "fr": "Tu n'es pas venue à la fête ?", "de": "Bist du nicht zum Fest gekommen? (zu einer Frau)" }
+    ],
+    "notes": [
+      "Mit être: aller/venir, arriver/partir, entrer/sortir, monter/descendre, naître/mourir, rester, tomber und Verwandte wie revenir, rentrer, devenir. Die meisten anderen Verben nehmen avoir.",
+      "Gemischte Gruppen bekommen die männliche Form: Paul et Marie sont partis. Bei vous für eine Person: vous êtes allé (Mann) oder vous êtes allée (Frau).",
+      "Deutsche Falle: Nicht alles, was im Deutschen ‚sein‘ nimmt, nimmt être: j'ai voyagé (ich bin gereist). Und bei avoir bekommt das Partizip keine Endung: elle a mangé."
+    ]
+  },
+  "drills": [
+    { "verb": "être", "tense": "present" },
+    { "verb": "aller", "tense": "passe-compose" },
+    { "verb": "partir", "tense": "passe-compose" },
+    { "verb": "venir", "tense": "passe-compose" },
+    { "verb": "arriver", "tense": "passe-compose" },
+    { "verb": "rester", "tense": "passe-compose" },
+    { "verb": "sortir", "tense": "passe-compose" },
+    { "verb": "tomber", "tense": "passe-compose" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Nous {sommes} allés au marché ce matin.", "options": ["avons", "êtes"], "de": "Wir sind heute Morgen auf den Markt gegangen.", "hint": "aller gehört zu den Verben, die das passé composé mit être bilden.", "explain": "aller bildet das passé composé mit être; zu ‚nous‘ gehört ‚sommes‘." },
+    { "id": "k02", "type": "bank", "fr": "Elle est {partie} en vacances.", "options": ["parti", "partis"], "de": "Sie ist in den Urlaub gefahren.", "hint": "Bei être richtet sich das Partizip nach dem Subjekt.", "explain": "‚elle‘ ist weiblich Singular, also bekommt das Partizip ein -e: partie." },
+    { "id": "k03", "type": "bank", "fr": "Mes amis {sont} arrivés à Paris samedi.", "options": ["ont", "est"], "de": "Meine Freunde sind am Samstag in Paris angekommen.", "hint": "arriver ist ein Verb der Bewegung, und ‚mes amis‘ sind mehrere Personen.", "explain": "arriver bildet das passé composé mit être; zu ‚mes amis‘ (also ‚ils‘) gehört ‚sont‘." },
+    { "id": "c01", "type": "cloze", "fr": "Tu {es} venu à pied ?", "cue": "être", "de": "Bist du zu Fuß gekommen?", "hint": "venir nimmt être; die Form richtet sich nach ‚tu‘.", "explain": "Zu ‚tu‘ gehört ‚es‘: tu es venu." },
+    { "id": "c02", "type": "cloze", "fr": "Ils sont {restés} chez des amis pour les vacances.", "cue": "rester", "de": "Sie sind in den Ferien bei Freunden geblieben.", "hint": "Bei être bekommt das Partizip die Endung, die zum Subjekt passt.", "explain": "‚ils‘ ist Mehrzahl, also bekommt das Partizip ein -s: restés." },
+    { "id": "r01", "type": "recognize", "fr": "Elles sont arrivées hier soir.", "question": "Wer ist angekommen?", "options": ["ein Mann", "eine Frau", "mehrere Männer", "mehrere Frauen"], "correct": 3, "de": "Sie sind gestern Abend angekommen.", "hint": "Achte auf das Pronomen und die Endung des Partizips.", "explain": "‚elles‘ und die Endung -es in ‚arrivées‘ zeigen: mehrere Frauen." },
+    { "id": "c03", "type": "cloze", "fr": "Marie est {née} en 1995.", "cue": "naître", "de": "Marie wurde 1995 geboren.", "hint": "naître hat ein unregelmäßiges Partizip, und Marie ist eine Frau.", "explain": "naître → né; bei einer Frau kommt -e dazu: née." },
+    { "id": "c04", "type": "cloze", "fr": "Mes amies sont {montées} dans le bus.", "cue": "monter", "de": "Meine Freundinnen sind in den Bus eingestiegen.", "hint": "‚mes amies‘ sind mehrere Frauen.", "explain": "Bei être bekommt das Partizip für mehrere Frauen -es: montées." },
+    { "id": "s01", "type": "build", "de": "Mein Bruder ist heute Morgen abgereist.", "answer": "Mon frère est parti ce matin.", "extra": ["a"], "hint": "partir ist ein Verb der Bewegung.", "explain": "partir bildet das passé composé mit être: il est parti, nicht il a parti." },
+    { "id": "t01", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Je pars à 7 heures.", "answers": ["Je suis parti à 7 heures.", "Je suis partie à 7 heures."], "de": "Ich bin um 7 Uhr losgefahren.", "hint": "partir nimmt être. Ob ein Mann oder eine Frau spricht, siehst du nicht, also passen zwei Fassungen.", "explain": "je pars wird zu je suis parti (Mann) oder je suis partie (Frau)." },
+    { "id": "c05", "type": "cloze", "fr": "Paul et Marie {sont} {sortis} ensemble samedi.", "cue": "sortir", "de": "Paul und Marie sind am Samstag zusammen ausgegangen.", "hint": "Ein Mann und eine Frau zusammen: Welche Endung bekommt das Partizip?", "explain": "Bei einer gemischten Gruppe steht die männliche Mehrzahl: ils sont sortis." },
+    { "id": "c06", "type": "cloze", "fr": "Hier, nous {avons} visité un musée et nous {sommes} rentrés à 18 heures.", "cue": "avoir oder être", "de": "Gestern haben wir ein Museum besichtigt und sind um 18 Uhr nach Hause gekommen.", "hint": "Nur eines der beiden Verben ist ein Verb der Bewegung.", "explain": "visiter bildet das passé composé mit avoir (avons visité), rentrer mit être (sommes rentrés)." },
+    { "id": "r02", "type": "recognize", "fr": "Je suis descendue par l'escalier.", "question": "Wer spricht?", "options": ["ein Mann", "eine Frau", "Das kann man nicht wissen."], "correct": 1, "de": "Ich bin die Treppe hinuntergegangen.", "hint": "Bei être verrät das Partizip, ob das Subjekt männlich oder weiblich ist.", "explain": "Das -e in ‚descendue‘ zeigt: Eine Frau spricht." },
+    { "id": "s02", "type": "build", "de": "Wir sind nicht ausgegangen.", "answer": "Nous ne sommes pas sortis.", "extra": ["avons"], "hint": "Die Verneinung umschließt être, das Partizip kommt danach.", "explain": "Die Verneinung steht um ‚sommes‘ herum: nous ne sommes pas sortis." },
+    { "id": "t02", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Elle va à l'école à pied.", "answers": ["Elle est allée à l'école à pied."], "de": "Sie ist zu Fuß zur Schule gegangen.", "hint": "aller nimmt être, und ‚elle‘ ist weiblich.", "explain": "elle va wird zu elle est allée: être plus Partizip mit -e." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Anna", "fr": "Tu es allé où en vacances ?", "de": "Wohin bist du in den Urlaub gefahren?" },
+      { "who": "Marc", "fr": "Je {suis} allé en Bretagne avec ma copine.", "de": "Ich bin mit meiner Freundin in die Bretagne gefahren." },
+      { "who": "Anna", "fr": "Vous êtes partis combien de temps ?", "de": "Wie lange wart ihr weg?" },
+      { "who": "Marc", "fr": "Nous {sommes} {restés} deux semaines.", "de": "Wir sind zwei Wochen geblieben." }
+    ], "hint": "Marc spricht erst über sich, dann über sich und seine Freundin.", "explain": "je suis allé, nous sommes restés: Bei einem Mann und einer Frau steht die männliche Mehrzahl." },
+    { "id": "u01", "type": "translate", "de": "Mein Zug ist um 10 Uhr angekommen.", "answers": ["Mon train est arrivé à 10 heures.", "Mon train est arrivé à dix heures."], "hint": "arriver nimmt être; ‚train‘ ist männlich Singular.", "explain": "mon train est arrivé: Das Partizip bleibt ohne Endung, weil ‚train‘ männlich Singular ist." },
+    { "id": "s03", "type": "build", "de": "Meine Schwester ist gestern Abend nach Hause gekommen.", "answer": "Ma sœur est rentrée hier soir.", "extra": ["rentré"], "hint": "rentrer nimmt être, und ‚ma sœur‘ ist weiblich.", "explain": "Bei être bekommt das Partizip für eine Frau ein -e: rentrée." },
+    { "id": "t03", "type": "transform", "task": "Verneine den Satz.", "from": "Elles sont entrées dans le musée.", "answers": ["Elles ne sont pas entrées dans le musée."], "de": "Sie sind nicht ins Museum hineingegangen.", "hint": "Im passé composé umschließt die Verneinung nur das Hilfsverb.", "explain": "Die Verneinung steht um ‚sont‘ herum: elles ne sont pas entrées." },
+    { "id": "e01", "type": "error", "fr": "Samedi, ma mère est allé au musée.", "wrong": "allé", "fix": "allée", "de": "Am Samstag ist meine Mutter ins Museum gegangen.", "hint": "Bei être richtet sich das Partizip nach dem Subjekt.", "explain": "‚ma mère‘ ist eine Frau, also allée mit -e." },
+    { "id": "u02", "type": "translate", "de": "Sie ist nach Paris gefahren.", "answers": ["Elle est allée à Paris.", "Elle est partie à Paris.", "Elle est partie pour Paris."], "hint": "aller nimmt être; ‚sie ist‘ meint hier eine Frau.", "explain": "elle est allée: Bei einer Frau bekommt das Partizip ein -e." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Qu'est-ce que tu as fait hier ?", "de": "Was hast du gestern gemacht?" },
+      { "who": "Julie", "fr": "Je {suis} sortie avec Paul.", "de": "Ich bin mit Paul ausgegangen." },
+      { "who": "Léa", "fr": "Vous êtes allés où ?", "de": "Wohin seid ihr gegangen?" },
+      { "who": "Julie", "fr": "Au cinéma. Nous {avons} vu un bon film.", "de": "Ins Kino. Wir haben einen guten Film gesehen." }
+    ], "hint": "sortir ist ein Verb der Bewegung, voir nicht.", "explain": "je suis sortie (être), aber nous avons vu (avoir): voir bildet das passé composé mit avoir." },
+    { "id": "t04", "type": "transform", "task": "Ersetze ‚Paul‘ durch ‚Marie‘.", "from": "Paul est arrivé en retard.", "answers": ["Marie est arrivée en retard."], "de": "Marie ist zu spät gekommen.", "hint": "Bei être richtet sich das Partizip nach dem Subjekt.", "explain": "Marie ist eine Frau, also arrivée mit -e." },
+    { "id": "s04", "type": "build", "de": "Die Kinder sind im Garten geblieben.", "answer": "Les enfants sont restés dans le jardin.", "extra": ["ont"], "hint": "rester nimmt être, wie im Deutschen ‚sind geblieben‘.", "explain": "ils sont restés: être plus Partizip mit -s für die Mehrzahl." },
+    { "id": "u03", "type": "translate", "de": "Mein Vater ist mit dem Zug zurückgekommen.", "answers": ["Mon père est rentré en train.", "Mon père est revenu en train."], "hint": "rentrer und revenir nehmen beide être.", "explain": "mon père est rentré (oder revenu): être plus Partizip ohne Endung für einen Mann." },
+    { "id": "e02", "type": "error", "fr": "Nous avons partis très tôt ce matin.", "wrong": "avons", "fix": "sommes", "de": "Wir sind heute Morgen sehr früh losgefahren.", "hint": "Achte auf das Hilfsverb.", "explain": "partir bildet das passé composé mit être: nous sommes partis." },
+    { "id": "u04", "type": "translate", "de": "Paul ist nicht gekommen.", "answers": ["Paul n'est pas venu."], "hint": "venir nimmt être; die Verneinung umschließt das Hilfsverb.", "explain": "Paul n'est pas venu: Die Verneinung steht um ‚est‘, danach kommt das Partizip venu." },
+    { "id": "e03", "type": "error", "fr": "Julie a mangée chez sa mère.", "wrong": "mangée", "fix": "mangé", "de": "Julie hat bei ihrer Mutter gegessen.", "hint": "Nur bei être richtet sich das Partizip nach dem Subjekt.", "explain": "manger bildet das passé composé mit avoir, dann bleibt das Partizip ohne Endung: elle a mangé." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Du warst unterwegs. Schreib einem Freund eine kurze Nachricht über eine Reise oder einen Ausflug: Wohin bist du gefahren, mit wem, wann bist du angekommen, wo bist du geblieben und wann bist du zurückgekommen?",
+    "minWords": 50,
+    "points": [
+      "mindestens vier Verben mit être (aller, partir, arriver, rester …)",
+      "jedes Partizip mit être passt zum Subjekt (allée, partis …)",
+      "mindestens zwei Verben mit avoir (visiter, manger, voir …)",
+      "eine Zeitangabe wie hier, samedi oder la semaine dernière"
+    ],
+    "sample": "Salut Paul ! La semaine dernière, je suis partie à Marseille avec mon frère. Nous sommes allés là-bas en train et nous sommes arrivés le soir. Nous sommes restés quatre jours dans un petit hôtel près du port. Samedi, nous avons visité un musée et nous avons mangé du poisson. Nous sommes rentrés hier. Bises, Julie",
+    "sampleDe": "Hallo Paul! Letzte Woche bin ich mit meinem Bruder nach Marseille gefahren. Wir sind mit dem Zug hingefahren und am Abend angekommen. Wir sind vier Tage in einem kleinen Hotel in der Nähe des Hafens geblieben. Am Samstag haben wir ein Museum besichtigt und Fisch gegessen. Gestern sind wir zurückgekommen. Liebe Grüße, Julie"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Les enfants {sont} entrés dans la cathédrale.", "cue": "avoir oder être", "de": "Die Kinder sind in die Kathedrale hineingegangen.", "hint": "entrer ist ein Verb der Bewegung.", "explain": "entrer bildet das passé composé mit être; zu ‚les enfants‘ (also ‚ils‘) gehört ‚sont‘." },
+    { "id": "b02", "type": "cloze", "fr": "Elle est {descendue} du train à Lyon.", "cue": "descendre", "de": "Sie ist in Lyon aus dem Zug ausgestiegen.", "hint": "descendre bildet das Partizip auf -u, und ‚elle‘ ist weiblich.", "explain": "descendre → descendu; bei einer Frau kommt -e dazu: descendue." },
+    { "id": "b03", "type": "cloze", "fr": "Nous {sommes} {revenus|revenues} de vacances hier.", "cue": "revenir", "de": "Wir sind gestern aus dem Urlaub zurückgekommen.", "hint": "revenir nimmt wie venir être; ‚nous‘ ist Mehrzahl.", "explain": "nous sommes revenus (Männer oder gemischt) oder revenues (nur Frauen)." },
+    { "id": "b04", "type": "recognize", "fr": "Paul et Léa sont partis en Italie.", "question": "Warum endet ‚partis‘ auf -s?", "options": ["Weil zwei Personen gemeint sind.", "Weil Léa eine Frau ist.", "Weil partir immer auf -s endet."], "correct": 0, "de": "Paul und Léa sind nach Italien gefahren.", "hint": "Denk an die Regel für gemischte Gruppen.", "explain": "Bei être richtet sich das Partizip nach dem Subjekt; eine gemischte Gruppe bekommt die männliche Mehrzahl -s." },
+    { "id": "b05", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Ma fille tombe de vélo.", "answers": ["Ma fille est tombée de vélo."], "de": "Meine Tochter ist vom Fahrrad gefallen.", "hint": "tomber nimmt être, und ‚ma fille‘ ist weiblich.", "explain": "elle tombe wird zu elle est tombée: être plus Partizip mit -e." },
+    { "id": "b06", "type": "build", "de": "Meine Großeltern sind nicht gekommen.", "answer": "Mes grands-parents ne sont pas venus.", "extra": ["ont"], "hint": "venir nimmt être; die Verneinung umschließt das Hilfsverb.", "explain": "ils ne sont pas venus: Die Verneinung steht um ‚sont‘, das Partizip bekommt -s für die Mehrzahl." },
+    { "id": "b07", "type": "translate", "de": "Mein Bruder ist in den Zug eingestiegen.", "answers": ["Mon frère est monté dans le train."], "hint": "Einsteigen heißt monter, und monter nimmt être.", "explain": "mon frère est monté: être plus Partizip ohne Endung für einen Mann." },
+    { "id": "b08", "type": "translate", "de": "Ich bin ins Museum gegangen und habe Fotos gemacht.", "answers": ["Je suis allé au musée et j'ai pris des photos.", "Je suis allée au musée et j'ai pris des photos.", "Je suis allé au musée et j'ai fait des photos.", "Je suis allée au musée et j'ai fait des photos."], "hint": "Ein Verb der Bewegung und ein anderes Verb: Sie brauchen verschiedene Hilfsverben.", "explain": "je suis allé(e) mit être, aber j'ai pris des photos mit avoir." },
+    { "id": "b09", "type": "error", "fr": "Mes sœurs sont rentré très tard.", "wrong": "rentré", "fix": "rentrées", "de": "Meine Schwestern sind sehr spät nach Hause gekommen.", "hint": "Bei être richtet sich das Partizip nach dem Subjekt.", "explain": "‚mes sœurs‘ sind mehrere Frauen, also rentrées mit -es." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Marc", "fr": "Tu es partie quand, Léa ?", "de": "Wann bist du losgefahren, Léa?" },
+      { "who": "Léa", "fr": "Mardi. Et je {suis} {rentrée|revenue} hier.", "de": "Am Dienstag. Und ich bin gestern zurückgekommen." },
+      { "who": "Marc", "fr": "Tu as aimé Nice ?", "de": "Hat dir Nizza gefallen?" },
+      { "who": "Léa", "fr": "Oui, j'{ai} adoré la ville !", "de": "Ja, ich fand die Stadt toll!" }
+    ], "hint": "Léa ist eine Frau, und nur eines der Verben ist ein Verb der Bewegung.", "explain": "je suis rentrée oder revenue (être, mit -e für Léa), aber j'ai adoré (avoir)." }
+  ]
+}

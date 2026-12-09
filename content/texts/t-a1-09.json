@@ -1,0 +1,70 @@
+{
+  "id": "t-a1-09",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "Un appartement à Paris",
+  "titleDe": "Eine Wohnung in Paris",
+  "rankLimit": 550,
+  "lines": [
+    { "who": "Monsieur Roche", "fr": "Bonjour, madame ! Voici l'appartement. Entrez, entrez !", "de": "Guten Tag, Madame! Hier ist die Wohnung. Kommen Sie herein!" },
+    { "who": "Sophie", "fr": "Bonjour. Oh… il est petit.", "de": "Guten Tag. Oh … sie ist klein." },
+    { "who": "Monsieur Roche", "fr": "Petit ? Non, il est simple. Et tout est près de vous !", "de": "Klein? Nein, sie ist schlicht. Und alles ist in Ihrer Nähe!" },
+    { "who": "Sophie", "fr": "Et la cuisine, elle est où ?", "de": "Und wo ist die Küche?" },
+    { "who": "Monsieur Roche", "fr": "Ici, derrière cette porte.", "de": "Hier, hinter dieser Tür." },
+    { "who": "Sophie", "fr": "Mais c'est la salle de bain !", "de": "Aber das ist das Badezimmer!" },
+    { "who": "Monsieur Roche", "fr": "Oui, c'est la cuisine et la salle de bain. Deux pièces en une !", "de": "Ja, das ist Küche und Bad. Zwei Räume in einem!" },
+    { "who": "Sophie", "fr": "Je vois… Et ce bruit, c'est quoi ?", "de": "Verstehe … Und was ist das für ein Lärm?" },
+    { "who": "Monsieur Roche", "fr": "C'est le train. Il passe juste derrière le mur. Pour partir en vacances, c'est super !", "de": "Das ist der Zug. Er fährt direkt hinter der Wand vorbei. Um in den Urlaub zu fahren, ist das super!" },
+    { "who": "Sophie", "fr": "Et la fenêtre ? Je ne vois pas de fenêtre.", "de": "Und das Fenster? Ich sehe kein Fenster." },
+    { "who": "Monsieur Roche", "fr": "Il y a une petite fenêtre, là. Avec un peu de chance, vous voyez le ciel !", "de": "Da ist ein kleines Fenster. Mit ein bisschen Glück sehen Sie den Himmel!" },
+    { "who": "Sophie", "fr": "Et le prix ?", "de": "Und der Preis?" },
+    { "who": "Monsieur Roche", "fr": "1 200 euros par mois.", "de": "1.200 Euro im Monat." },
+    { "who": "Sophie", "fr": "1 200 euros ? Pour ça ? C'est impossible !", "de": "1.200 Euro? Dafür? Das ist doch nicht möglich!" },
+    { "who": "Monsieur Roche", "fr": "Madame, c'est Paris ! Et le quartier est magnifique.", "de": "Madame, das ist Paris! Und das Viertel ist großartig." },
+    { "who": "Sophie", "fr": "Bon… Je voudrais réfléchir un peu.", "de": "Gut … Ich würde gern ein bisschen nachdenken." },
+    { "who": "Monsieur Roche", "fr": "Alors réfléchissez vite ! Dix personnes veulent cet appartement.", "de": "Dann denken Sie schnell nach! Zehn Leute wollen diese Wohnung." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Makler zeigt eine kleine, teure Wohnung und lobt alles.",
+        "Eine Frau verkauft ihre Wohnung in Paris.",
+        "Zwei Nachbarn streiten über den Lärm im Haus."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wo ist die Küche?",
+      "options": [
+        "Neben dem Fenster",
+        "Im Badezimmer",
+        "Im Schlafzimmer"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Woher kommt der Lärm?",
+      "options": [
+        "Von den Nachbarn",
+        "Von der Straße",
+        "Von einem Zug direkt hinter der Wand"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was kostet die Wohnung?",
+      "options": [
+        "1.200 Euro im Monat",
+        "200 Euro im Monat",
+        "1.200 Euro in der Woche"
+      ],
+      "correct": 0
+    }
+  ],
+  "gloss": { "euro": "der Euro" }
+}

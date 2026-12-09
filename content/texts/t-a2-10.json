@@ -1,0 +1,72 @@
+{
+  "id": "t-a2-10",
+  "level": "A2",
+  "kind": "story",
+  "title": "La lettre dans le tiroir",
+  "titleDe": "Der Brief in der Schublade",
+  "rankLimit": 1550,
+  "long": true,
+  "lines": [
+    { "fr": "Simone a quatre-vingt-quatre ans, et elle va bientôt quitter sa grande maison pour un petit appartement en ville.", "de": "Simone ist vierundachtzig und wird bald ihr großes Haus verlassen und in eine kleine Wohnung in der Stadt ziehen." },
+    { "fr": "Ce samedi, sa petite-fille Julie est venue l'aider à tout ranger.", "de": "An diesem Samstag ist ihre Enkelin Julie gekommen, um ihr beim Aufräumen zu helfen." },
+    { "fr": "Il y avait des choses partout : des livres, des photos, des vêtements... soixante ans de vie.", "de": "Überall lagen Sachen: Bücher, Fotos, Kleider … sechzig Jahre Leben." },
+    { "fr": "Dans le dernier tiroir d'un vieux bureau, Julie a trouvé un livre. Quand elle l'a ouvert, une lettre est tombée par terre.", "de": "In der untersten Schublade eines alten Schreibtischs fand Julie ein Buch. Als sie es öffnete, fiel ein Brief auf den Boden." },
+    { "fr": "La lettre était encore fermée, et on pouvait lire : « Pour Simone, mai 1961 ».", "de": "Der Brief war noch verschlossen, und darauf stand: „Für Simone, Mai 1961“." },
+    { "fr": "« Grand-mère, qu'est-ce que c'est ? Tu ne l'as jamais ouverte ! »", "de": "„Oma, was ist das? Du hast ihn ja nie aufgemacht!“" },
+    { "fr": "Simone a pris la lettre. Elle l'a regardée longtemps, puis elle a souri.", "de": "Simone nahm den Brief. Sie sah ihn lange an, dann lächelte sie." },
+    { "fr": "« C'est une lettre d'Henri. Ton grand-père. »", "de": "„Das ist ein Brief von Henri. Deinem Großvater.“" },
+    { "fr": "« Grand-père t'a écrit une lettre ? Lui qui ne parle presque jamais ? »", "de": "„Opa hat dir einen Brief geschrieben? Er, der fast nie redet?“" },
+    { "fr": "« Justement. En 1961, il était encore plus timide que maintenant.", "de": "„Eben. 1961 war er noch schüchterner als heute." },
+    { "fr": "Nous nous sommes rencontrés à une fête de village. Il me regardait toute la soirée, mais il ne venait pas me parler.", "de": "Wir haben uns auf einem Dorffest kennengelernt. Er hat mich den ganzen Abend angeschaut, aber er kam nicht, um mit mir zu reden." },
+    { "fr": "À la fin de la fête, il m'a donné cette lettre, et il est parti en courant. »", "de": "Am Ende des Festes hat er mir diesen Brief gegeben und ist weggerannt.“" },
+    { "fr": "Julie a ri. « Et pourquoi tu ne l'as pas lue ? »", "de": "Julie lachte. „Und warum hast du ihn nicht gelesen?“" },
+    { "fr": "« Je l'ai mise dans un livre pour la lire plus tard, tranquillement. Et le soir, je ne savais plus dans quel livre !", "de": "„Ich habe ihn in ein Buch gesteckt, um ihn später in Ruhe zu lesen. Und am Abend wusste ich nicht mehr, in welches Buch!" },
+    { "fr": "Le lendemain, je suis allée chez lui et je lui ai dit : Henri, j'ai perdu ta lettre. Qu'est-ce que tu as écrit ?", "de": "Am nächsten Tag bin ich zu ihm gegangen und habe ihm gesagt: Henri, ich habe deinen Brief verloren. Was hast du geschrieben?" },
+    { "fr": "Il est devenu tout rouge, et il a répondu : ce n'est pas grave, ce n'était pas important.", "de": "Er wurde ganz rot und antwortete: Das macht nichts, es war nicht wichtig." },
+    { "fr": "Un an plus tard, nous étions mariés. »", "de": "Ein Jahr später waren wir verheiratet.“" },
+    { "fr": "« Et tu n'as jamais su ce qu'il y avait dans la lettre ? »", "de": "„Und du hast nie erfahren, was in dem Brief stand?“" },
+    { "fr": "« Jamais. Plus de soixante ans de mariage, et je ne sais toujours pas. »", "de": "„Nie. Mehr als sechzig Jahre Ehe, und ich weiß es immer noch nicht.“" },
+    { "fr": "« On l'ouvre ? » a demandé Julie.", "de": "„Machen wir ihn auf?“, fragte Julie." },
+    { "fr": "Simone a réfléchi un moment. « Non. Attends. »", "de": "Simone überlegte einen Moment. „Nein. Warte.“" },
+    { "fr": "Elle s'est tournée vers le jardin et elle a appelé : « Henri ! Viens ici, s'il te plaît ! »", "de": "Sie drehte sich zum Garten um und rief: „Henri! Komm mal her, bitte!“" },
+    { "fr": "Le grand-père est entré lentement, avec ses lunettes sur le nez.", "de": "Der Großvater kam langsam herein, die Brille auf der Nase." },
+    { "fr": "Simone lui a donné la lettre sans rien dire.", "de": "Simone gab ihm den Brief, ohne etwas zu sagen." },
+    { "fr": "Henri a regardé la lettre, puis sa femme. Et il est devenu tout rouge, comme en 1961.", "de": "Henri sah den Brief an, dann seine Frau. Und er wurde ganz rot, wie 1961." },
+    { "fr": "Il a ouvert la lettre doucement, il l'a lue, et il a commencé à rire.", "de": "Er öffnete den Brief vorsichtig, las ihn und fing an zu lachen." },
+    { "fr": "« Alors ? Qu'est-ce que tu as écrit ? » a demandé Simone.", "de": "„Und? Was hast du geschrieben?“, fragte Simone." },
+    { "fr": "« Une seule question. »", "de": "„Nur eine Frage.“" },
+    { "fr": "Et il a lu à voix haute : « Simone, est-ce que tu veux danser avec moi samedi prochain ? »", "de": "Und er las laut vor: „Simone, willst du nächsten Samstag mit mir tanzen?“" },
+    { "fr": "« C'est tout ? Soixante ans de mystère pour ça ? »", "de": "„Das ist alles? Sechzig Jahre Geheimnis für das?“" },
+    { "fr": "« Oui. Et tu sais, tu n'as jamais répondu. »", "de": "„Ja. Und weißt du, du hast nie geantwortet.“" },
+    { "fr": "Simone a ri, puis elle a pris la main de son mari.", "de": "Simone lachte, dann nahm sie die Hand ihres Mannes." },
+    { "fr": "« Oui, Henri. Je veux bien. »", "de": "„Ja, Henri. Sehr gern.“" },
+    { "fr": "Alors Julie a mis de la musique, et au milieu des boîtes, ses grands-parents ont dansé dans le salon vide.", "de": "Da machte Julie Musik an, und mitten zwischen den Kisten tanzten ihre Großeltern im leeren Wohnzimmer." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Eine Enkelin findet einen alten, ungeöffneten Brief ihres Großvaters an ihre Großmutter.", "Eine Großmutter schreibt ihrer Enkelin einen Brief zum Umzug.", "Ein altes Paar sucht ein Buch, das es vor sechzig Jahren verloren hat."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum hat Simone den Brief nie gelesen?",
+      "options": ["Henri hat ihn ihr nie gegeben.", "Sie hat ihn in ein Buch gesteckt und wusste nicht mehr, in welches.", "Sie wollte ihn nicht lesen, weil sie Henri nicht mochte."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wo haben sich Simone und Henri kennengelernt?",
+      "options": ["In der Schule", "In einem Café in der Stadt", "Auf einem Dorffest"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was steht im Brief?",
+      "options": ["Eine Einladung zum Tanzen", "Ein Heiratsantrag", "Eine Entschuldigung"],
+      "correct": 0
+    }
+  ],
+  "gloss": { "petite-fille": "die Enkelin" }
+}

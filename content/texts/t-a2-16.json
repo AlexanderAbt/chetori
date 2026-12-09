@@ -1,0 +1,52 @@
+{
+  "id": "t-a2-16",
+  "level": "A2",
+  "kind": "info",
+  "title": "L'apéritif à la française",
+  "titleDe": "Der Aperitif auf Französisch",
+  "rankLimit": 1820,
+  "lines": [
+    { "fr": "En France, avant le dîner, on prend souvent l'apéritif, ou plus simplement « l'apéro ».", "de": "In Frankreich nimmt man vor dem Abendessen oft einen Aperitif, oder einfacher gesagt „l'apéro“." },
+    { "fr": "C'est un moment pour boire un verre, manger un peu et surtout discuter.", "de": "Das ist ein Moment, um etwas zu trinken, eine Kleinigkeit zu essen und vor allem zu plaudern." },
+    { "fr": "On boit du vin, une bière, un jus de fruits ou, dans le sud, un pastis avec de l'eau.", "de": "Man trinkt Wein, ein Bier, einen Fruchtsaft oder im Süden einen Pastis mit Wasser." },
+    { "fr": "Sur la table, il y a des olives, du saucisson coupé en morceaux, du fromage ou des légumes crus.", "de": "Auf dem Tisch stehen Oliven, in Stücke geschnittene Hartwurst, Käse oder rohes Gemüse." },
+    { "fr": "Mais attention : il faut bien comprendre l'invitation.", "de": "Aber Vorsicht: Man muss die Einladung richtig verstehen." },
+    { "fr": "Si un ami vous dit : « Viens prendre l'apéro samedi ! », ce n'est pas une invitation à dîner.", "de": "Wenn ein Freund zu Ihnen sagt: „Komm Samstag auf einen Aperitif vorbei!“, ist das keine Einladung zum Abendessen." },
+    { "fr": "Vous restez une heure ou deux, puis vous rentrez manger chez vous.", "de": "Sie bleiben ein, zwei Stunden und gehen dann zum Essen nach Hause." },
+    { "fr": "Mais si on vous dit : « Venez dîner ! », l'apéritif est seulement le début de la soirée.", "de": "Wenn man Ihnen dagegen sagt: „Kommen Sie zum Abendessen!“, ist der Aperitif nur der Anfang des Abends." },
+    { "fr": "Dans ce cas, ne mangez pas trop d'olives : après, il y a encore l'entrée, le plat, le fromage et le dessert !", "de": "In diesem Fall essen Sie nicht zu viele Oliven: Danach kommen noch Vorspeise, Hauptgericht, Käse und Nachtisch!" },
+    { "fr": "Depuis quelques années, on parle aussi de « l'apéro dînatoire ».", "de": "Seit einigen Jahren spricht man auch vom „apéro dînatoire“." },
+    { "fr": "Il n'y a pas de repas après, mais il y a tellement de choses sur la table qu'on n'a plus faim.", "de": "Danach gibt es kein Essen, aber auf dem Tisch steht so viel, dass man keinen Hunger mehr hat." },
+    { "fr": "Les jeunes l'adorent : c'est moins cher qu'un restaurant et plus simple qu'un vrai dîner.", "de": "Die jungen Leute lieben es: Es ist billiger als ein Restaurant und einfacher als ein richtiges Abendessen." },
+    { "fr": "Une dernière chose : si vous apportez une bouteille de vin, ne soyez pas surpris si vos amis la gardent pour une autre occasion.", "de": "Noch eine letzte Sache: Wenn Sie eine Flasche Wein mitbringen, seien Sie nicht überrascht, wenn Ihre Freunde sie für eine andere Gelegenheit aufheben." },
+    { "fr": "Pour les Français, l'apéritif est plus qu'une boisson : c'est une façon de prendre le temps, ensemble.", "de": "Für die Franzosen ist der Aperitif mehr als ein Getränk: Er ist eine Art, sich Zeit zu nehmen, gemeinsam." },
+    { "fr": "À votre santé !", "de": "Auf Ihre Gesundheit!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Um französische Weine und ihre Regionen", "Um den Aperitif und seine Regeln in Frankreich", "Um die Öffnungszeiten französischer Restaurants"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was bedeutet „Viens prendre l'apéro samedi !“?",
+      "options": ["Man bleibt ein, zwei Stunden und isst danach zu Hause.", "Man ist zu einem großen Abendessen eingeladen.", "Man soll eine Flasche Pastis mitbringen."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum sollte man vor einem Abendessen nicht zu viele Oliven essen?",
+      "options": ["Weil Oliven im Süden sehr teuer sind.", "Weil die Gastgeber das unhöflich finden.", "Weil danach noch vier Gänge kommen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert oft mit einer mitgebrachten Flasche Wein?",
+      "options": ["Sie wird sofort zum Aperitif geöffnet.", "Die Gastgeber heben sie für eine andere Gelegenheit auf.", "Man nimmt sie am Ende des Abends wieder mit."],
+      "correct": 1
+    }
+  ],
+  "gloss": { "apéro": "der Aperitif (umgangssprachlich)", "pastis": "der Pastis (Anisschnaps)", "dînatoire": "als Abendessen dienend", "cru": "roh" }
+}

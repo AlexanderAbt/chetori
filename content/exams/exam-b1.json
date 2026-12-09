@@ -1,0 +1,295 @@
+{
+  "id": "exam-b1",
+  "level": "B1",
+  "title": "Probeprüfung B1",
+  "listening": [
+    {
+      "intro": "Sie hören eine Nachricht auf Ihrem Anrufbeantworter. Eine Immobilienagentur ruft wegen einer Wohnungsbesichtigung an.",
+      "lines": [
+        { "who": "Nathalie Garnier", "fr": "Bonjour, ici Nathalie Garnier, de l'agence Immo Rhône. Je vous appelle au sujet de l'appartement de la rue Paul-Bert, que vous deviez visiter jeudi à 18 heures. Malheureusement, la locataire actuelle ne pourra pas être présente ce jour-là, nous devons donc déplacer la visite." },
+        { "who": "Nathalie Garnier", "fr": "Je peux vous proposer samedi matin à 10 heures, ou lundi en fin de journée, vers 18 h 30. Si aucun de ces créneaux ne vous convient, dites-le-moi et nous trouverons une autre solution." },
+        { "who": "Nathalie Garnier", "fr": "Par ailleurs, bonne nouvelle : le propriétaire a accepté de baisser le loyer de 40 euros. Il passerait donc à 860 euros, charges comprises. En revanche, il souhaite que votre dossier soit complet avant la visite. Pensez donc à m'envoyer vos trois dernières fiches de paie et une copie de votre pièce d'identité." },
+        { "who": "Nathalie Garnier", "fr": "Vous pouvez me rappeler au 04 78 52 19 36, du lundi au vendredi, de 9 heures à 17 heures. Merci et bonne journée !" }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi la visite de jeudi ne peut-elle pas avoir lieu ?",
+          "options": ["L'appartement a déjà été loué.", "La locataire actuelle ne sera pas là.", "Mme Garnier sera en congé ce jour-là."],
+          "correct": 1
+        },
+        {
+          "q": "Quels nouveaux rendez-vous Mme Garnier propose-t-elle ?",
+          "options": ["Samedi à 10 h ou lundi vers 18 h 30.", "Jeudi à 18 h ou samedi à 10 h.", "Lundi à 10 h ou samedi vers 18 h 30."],
+          "correct": 0
+        },
+        {
+          "q": "Combien coûtera le loyer ?",
+          "options": ["900 euros, charges comprises.", "860 euros, sans les charges.", "860 euros, charges comprises."],
+          "correct": 2
+        },
+        {
+          "q": "Que faut-il envoyer à Mme Garnier avant la visite ?",
+          "options": ["Une lettre de recommandation de l'ancien propriétaire.", "Trois fiches de paie et une copie de sa pièce d'identité.", "Un relevé bancaire et une attestation d'assurance."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Léa und Karim sind befreundet. Sie sprechen darüber, wie sie zur Hochzeit ihrer Freundin Julie in die Bretagne fahren.",
+      "lines": [
+        { "who": "Léa", "fr": "Karim, tu as déjà réservé ton billet pour le mariage de Julie ?" },
+        { "who": "Karim", "fr": "Pas encore. J'hésite entre le train et le covoiturage. Le train, c'est plus confortable, mais l'aller-retour Paris-Quimper coûte presque 150 euros." },
+        { "who": "Léa", "fr": "Moi, je pensais prendre ma voiture. Si tu viens avec moi, on partage l'essence et le péage. Ça te coûterait 50 euros maximum." },
+        { "who": "Karim", "fr": "C'est gentil ! Mais tu pars quand ? Moi, le vendredi, je ne peux pas quitter le bureau avant 17 heures." },
+        { "who": "Léa", "fr": "Justement, je voulais partir vendredi vers 18 heures, pour ne pas avoir à poser un jour de congé. On arriverait vers minuit." },
+        { "who": "Karim", "fr": "Minuit… c'est tard, mais ça va. Par contre, j'aimerais rentrer assez tôt le dimanche, parce que je commence à 8 heures le lundi." },
+        { "who": "Léa", "fr": "Pas de problème, moi non plus, je n'ai pas envie de rentrer en pleine nuit. On pourrait repartir dimanche après le déjeuner." },
+        { "who": "Karim", "fr": "Parfait. Et pour le cadeau, on se met ensemble ? Julie a fait une liste dans un magasin de décoration." },
+        { "who": "Léa", "fr": "Bonne idée. Je regarde la liste ce soir et je t'envoie deux ou trois propositions par message." }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Karim hésite-t-il à prendre le train ?",
+          "options": ["Le trajet est trop long.", "Il n'y a plus de places le vendredi.", "Le billet coûte assez cher."],
+          "correct": 2
+        },
+        {
+          "q": "Combien le voyage coûterait-il à Karim s'il partait avec Léa ?",
+          "options": ["Rien, car Léa l'invite.", "Environ 75 euros.", "50 euros au maximum."],
+          "correct": 2
+        },
+        {
+          "q": "Quand partiraient-ils ?",
+          "options": ["Vendredi vers 18 heures.", "Vendredi à 17 heures.", "Samedi matin."],
+          "correct": 0
+        },
+        {
+          "q": "Pourquoi Karim veut-il rentrer assez tôt le dimanche ?",
+          "options": ["Il n'aime pas voyager la nuit.", "Il commence à travailler tôt le lundi.", "Il doit déjeuner chez ses parents."],
+          "correct": 1
+        },
+        {
+          "q": "Que va faire Léa ce soir ?",
+          "options": ["Acheter le cadeau dans le magasin de décoration.", "Appeler Julie pour lui demander une idée.", "Envoyer à Karim quelques idées de cadeau."],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Sie hören eine Radioreportage über ein Repair-Café in Villeurbanne bei Lyon.",
+      "lines": [
+        { "who": "Journaliste", "fr": "Ce samedi, comme chaque premier samedi du mois, la salle des fêtes de Villeurbanne s'est transformée en atelier. Bienvenue au Repair Café : ici, on apporte ses objets cassés et on les répare gratuitement, avec l'aide de bénévoles." },
+        { "who": "Journaliste", "fr": "Grille-pain, vélos, ordinateurs, vêtements… On répare presque tout, sauf les gros appareils comme les machines à laver, trop difficiles à transporter. Et attention : les bénévoles ne réparent pas à la place des visiteurs, ils leur montrent comment faire." },
+        { "who": "Marc, bénévole", "fr": "Beaucoup de gens pensent qu'un appareil en panne est bon pour la poubelle. En réalité, dans sept cas sur dix, on arrive à le réparer en moins d'une heure. Souvent, c'est juste un fil débranché ou une petite pièce à changer." },
+        { "who": "Journaliste", "fr": "L'association a été créée il y a quatre ans par trois retraités. Aujourd'hui, elle compte une trentaine de bénévoles, dont beaucoup d'étudiants, et le public est de plus en plus jeune. Sophie, 34 ans, vient pour la deuxième fois." },
+        { "who": "Sophie", "fr": "Bien sûr, j'économise de l'argent. Mais surtout, j'apprends plein de choses et je rencontre des gens du quartier. La dernière fois, je suis repartie avec ma lampe réparée et deux nouvelles amies !" },
+        { "who": "Journaliste", "fr": "Prochain rendez-vous le mois prochain, toujours le premier samedi, de 14 heures à 18 heures. L'entrée est libre, mais chacun peut laisser une petite contribution pour l'achat d'outils." }
+      ],
+      "questions": [
+        {
+          "q": "Qu'est-ce qu'un Repair Café ?",
+          "options": ["Un lieu où des bénévoles aident les gens à réparer leurs objets.", "Un magasin qui vend des objets d'occasion réparés.", "Un café où des techniciens font des réparations payantes."],
+          "correct": 0
+        },
+        {
+          "q": "Quels objets ne peut-on pas apporter au Repair Café ?",
+          "options": ["Les ordinateurs portables.", "Les machines à laver.", "Les vêtements abîmés."],
+          "correct": 1
+        },
+        {
+          "q": "Selon Marc, combien d'appareils en panne arrive-t-on à réparer ?",
+          "options": ["Presque tous.", "Environ trois sur dix.", "Environ sept sur dix."],
+          "correct": 2
+        },
+        {
+          "q": "Pour Sophie, quel est le principal intérêt du Repair Café ?",
+          "options": ["Apprendre des choses et rencontrer des gens.", "Économiser de l'argent sur les réparations.", "Trouver des objets d'occasion pas chers."],
+          "correct": 0
+        },
+        {
+          "q": "Combien faut-il payer pour participer ?",
+          "options": ["Une cotisation annuelle à l'association.", "Rien, mais on peut laisser une contribution.", "Cinq euros par objet réparé."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie hören ein Radiointerview mit Claire Morel, die ihren Beruf gewechselt hat.",
+      "lines": [
+        { "who": "Journaliste", "fr": "Bonjour Claire Morel. Il y a trois ans, vous étiez comptable dans une grande entreprise. Aujourd'hui, vous tenez une boulangerie à Annecy. Qu'est-ce qui vous a poussée à changer de vie ?" },
+        { "who": "Claire Morel", "fr": "Je m'ennuyais au travail, tout simplement. Je passais mes journées devant des tableaux de chiffres et je ne voyais jamais le résultat concret de ce que je faisais. Le week-end, en revanche, je faisais du pain pour toute la famille, et c'était mon moment de bonheur." },
+        { "who": "Journaliste", "fr": "Comment s'est passée la formation ?" },
+        { "who": "Claire Morel", "fr": "J'ai suivi une formation de huit mois, financée en partie par mon ancien employeur. Le plus dur, ce n'était pas la théorie, c'était le rythme : se lever à quatre heures du matin à quarante-deux ans, ça demande un peu d'entraînement !" },
+        { "who": "Journaliste", "fr": "Vous ne regrettez pas votre ancien salaire ?" },
+        { "who": "Claire Morel", "fr": "Je gagne moins qu'avant, c'est vrai, surtout la première année. Mais je dépense moins aussi : je n'ai plus de voiture et j'habite au-dessus de la boutique. Et surtout, je suis fière de ce que je fais." },
+        { "who": "Journaliste", "fr": "Quel conseil donneriez-vous à quelqu'un qui hésite à se lancer ?" },
+        { "who": "Claire Morel", "fr": "Surtout, ne pas tout quitter du jour au lendemain. Si j'avais démissionné sans préparation, j'aurais sans doute échoué. Il faut d'abord tester son projet, par exemple en faisant un stage, et mettre un peu d'argent de côté." }
+      ],
+      "questions": [
+        {
+          "q": "Pourquoi Claire a-t-elle quitté son poste de comptable ?",
+          "options": ["Elle avait perdu son emploi.", "Elle voulait gagner plus d'argent.", "Elle s'ennuyait dans son travail."],
+          "correct": 2
+        },
+        {
+          "q": "Qu'est-ce qui a été le plus difficile pendant sa formation ?",
+          "options": ["Se lever très tôt le matin.", "Comprendre les cours théoriques.", "Payer la formation."],
+          "correct": 0
+        },
+        {
+          "q": "Que dit Claire de sa situation financière ?",
+          "options": ["Elle gagne plus qu'avant grâce à sa boutique.", "Elle gagne moins, mais elle dépense aussi moins.", "Elle a dû vendre sa voiture pour payer ses dettes."],
+          "correct": 1
+        },
+        {
+          "q": "Quel conseil donne-t-elle aux personnes qui hésitent ?",
+          "options": ["Démissionner vite pour ne pas perdre de temps.", "Choisir un métier proche de son ancien métier.", "Tester son projet avant de quitter son emploi."],
+          "correct": 2
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "intro": "Sie wohnen in Lyon und suchen einen Abendkurs. Lesen Sie die vier Angebote eines Vereinshauses und beantworten Sie die Fragen.",
+      "text": "Maison des associations de Lyon 7e – Ateliers pour adultes\n\nA. Photo numérique pour débutants\nLe mardi de 19 h à 21 h, dix séances par trimestre. Pas besoin d'un appareil coûteux : un smartphone suffit. Groupes de huit personnes au maximum. Une sortie photo en ville est organisée le dernier samedi de chaque mois. Tarif : 120 € le trimestre.\n\nB. Cuisine du monde\nLe jeudi de 18 h 30 à 21 h 30. Chaque semaine, un nouveau pays à découvrir. Les ingrédients sont compris dans le prix, et l'on déguste ensemble les plats préparés. Tarif : 25 € la séance, sans engagement. Inscription au plus tard la veille.\n\nC. Théâtre d'improvisation\nLe lundi de 20 h à 22 h. Aucune expérience n'est nécessaire, mais l'inscription vaut pour l'année entière : le groupe présente un spectacle en juin. Idéal pour prendre confiance en soi et apprendre à parler en public. Tarif : 180 € l'année.\n\nD. Couture et retouches\nLe samedi de 10 h à 12 h. Apprenez à réparer et à transformer vos vêtements. Machines à coudre à disposition, apportez seulement vos tissus. Tarif : 15 € la séance ou 130 € la carte de dix séances.",
+      "questions": [
+        {
+          "q": "Laura travaille tous les soirs de la semaine. Quel atelier peut-elle suivre ?",
+          "options": ["L'atelier photo.", "L'atelier cuisine.", "L'atelier couture."],
+          "correct": 2
+        },
+        {
+          "q": "Thomas voyage souvent pour son travail et ne sait jamais à l'avance s'il sera à Lyon. Quel atelier lui convient le mieux ?",
+          "options": ["La cuisine du monde.", "Le théâtre d'improvisation.", "La photo numérique."],
+          "correct": 0
+        },
+        {
+          "q": "Julie est timide et voudrait être plus à l'aise quand elle doit présenter un projet au travail. Quel atelier lui conseillez-vous ?",
+          "options": ["La couture et les retouches.", "Le théâtre d'improvisation.", "La cuisine du monde."],
+          "correct": 1
+        },
+        {
+          "q": "Pour participer à l'atelier photo, il faut…",
+          "options": ["avoir un appareil photo professionnel.", "avoir déjà pratiqué la photo.", "simplement avoir un smartphone."],
+          "correct": 2
+        },
+        {
+          "q": "Qu'est-ce qui est compris dans le prix de l'atelier cuisine ?",
+          "options": ["Un tablier et des ustensiles.", "Les ingrédients.", "Un livre de recettes."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie lesen einen Zeitungsartikel über eine Firma, die die Vier-Tage-Woche eingeführt hat.",
+      "text": "La semaine de quatre jours : une PME nantaise fait le bilan\n\nDepuis un an, les 45 salariés de Gemelec, une entreprise d'installation électrique près de Nantes, ne travaillent plus le vendredi. Ils font toujours 35 heures par semaine, mais réparties sur quatre jours au lieu de cinq. Douze mois après le début de l'expérience, la direction a présenté un premier bilan.\n\nLes résultats sont plutôt encourageants. Les arrêts maladie ont diminué de 30 % et l'entreprise n'a perdu aucun client. « Nous avions peur que les chantiers prennent du retard, explique le directeur, Paul Lemaire. En réalité, les équipes s'organisent mieux et les réunions sont plus courtes. » Autre avantage : l'entreprise, qui avait du mal à recruter, reçoit maintenant beaucoup plus de candidatures.\n\nDu côté des salariés, l'enthousiasme est presque général. Nadia, technicienne et mère de deux enfants, raconte : « Le vendredi, je fais les courses et je vais chez le médecin ou chez le coiffeur. Le week-end, je suis enfin vraiment disponible pour ma famille. » Certains reconnaissent toutefois que des journées de presque neuf heures sont fatigantes, surtout en hiver.\n\nTout le monde n'est pas convaincu. Un économiste interrogé par notre journal estime que ce modèle fonctionne bien dans une petite entreprise, mais qu'il serait plus difficile à appliquer dans les hôpitaux ou les commerces, qui doivent rester ouverts tous les jours. La direction de Gemelec, elle, a décidé de prolonger l'expérience d'au moins deux ans.",
+      "questions": [
+        {
+          "q": "Comment fonctionne la semaine de quatre jours chez Gemelec ?",
+          "options": ["Les salariés font le même nombre d'heures en quatre jours.", "Les salariés travaillent moins pour le même salaire.", "Chaque salarié choisit librement son jour de congé."],
+          "correct": 0
+        },
+        {
+          "q": "Quel résultat la direction a-t-elle constaté ?",
+          "options": ["L'entreprise a perdu quelques clients.", "Les chantiers ont pris du retard.", "Il y a moins d'arrêts maladie."],
+          "correct": 2
+        },
+        {
+          "q": "Qu'est-ce qui a changé pour le recrutement ?",
+          "options": ["L'entreprise a dû augmenter les salaires.", "L'entreprise reçoit plus de candidatures.", "L'entreprise embauche surtout des jeunes."],
+          "correct": 1
+        },
+        {
+          "q": "Que fait Nadia le vendredi ?",
+          "options": ["Elle s'occupe de tâches pratiques.", "Elle travaille de chez elle.", "Elle garde ses enfants toute la journée."],
+          "correct": 0
+        },
+        {
+          "q": "Quel inconvénient certains salariés mentionnent-ils ?",
+          "options": ["Ils gagnent moins qu'avant.", "Les réunions sont devenues trop longues.", "Les journées de travail sont fatigantes."],
+          "correct": 2
+        },
+        {
+          "q": "Que pense l'économiste interrogé par le journal ?",
+          "options": ["Ce modèle devrait devenir obligatoire.", "Ce modèle est difficile à appliquer dans certains secteurs.", "Ce modèle ne marche pas dans les petites entreprises."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie lesen den Blogbeitrag einer Frau aus Bordeaux, die ein Jahr lang nicht im Supermarkt eingekauft hat.",
+      "text": "Un an sans supermarché : mon bilan\n\nIl y a un an, j'ai pris une décision un peu folle : ne plus mettre les pieds au supermarché. J'en avais assez des emballages en plastique et des produits qui viennent de l'autre bout du monde. Je voulais savoir s'il était possible de vivre autrement, même avec un petit budget.\n\nLes premières semaines ont été compliquées. Je ne savais pas où acheter certains produits de base, comme l'huile ou le savon, et je perdais beaucoup de temps. Puis j'ai découvert le marché du quartier, une épicerie en vrac et une AMAP, c'est-à-dire une association grâce à laquelle je reçois chaque semaine un panier de légumes cultivés par un agriculteur de la région.\n\nContrairement à ce que je pensais, je n'ai pas dépensé plus d'argent. Certains produits coûtent plus cher, c'est vrai, mais j'achète beaucoup moins de choses inutiles. Et comme je cuisine davantage, je ne commande presque plus de plats à emporter.\n\nLe plus difficile, c'est l'organisation. Le marché n'a lieu que le mercredi et le samedi matin, et si j'oublie mes bocaux, je ne peux rien acheter à l'épicerie en vrac. Je comprends donc que ce mode de vie ne soit pas possible pour tout le monde, en particulier pour les parents qui travaillent beaucoup.\n\nEst-ce que je vais continuer ? Oui, mais sans être aussi stricte. Si un jour j'ai besoin de quelque chose en urgence, j'irai au supermarché sans culpabiliser.\n\nHélène, 38 ans, Bordeaux",
+      "questions": [
+        {
+          "q": "Pourquoi Hélène a-t-elle arrêté d'aller au supermarché ?",
+          "options": ["Elle voulait dépenser moins d'argent pour ses courses.", "Le supermarché de son quartier venait de fermer.", "Les emballages et les produits venus de loin la gênaient."],
+          "correct": 2
+        },
+        {
+          "q": "Qu'est-ce qu'une AMAP, d'après le texte ?",
+          "options": ["Une association qui fournit les légumes d'un agriculteur local.", "Une épicerie qui vend ses produits sans aucun emballage.", "Un marché de producteurs qui a lieu deux fois par semaine."],
+          "correct": 0
+        },
+        {
+          "q": "Quel effet ce changement a-t-il eu sur son budget ?",
+          "options": ["Elle dépense plus, car les produits locaux sont souvent plus chers.", "Elle ne dépense pas plus, car elle achète moins de choses inutiles.", "Elle dépense moins, car elle ne cuisine presque plus chez elle."],
+          "correct": 1
+        },
+        {
+          "q": "Selon Hélène, quelle est la principale difficulté ?",
+          "options": ["Le prix de certains produits.", "Le manque de choix au marché.", "L'organisation au quotidien."],
+          "correct": 2
+        },
+        {
+          "q": "Que va-t-elle faire à l'avenir ?",
+          "options": ["Continuer, mais de façon moins stricte.", "Retourner au supermarché comme avant.", "Convaincre sa famille de faire comme elle."],
+          "correct": 0
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "task": "Sie lesen in einem französischen Internetforum diese Frage: « Mon entreprise propose de travailler à la maison trois jours par semaine. J'hésite : est-ce vraiment une bonne idée ? Qu'en pensez-vous ? » Schreiben Sie eine Antwort für das Forum (mindestens 160 Wörter). Sagen Sie Ihre Meinung zum Arbeiten von zu Hause, begründen Sie sie mit Beispielen und geben Sie der Person einen Rat.",
+      "minWords": 160,
+      "points": [
+        "Aufgabe erfüllt: Forumsbeitrag, der direkt auf die Frage eingeht, mindestens 160 Wörter",
+        "Eigene Meinung klar ausgedrückt und mit Argumenten und konkreten Beispielen begründet",
+        "Ein Rat an die Person, z. B. mit si + présent oder dem conditionnel (à ta place, je …)",
+        "Zusammenhängender, gegliederter Text mit Verbindungswörtern (d'abord, par contre, donc, enfin)",
+        "Passender Wortschatz zu Arbeit und Alltag, Grammatik und Rechtschreibung weitgehend korrekt"
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "task": "Teil 1 – Gespräch (ohne Vorbereitung): Die Prüferin stellt Ihnen Fragen zu Ihrer Person, zum Beispiel « Parlez-moi de votre travail. » oder « Qu'est-ce que vous aimeriez faire dans cinq ans ? ». Sprechen Sie über Ihre Arbeit oder Ausbildung, Ihre Freizeit, Ihre Erfahrungen und Pläne. Antworten Sie ausführlich und begründen Sie.",
+      "seconds": 150,
+      "points": [
+        "Über sich, Alltag, Erfahrungen und Pläne sprechen",
+        "Ausführlich antworten und Aussagen begründen",
+        "Verständliche Aussprache und flüssiges Sprechen"
+      ]
+    },
+    {
+      "task": "Teil 2 – Rollenspiel (ohne Vorbereitung): Sie haben in einem Geschäft in Lyon eine Jacke gekauft. Zu Hause merken Sie, dass der Reißverschluss kaputt ist. Sie gehen zurück in den Laden. Der Verkäufer möchte die Jacke nur reparieren lassen, Sie möchten Ihr Geld zurück. Erklären Sie das Problem, begründen Sie Ihren Wunsch und suchen Sie gemeinsam eine Lösung.",
+      "seconds": 210,
+      "points": [
+        "Das Problem verständlich erklären und den eigenen Wunsch begründen",
+        "Auf Vorschläge reagieren, verhandeln und höflich widersprechen",
+        "Angemessene Höflichkeitsformen (vouvoiement, Bitte, Entschuldigung)"
+      ]
+    },
+    {
+      "task": "Teil 3 – Meinung zu einem Text (10 Minuten Vorbereitung): Lesen Sie den kurzen Text, stellen Sie das Thema vor und sagen Sie Ihre Meinung dazu. Begründen Sie sie mit Beispielen. Danach stellt die Prüferin Fragen. « De plus en plus de Français passent leurs vacances près de chez eux. Moins cher, moins de stress, moins de pollution : pour beaucoup, plus besoin de prendre l'avion pour changer d'air. »",
+      "seconds": 360,
+      "points": [
+        "Thema des Textes erkennen und kurz vorstellen",
+        "Eigene Meinung klar darstellen und mit Beispielen begründen",
+        "Gedanken logisch verbinden und auf Nachfragen reagieren",
+        "Wortschatz und Grammatik angemessen und weitgehend korrekt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "t-a1-20",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "Au restaurant",
+  "titleDe": "Im Restaurant",
+  "rankLimit": 1100,
+  "lines": [
+    { "who": "Le serveur", "fr": "Bonsoir ! Vous êtes prêts à commander ?", "de": "Guten Abend! Möchten Sie bestellen?" },
+    { "who": "Camille", "fr": "Oui. Pour moi, la soupe de légumes, puis le poisson, s'il vous plaît.", "de": "Ja. Für mich die Gemüsesuppe und danach den Fisch, bitte." },
+    { "who": "Le serveur", "fr": "Très bien. Et pour monsieur ?", "de": "Sehr gut. Und für den Herrn?" },
+    { "who": "Julien", "fr": "Je voudrais le plat du jour, s'il vous plaît.", "de": "Ich hätte gern das Tagesgericht, bitte." },
+    { "who": "Le serveur", "fr": "Je regrette, monsieur, il n'y a plus de plat du jour ce soir.", "de": "Tut mir leid, heute Abend gibt es kein Tagesgericht mehr." },
+    { "who": "Julien", "fr": "Alors… le poisson, comme madame.", "de": "Dann … den Fisch, wie die Dame." },
+    { "who": "Le serveur", "fr": "Désolé, il n'y a plus de poisson non plus. Le dernier est pour madame.", "de": "Tut mir leid, Fisch gibt es auch keinen mehr. Der letzte ist für die Dame." },
+    { "who": "Julien", "fr": "Vraiment ? Qu'est-ce qu'il reste, alors ?", "de": "Wirklich? Was gibt es denn noch?" },
+    { "who": "Le serveur", "fr": "Il reste la soupe… et les desserts. Le gâteau au chocolat est délicieux.", "de": "Es gibt noch die Suppe … und die Desserts. Der Schokoladenkuchen ist köstlich." },
+    { "who": "Julien", "fr": "Bon. Alors une soupe et deux gâteaux au chocolat.", "de": "Na gut. Dann eine Suppe und zwei Schokoladenkuchen." },
+    { "who": "Camille", "fr": "Deux gâteaux ? Tu es sûr ?", "de": "Zwei Kuchen? Bist du sicher?" },
+    { "who": "Julien", "fr": "Oui. Quand je suis triste, je mange du chocolat.", "de": "Ja. Wenn ich traurig bin, esse ich Schokolade." },
+    { "who": "Le serveur", "fr": "Et à boire ?", "de": "Und zu trinken?" },
+    { "who": "Camille", "fr": "Une bouteille d'eau et deux verres de vin rouge, s'il vous plaît.", "de": "Eine Flasche Wasser und zwei Gläser Rotwein, bitte." },
+    { "who": "Julien", "fr": "Non, trois verres. Je suis vraiment très triste.", "de": "Nein, drei Gläser. Ich bin wirklich sehr traurig." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Paar feiert im Restaurant einen Geburtstag.",
+        "Ein Kellner empfiehlt den Fisch des Tages.",
+        "Ein Paar bestellt im Restaurant, aber vieles ist aus."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was bestellt Camille zum Essen?",
+      "options": ["Gemüsesuppe und Fisch", "Das Tagesgericht", "Suppe und Schokoladenkuchen"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum bekommt Julien keinen Fisch?",
+      "options": ["Er mag keinen Fisch.", "Der letzte Fisch ist für Camille.", "Der Fisch ist zu teuer."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was isst Julien, wenn er traurig ist?",
+      "options": ["Suppe", "Fisch", "Schokolade"],
+      "correct": 2
+    }
+  ]
+}

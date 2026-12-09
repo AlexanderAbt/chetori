@@ -1,0 +1,66 @@
+{
+  "id": "t-a1-08",
+  "level": "A1",
+  "kind": "story",
+  "title": "Le numéro",
+  "titleDe": "Die Nummer",
+  "rankLimit": 500,
+  "lines": [
+    { "fr": "Samedi soir, Thomas est à une fête chez des amis.", "de": "Am Samstagabend ist Thomas auf einer Party bei Freunden." },
+    { "fr": "Il rencontre Inès. Ils parlent, ils rient, ils dansent toute la soirée.", "de": "Er lernt Inès kennen. Sie reden, sie lachen, sie tanzen den ganzen Abend." },
+    { "fr": "À la fin, Inès écrit son numéro de téléphone sur la main de Thomas.", "de": "Am Ende schreibt Inès ihre Telefonnummer auf Thomas' Hand." },
+    { "fr": "« Tu m'appelles demain ? » Et elle part.", "de": "„Rufst du mich morgen an?“ Und sie geht." },
+    { "fr": "Dimanche matin, Thomas regarde sa main : il y a seulement neuf chiffres.", "de": "Am Sonntagmorgen schaut Thomas auf seine Hand: Da stehen nur neun Ziffern." },
+    { "fr": "Il manque un chiffre !", "de": "Es fehlt eine Ziffer!" },
+    { "fr": "Thomas ne veut pas perdre Inès. Il essaie avec un 0 à la fin, puis avec un 1, puis avec un 2…", "de": "Thomas will Inès nicht verlieren. Er probiert es mit einer 0 am Ende, dann mit einer 1, dann mit einer 2 …" },
+    { "fr": "Avec le 0, c'est un vieux monsieur. Avec le 1, une dame qui crie.", "de": "Bei der 0 ist es ein alter Herr. Bei der 1 eine Dame, die schreit." },
+    { "fr": "Avec le 7, enfin, une voix qu'il connaît : « Oui ? »", "de": "Bei der 7 endlich eine Stimme, die er kennt: „Ja?“" },
+    { "fr": "« Inès ? C'est Thomas ! Il manque un chiffre dans ton numéro ! »", "de": "„Inès? Hier ist Thomas! In deiner Nummer fehlt eine Ziffer!“" },
+    { "fr": "Inès rit : « Je sais. Je fais toujours ça. »", "de": "Inès lacht: „Ich weiß. Das mache ich immer.“" },
+    { "fr": "« Je cherche un homme qui continue quand c'est difficile. Et toi, tu es le seul qui appelle ! »", "de": "„Ich suche einen Mann, der weitermacht, wenn es schwierig wird. Und du bist der Einzige, der anruft!“" },
+    { "fr": "Le soir, ils dînent ensemble. Cette fois, Inès donne son numéro avec dix chiffres.", "de": "Am Abend essen sie zusammen. Diesmal gibt Inès ihre Nummer mit zehn Ziffern." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Mann verliert sein Telefon auf einer Party.",
+        "Ein Mann ruft viele Nummern an, um eine Frau wiederzufinden.",
+        "Eine Frau sucht einen Mann, den sie im Zug gesehen hat."
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wo schreibt Inès ihre Nummer hin?",
+      "options": [
+        "Auf Thomas' Hand",
+        "Auf einen Zettel",
+        "In Thomas' Telefon"
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum fehlt eine Ziffer?",
+      "options": [
+        "Thomas hat sich die Hand gewaschen.",
+        "Inès hatte keine Zeit mehr.",
+        "Inès macht das immer so, mit Absicht."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert am Sonntagabend?",
+      "options": [
+        "Thomas und Inès essen zusammen zu Abend.",
+        "Thomas geht wieder auf eine Party.",
+        "Inès ruft Thomas an."
+      ],
+      "correct": 0
+    }
+  ],
+  "gloss": { "chiffre": "die Ziffer" }
+}

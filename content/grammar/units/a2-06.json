@@ -1,0 +1,450 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "order": 16,
+  "title": "Sag mir, wo es langgeht",
+  "grammar": "Imperativ",
+  "goal": "Du kannst jemandem den Weg erklären und um etwas bitten: „Tournez à gauche !“, „Viens avec moi !“",
+  "requires": ["a2-03"],
+  "rankLimit": 1500,
+  "newWords": ["pharmacie__n", "boulangerie__n", "fontaine__n", "angle__n", "arrêt__n", "panneau__n", "centre-ville__n"],
+  "dialog": {
+    "title": "Wo ist die Apotheke?",
+    "scene": "Anna ist mit ihrem kleinen Sohn Léo zu Besuch in Lyon. Die beiden suchen eine Apotheke, und Anna fragt einen Herrn auf der Straße nach dem Weg.",
+    "lines": [
+      { "who": "Anna", "fr": "Pardon, monsieur. Nous cherchons une pharmacie.", "de": "Entschuldigung. Wir suchen eine Apotheke." },
+      { "who": "Monsieur", "fr": "Alors, allez tout droit et tournez à gauche à la boulangerie.", "de": "Also, gehen Sie geradeaus und biegen Sie bei der Bäckerei links ab." },
+      { "who": "Anna", "fr": "À gauche à la boulangerie, d'accord.", "de": "Bei der Bäckerei links, in Ordnung." },
+      { "who": "Monsieur", "fr": "Ensuite, traversez la place avec la fontaine. La pharmacie est à l'angle, en face de l'arrêt de bus.", "de": "Dann überqueren Sie den Platz mit dem Brunnen. Die Apotheke ist an der Ecke, gegenüber der Bushaltestelle." },
+      { "who": "Anna", "fr": "C'est loin ?", "de": "Ist es weit?" },
+      { "who": "Monsieur", "fr": "Non, c'est à cinq minutes. Mais dépêchez-vous, elle ferme à midi !", "de": "Nein, das sind fünf Minuten. Aber beeilen Sie sich, sie schließt um zwölf!" },
+      { "who": "Anna", "fr": "Merci beaucoup, monsieur ! Léo, viens ! Donne-moi la main.", "de": "Vielen Dank! Léo, komm! Gib mir die Hand." },
+      { "who": "Léo", "fr": "Maman, regarde le panneau ! Le centre-ville, c'est à droite.", "de": "Mama, schau mal, das Schild! Die Innenstadt ist rechts." },
+      { "who": "Anna", "fr": "Oui, mais la pharmacie est à gauche. Ne t'inquiète pas et suis-moi !", "de": "Ja, aber die Apotheke ist links. Mach dir keine Sorgen und folg mir!" },
+      { "who": "Léo", "fr": "D'accord. Mais ne marchons pas trop vite !", "de": "Okay. Aber lass uns nicht zu schnell gehen!" },
+      { "who": "Anna", "fr": "Bon, allons-y !", "de": "Gut, gehen wir!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Allez tout droit et tournez à gauche à la boulangerie.", "de": "Gehen Sie geradeaus und biegen Sie bei der Bäckerei links ab.", "mark": ["Allez", "tournez"] },
+      { "fr": "Léo, viens ! Donne-moi la main.", "de": "Léo, komm! Gib mir die Hand.", "mark": ["viens", "Donne-moi"] },
+      { "fr": "Mais ne marchons pas trop vite !", "de": "Aber lass uns nicht zu schnell gehen!", "mark": ["ne marchons pas"] },
+      { "fr": "Ne t'inquiète pas et suis-moi !", "de": "Mach dir keine Sorgen und folg mir!", "mark": ["Ne t'inquiète pas", "suis-moi"] }
+    ],
+    "question": "Was fällt dir auf? Wo ist das Subjekt (tu, nous, vous) geblieben, und woran erkennst du, wer gemeint ist?",
+    "answer": "Im Imperativ, der Befehlsform, fällt das Subjekt weg, und das Verb steht vorne. Die Endung zeigt, wer gemeint ist: ‚viens‘ (du), ‚marchons‘ (wir, also ‚lass uns‘), ‚allez‘ (Sie oder ihr). Bejaht hängt ein Pronomen mit Bindestrich hinten an (‚suis-moi‘), verneint bleibt es vorne (‚ne t'inquiète pas‘)."
+  },
+  "rule": {
+    "id": "a2-imperatif",
+    "level": "A2",
+    "title": "Der Imperativ (Befehlsform)",
+    "summary": "Der Imperativ (Befehlsform) ist meist die Präsensform von tu, nous oder vous ohne Subjekt: ‚tu prends‘ → ‚Prends !‘. Bei Verben auf -er und bei ‚aller‘ fällt in der tu-Form das -s weg: ‚Regarde !‘, ‚Va !‘",
+    "table": {
+      "head": ["Infinitiv", "tu", "nous", "vous"],
+      "rows": [
+        ["tourner", "tourne", "tournons", "tournez"],
+        ["prendre", "prends", "prenons", "prenez"],
+        ["finir", "finis", "finissons", "finissez"],
+        ["aller", "va", "allons", "allez"],
+        ["faire", "fais", "faisons", "faites"],
+        ["être", "sois", "soyons", "soyez"],
+        ["avoir", "aie", "ayons", "ayez"],
+        ["se lever", "lève-toi", "levons-nous", "levez-vous"]
+      ]
+    },
+    "examples": [
+      { "fr": "Prenez la première rue à droite.", "de": "Nehmen Sie die erste Straße rechts." },
+      { "fr": "Ne traversez pas ici !", "de": "Gehen Sie hier nicht über die Straße!" },
+      { "fr": "Lève-toi, il est tard !", "de": "Steh auf, es ist spät!" }
+    ],
+    "notes": [
+      "Verneinung: ‚ne‘ vor das Verb, ‚pas‘ dahinter. Das Reflexivpronomen (te, nous, vous wie in ‚se lever‘) bleibt dann vorne: ‚Ne te lève pas !‘",
+      "Bejaht steht das Pronomen mit Bindestrich hinter dem Verb, dabei wird ‚te‘ zu ‚toi‘ und ‚me‘ zu ‚moi‘: ‚Assieds-toi !‘, ‚Dis-moi !‘",
+      "Vor ‚y‘ bekommt ‚va‘ sein -s zurück: ‚Vas-y !‘ (Los!). Höflicher wird jede Aufforderung mit ‚s'il te plaît‘ oder ‚s'il vous plaît‘."
+    ]
+  },
+  "drills": [
+    { "verb": "tourner", "tense": "imperatif" },
+    { "verb": "prendre", "tense": "imperatif" },
+    { "verb": "aller", "tense": "imperatif" },
+    { "verb": "faire", "tense": "imperatif" },
+    { "verb": "être", "tense": "imperatif" },
+    { "verb": "avoir", "tense": "imperatif" },
+    { "verb": "venir", "tense": "imperatif" },
+    { "verb": "dépêcher", "tense": "imperatif" }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Léo, {mange} ta soupe !",
+      "options": ["manges", "mangez"],
+      "de": "Léo, iss deine Suppe!",
+      "hint": "‚ta soupe‘ zeigt, dass Léo geduzt wird.",
+      "explain": "In der tu-Form von -er-Verben fällt im Imperativ das -s weg: ‚mange‘, nicht ‚manges‘."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Madame, {prenez} le métro, c'est plus rapide.",
+      "options": ["prends", "prenons"],
+      "de": "Nehmen Sie die U-Bahn, das ist schneller.",
+      "hint": "Eine fremde Frau spricht man mit ‚vous‘ an.",
+      "explain": "Zu ‚vous‘ gehört ‚prenez‘; ‚prends‘ ist die tu-Form, ‚prenons‘ die nous-Form."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Nous sommes en retard : {dépêchons}-nous !",
+      "options": ["dépêchez", "dépêche"],
+      "de": "Wir sind spät dran: Beeilen wir uns!",
+      "hint": "Der Sprecher ist selbst dabei; das Pronomen nach dem Bindestrich verrät die Person.",
+      "explain": "Zu ‚nous‘ gehört ‚dépêchons-nous‘ (lass uns …); ‚dépêchez‘ passt zu ‚vous‘, ‚dépêche‘ zu ‚toi‘."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Monsieur, {tournez} à droite après le pont.",
+      "cue": "tourner",
+      "de": "Biegen Sie nach der Brücke rechts ab.",
+      "hint": "Einen fremden Herrn siezt man.",
+      "explain": "Zu ‚vous‘ gehört im Imperativ ‚tournez‘, ohne Subjekt davor."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Marie, {prends} ton sac, on part !",
+      "cue": "prendre",
+      "de": "Marie, nimm deine Tasche, wir gehen!",
+      "hint": "‚ton sac‘ zeigt, dass Marie geduzt wird; ‚prendre‘ ist kein Verb auf -er.",
+      "explain": "Die tu-Form von ‚prendre‘ ist ‚prends‘; das -s bleibt, weil es kein -er-Verb ist."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Les enfants, {faites} attention aux voitures !",
+      "cue": "faire",
+      "de": "Kinder, passt auf die Autos auf!",
+      "hint": "Mehrere Kinder spricht man mit ‚vous‘ an, und ‚faire‘ ist unregelmäßig.",
+      "explain": "Die vous-Form von ‚faire‘ ist ‚faites‘, im Präsens wie im Imperativ."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Julie, {va} à la boulangerie, s'il te plaît.",
+      "cue": "aller",
+      "de": "Julie, geh bitte zur Bäckerei.",
+      "hint": "‚s'il te plaît‘ zeigt, dass Julie geduzt wird.",
+      "explain": "Die tu-Form von ‚aller‘ im Imperativ ist ‚va‘, ohne -s."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Descendez au prochain arrêt.",
+      "question": "An wen richtet sich der Satz?",
+      "options": ["an eine Person, die man duzt", "an eine Person, die man siezt, oder an mehrere", "an eine Gruppe, zu der der Sprecher selbst gehört"],
+      "correct": 1,
+      "de": "Steigen Sie an der nächsten Haltestelle aus.",
+      "hint": "Achte auf die Endung des Verbs.",
+      "explain": "Die Endung -ez gehört zu ‚vous‘: Gemeint ist eine Person, die man siezt, oder mehrere Personen."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "{Soyez} à l'heure demain, s'il vous plaît.",
+      "cue": "être",
+      "de": "Seien Sie bitte morgen pünktlich.",
+      "hint": "‚s'il vous plaît‘ zeigt die Person, und ‚être‘ hat eigene Imperativformen.",
+      "explain": "Der Imperativ von ‚être‘ lautet sois, soyons, soyez; zu ‚vous‘ gehört ‚soyez‘."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "N'{aie} pas peur, je suis avec toi.",
+      "cue": "avoir",
+      "de": "Hab keine Angst, ich bin bei dir.",
+      "hint": "‚avec toi‘ zeigt, dass du die Person duzt; ‚avoir‘ hat eigene Imperativformen.",
+      "explain": "Der Imperativ von ‚avoir‘ lautet aie, ayons, ayez; zu ‚tu‘ gehört ‚aie‘."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Ne {te couche} pas trop tard, tu travailles demain.",
+      "cue": "se coucher",
+      "de": "Geh nicht zu spät ins Bett, du arbeitest morgen.",
+      "hint": "In der Verneinung bleibt das Reflexivpronomen vor dem Verb.",
+      "explain": "Verneint heißt es ‚ne te couche pas‘: ‚te‘ bleibt vorne und wird nicht zu ‚toi‘."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Allons au cinéma ce soir !",
+      "question": "Was bedeutet ‚allons‘ hier?",
+      "options": ["Wir gehen (eine Feststellung).", "Lass uns gehen! (ein Vorschlag)", "Geht! (eine Aufforderung an mehrere)"],
+      "correct": 1,
+      "de": "Lass uns heute Abend ins Kino gehen!",
+      "hint": "Vor ‚allons‘ steht kein ‚nous‘.",
+      "explain": "Ohne Subjekt ist ‚allons‘ der Imperativ der nous-Form: ein Vorschlag, ‚lass uns gehen‘."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Geh geradeaus und bieg links ab.",
+      "answer": "Va tout droit et tourne à gauche.",
+      "extra": ["vas", "tournes"],
+      "hint": "Zwei Aufforderungen an eine Person, die du duzt.",
+      "explain": "In der tu-Form fällt bei ‚aller‘ und den -er-Verben das -s weg: ‚va‘, ‚tourne‘."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Überqueren Sie den Platz und nehmen Sie den Bus.",
+      "answer": "Traversez la place et prenez le bus.",
+      "extra": ["prends"],
+      "hint": "Beide Verben stehen in derselben Form.",
+      "explain": "Zu ‚vous‘ gehören ‚traversez‘ und ‚prenez‘; ‚prends‘ ist die tu-Form."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Beeilt euch nicht, wir haben Zeit.",
+      "answer": "Ne vous dépêchez pas, nous avons le temps.",
+      "extra": ["dépêchons"],
+      "hint": "In der Verneinung bleibt das Reflexivpronomen vor dem Verb.",
+      "explain": "Verneint heißt es ‚ne vous dépêchez pas‘: ‚vous‘ steht vor dem Verb, nicht dahinter."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Macht keinen Lärm, das Baby schläft.",
+      "answer": "Ne faites pas de bruit, le bébé dort.",
+      "extra": ["fais"],
+      "hint": "‚Macht‘ richtet sich an mehrere Personen.",
+      "explain": "An mehrere Personen geht die vous-Form: ‚ne faites pas‘; nach der Verneinung steht ‚de bruit‘."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Mach daraus eine Aufforderung (Imperativ).",
+      "from": "Tu fermes la porte.",
+      "answers": ["Ferme la porte."],
+      "de": "Mach die Tür zu!",
+      "hint": "Das Subjekt fällt weg, und ‚fermer‘ ist ein Verb auf -er.",
+      "explain": "Aus ‚tu fermes‘ wird im Imperativ ‚ferme‘: ohne ‚tu‘ und ohne -s."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Verneine die Aufforderung.",
+      "from": "Prends la voiture.",
+      "answers": ["Ne prends pas la voiture."],
+      "de": "Nimm nicht das Auto.",
+      "hint": "Die Verneinung umschließt das Verb.",
+      "explain": "Im Imperativ steht ‚ne‘ vor dem Verb und ‚pas‘ direkt danach: ‚ne prends pas‘."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Sag es zu einer Person, die du duzt.",
+      "from": "Asseyez-vous, s'il vous plaît.",
+      "answers": ["Assieds-toi, s'il te plaît.", "Assois-toi, s'il te plaît."],
+      "de": "Setz dich bitte.",
+      "hint": "Verb, Pronomen und ‚s'il vous plaît‘ ändern sich.",
+      "explain": "Die tu-Form ist ‚assieds-toi‘ (oder ‚assois-toi‘), und aus ‚s'il vous plaît‘ wird ‚s'il te plaît‘."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Mach daraus einen Vorschlag mit ‚nous‘ (Lass uns …).",
+      "from": "Nous prenons un café.",
+      "answers": ["Prenons un café."],
+      "de": "Lass uns einen Kaffee trinken.",
+      "hint": "Für ‚lass uns‘ brauchst du die nous-Form ohne Subjekt.",
+      "explain": "Aus ‚nous prenons‘ wird der Vorschlag ‚prenons‘: Das ‚nous‘ fällt weg."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Touriste", "fr": "Pardon, madame, où est l'arrêt de bus ?", "de": "Entschuldigung, wo ist die Bushaltestelle?" },
+        { "who": "Madame", "fr": "{Traversez} la rue et {tournez} à droite.", "de": "Gehen Sie über die Straße und biegen Sie rechts ab." },
+        { "who": "Touriste", "fr": "Merci ! C'est loin ?", "de": "Danke! Ist es weit?" },
+        { "who": "Madame", "fr": "Non, mais {dépêchez}-vous : le bus arrive !", "de": "Nein, aber beeilen Sie sich: Der Bus kommt gerade!" }
+      ],
+      "hint": "Die Frau siezt den Touristen.",
+      "explain": "Im Imperativ mit ‚vous‘ heißt es ‚traversez‘, ‚tournez‘ und ‚dépêchez-vous‘."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Maman", "fr": "Léo, il est sept heures. {Lève}-toi !", "de": "Léo, es ist sieben Uhr. Steh auf!" },
+        { "who": "Léo", "fr": "Encore cinq minutes, maman…", "de": "Noch fünf Minuten, Mama …" },
+        { "who": "Maman", "fr": "Non ! {Va} à la salle de bain et {habille}-toi.", "de": "Nein! Geh ins Bad und zieh dich an." }
+      ],
+      "hint": "Maman duzt Léo, die reflexiven Verben bekommen ‚-toi‘.",
+      "explain": "In der tu-Form fällt bei -er-Verben und bei ‚aller‘ das -s weg: ‚lève-toi‘, ‚va‘, ‚habille-toi‘."
+    },
+    {
+      "id": "e01",
+      "type": "error",
+      "fr": "Paul, regardes le plan, s'il te plaît.",
+      "wrong": "regardes",
+      "fix": "regarde",
+      "de": "Paul, schau bitte auf den Stadtplan.",
+      "hint": "‚regarder‘ ist ein Verb auf -er, und Paul wird geduzt.",
+      "explain": "Im Imperativ verliert die tu-Form von -er-Verben das -s: ‚regarde‘."
+    },
+    {
+      "id": "e02",
+      "type": "error",
+      "fr": "Ne vas pas au parc, il pleut.",
+      "wrong": "vas",
+      "fix": "va",
+      "de": "Geh nicht in den Park, es regnet.",
+      "hint": "Auch im verneinten Imperativ gilt dieselbe Form wie im bejahten.",
+      "explain": "Der Imperativ von ‚aller‘ in der tu-Form ist ‚va‘ ohne -s, auch verneint: ‚ne va pas‘."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Bieg an der Ecke links ab.",
+      "answers": ["Tourne à gauche au coin.", "Tourne à gauche à l'angle.", "Au coin, tourne à gauche.", "À l'angle, tourne à gauche.", "Tourne à gauche au coin de la rue."],
+      "hint": "Du duzt die Person; ‚Ecke‘ heißt ‚le coin‘ oder ‚l'angle‘.",
+      "explain": "‚tourner‘ ist ein -er-Verb, die tu-Form im Imperativ ist ‚tourne‘ ohne -s."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Sprechen Sie bitte langsamer.",
+      "answers": ["Parlez plus lentement, s'il vous plaît.", "S'il vous plaît, parlez plus lentement.", "Parlez moins vite, s'il vous plaît.", "S'il vous plaît, parlez moins vite."],
+      "hint": "‚Sie‘ verlangt die vous-Form; ‚bitte‘ heißt hier ‚s'il vous plaît‘.",
+      "explain": "Zu ‚vous‘ gehört ‚parlez‘, im Imperativ ohne Subjekt davor."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Lass uns hier auf Paul warten.",
+      "answers": ["Attendons Paul ici."],
+      "hint": "‚Lass uns …‘ ist auf Französisch die nous-Form ohne ‚nous‘; ‚attendre‘ braucht kein ‚auf‘.",
+      "explain": "Der Vorschlag heißt ‚attendons‘: die nous-Form von ‚attendre‘ ohne Subjekt."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Ruf mich heute Abend an!",
+      "answers": ["Appelle-moi ce soir !", "Téléphone-moi ce soir !"],
+      "hint": "Bejaht steht das Pronomen hinter dem Verb, mit Bindestrich.",
+      "explain": "Hinter dem Verb wird ‚me‘ zu ‚moi‘: ‚appelle-moi‘, und die tu-Form hat kein -s."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Eine Freundin besucht dich zum ersten Mal. Schreib ihr eine Nachricht und erkläre ihr den Weg von der Bushaltestelle zu deiner Wohnung. Gib ihr auch ein, zwei Tipps.",
+    "minWords": 40,
+    "points": [
+      "mindestens fünf Verben im Imperativ (tu-Form)",
+      "Richtungen wie tout droit, à gauche, à droite",
+      "mindestens eine verneinte Aufforderung mit ‚ne … pas‘",
+      "ein Orientierungspunkt wie eine Bäckerei, ein Brunnen oder eine Apotheke"
+    ],
+    "sample": "Salut Emma ! Prends le bus 12 et descends à l'arrêt « Fontaine ». Traverse la rue et va tout droit. À la boulangerie, tourne à droite. Mon immeuble est à l'angle, en face de la pharmacie. Sonne à la porte, j'habite en haut. Ne viens pas trop tard, et appelle-moi si tu ne trouves pas. À samedi ! Léa",
+    "sampleDe": "Hallo Emma! Nimm den Bus 12 und steig an der Haltestelle „Fontaine“ aus. Geh über die Straße und dann geradeaus. Bei der Bäckerei biegst du rechts ab. Mein Haus steht an der Ecke, gegenüber der Apotheke. Klingel an der Tür, ich wohne oben. Komm nicht zu spät, und ruf mich an, wenn du es nicht findest. Bis Samstag! Léa"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "Monsieur, {continuez} tout droit, la poste est à gauche.",
+      "cue": "continuer",
+      "de": "Gehen Sie weiter geradeaus, die Post ist links.",
+      "hint": "Einen fremden Herrn siezt man.",
+      "explain": "Zu ‚vous‘ gehört im Imperativ ‚continuez‘."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Hugo, {finis} ton dessert, on part.",
+      "cue": "finir",
+      "de": "Hugo, iss deinen Nachtisch auf, wir gehen.",
+      "hint": "‚ton dessert‘ zeigt, dass Hugo geduzt wird; ‚finir‘ ist kein Verb auf -er.",
+      "explain": "Bei ‚finir‘ bleibt das -s der tu-Form: ‚finis‘."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "{Sois} gentil avec ta sœur !",
+      "cue": "être",
+      "de": "Sei nett zu deiner Schwester!",
+      "hint": "‚ta sœur‘ zeigt, dass du die Person duzt; ‚être‘ hat eigene Imperativformen.",
+      "explain": "Der Imperativ von ‚être‘ in der tu-Form ist ‚sois‘."
+    },
+    {
+      "id": "b04",
+      "type": "cloze",
+      "fr": "Ne {vous inquiétez} pas, madame, le médecin arrive.",
+      "cue": "s'inquiéter",
+      "de": "Machen Sie sich keine Sorgen, der Arzt kommt gleich.",
+      "hint": "In der Verneinung bleibt das Reflexivpronomen vor dem Verb.",
+      "explain": "Verneint heißt es ‚ne vous inquiétez pas‘: ‚vous‘ steht vor dem Verb."
+    },
+    {
+      "id": "b05",
+      "type": "transform",
+      "task": "Mach daraus eine Aufforderung (Imperativ).",
+      "from": "Tu vas à la pharmacie.",
+      "answers": ["Va à la pharmacie."],
+      "de": "Geh zur Apotheke!",
+      "hint": "Das Subjekt fällt weg, und ‚aller‘ verhält sich wie ein -er-Verb.",
+      "explain": "Aus ‚tu vas‘ wird im Imperativ ‚va‘: ohne ‚tu‘ und ohne -s."
+    },
+    {
+      "id": "b06",
+      "type": "transform",
+      "task": "Verneine die Aufforderung.",
+      "from": "Assieds-toi là.",
+      "answers": ["Ne t'assieds pas là.", "Ne t'assois pas là."],
+      "de": "Setz dich nicht dahin.",
+      "hint": "In der Verneinung wandert das Pronomen vor das Verb.",
+      "explain": "Verneint steht das Pronomen vorne und heißt wieder ‚te‘: ‚ne t'assieds pas‘."
+    },
+    {
+      "id": "b07",
+      "type": "translate",
+      "de": "Nehmen Sie den Bus, die Haltestelle ist dort drüben.",
+      "answers": ["Prenez le bus, l'arrêt est là-bas."],
+      "hint": "‚Sie‘ verlangt die vous-Form; ‚die Haltestelle‘ heißt ‚l'arrêt‘.",
+      "explain": "Zu ‚vous‘ gehört ‚prenez‘, im Imperativ ohne Subjekt."
+    },
+    {
+      "id": "b08",
+      "type": "translate",
+      "de": "Lass uns zusammen essen!",
+      "answers": ["Mangeons ensemble !"],
+      "hint": "‚Lass uns …‘ ist die nous-Form ohne ‚nous‘.",
+      "explain": "Der Vorschlag heißt ‚mangeons‘: die nous-Form von ‚manger‘ ohne Subjekt."
+    },
+    {
+      "id": "b09",
+      "type": "recognize",
+      "fr": "Va voir la fontaine, elle est très belle.",
+      "question": "Was für eine Form ist ‚va‘ hier?",
+      "options": ["Imperativ, tu-Form (geh!)", "Präsens, il-Form (er geht)", "Imperativ, vous-Form (gehen Sie!)"],
+      "correct": 0,
+      "de": "Geh den Brunnen anschauen, er ist sehr schön.",
+      "hint": "Vor ‚va‘ steht kein Subjekt.",
+      "explain": "Ohne Subjekt ist ‚va‘ der Imperativ in der tu-Form; die vous-Form wäre ‚allez‘."
+    },
+    {
+      "id": "b10",
+      "type": "error",
+      "fr": "Les enfants, mange vite, on part !",
+      "wrong": "mange",
+      "fix": "mangez",
+      "de": "Kinder, esst schnell, wir gehen!",
+      "hint": "Achte darauf, wie viele Personen angesprochen werden.",
+      "explain": "An mehrere Kinder geht die vous-Form: ‚mangez‘."
+    }
+  ]
+}

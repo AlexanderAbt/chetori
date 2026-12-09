@@ -1,0 +1,54 @@
+{
+  "id": "t-a1-14",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "Un billet pour Bordeaux",
+  "titleDe": "Eine Fahrkarte nach Bordeaux",
+  "rankLimit": 800,
+  "lines": [
+    { "who": "Chloé", "fr": "Bonjour monsieur, je voudrais un billet pour Bordeaux, s'il vous plaît.", "de": "Guten Tag, ich hätte gern eine Fahrkarte nach Bordeaux, bitte." },
+    { "who": "L'employé", "fr": "Pour aujourd'hui ?", "de": "Für heute?" },
+    { "who": "Chloé", "fr": "Oui, pour le prochain train.", "de": "Ja, für den nächsten Zug." },
+    { "who": "L'employé", "fr": "Le prochain part à dix heures, mais il n'y a plus de place.", "de": "Der nächste fährt um zehn, aber es gibt keinen Platz mehr." },
+    { "who": "Chloé", "fr": "Ce n'est pas vrai ! Et après ?", "de": "Das darf nicht wahr sein! Und danach?" },
+    { "who": "L'employé", "fr": "Il y a un train à midi. Il arrive à Bordeaux à quatorze heures.", "de": "Es gibt einen Zug um zwölf. Er kommt um vierzehn Uhr in Bordeaux an." },
+    { "who": "Chloé", "fr": "C'est trop tard ! J'ai un rendez-vous très important à quatorze heures.", "de": "Das ist zu spät! Ich habe um vierzehn Uhr einen sehr wichtigen Termin." },
+    { "who": "L'employé", "fr": "Alors vous pouvez prendre le bus de dix heures dix. Il coûte aussi moins cher.", "de": "Dann können Sie den Bus um zehn Uhr zehn nehmen. Der ist auch billiger." },
+    { "who": "Chloé", "fr": "Et il arrive à quelle heure ?", "de": "Und wann kommt er an?" },
+    { "who": "L'employé", "fr": "À treize heures trente, s'il n'y a pas de problème sur la route.", "de": "Um dreizehn Uhr dreißig, wenn es auf der Straße keine Probleme gibt." },
+    { "who": "Chloé", "fr": "Très bien, je prends le bus. C'est combien ?", "de": "Sehr gut, ich nehme den Bus. Was kostet das?" },
+    { "who": "L'employé", "fr": "Vingt-cinq euros. C'est un rendez-vous de travail ?", "de": "Fünfundzwanzig Euro. Ist das ein beruflicher Termin?" },
+    { "who": "Chloé", "fr": "Non, c'est mon mariage !", "de": "Nein, das ist meine Hochzeit!" },
+    { "who": "L'employé", "fr": "Votre mariage ? Alors bonne chance, madame, et bon voyage !", "de": "Ihre Hochzeit? Dann viel Glück und gute Reise!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Eine Frau beschwert sich über einen verspäteten Zug.",
+        "Ein Mann plant seine Hochzeit in Bordeaux.",
+        "Eine Frau kauft eine Fahrkarte und hat es eilig."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Warum nimmt Chloé nicht den Zug um zehn Uhr?",
+      "options": ["Er ist zu teuer.", "Er ist voll.", "Er fährt nicht nach Bordeaux."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wann kommt der Bus in Bordeaux an?",
+      "options": ["Um 13:30 Uhr", "Um 14 Uhr", "Um 12 Uhr"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist Chloés wichtiger Termin?",
+      "options": ["Ein Vorstellungsgespräch", "Eine Besprechung im Büro", "Ihre eigene Hochzeit"],
+      "correct": 2
+    }
+  ]
+}

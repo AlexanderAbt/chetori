@@ -1,0 +1,2716 @@
+[
+ {
+  "id": "avoir__v",
+  "fr": "avoir",
+  "de": [
+   "haben"
+  ],
+  "ex": {
+   "fr": "J'ai un frère et une sœur.",
+   "de": "Ich habe einen Bruder und eine Schwester."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "aller__v",
+  "fr": "aller",
+  "de": [
+   "gehen",
+   "fahren"
+  ],
+  "ex": {
+   "fr": "Demain, nous allons chez Marie.",
+   "de": "Morgen gehen wir zu Marie."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "faire__v",
+  "fr": "faire",
+  "de": [
+   "machen",
+   "tun"
+  ],
+  "ex": {
+   "fr": "Qu'est-ce que tu fais ce soir ?",
+   "de": "Was machst du heute Abend?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "être__v",
+  "fr": "être",
+  "de": [
+   "sein"
+  ],
+  "ex": {
+   "fr": "Je suis à la maison.",
+   "de": "Ich bin zu Hause."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "pour__prep",
+  "fr": "pour",
+  "de": [
+   "für",
+   "um zu"
+  ],
+  "ex": {
+   "fr": "C'est pour toi, Marie.",
+   "de": "Das ist für dich, Marie."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "dire__v",
+  "fr": "dire",
+  "de": [
+   "sagen"
+  ],
+  "ex": {
+   "fr": "Paul dit qu'il vient demain.",
+   "de": "Paul sagt, dass er morgen kommt."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "pouvoir__v",
+  "fr": "pouvoir",
+  "de": [
+   "können",
+   "dürfen"
+  ],
+  "ex": {
+   "fr": "Je ne peux pas venir demain.",
+   "de": "Ich kann morgen nicht kommen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "vouloir__v",
+  "fr": "vouloir",
+  "de": [
+   "wollen",
+   "möchten"
+  ],
+  "ex": {
+   "fr": "Tu veux manger avec moi ?",
+   "de": "Willst du mit mir essen?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "mais__conj",
+  "fr": "mais",
+  "de": [
+   "aber"
+  ],
+  "ex": {
+   "fr": "Je veux venir, mais je travaille.",
+   "de": "Ich möchte kommen, aber ich arbeite."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "dans__prep",
+  "fr": "dans",
+  "de": [
+   "in"
+  ],
+  "ex": {
+   "fr": "Il y a un homme dans la maison.",
+   "de": "Es ist ein Mann im Haus."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "savoir__v",
+  "fr": "savoir",
+  "de": [
+   "wissen",
+   "können"
+  ],
+  "note": "Fakten, Können",
+  "ex": {
+   "fr": "Je sais où il est.",
+   "de": "Ich weiß, wo er ist."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "bien__adv",
+  "fr": "bien",
+  "de": [
+   "gut",
+   "wohl"
+  ],
+  "ex": {
+   "fr": "Je vais très bien, merci.",
+   "de": "Mir geht es sehr gut, danke."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "voir__v",
+  "fr": "voir",
+  "de": [
+   "sehen"
+  ],
+  "ex": {
+   "fr": "Je vois mon père ici.",
+   "de": "Ich sehe meinen Vater hier."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "plus__adv",
+  "fr": "plus",
+  "de": [
+   "mehr",
+   "nicht mehr"
+  ],
+  "ex": {
+   "fr": "Je veux plus de temps.",
+   "de": "Ich möchte mehr Zeit."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "non__adv",
+  "fr": "non",
+  "de": [
+   "nein"
+  ],
+  "ex": {
+   "fr": "Non, je ne veux pas partir.",
+   "de": "Nein, ich will nicht gehen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "avec__prep",
+  "fr": "avec",
+  "de": [
+   "mit"
+  ],
+  "ex": {
+   "fr": "Je travaille avec mon frère.",
+   "de": "Ich arbeite mit meinem Bruder."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "devoir__v",
+  "fr": "devoir",
+  "de": [
+   "müssen",
+   "schulden"
+  ],
+  "ex": {
+   "fr": "Je dois partir maintenant.",
+   "de": "Ich muss jetzt gehen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "oui__int",
+  "fr": "oui",
+  "de": [
+   "ja"
+  ],
+  "ex": {
+   "fr": "Oui, je veux bien venir.",
+   "de": "Ja, ich komme gern."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "tout__pro",
+  "fr": "tout",
+  "de": [
+   "alles",
+   "ganz"
+  ],
+  "ex": {
+   "fr": "Je sais tout, mon ami.",
+   "de": "Ich weiß alles, mein Freund."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "venir__v",
+  "fr": "venir",
+  "de": [
+   "kommen"
+  ],
+  "ex": {
+   "fr": "Tu viens ce soir ?",
+   "de": "Kommst du heute Abend?"
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "sur__prep",
+  "fr": "sur",
+  "de": [
+   "auf",
+   "über"
+  ],
+  "ex": {
+   "fr": "Le livre est sur la table.",
+   "de": "Das Buch liegt auf dem Tisch."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "ici__adv",
+  "fr": "ici",
+  "de": [
+   "hier"
+  ],
+  "ex": {
+   "fr": "Je suis ici depuis deux jours.",
+   "de": "Ich bin seit zwei Tagen hier."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "comme__conj",
+  "fr": "comme",
+  "de": [
+   "wie",
+   "als"
+  ],
+  "ex": {
+   "fr": "Il travaille comme moi.",
+   "de": "Er arbeitet wie ich."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "où__pro",
+  "fr": "où",
+  "de": [
+   "wo",
+   "wohin"
+  ],
+  "ex": {
+   "fr": "Où est ta mère ?",
+   "de": "Wo ist deine Mutter?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "si__adv",
+  "fr": "si",
+  "de": [
+   "wenn",
+   "ob",
+   "doch"
+  ],
+  "ex": {
+   "fr": "Si tu veux, je viens.",
+   "de": "Wenn du willst, komme ich."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "là__adv",
+  "fr": "là",
+  "de": [
+   "da",
+   "dort"
+  ],
+  "ex": {
+   "fr": "Ton père est là.",
+   "de": "Dein Vater ist da."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "suivre__v",
+  "fr": "suivre",
+  "de": [
+   "folgen"
+  ],
+  "ex": {
+   "fr": "Marie suit son père dans la maison.",
+   "de": "Marie folgt ihrem Vater ins Haus."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "parler__v",
+  "fr": "parler",
+  "de": [
+   "sprechen",
+   "reden"
+  ],
+  "ex": {
+   "fr": "Je parle avec ma mère.",
+   "de": "Ich spreche mit meiner Mutter."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "prendre__v",
+  "fr": "prendre",
+  "de": [
+   "nehmen"
+  ],
+  "ex": {
+   "fr": "Je prends un café le matin.",
+   "de": "Ich nehme morgens einen Kaffee."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "quand__conj",
+  "fr": "quand",
+  "de": [
+   "wann",
+   "als",
+   "wenn"
+  ],
+  "ex": {
+   "fr": "Quand est-ce que tu viens ?",
+   "de": "Wann kommst du?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "alors__adv",
+  "fr": "alors",
+  "de": [
+   "also",
+   "dann"
+  ],
+  "ex": {
+   "fr": "Alors, tu viens avec nous ?",
+   "de": "Also, kommst du mit uns?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "chose__n",
+  "fr": "la chose",
+  "g": "f",
+  "de": [
+   "die Sache",
+   "das Ding"
+  ],
+  "ex": {
+   "fr": "C'est une bonne chose.",
+   "de": "Das ist eine gute Sache."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "par__prep",
+  "fr": "par",
+  "de": [
+   "durch",
+   "von"
+  ],
+  "ex": {
+   "fr": "Il vient par la porte.",
+   "de": "Er kommt durch die Tür."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "croire__v",
+  "fr": "croire",
+  "de": [
+   "glauben"
+  ],
+  "ex": {
+   "fr": "Je crois que Marie est là.",
+   "de": "Ich glaube, dass Marie da ist."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "aimer__v",
+  "fr": "aimer",
+  "de": [
+   "mögen",
+   "lieben"
+  ],
+  "ex": {
+   "fr": "Marie aime son chien.",
+   "de": "Marie mag ihren Hund."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "falloir__v",
+  "fr": "falloir",
+  "de": [
+   "müssen",
+   "nötig sein"
+  ],
+  "note": "nur als il faut: man muss",
+  "ex": {
+   "fr": "Il faut partir maintenant.",
+   "de": "Wir müssen jetzt gehen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "très__adv",
+  "fr": "très",
+  "de": [
+   "sehr"
+  ],
+  "ex": {
+   "fr": "Elle est très petite.",
+   "de": "Sie ist sehr klein."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "bon__adj",
+  "fr": "bon",
+  "fem": "bonne",
+  "de": [
+   "gut"
+  ],
+  "ex": {
+   "fr": "Le café est très bon.",
+   "de": "Der Kaffee ist sehr gut."
+  },
+  "theme": "Eigenschaften",
+  "note": "Adjektiv: ein guter Kaffee"
+ },
+ {
+  "id": "passer__v",
+  "fr": "passer",
+  "de": [
+   "verbringen",
+   "vorbeigehen"
+  ],
+  "ex": {
+   "fr": "Je passe deux jours chez Paul.",
+   "de": "Ich verbringe zwei Tage bei Paul."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "penser__v",
+  "fr": "penser",
+  "de": [
+   "denken"
+  ],
+  "ex": {
+   "fr": "Je pense à mon travail.",
+   "de": "Ich denke an meine Arbeit."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "aussi__adv",
+  "fr": "aussi",
+  "de": [
+   "auch"
+  ],
+  "ex": {
+   "fr": "Moi aussi, je veux venir.",
+   "de": "Ich will auch kommen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "jamais__adv",
+  "fr": "jamais",
+  "de": [
+   "nie",
+   "jemals"
+  ],
+  "ex": {
+   "fr": "Je ne mange jamais le matin.",
+   "de": "Ich esse morgens nie etwas."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "attendre__v",
+  "fr": "attendre",
+  "de": [
+   "warten"
+  ],
+  "ex": {
+   "fr": "J'attends mon frère ici.",
+   "de": "Ich warte hier auf meinen Bruder."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "pourquoi__adv",
+  "fr": "pourquoi",
+  "de": [
+   "warum"
+  ],
+  "ex": {
+   "fr": "Pourquoi tu ne viens pas ?",
+   "de": "Warum kommst du nicht?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "trouver__v",
+  "fr": "trouver",
+  "de": [
+   "finden"
+  ],
+  "ex": {
+   "fr": "Je ne trouve pas mon argent.",
+   "de": "Ich finde mein Geld nicht."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "laisser__v",
+  "fr": "laisser",
+  "de": [
+   "lassen",
+   "verlassen"
+  ],
+  "ex": {
+   "fr": "Laisse-moi parler, s'il te plaît.",
+   "de": "Lass mich bitte sprechen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "arriver__v",
+  "fr": "arriver",
+  "de": [
+   "ankommen",
+   "passieren"
+  ],
+  "ex": {
+   "fr": "Mon père arrive demain.",
+   "de": "Mein Vater kommt morgen an."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "donner__v",
+  "fr": "donner",
+  "de": [
+   "geben"
+  ],
+  "ex": {
+   "fr": "Je donne de l'argent à Marie.",
+   "de": "Ich gebe Marie Geld."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "regarder__v",
+  "fr": "regarder",
+  "de": [
+   "ansehen",
+   "schauen"
+  ],
+  "ex": {
+   "fr": "Je regarde un film avec Paul.",
+   "de": "Ich sehe mit Paul einen Film."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "encore__adv",
+  "fr": "encore",
+  "de": [
+   "noch",
+   "wieder"
+  ],
+  "ex": {
+   "fr": "Je veux encore un café.",
+   "de": "Ich möchte noch einen Kaffee."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "appeler__v",
+  "fr": "appeler",
+  "de": [
+   "rufen",
+   "anrufen"
+  ],
+  "ex": {
+   "fr": "J'appelle ma mère ce soir.",
+   "de": "Ich rufe heute Abend meine Mutter an."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "homme__n",
+  "fr": "l'homme",
+  "g": "m",
+  "de": [
+   "der Mann",
+   "der Mensch"
+  ],
+  "ex": {
+   "fr": "Cet homme est très grand.",
+   "de": "Dieser Mann ist sehr groß."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "partir__v",
+  "fr": "partir",
+  "de": [
+   "abreisen",
+   "weggehen"
+  ],
+  "ex": {
+   "fr": "Mon frère part demain.",
+   "de": "Mein Bruder reist morgen ab."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "petit__adj",
+  "fr": "petit",
+  "fem": "petite",
+  "de": [
+   "klein"
+  ],
+  "ex": {
+   "fr": "J'ai un petit frère.",
+   "de": "Ich habe einen kleinen Bruder."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "toujours__adv",
+  "fr": "toujours",
+  "de": [
+   "immer",
+   "noch immer"
+  ],
+  "ex": {
+   "fr": "Elle parle toujours avec moi.",
+   "de": "Sie spricht immer mit mir."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "jour__n",
+  "fr": "le jour",
+  "g": "m",
+  "de": [
+   "der Tag"
+  ],
+  "ex": {
+   "fr": "Je travaille tous les jours.",
+   "de": "Ich arbeite jeden Tag."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "femme__n",
+  "fr": "la femme",
+  "g": "f",
+  "de": [
+   "die Frau",
+   "die Ehefrau"
+  ],
+  "ex": {
+   "fr": "Cette femme est ma mère.",
+   "de": "Diese Frau ist meine Mutter."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "temps__n",
+  "fr": "le temps",
+  "g": "m",
+  "de": [
+   "die Zeit",
+   "das Wetter"
+  ],
+  "ex": {
+   "fr": "Je n'ai pas le temps.",
+   "de": "Ich habe keine Zeit."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "maintenant__adv",
+  "fr": "maintenant",
+  "de": [
+   "jetzt"
+  ],
+  "ex": {
+   "fr": "Je veux manger maintenant.",
+   "de": "Ich will jetzt essen."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "vie__n",
+  "fr": "la vie",
+  "g": "f",
+  "de": [
+   "das Leben"
+  ],
+  "ex": {
+   "fr": "La vie est belle.",
+   "de": "Das Leben ist schön."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "deux__num",
+  "fr": "deux",
+  "de": [
+   "zwei"
+  ],
+  "ex": {
+   "fr": "Il y a deux femmes ici.",
+   "de": "Hier sind zwei Frauen."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "mettre__v",
+  "fr": "mettre",
+  "de": [
+   "legen",
+   "stellen",
+   "anziehen"
+  ],
+  "ex": {
+   "fr": "Je mets le livre sur la table.",
+   "de": "Ich lege das Buch auf den Tisch."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "rester__v",
+  "fr": "rester",
+  "de": [
+   "bleiben"
+  ],
+  "ex": {
+   "fr": "Je reste à la maison.",
+   "de": "Ich bleibe zu Hause."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "sans__prep",
+  "fr": "sans",
+  "de": [
+   "ohne"
+  ],
+  "ex": {
+   "fr": "Je ne pars pas sans toi.",
+   "de": "Ich gehe nicht ohne dich."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "arrêter__v",
+  "fr": "arrêter",
+  "de": [
+   "aufhören",
+   "anhalten"
+  ],
+  "ex": {
+   "fr": "Arrête de parler, s'il te plaît.",
+   "de": "Hör bitte auf zu reden."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "vraiment__adv",
+  "fr": "vraiment",
+  "de": [
+   "wirklich"
+  ],
+  "ex": {
+   "fr": "Il est vraiment grand.",
+   "de": "Er ist wirklich groß."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "connaître__v",
+  "fr": "connaître",
+  "de": [
+   "kennen"
+  ],
+  "note": "Personen, Orte",
+  "ex": {
+   "fr": "Je connais bien Paris.",
+   "de": "Ich kenne Paris gut."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "sûr__adj",
+  "fr": "sûr",
+  "fem": "sûre",
+  "de": [
+   "sicher"
+  ],
+  "ex": {
+   "fr": "Tu es sûr ?",
+   "de": "Bist du sicher?"
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "quoi__pro",
+  "fr": "quoi",
+  "de": [
+   "was"
+  ],
+  "ex": {
+   "fr": "Tu penses à quoi ?",
+   "de": "Woran denkst du?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "comment__adv",
+  "fr": "comment",
+  "de": [
+   "wie"
+  ],
+  "ex": {
+   "fr": "Comment ça va ?",
+   "de": "Wie geht es dir?"
+  },
+  "theme": "Grundwörter",
+  "note": "Fragewort"
+ },
+ {
+  "id": "mourir__v",
+  "fr": "mourir",
+  "de": [
+   "sterben"
+  ],
+  "ex": {
+   "fr": "Il a peur de mourir.",
+   "de": "Er hat Angst zu sterben."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "demander__v",
+  "fr": "demander",
+  "de": [
+   "fragen",
+   "bitten"
+  ],
+  "ex": {
+   "fr": "Je demande son nom à Marie.",
+   "de": "Ich frage Marie nach ihrem Namen."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "même__adv",
+  "fr": "même",
+  "de": [
+   "sogar"
+  ],
+  "ex": {
+   "fr": "Même mon père est là.",
+   "de": "Sogar mein Vater ist da."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "peut-être__adv",
+  "fr": "peut-être",
+  "de": [
+   "vielleicht"
+  ],
+  "ex": {
+   "fr": "Peut-être que Marie vient demain.",
+   "de": "Vielleicht kommt Marie morgen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "dieu__n",
+  "fr": "le dieu",
+  "g": "m",
+  "de": [
+   "der Gott"
+  ],
+  "ex": {
+   "fr": "Les gens parlent de Dieu.",
+   "de": "Die Leute sprechen von Gott."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "père__n",
+  "fr": "le père",
+  "g": "m",
+  "de": [
+   "der Vater"
+  ],
+  "ex": {
+   "fr": "Mon père travaille ici.",
+   "de": "Mein Vater arbeitet hier."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "comprendre__v",
+  "fr": "comprendre",
+  "de": [
+   "verstehen"
+  ],
+  "ex": {
+   "fr": "Je ne comprends pas la question.",
+   "de": "Ich verstehe die Frage nicht."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "seul__adj",
+  "fr": "seul",
+  "fem": "seule",
+  "de": [
+   "allein",
+   "einzig"
+  ],
+  "ex": {
+   "fr": "Je suis seul à la maison.",
+   "de": "Ich bin allein zu Hause."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "quelque__pro",
+  "fr": "quelque",
+  "de": [
+   "einige",
+   "ein paar"
+  ],
+  "ex": {
+   "fr": "Je reste quelque temps chez Paul.",
+   "de": "Ich bleibe einige Zeit bei Paul."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "sortir__v",
+  "fr": "sortir",
+  "de": [
+   "ausgehen",
+   "hinausgehen"
+  ],
+  "ex": {
+   "fr": "Je sors avec mes amis ce soir.",
+   "de": "Ich gehe heute Abend mit meinen Freunden aus."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "an__n",
+  "fr": "l'an",
+  "g": "m",
+  "de": [
+   "das Jahr"
+  ],
+  "note": "mit Zahl: zwei Jahre",
+  "ex": {
+   "fr": "Ma fille a trois ans.",
+   "de": "Meine Tochter ist drei Jahre alt."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "trop__adv",
+  "fr": "trop",
+  "de": [
+   "zu",
+   "zu viel"
+  ],
+  "ex": {
+   "fr": "Je mange trop.",
+   "de": "Ich esse zu viel."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "chez__prep",
+  "fr": "chez",
+  "de": [
+   "bei",
+   "zu"
+  ],
+  "ex": {
+   "fr": "Je suis chez mon frère.",
+   "de": "Ich bin bei meinem Bruder."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "fille__n",
+  "fr": "la fille",
+  "g": "f",
+  "de": [
+   "das Mädchen",
+   "die Tochter"
+  ],
+  "ex": {
+   "fr": "Ma fille est très petite.",
+   "de": "Meine Tochter ist sehr klein."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "monde__n",
+  "fr": "le monde",
+  "g": "m",
+  "de": [
+   "die Welt",
+   "die Leute"
+  ],
+  "ex": {
+   "fr": "Je veux voir le monde.",
+   "de": "Ich möchte die Welt sehen."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "vrai__adj",
+  "fr": "vrai",
+  "fem": "vraie",
+  "de": [
+   "wahr",
+   "echt"
+  ],
+  "ex": {
+   "fr": "Ce n'est pas vrai !",
+   "de": "Das ist nicht wahr!"
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "autre__adj",
+  "fr": "autre",
+  "de": [
+   "andere"
+  ],
+  "ex": {
+   "fr": "Je veux voir un autre film.",
+   "de": "Ich möchte einen anderen Film sehen."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "besoin__n",
+  "fr": "le besoin",
+  "g": "m",
+  "de": [
+   "das Bedürfnis",
+   "der Bedarf"
+  ],
+  "note": "avoir besoin de: brauchen",
+  "ex": {
+   "fr": "J'ai besoin de ton aide.",
+   "de": "Ich brauche deine Hilfe."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "ami__n",
+  "fr": "l'ami",
+  "g": "m",
+  "fem": "l'amie",
+  "de": [
+   "der Freund"
+  ],
+  "ex": {
+   "fr": "Paul est mon ami.",
+   "de": "Paul ist mein Freund."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "monsieur__n",
+  "fr": "monsieur",
+  "g": "m",
+  "de": [
+   "Herr",
+   "der Herr"
+  ],
+  "ex": {
+   "fr": "Bonjour monsieur, comment allez-vous ?",
+   "de": "Guten Tag, mein Herr, wie geht es Ihnen?"
+  },
+  "theme": "Menschen & Familie",
+  "bare": true,
+  "note": "Anrede"
+ },
+ {
+  "id": "enfant__n",
+  "fr": "l'enfant",
+  "g": "mf",
+  "de": [
+   "das Kind"
+  ],
+  "ex": {
+   "fr": "L'enfant joue dans la rue.",
+   "de": "Das Kind spielt auf der Straße."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "entendre__v",
+  "fr": "entendre",
+  "de": [
+   "hören"
+  ],
+  "ex": {
+   "fr": "J'entends mon père dans la maison.",
+   "de": "Ich höre meinen Vater im Haus."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "voilà__adv",
+  "fr": "voilà",
+  "de": [
+   "da ist",
+   "hier ist"
+  ],
+  "ex": {
+   "fr": "Voilà ton café, Paul.",
+   "de": "Hier ist dein Kaffee, Paul."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "chercher__v",
+  "fr": "chercher",
+  "de": [
+   "suchen"
+  ],
+  "ex": {
+   "fr": "Je cherche ma mère.",
+   "de": "Ich suche meine Mutter."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "heure__n",
+  "fr": "l'heure",
+  "g": "f",
+  "de": [
+   "die Stunde",
+   "die Uhrzeit"
+  ],
+  "note": "Uhrzeit: trois heures = drei Uhr",
+  "ex": {
+   "fr": "Il est trois heures.",
+   "de": "Es ist drei Uhr."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "aider__v",
+  "fr": "aider",
+  "de": [
+   "helfen"
+  ],
+  "ex": {
+   "fr": "Tu peux m'aider, s'il te plaît ?",
+   "de": "Kannst du mir bitte helfen?"
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "mère__n",
+  "fr": "la mère",
+  "g": "f",
+  "de": [
+   "die Mutter"
+  ],
+  "ex": {
+   "fr": "Ma mère travaille à la maison.",
+   "de": "Meine Mutter arbeitet zu Hause."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "déjà__adv",
+  "fr": "déjà",
+  "de": [
+   "schon",
+   "bereits"
+  ],
+  "ex": {
+   "fr": "Tu as déjà mangé ?",
+   "de": "Hast du schon gegessen?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "beau__adj",
+  "fr": "beau",
+  "fem": "belle",
+  "de": [
+   "schön"
+  ],
+  "ex": {
+   "fr": "Il fait beau aujourd'hui.",
+   "de": "Heute ist schönes Wetter."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "essayer__v",
+  "fr": "essayer",
+  "de": [
+   "versuchen"
+  ],
+  "ex": {
+   "fr": "J'essaie de comprendre mon frère.",
+   "de": "Ich versuche, meinen Bruder zu verstehen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "quel__pro",
+  "fr": "quel",
+  "fem": "quelle",
+  "de": [
+   "welcher",
+   "was für ein"
+  ],
+  "ex": {
+   "fr": "Quelle heure est-il ?",
+   "de": "Wie spät ist es?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "juste__adj",
+  "fr": "juste",
+  "de": [
+   "gerecht",
+   "richtig"
+  ],
+  "ex": {
+   "fr": "Ce n'est pas juste !",
+   "de": "Das ist nicht gerecht!"
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "mieux__adv",
+  "fr": "mieux",
+  "de": [
+   "besser"
+  ],
+  "ex": {
+   "fr": "Je vais mieux aujourd'hui.",
+   "de": "Mir geht es heute besser."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "grand__adj",
+  "fr": "grand",
+  "fem": "grande",
+  "de": [
+   "groß"
+  ],
+  "ex": {
+   "fr": "Mon père est très grand.",
+   "de": "Mein Vater ist sehr groß."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "quelqu'un__pro",
+  "fr": "quelqu'un",
+  "de": [
+   "jemand"
+  ],
+  "ex": {
+   "fr": "Il y a quelqu'un à la porte.",
+   "de": "Da ist jemand an der Tür."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "beaucoup__adv",
+  "fr": "beaucoup",
+  "de": [
+   "viel",
+   "sehr"
+  ],
+  "ex": {
+   "fr": "Je travaille beaucoup.",
+   "de": "Ich arbeite viel."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "revenir__v",
+  "fr": "revenir",
+  "de": [
+   "zurückkommen"
+  ],
+  "ex": {
+   "fr": "Je reviens demain.",
+   "de": "Ich komme morgen zurück."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "donc__adv",
+  "fr": "donc",
+  "de": [
+   "also",
+   "deshalb"
+  ],
+  "ex": {
+   "fr": "Il est tard, donc je rentre.",
+   "de": "Es ist spät, also gehe ich nach Hause."
+  },
+  "theme": "Grundwörter",
+  "note": "Folgerung: deshalb"
+ },
+ {
+  "id": "plaire__v",
+  "fr": "plaire",
+  "de": [
+   "gefallen"
+  ],
+  "note": "s'il vous plaît: bitte",
+  "ex": {
+   "fr": "Ce film me plaît beaucoup.",
+   "de": "Dieser Film gefällt mir sehr."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "maison__n",
+  "fr": "la maison",
+  "g": "f",
+  "de": [
+   "das Haus"
+  ],
+  "ex": {
+   "fr": "Nous avons une grande maison.",
+   "de": "Wir haben ein großes Haus."
+  },
+  "theme": "Wohnen & Haushalt"
+ },
+ {
+  "id": "gens__n",
+  "fr": "les gens",
+  "g": "m",
+  "de": [
+   "die Leute"
+  ],
+  "ex": {
+   "fr": "Il y a beaucoup de gens ici.",
+   "de": "Hier sind viele Leute."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "après__prep",
+  "fr": "après",
+  "de": [
+   "nach",
+   "danach"
+  ],
+  "ex": {
+   "fr": "Après le travail, je rentre.",
+   "de": "Nach der Arbeit gehe ich nach Hause."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "nuit__n",
+  "fr": "la nuit",
+  "g": "f",
+  "de": [
+   "die Nacht"
+  ],
+  "ex": {
+   "fr": "Je dors bien la nuit.",
+   "de": "Ich schlafe nachts gut."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "soir__n",
+  "fr": "le soir",
+  "g": "m",
+  "de": [
+   "der Abend"
+  ],
+  "ex": {
+   "fr": "Ce soir, je reste à la maison.",
+   "de": "Heute Abend bleibe ich zu Hause."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "nom__n",
+  "fr": "le nom",
+  "g": "m",
+  "de": [
+   "der Name"
+  ],
+  "ex": {
+   "fr": "Quel est ton nom ?",
+   "de": "Wie ist dein Name?"
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "bonjour__n",
+  "fr": "bonjour",
+  "g": "m",
+  "de": [
+   "guten Tag",
+   "hallo"
+  ],
+  "ex": {
+   "fr": "Bonjour, comment allez-vous ?",
+   "de": "Guten Tag, wie geht es Ihnen?"
+  },
+  "theme": "Kommunikation",
+  "bare": true
+ },
+ {
+  "id": "jouer__v",
+  "fr": "jouer",
+  "de": [
+   "spielen"
+  ],
+  "ex": {
+   "fr": "Les enfants jouent dans la rue.",
+   "de": "Die Kinder spielen auf der Straße."
+  },
+  "theme": "Freizeit & Sport"
+ },
+ {
+  "id": "finir__v",
+  "fr": "finir",
+  "de": [
+   "beenden",
+   "enden"
+  ],
+  "ex": {
+   "fr": "Il finit son café.",
+   "de": "Er trinkt seinen Kaffee aus."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "peur__n",
+  "fr": "la peur",
+  "g": "f",
+  "de": [
+   "die Angst"
+  ],
+  "ex": {
+   "fr": "J'ai peur du chien.",
+   "de": "Ich habe Angst vor dem Hund."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "perdre__v",
+  "fr": "perdre",
+  "de": [
+   "verlieren"
+  ],
+  "ex": {
+   "fr": "Je perds toujours mon argent.",
+   "de": "Ich verliere immer mein Geld."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "maman__n",
+  "fr": "maman",
+  "g": "f",
+  "de": [
+   "Mama"
+  ],
+  "ex": {
+   "fr": "Maman travaille aujourd'hui.",
+   "de": "Mama arbeitet heute."
+  },
+  "theme": "Menschen & Familie",
+  "bare": true
+ },
+ {
+  "id": "sentir__v",
+  "fr": "sentir",
+  "de": [
+   "riechen",
+   "fühlen"
+  ],
+  "ex": {
+   "fr": "Ça sent bon !",
+   "de": "Das riecht gut!"
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "ouais__int",
+  "fr": "ouais",
+  "de": [
+   "ja",
+   "jep"
+  ],
+  "ex": {
+   "fr": "Ouais, je viens avec toi.",
+   "de": "Jep, ich komme mit dir."
+  },
+  "theme": "Kommunikation",
+  "note": "umgangssprachlich"
+ },
+ {
+  "id": "rentrer__v",
+  "fr": "rentrer",
+  "de": [
+   "nach Hause gehen",
+   "zurückkehren"
+  ],
+  "ex": {
+   "fr": "Je rentre à six heures.",
+   "de": "Ich gehe um sechs Uhr nach Hause."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "avant__prep",
+  "fr": "avant",
+  "de": [
+   "vor",
+   "bevor"
+  ],
+  "ex": {
+   "fr": "Je mange avant le travail.",
+   "de": "Ich esse vor der Arbeit."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "problème__n",
+  "fr": "le problème",
+  "g": "m",
+  "de": [
+   "das Problem"
+  ],
+  "ex": {
+   "fr": "J'ai un petit problème.",
+   "de": "Ich habe ein kleines Problem."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "argent__n",
+  "fr": "l'argent",
+  "g": "m",
+  "de": [
+   "das Geld"
+  ],
+  "ex": {
+   "fr": "Je n'ai pas d'argent.",
+   "de": "Ich habe kein Geld."
+  },
+  "theme": "Einkaufen & Geld"
+ },
+ {
+  "id": "vivre__v",
+  "fr": "vivre",
+  "de": [
+   "leben"
+  ],
+  "ex": {
+   "fr": "Nous vivons dans une grande ville.",
+   "de": "Wir leben in einer großen Stadt."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "rendre__v",
+  "fr": "rendre",
+  "de": [
+   "zurückgeben",
+   "machen"
+  ],
+  "ex": {
+   "fr": "Je rends le livre à Paul.",
+   "de": "Ich gebe Paul das Buch zurück."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "tenir__v",
+  "fr": "tenir",
+  "de": [
+   "halten"
+  ],
+  "ex": {
+   "fr": "Je tiens ta main.",
+   "de": "Ich halte deine Hand."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "main__n",
+  "fr": "la main",
+  "g": "f",
+  "de": [
+   "die Hand"
+  ],
+  "ex": {
+   "fr": "Donne-moi la main.",
+   "de": "Gib mir die Hand."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "vite__adv",
+  "fr": "vite",
+  "de": [
+   "schnell"
+  ],
+  "ex": {
+   "fr": "Je marche vite.",
+   "de": "Ich gehe schnell."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "oublier__v",
+  "fr": "oublier",
+  "de": [
+   "vergessen"
+  ],
+  "ex": {
+   "fr": "J'oublie toujours son nom.",
+   "de": "Ich vergesse immer ihren Namen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "air__n",
+  "fr": "l'air",
+  "g": "m",
+  "de": [
+   "die Luft",
+   "das Aussehen"
+  ],
+  "note": "avoir l'air: aussehen",
+  "ex": {
+   "fr": "Il a l'air content.",
+   "de": "Er sieht zufrieden aus."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "depuis__prep",
+  "fr": "depuis",
+  "de": [
+   "seit"
+  ],
+  "ex": {
+   "fr": "Je travaille ici depuis trois ans.",
+   "de": "Ich arbeite seit drei Jahren hier."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "travailler__v",
+  "fr": "travailler",
+  "de": [
+   "arbeiten"
+  ],
+  "ex": {
+   "fr": "Mon père travaille beaucoup.",
+   "de": "Mein Vater arbeitet viel."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "moins__adv",
+  "fr": "moins",
+  "de": [
+   "weniger"
+  ],
+  "ex": {
+   "fr": "Je mange moins le soir.",
+   "de": "Abends esse ich weniger."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "tête__n",
+  "fr": "la tête",
+  "g": "f",
+  "de": [
+   "der Kopf"
+  ],
+  "ex": {
+   "fr": "Il a une grande tête.",
+   "de": "Er hat einen großen Kopf."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "coup__n",
+  "fr": "le coup",
+  "g": "m",
+  "de": [
+   "der Schlag"
+  ],
+  "ex": {
+   "fr": "Il donne un coup à la porte.",
+   "de": "Er schlägt gegen die Tür."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "écouter__v",
+  "fr": "écouter",
+  "de": [
+   "zuhören",
+   "hören"
+  ],
+  "ex": {
+   "fr": "Tu ne m'écoutes jamais !",
+   "de": "Du hörst mir nie zu!"
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "raison__n",
+  "fr": "la raison",
+  "g": "f",
+  "de": [
+   "der Grund",
+   "die Vernunft"
+  ],
+  "note": "avoir raison: recht haben",
+  "ex": {
+   "fr": "Tu as raison, Paul.",
+   "de": "Du hast recht, Paul."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "manger__v",
+  "fr": "manger",
+  "de": [
+   "essen"
+  ],
+  "ex": {
+   "fr": "Qu'est-ce que tu veux manger ?",
+   "de": "Was möchtest du essen?"
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "mort__n",
+  "fr": "la mort",
+  "g": "f",
+  "de": [
+   "der Tod"
+  ],
+  "ex": {
+   "fr": "Je pense à la mort.",
+   "de": "Ich denke an den Tod."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "amour__n",
+  "fr": "l'amour",
+  "g": "m",
+  "de": [
+   "die Liebe"
+  ],
+  "ex": {
+   "fr": "L'amour est important.",
+   "de": "Die Liebe ist wichtig."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "mal__adv",
+  "fr": "mal",
+  "de": [
+   "schlecht",
+   "schlimm"
+  ],
+  "ex": {
+   "fr": "Je dors mal ici.",
+   "de": "Ich schlafe hier schlecht."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "entrer__v",
+  "fr": "entrer",
+  "de": [
+   "eintreten",
+   "hereinkommen"
+  ],
+  "ex": {
+   "fr": "Entre dans la maison, Paul !",
+   "de": "Komm ins Haus, Paul!"
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "devenir__v",
+  "fr": "devenir",
+  "de": [
+   "werden"
+  ],
+  "ex": {
+   "fr": "Mon frère devient grand.",
+   "de": "Mein Bruder wird groß."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "commencer__v",
+  "fr": "commencer",
+  "de": [
+   "anfangen",
+   "beginnen"
+  ],
+  "ex": {
+   "fr": "Le film commence à trois heures.",
+   "de": "Der Film beginnt um drei Uhr."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "moment__n",
+  "fr": "le moment",
+  "g": "m",
+  "de": [
+   "der Moment",
+   "der Augenblick"
+  ],
+  "ex": {
+   "fr": "Un moment, s'il vous plaît.",
+   "de": "Einen Moment, bitte."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "dernier__adj",
+  "fr": "dernier",
+  "fem": "dernière",
+  "de": [
+   "letzter",
+   "vorig"
+  ],
+  "ex": {
+   "fr": "C'est le dernier jour.",
+   "de": "Das ist der letzte Tag."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "voiture__n",
+  "fr": "la voiture",
+  "g": "f",
+  "de": [
+   "das Auto"
+  ],
+  "ex": {
+   "fr": "Ma voiture est petite.",
+   "de": "Mein Auto ist klein."
+  },
+  "theme": "Stadt & Verkehr"
+ },
+ {
+  "id": "demain__adv",
+  "fr": "demain",
+  "de": [
+   "morgen"
+  ],
+  "ex": {
+   "fr": "À demain, mon ami !",
+   "de": "Bis morgen, mein Freund!"
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "tirer__v",
+  "fr": "tirer",
+  "de": [
+   "ziehen",
+   "schießen"
+  ],
+  "ex": {
+   "fr": "Paul tire son frère par la main.",
+   "de": "Paul zieht seinen Bruder an der Hand."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "ouvrir__v",
+  "fr": "ouvrir",
+  "de": [
+   "öffnen",
+   "aufmachen"
+  ],
+  "ex": {
+   "fr": "Tu peux ouvrir la fenêtre ?",
+   "de": "Kannst du das Fenster öffnen?"
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "oeil__n",
+  "fr": "l'œil",
+  "g": "m",
+  "alt": [
+   "l'oeil"
+  ],
+  "de": [
+   "das Auge"
+  ],
+  "ex": {
+   "fr": "Elle a de grands yeux.",
+   "de": "Sie hat große Augen."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "fait__n",
+  "fr": "le fait",
+  "g": "m",
+  "de": [
+   "die Tatsache"
+  ],
+  "ex": {
+   "fr": "C'est un fait important.",
+   "de": "Das ist eine wichtige Tatsache."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "changer__v",
+  "fr": "changer",
+  "de": [
+   "ändern",
+   "wechseln"
+  ],
+  "ex": {
+   "fr": "Tout change vite.",
+   "de": "Alles ändert sich schnell."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "question__n",
+  "fr": "la question",
+  "g": "f",
+  "de": [
+   "die Frage"
+  ],
+  "ex": {
+   "fr": "J'ai une question pour toi.",
+   "de": "Ich habe eine Frage an dich."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "tomber__v",
+  "fr": "tomber",
+  "de": [
+   "fallen",
+   "hinfallen"
+  ],
+  "ex": {
+   "fr": "Marie tombe dans la rue.",
+   "de": "Marie fällt auf der Straße hin."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "assez__adv",
+  "fr": "assez",
+  "de": [
+   "genug",
+   "ziemlich"
+  ],
+  "ex": {
+   "fr": "Je n'ai pas assez d'argent.",
+   "de": "Ich habe nicht genug Geld."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "même__adj",
+  "fr": "même",
+  "de": [
+   "gleich",
+   "selbst"
+  ],
+  "ex": {
+   "fr": "Nous avons le même nom.",
+   "de": "Wir haben denselben Namen."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "excuser__v",
+  "fr": "s'excuser",
+  "de": [
+   "sich entschuldigen"
+  ],
+  "ex": {
+   "fr": "Je m'excuse, Marie.",
+   "de": "Ich entschuldige mich, Marie."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "affaire__n",
+  "fr": "l'affaire",
+  "g": "f",
+  "de": [
+   "die Angelegenheit",
+   "das Geschäft"
+  ],
+  "ex": {
+   "fr": "C'est mon affaire.",
+   "de": "Das ist meine Angelegenheit."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "dormir__v",
+  "fr": "dormir",
+  "de": [
+   "schlafen"
+  ],
+  "ex": {
+   "fr": "Le bébé dort dans la chambre.",
+   "de": "Das Baby schläft im Zimmer."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "combien__adv",
+  "fr": "combien",
+  "de": [
+   "wie viel",
+   "wie viele"
+  ],
+  "ex": {
+   "fr": "Combien ça coûte ?",
+   "de": "Wie viel kostet das?"
+  },
+  "theme": "Einkaufen & Geld"
+ },
+ {
+  "id": "frère__n",
+  "fr": "le frère",
+  "g": "m",
+  "de": [
+   "der Bruder"
+  ],
+  "ex": {
+   "fr": "Mon frère est à Paris.",
+   "de": "Mein Bruder ist in Paris."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "travail__n",
+  "fr": "le travail",
+  "g": "m",
+  "de": [
+   "die Arbeit"
+  ],
+  "ex": {
+   "fr": "J'aime mon travail.",
+   "de": "Ich mag meine Arbeit."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "idée__n",
+  "fr": "l'idée",
+  "g": "f",
+  "de": [
+   "die Idee"
+  ],
+  "ex": {
+   "fr": "C'est une bonne idée !",
+   "de": "Das ist eine gute Idee!"
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "famille__n",
+  "fr": "la famille",
+  "g": "f",
+  "de": [
+   "die Familie"
+  ],
+  "ex": {
+   "fr": "Ma famille est grande.",
+   "de": "Meine Familie ist groß."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "trois__num",
+  "fr": "trois",
+  "de": [
+   "drei"
+  ],
+  "ex": {
+   "fr": "J'ai trois amis ici.",
+   "de": "Ich habe hier drei Freunde."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "tant__adv",
+  "fr": "tant",
+  "de": [
+   "so viel",
+   "so sehr"
+  ],
+  "ex": {
+   "fr": "Il y a tant de monde !",
+   "de": "Es sind so viele Leute da!"
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "merci__n",
+  "fr": "merci",
+  "g": "m",
+  "de": [
+   "danke"
+  ],
+  "ex": {
+   "fr": "Merci beaucoup pour ton aide.",
+   "de": "Vielen Dank für deine Hilfe."
+  },
+  "theme": "Kommunikation",
+  "bare": true
+ },
+ {
+  "id": "ni__conj",
+  "fr": "ni",
+  "de": [
+   "weder",
+   "noch"
+  ],
+  "ex": {
+   "fr": "Je n'ai ni frère ni sœur.",
+   "de": "Ich habe weder Bruder noch Schwester."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "occuper__v",
+  "fr": "s'occuper",
+  "de": [
+   "sich kümmern",
+   "sich beschäftigen"
+  ],
+  "ex": {
+   "fr": "Je m'occupe des enfants.",
+   "de": "Ich kümmere mich um die Kinder."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "entre__prep",
+  "fr": "entre",
+  "de": [
+   "zwischen"
+  ],
+  "ex": {
+   "fr": "Marie est entre Paul et moi.",
+   "de": "Marie ist zwischen Paul und mir."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "marcher__v",
+  "fr": "marcher",
+  "de": [
+   "gehen",
+   "laufen"
+  ],
+  "ex": {
+   "fr": "Nous marchons dans la rue.",
+   "de": "Wir gehen die Straße entlang."
+  },
+  "theme": "Bewegung & Orte",
+  "note": "zu Fuß; auch: funktionieren"
+ },
+ {
+  "id": "chance__n",
+  "fr": "la chance",
+  "g": "f",
+  "de": [
+   "das Glück"
+  ],
+  "ex": {
+   "fr": "Tu as de la chance, Marie.",
+   "de": "Du hast Glück, Marie."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "aujourd'hui__adv",
+  "fr": "aujourd'hui",
+  "de": [
+   "heute"
+  ],
+  "ex": {
+   "fr": "Aujourd'hui, je reste à la maison.",
+   "de": "Heute bleibe ich zu Hause."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "envoyer__v",
+  "fr": "envoyer",
+  "de": [
+   "schicken",
+   "senden"
+  ],
+  "ex": {
+   "fr": "J'envoie de l'argent à ma mère.",
+   "de": "Ich schicke meiner Mutter Geld."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "histoire__n",
+  "fr": "l'histoire",
+  "g": "f",
+  "de": [
+   "die Geschichte"
+  ],
+  "ex": {
+   "fr": "Il raconte une belle histoire.",
+   "de": "Er erzählt eine schöne Geschichte."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "tard__adv",
+  "fr": "tard",
+  "de": [
+   "spät"
+  ],
+  "ex": {
+   "fr": "Il est déjà tard.",
+   "de": "Es ist schon spät."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "apprendre__v",
+  "fr": "apprendre",
+  "de": [
+   "lernen"
+  ],
+  "ex": {
+   "fr": "Les enfants apprennent vite.",
+   "de": "Die Kinder lernen schnell."
+  },
+  "theme": "Schule & Lernen"
+ },
+ {
+  "id": "minute__n",
+  "fr": "la minute",
+  "g": "f",
+  "de": [
+   "die Minute"
+  ],
+  "ex": {
+   "fr": "Attends une minute, s'il te plaît.",
+   "de": "Warte bitte eine Minute."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "boire__v",
+  "fr": "boire",
+  "de": [
+   "trinken"
+  ],
+  "ex": {
+   "fr": "Je bois de l'eau.",
+   "de": "Ich trinke Wasser."
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "garder__v",
+  "fr": "garder",
+  "de": [
+   "behalten",
+   "aufbewahren"
+  ],
+  "ex": {
+   "fr": "Je garde ton livre.",
+   "de": "Ich behalte dein Buch."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "type__n",
+  "fr": "le type",
+  "g": "m",
+  "de": [
+   "der Typ",
+   "die Art"
+  ],
+  "ex": {
+   "fr": "Ce type est très gentil.",
+   "de": "Dieser Typ ist sehr nett."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "porte__n",
+  "fr": "la porte",
+  "g": "f",
+  "de": [
+   "die Tür"
+  ],
+  "ex": {
+   "fr": "Ferme la porte, s'il te plaît.",
+   "de": "Mach bitte die Tür zu."
+  },
+  "theme": "Wohnen & Haushalt"
+ },
+ {
+  "id": "montrer__v",
+  "fr": "montrer",
+  "de": [
+   "zeigen"
+  ],
+  "ex": {
+   "fr": "Montre-moi ta maison, Marie.",
+   "de": "Zeig mir dein Haus, Marie."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "mal__n",
+  "fr": "le mal",
+  "g": "m",
+  "de": [
+   "der Schmerz",
+   "das Übel"
+  ],
+  "note": "avoir mal à: Schmerzen haben",
+  "ex": {
+   "fr": "Il a mal au pied.",
+   "de": "Sein Fuß tut weh."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "mec__n",
+  "fr": "le mec",
+  "g": "m",
+  "de": [
+   "der Kerl",
+   "der Typ"
+  ],
+  "ex": {
+   "fr": "Ce mec est mon ami.",
+   "de": "Dieser Kerl ist mein Freund."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "asseoir__v",
+  "fr": "s'asseoir",
+  "de": [
+   "sich setzen"
+  ],
+  "ex": {
+   "fr": "Marie, assieds-toi ici, s'il te plaît.",
+   "de": "Marie, setz dich bitte hierher."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "fou__adj",
+  "fr": "fou",
+  "fem": "folle",
+  "de": [
+   "verrückt"
+  ],
+  "ex": {
+   "fr": "Tu es fou, mon ami !",
+   "de": "Du bist verrückt, mein Freund!"
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "porter__v",
+  "fr": "porter",
+  "de": [
+   "tragen"
+  ],
+  "ex": {
+   "fr": "Il porte un sac.",
+   "de": "Er trägt eine Tasche."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "année__n",
+  "fr": "l'année",
+  "g": "f",
+  "de": [
+   "das Jahr"
+  ],
+  "note": "Dauer, Verlauf",
+  "ex": {
+   "fr": "Cette année, nous partons ensemble.",
+   "de": "Dieses Jahr verreisen wir zusammen."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "sous__prep",
+  "fr": "sous",
+  "de": [
+   "unter"
+  ],
+  "ex": {
+   "fr": "Le chat est sous la table.",
+   "de": "Die Katze ist unter dem Tisch."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "souvenir__v",
+  "fr": "se souvenir",
+  "de": [
+   "sich erinnern"
+  ],
+  "ex": {
+   "fr": "Je me souviens de ton nom.",
+   "de": "Ich erinnere mich an deinen Namen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "prêt__adj",
+  "fr": "prêt",
+  "fem": "prête",
+  "de": [
+   "bereit",
+   "fertig"
+  ],
+  "ex": {
+   "fr": "Tu es prêt à partir ?",
+   "de": "Bist du bereit zu gehen?"
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "contre__prep",
+  "fr": "contre",
+  "de": [
+   "gegen"
+  ],
+  "ex": {
+   "fr": "Je suis contre cette idée.",
+   "de": "Ich bin gegen diese Idee."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "prier__v",
+  "fr": "prier",
+  "de": [
+   "bitten",
+   "beten"
+  ],
+  "ex": {
+   "fr": "Reste ici, je t'en prie.",
+   "de": "Bleib hier, ich bitte dich."
+  },
+  "theme": "Kommunikation",
+  "note": "förmlich; auch: beten"
+ },
+ {
+  "id": "pendant__prep",
+  "fr": "pendant",
+  "de": [
+   "während"
+  ],
+  "ex": {
+   "fr": "Je dors pendant le film.",
+   "de": "Ich schlafe während des Films."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "servir__v",
+  "fr": "servir",
+  "de": [
+   "servieren",
+   "dienen"
+  ],
+  "ex": {
+   "fr": "Maman sert le café.",
+   "de": "Mama serviert den Kaffee."
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "madame__n",
+  "fr": "madame",
+  "g": "f",
+  "de": [
+   "Frau",
+   "die Dame"
+  ],
+  "ex": {
+   "fr": "Madame Dupont est ici.",
+   "de": "Frau Dupont ist hier."
+  },
+  "theme": "Menschen & Familie",
+  "bare": true,
+  "note": "Anrede"
+ },
+ {
+  "id": "écrire__v",
+  "fr": "écrire",
+  "de": [
+   "schreiben"
+  ],
+  "ex": {
+   "fr": "J'écris une lettre à ma mère.",
+   "de": "Ich schreibe meiner Mutter einen Brief."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "part__n",
+  "fr": "la part",
+  "g": "f",
+  "de": [
+   "der Anteil",
+   "der Teil"
+  ],
+  "ex": {
+   "fr": "Je veux ma part.",
+   "de": "Ich will meinen Anteil."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "eau__n",
+  "fr": "l'eau",
+  "g": "f",
+  "de": [
+   "das Wasser"
+  ],
+  "ex": {
+   "fr": "Un verre d'eau, s'il vous plaît.",
+   "de": "Ein Glas Wasser, bitte."
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "place__n",
+  "fr": "la place",
+  "g": "f",
+  "de": [
+   "der Platz"
+  ],
+  "ex": {
+   "fr": "Cette place est à toi, Marie.",
+   "de": "Dieser Platz gehört dir, Marie."
+  },
+  "theme": "Stadt & Verkehr"
+ },
+ {
+  "id": "espérer__v",
+  "fr": "espérer",
+  "de": [
+   "hoffen"
+  ],
+  "ex": {
+   "fr": "J'espère que tu viens demain.",
+   "de": "Ich hoffe, dass du morgen kommst."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "désoler__v",
+  "fr": "désolé",
+  "de": [
+   "tut mir leid",
+   "Entschuldigung"
+  ],
+  "ex": {
+   "fr": "Je suis désolé, je suis en retard.",
+   "de": "Es tut mir leid, ich bin zu spät."
+  },
+  "theme": "Kommunikation",
+  "fem": "désolée"
+ },
+ {
+  "id": "jeune__adj",
+  "fr": "jeune",
+  "de": [
+   "jung"
+  ],
+  "ex": {
+   "fr": "Mon frère est très jeune.",
+   "de": "Mein Bruder ist sehr jung."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "personne__n",
+  "fr": "la personne",
+  "g": "f",
+  "de": [
+   "die Person"
+  ],
+  "ex": {
+   "fr": "Il y a trois personnes ici.",
+   "de": "Hier sind drei Personen."
+  },
+  "theme": "Menschen & Familie"
+ }
+]

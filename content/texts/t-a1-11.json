@@ -1,0 +1,65 @@
+{
+  "id": "t-a1-11",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "On va au cinéma ?",
+  "titleDe": "Gehen wir ins Kino?",
+  "rankLimit": 650,
+  "lines": [
+    { "who": "Léa", "fr": "Salut Malik ! Tu fais quoi samedi soir ?", "de": "Hallo Malik! Was machst du am Samstagabend?" },
+    { "who": "Malik", "fr": "Je ne sais pas encore. Pourquoi ?", "de": "Ich weiß es noch nicht. Warum?" },
+    { "who": "Léa", "fr": "Il y a un nouveau film au cinéma du quartier. Tu veux venir avec moi ?", "de": "Im Kino hier im Viertel läuft ein neuer Film. Willst du mitkommen?" },
+    { "who": "Malik", "fr": "C'est un film d'amour ? Je n'aime pas trop ça.", "de": "Ist das ein Liebesfilm? Das mag ich nicht so sehr." },
+    { "who": "Léa", "fr": "Non, c'est l'histoire d'un vieux chien qui cherche sa famille dans une grande ville.", "de": "Nein, es ist die Geschichte eines alten Hundes, der in einer großen Stadt seine Familie sucht." },
+    { "who": "Malik", "fr": "Un film avec un chien ? Je vais pleurer pendant deux heures !", "de": "Ein Film mit einem Hund? Da weine ich zwei Stunden lang!" },
+    { "who": "Léa", "fr": "Mais non, la fin est heureuse. Enfin, je crois.", "de": "Ach was, das Ende ist glücklich. Glaube ich jedenfalls." },
+    { "who": "Malik", "fr": "Bon, je viens. Le film commence à quelle heure ?", "de": "Na gut, ich komme mit. Um wie viel Uhr fängt der Film an?" },
+    { "who": "Léa", "fr": "À huit heures. On mange quelque chose avant ?", "de": "Um acht. Essen wir vorher etwas?" },
+    { "who": "Malik", "fr": "Bonne idée. Il y a un petit restaurant juste à côté du cinéma.", "de": "Gute Idee. Direkt neben dem Kino gibt es ein kleines Restaurant." },
+    { "who": "Léa", "fr": "Super ! Alors rendez-vous à sept heures devant le restaurant.", "de": "Super! Dann treffen wir uns um sieben vor dem Restaurant." },
+    { "who": "Malik", "fr": "Très bien. Mais si je pleure, tu ne dis rien à personne !", "de": "Gut. Aber wenn ich weine, erzählst du es niemandem!" },
+    { "who": "Léa", "fr": "Promis !", "de": "Versprochen!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Léa und Malik streiten über einen Film.",
+        "Léa und Malik verabreden sich fürs Kino.",
+        "Malik sucht seinen alten Hund in der Stadt."
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wovon handelt der Film?",
+      "options": [
+        "Von einem alten Hund, der seine Familie sucht",
+        "Von einem Paar, das sich in der Stadt verliebt",
+        "Von einem Mann, der seinen Hund verliert"
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was machen die beiden vor dem Film?",
+      "options": [
+        "Sie gehen im Viertel spazieren.",
+        "Sie trinken bei Léa einen Kaffee.",
+        "Sie essen in einem Restaurant neben dem Kino."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Worum bittet Malik Léa am Ende?",
+      "options": [
+        "Dass sie die Kinokarten bezahlt",
+        "Dass sie niemandem erzählt, wenn er weint",
+        "Dass sie pünktlich um acht Uhr kommt"
+      ],
+      "correct": 1
+    }
+  ]
+}

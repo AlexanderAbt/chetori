@@ -1,0 +1,66 @@
+{
+  "id": "t-a2-20",
+  "level": "A2",
+  "kind": "story",
+  "title": "Un déjeuner en Bourgogne",
+  "titleDe": "Ein Mittagessen in Burgund",
+  "rankLimit": 2000,
+  "long": true,
+  "lines": [
+    { "fr": "Lukas est allemand, et depuis un an, il habite à Lyon avec sa copine, Julie.", "de": "Lukas ist Deutscher und wohnt seit einem Jahr mit seiner Freundin Julie in Lyon." },
+    { "fr": "Un samedi de septembre, Julie lui a dit : « Demain, on déjeune chez mes parents, en Bourgogne. »", "de": "An einem Samstag im September sagte Julie zu ihm: „Morgen essen wir bei meinen Eltern in Burgund zu Mittag.“" },
+    { "fr": "Lukas était nerveux. Le père de Julie faisait du vin, comme son père et son grand-père avant lui.", "de": "Lukas war nervös. Julies Vater machte Wein, wie sein Vater und sein Großvater vor ihm." },
+    { "fr": "Qu'est-ce qu'on apporte à une famille comme ça ? Pas du vin, bien sûr !", "de": "Was bringt man so einer Familie mit? Keinen Wein natürlich!" },
+    { "fr": "Lukas a longtemps réfléchi.", "de": "Lukas dachte lange nach." },
+    { "fr": "Finalement, il a acheté des fleurs pour la mère et, pour le père… une bouteille de vin blanc allemand.", "de": "Schließlich kaufte er Blumen für die Mutter und für den Vater … eine Flasche deutschen Weißwein." },
+    { "fr": "« Tu es fou ? » a demandé Julie. « Fais-moi confiance », a répondu Lukas.", "de": "„Bist du verrückt?“, fragte Julie. „Vertrau mir“, antwortete Lukas." },
+    { "fr": "Le dimanche, toute la famille attendait devant la maison : les parents, le frère de Julie, une vieille tante et le chien.", "de": "Am Sonntag wartete die ganze Familie vor dem Haus: die Eltern, Julies Bruder, eine alte Tante und der Hund." },
+    { "fr": "Le père a regardé la bouteille allemande pendant un long moment, sans rien dire.", "de": "Der Vater betrachtete die deutsche Flasche lange, ohne etwas zu sagen." },
+    { "fr": "Puis il l'a ouverte, il a goûté le vin, et il a fermé les yeux.", "de": "Dann öffnete er sie, probierte den Wein und schloss die Augen." },
+    { "fr": "« Pas mal, a-t-il dit enfin. Pas mal du tout. »", "de": "„Nicht schlecht“, sagte er schließlich. „Gar nicht schlecht.“" },
+    { "fr": "Julie a souri. Lukas aussi.", "de": "Julie lächelte. Lukas auch." },
+    { "fr": "Le repas a commencé à une heure.", "de": "Das Essen begann um ein Uhr." },
+    { "fr": "D'abord, il y a eu l'apéritif, puis une entrée, puis du bœuf cuit dans le vin rouge.", "de": "Zuerst gab es den Aperitif, dann eine Vorspeise, dann in Rotwein geschmortes Rindfleisch." },
+    { "fr": "Lukas en a pris deux fois, parce que la mère de Julie le regardait avec un grand sourire.", "de": "Lukas nahm zweimal davon, weil Julies Mutter ihn mit einem breiten Lächeln ansah." },
+    { "fr": "Ensuite, on a apporté le plateau de fromages.", "de": "Danach wurde die Käseplatte gebracht." },
+    { "fr": "Lukas n'avait plus faim du tout, mais il a goûté quatre fromages, pour faire plaisir à la famille.", "de": "Lukas hatte überhaupt keinen Hunger mehr, aber er probierte vier Käsesorten, um der Familie eine Freude zu machen." },
+    { "fr": "Quand la mère est arrivée avec une tarte aux pommes, il a levé la main :", "de": "Als die Mutter mit einem Apfelkuchen kam, hob er die Hand:" },
+    { "fr": "« Non merci, madame, c'est très gentil, mais je suis plein. »", "de": "„Nein danke, gnädige Frau, das ist sehr nett, aber ich bin voll.“" },
+    { "fr": "Il y a eu un long silence. Puis le frère de Julie s'est mis à rire.", "de": "Es herrschte langes Schweigen. Dann fing Julies Bruder an zu lachen." },
+    { "fr": "Le père a rempli le verre de Lukas : « Plein ? Déjà ? Mais on n'a pas encore ouvert la deuxième bouteille ! »", "de": "Der Vater füllte Lukas' Glas: „Voll? Schon? Aber wir haben die zweite Flasche noch gar nicht aufgemacht!“" },
+    { "fr": "Julie, toute rouge, a expliqué : « En français, “je suis plein”, ça veut dire qu'on a trop bu. »", "de": "Julie, ganz rot im Gesicht, erklärte: „Auf Französisch bedeutet ‚je suis plein‘, dass man zu viel getrunken hat.“" },
+    { "fr": "« On dit plutôt : “j'ai très bien mangé” ou “je n'ai plus faim”. »", "de": "„Man sagt eher: ‚Ich habe sehr gut gegessen‘ oder ‚Ich habe keinen Hunger mehr‘.“" },
+    { "fr": "Lukas a voulu disparaître sous la table.", "de": "Lukas wäre am liebsten unter dem Tisch verschwunden." },
+    { "fr": "Mais tout le monde riait, même la vieille tante, et lui aussi a fini par rire.", "de": "Aber alle lachten, sogar die alte Tante, und schließlich lachte er auch." },
+    { "fr": "Le soir, au moment du départ, le père de Julie lui a donné une bouteille de son meilleur vin rouge.", "de": "Am Abend, beim Abschied, gab Julies Vater ihm eine Flasche seines besten Rotweins." },
+    { "fr": "« Pour vous, Lukas. Et la prochaine fois, apportez encore une bouteille de vin allemand. »", "de": "„Für Sie, Lukas. Und nächstes Mal bringen Sie wieder eine Flasche deutschen Wein mit.“" },
+    { "fr": "Puis il a ajouté, plus bas : « Ma femme l'a trouvé meilleur que le mien. Mais ne le dites à personne. »", "de": "Dann fügte er leiser hinzu: „Meine Frau fand ihn besser als meinen. Aber sagen Sie es niemandem.“" },
+    { "fr": "Dans la voiture, Julie a ri : « Je crois que mon père t'aime bien. Même quand tu es plein. »", "de": "Im Auto lachte Julie: „Ich glaube, mein Vater mag dich. Sogar wenn du voll bist.“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Lukas lernt die Familie seiner Freundin kennen, und ein Satz sorgt für Gelächter.", "Lukas besucht mit Julie ein Weinfest in Deutschland.", "Lukas kocht für Julies Eltern ein deutsches Essen."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was bringt Lukas für Julies Vater mit?",
+      "options": ["Einen Käse aus Burgund", "Blumen aus Lyon", "Eine Flasche deutschen Weißwein"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Warum lachen alle, als Lukas „je suis plein“ sagt?",
+      "options": ["Weil er den Apfelkuchen nicht mag.", "Weil der Satz bedeutet, dass man zu viel getrunken hat.", "Weil er die Mutter mit „madame“ anspricht."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was verrät der Vater Lukas am Ende?",
+      "options": ["Seiner Frau hat der deutsche Wein besser geschmeckt als seiner.", "Er trinkt eigentlich gar keinen Wein.", "Er will seinen Wein bald in Deutschland verkaufen."],
+      "correct": 0
+    }
+  ]
+}

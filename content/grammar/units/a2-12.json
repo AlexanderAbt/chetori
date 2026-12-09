@@ -1,0 +1,135 @@
+{
+  "id": "a2-12",
+  "level": "A2",
+  "order": 22,
+  "title": "Nicht mehr, nie, nichts",
+  "grammar": "ne … plus, ne … jamais, ne … rien",
+  "goal": "Du kannst sagen, was du nicht mehr oder nie tust und dass du nichts machst, auch im passé composé: je ne fume plus, je n'ai rien vu.",
+  "requires": ["a2-01"],
+  "rankLimit": 1920,
+  "newWords": ["hasard__n", "cigarette__n", "respirer__v", "fier__adj", "grandir__v", "boulot__n"],
+  "dialog": {
+    "title": "Zufällig wiedergetroffen",
+    "scene": "Claire trifft in Lyon zufällig ihren alten Freund Marc. Die beiden haben sich seit Jahren nicht gesehen.",
+    "lines": [
+      { "who": "Claire", "fr": "Marc ? C'est toi ? Quel hasard !", "de": "Marc? Bist du das? Was für ein Zufall!" },
+      { "who": "Marc", "fr": "Claire ! Mais tu n'habites plus à Paris ?", "de": "Claire! Wohnst du denn nicht mehr in Paris?" },
+      { "who": "Claire", "fr": "Non, j'habite à Lyon depuis deux ans.", "de": "Nein, ich wohne seit zwei Jahren in Lyon." },
+      { "who": "Marc", "fr": "Et les cigarettes ? Tu fumes toujours ?", "de": "Und die Zigaretten? Rauchst du noch?" },
+      { "who": "Claire", "fr": "Non, je ne fume plus depuis un an, et je respire mieux !", "de": "Nein, ich rauche seit einem Jahr nicht mehr, und ich atme besser!" },
+      { "who": "Marc", "fr": "Bravo, je suis fier de toi ! Moi, je n'ai jamais fumé.", "de": "Bravo, ich bin stolz auf dich! Ich habe nie geraucht." },
+      { "who": "Claire", "fr": "Et ta fille ? Elle a grandi ?", "de": "Und deine Tochter? Ist sie groß geworden?" },
+      { "who": "Marc", "fr": "Oh oui, elle a 16 ans ! Elle ne range jamais sa chambre et elle ne m'écoute plus.", "de": "Oh ja, sie ist 16! Sie räumt nie ihr Zimmer auf und hört nicht mehr auf mich." },
+      { "who": "Claire", "fr": "C'est normal à 16 ans ! Et toi, tu travailles toujours avec ton frère ?", "de": "Das ist normal mit 16! Und du, arbeitest du noch mit deinem Bruder zusammen?" },
+      { "who": "Marc", "fr": "Non, je n'ai plus de boulot. En ce moment, je ne fais rien.", "de": "Nein, ich habe keinen Job mehr. Im Moment mache ich nichts." },
+      { "who": "Claire", "fr": "Rien du tout ?", "de": "Gar nichts?" },
+      { "who": "Marc", "fr": "Rien ! Mais je n'ai jamais été aussi heureux. On boit un café ?", "de": "Nichts! Aber ich war noch nie so glücklich. Trinken wir einen Kaffee?" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Non, je ne fume plus.", "de": "Nein, ich rauche nicht mehr.", "mark": ["ne", "plus"] },
+      { "fr": "Elle ne range jamais sa chambre.", "de": "Sie räumt nie ihr Zimmer auf.", "mark": ["ne", "jamais"] },
+      { "fr": "En ce moment, je ne fais rien.", "de": "Im Moment mache ich nichts.", "mark": ["ne", "rien"] },
+      { "fr": "Moi, je n'ai jamais fumé.", "de": "Ich habe nie geraucht.", "mark": ["n'", "jamais"] }
+    ],
+    "question": "Wo stehen ‚plus‘, ‚jamais‘ und ‚rien‘? Und welches Wort aus ‚ne … pas‘ fehlt?",
+    "answer": "Sie stehen genau dort, wo sonst ‚pas‘ steht: ‚ne‘ vor dem Verb, plus, jamais oder rien direkt dahinter. ‚pas‘ fällt dafür weg. Im passé composé umschließen ‚ne‘ und ‚jamais‘ nur die Form von avoir: je n'ai jamais fumé."
+  },
+  "rule": {
+    "id": "a2-ne-plus-jamais-rien",
+    "level": "A2",
+    "title": "Verneinung mit ne … plus, ne … jamais, ne … rien",
+    "summary": "Statt ‚pas‘ setzt du plus (nicht mehr), jamais (nie) oder rien (nichts) ein, ‚ne‘ bleibt vor dem Verb. Im passé composé stehen sie wie ‚pas‘ zwischen avoir und dem Partizip, also der Form ‚mangé‘: je n'ai rien mangé.",
+    "table": {
+      "head": ["Verneinung", "Bedeutung", "Präsens", "passé composé"],
+      "rows": [
+        ["ne … pas", "nicht", "Il ne mange pas.", "Il n'a pas mangé."],
+        ["ne … plus", "nicht mehr", "Il ne fume plus.", "Il n'a plus téléphoné."],
+        ["ne … jamais", "nie", "Il ne lit jamais.", "Il n'a jamais dansé."],
+        ["ne … rien", "nichts", "Il ne dit rien.", "Il n'a rien dit."]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu fumes encore ? – Non, je ne fume plus.", "de": "Rauchst du noch? – Nein, ich rauche nicht mehr." },
+      { "fr": "Je n'ai jamais lu ce livre.", "de": "Ich habe dieses Buch nie gelesen." },
+      { "fr": "Il n'y a plus de café.", "de": "Es gibt keinen Kaffee mehr." },
+      { "fr": "Elle n'a rien mangé.", "de": "Sie hat nichts gegessen." }
+    ],
+    "notes": [
+      "Nach plus und jamais wird un, une, des, du oder de la zu de (vor Vokal d'), genau wie nach pas: Je n'ai plus d'argent. ‚kein … mehr‘ heißt also ne … plus de.",
+      "Typischer Fehler: ‚pas‘ fällt weg (je ne fume plus, nicht ‚ne pas plus‘), aber ‚ne‘ bleibt, auch bei rien: Je ne vois rien. Auf encore oder toujours (noch) antwortest du mit ne … plus.",
+      "Als kurze Antwort stehen Rien. und Jamais. allein. In der gesprochenen Sprache fällt ‚ne‘ oft weg (Je fume plus.), schreib es aber immer."
+    ]
+  },
+  "drills": [
+    { "verb": "voir", "tense": "passe-compose" },
+    { "verb": "prendre", "tense": "passe-compose" },
+    { "verb": "vivre", "tense": "passe-compose" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "J'ai arrêté il y a un an : je ne fume {plus}.", "options": ["jamais", "rien"], "de": "Ich habe vor einem Jahr aufgehört: Ich rauche nicht mehr.", "hint": "Früher hat die Person geraucht, heute nicht mehr.", "explain": "Für ‚nicht mehr‘ steht ‚plus‘ nach dem Verb: je ne fume plus." },
+    { "id": "k02", "type": "bank", "fr": "Ma fille a 10 ans et elle n'a {jamais} pris l'avion.", "options": ["rien", "plus"], "de": "Meine Tochter ist 10 und ist noch nie geflogen.", "hint": "Mit 10 Jahren hat sie es noch kein einziges Mal getan.", "explain": "‚nie‘ heißt ‚jamais‘; im passé composé steht es zwischen ‚a‘ und ‚pris‘." },
+    { "id": "k03", "type": "bank", "fr": "J'ai faim : je n'ai {rien} mangé ce matin.", "options": ["jamais", "plus"], "de": "Ich habe Hunger: Ich habe heute Morgen nichts gegessen.", "hint": "Es geht nicht darum, wie oft, sondern was gegessen wurde.", "explain": "‚nichts‘ heißt ‚rien‘ und steht zwischen ‚ai‘ und ‚mangé‘." },
+    { "id": "c01", "type": "cloze", "fr": "Il ne pleut {plus} : on peut sortir.", "cue": "nicht mehr", "de": "Es regnet nicht mehr: Wir können rausgehen.", "hint": "Vorher hat es geregnet, jetzt hat es aufgehört.", "explain": "‚nicht mehr‘ heißt ‚plus‘, es steht direkt nach dem Verb." },
+    { "id": "c02", "type": "cloze", "fr": "Je {ne} prends {jamais} le train.", "cue": "nie", "de": "Ich fahre nie mit dem Zug.", "hint": "Die Verneinung hat zwei Teile, die das Verb umschließen.", "explain": "‚ne‘ steht vor dem Verb, ‚jamais‘ direkt danach." },
+    { "id": "r01", "type": "recognize", "fr": "Paul ne mange plus de viande.", "question": "Was bedeutet der Satz?", "options": ["Paul isst mehr Fleisch.", "Paul isst kein Fleisch mehr.", "Paul isst nie Fleisch."], "correct": 1, "de": "Paul isst kein Fleisch mehr.", "hint": "Achte auf das ‚ne‘ vor dem Verb.", "explain": "Mit ‚ne‘ heißt ‚plus‘ nicht ‚mehr‘, sondern ‚nicht mehr‘: plus de viande ist ‚kein Fleisch mehr‘." },
+    { "id": "c03", "type": "cloze", "fr": "Je cherche, mais je {ne} trouve {rien}.", "cue": "nichts", "de": "Ich suche, aber ich finde nichts.", "hint": "Auch bei ‚nichts‘ braucht das Verb zwei Verneinungswörter.", "explain": "‚ne‘ vor dem Verb, ‚rien‘ danach: je ne trouve rien." },
+    { "id": "c04", "type": "cloze", "fr": "Ils {n'ont jamais} vu Paris.", "cue": "avoir, nie", "de": "Sie haben Paris noch nie gesehen.", "hint": "Im passé composé umschließt die Verneinung nur die Form von avoir.", "explain": "‚ne‘ wird vor ‚ont‘ zu ‚n'‘, ‚jamais‘ steht vor dem Partizip ‚vu‘." },
+    { "id": "s01", "type": "build", "de": "Ich arbeite nicht mehr hier.", "answer": "Je ne travaille plus ici.", "extra": ["pas"], "hint": "‚plus‘ ersetzt ‚pas‘.", "explain": "Es heißt ‚ne travaille plus‘, ohne ‚pas‘." },
+    { "id": "c05", "type": "cloze", "fr": "Je n'ai plus {d'argent}.", "cue": "l'argent", "de": "Ich habe kein Geld mehr.", "hint": "Nach ‚plus‘ verändert sich der Artikel wie nach ‚pas‘.", "explain": "Nach ‚plus‘ wird ‚de l'argent‘ zu ‚d'argent‘." },
+    { "id": "r02", "type": "recognize", "fr": "Mon frère ne m'écrit jamais.", "question": "Wie oft schreibt der Bruder?", "options": ["nicht mehr", "nie", "selten"], "correct": 1, "de": "Mein Bruder schreibt mir nie.", "hint": "Achte auf das Wort nach dem Verb.", "explain": "‚jamais‘ mit ‚ne‘ heißt ‚nie‘." },
+    { "id": "c06", "type": "cloze", "fr": "Tu {ne} dis {rien} ?", "cue": "nichts", "de": "Sagst du nichts?", "hint": "Auch in der Frage umschließt die Verneinung das Verb.", "explain": "‚ne‘ steht vor ‚dis‘, ‚rien‘ direkt danach." },
+    { "id": "s02", "type": "build", "de": "Wir haben nichts verstanden.", "answer": "Nous n'avons rien compris.", "extra": ["pas"], "hint": "‚rien‘ steht im passé composé vor dem Partizip.", "explain": "‚rien‘ kommt zwischen ‚avons‘ und ‚compris‘: Nous n'avons rien compris." },
+    { "id": "c07", "type": "cloze", "fr": "Nous {n'avons plus} vu Paul depuis 2020.", "cue": "avoir, nicht mehr", "de": "Wir haben Paul seit 2020 nicht mehr gesehen.", "hint": "Im passé composé steht ‚plus‘ vor dem Partizip.", "explain": "‚n'avons plus‘ umschließt die Form von avoir, danach folgt ‚vu‘." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu veux manger quelque chose ?", "de": "Willst du etwas essen?" },
+      { "who": "Hugo", "fr": "Non merci, je ne veux {rien}.", "de": "Nein danke, ich will nichts." },
+      { "who": "Léa", "fr": "Et tu bois encore du café le soir ?", "de": "Und trinkst du abends noch Kaffee?" },
+      { "who": "Hugo", "fr": "Non, je ne bois {plus} de café le soir.", "de": "Nein, ich trinke abends keinen Kaffee mehr." }
+    ], "hint": "‚quelque chose‘ heißt ‚etwas‘, ‚encore‘ heißt ‚noch‘.", "explain": "Auf ‚quelque chose‘ antwortet man mit ‚rien‘, auf ‚encore‘ mit ‚plus‘." },
+    { "id": "t01", "type": "transform", "task": "Verneine mit ne … plus.", "from": "J'habite encore à Paris.", "answers": ["Je n'habite plus à Paris."], "de": "Ich wohne nicht mehr in Paris.", "hint": "‚encore‘ (noch) fällt in der Verneinung weg.", "explain": "Aus ‚habite encore‘ wird ‚n'habite plus‘; vor Vokal wird ‚ne‘ zu ‚n'‘." },
+    { "id": "s03", "type": "build", "de": "Mein Bruder hat nie gearbeitet.", "answer": "Mon frère n'a jamais travaillé.", "extra": ["pas"], "hint": "Im passé composé steht ‚jamais‘ zwischen avoir und dem Partizip.", "explain": "‚jamais‘ steht vor ‚travaillé‘: Mon frère n'a jamais travaillé." },
+    { "id": "t02", "type": "transform", "task": "Verneine mit ne … jamais.", "from": "Il lit souvent le soir.", "answers": ["Il ne lit jamais le soir."], "de": "Er liest abends nie.", "hint": "‚souvent‘ fällt weg, ‚jamais‘ nimmt seinen Platz ein.", "explain": "‚ne‘ steht vor ‚lit‘, ‚jamais‘ direkt danach; ‚le soir‘ bleibt." },
+    { "id": "e01", "type": "error", "fr": "Mes enfants ne lisent jamais des livres.", "wrong": "des", "fix": "de", "de": "Meine Kinder lesen nie Bücher.", "hint": "Nach ‚jamais‘ ändert sich der Artikel wie nach ‚pas‘.", "explain": "Nach ‚jamais‘ wird ‚des‘ zu ‚de‘: jamais de livres." },
+    { "id": "t03", "type": "transform", "task": "Verneine mit ne … rien.", "from": "Elle a acheté quelque chose.", "answers": ["Elle n'a rien acheté."], "de": "Sie hat nichts gekauft.", "hint": "‚quelque chose‘ (etwas) wird durch ‚rien‘ ersetzt.", "explain": "Im passé composé steht ‚rien‘ vor dem Partizip: Elle n'a rien acheté." },
+    { "id": "s04", "type": "build", "de": "Mein Vater raucht keine Zigaretten mehr.", "answer": "Mon père ne fume plus de cigarettes.", "extra": ["des", "pas"], "hint": "Achte auf den Artikel nach ‚plus‘.", "explain": "Nach ‚plus‘ steht ‚de‘ statt ‚des‘: plus de cigarettes." },
+    { "id": "t04", "type": "transform", "task": "Verneine mit ne … plus.", "from": "Il y a encore des places dans le train.", "answers": ["Il n'y a plus de places dans le train."], "de": "Es gibt keine Plätze mehr im Zug.", "hint": "‚il y a‘ wird zu ‚il n'y a‘, und der Artikel ändert sich.", "explain": "‚encore des places‘ wird zu ‚plus de places‘." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Marc", "fr": "Tu as déjà vu ce film ?", "de": "Hast du diesen Film schon gesehen?" },
+      { "who": "Claire", "fr": "Non, je n'ai {jamais} vu ce film.", "de": "Nein, ich habe diesen Film noch nie gesehen." },
+      { "who": "Marc", "fr": "Et tu as lu quelque chose sur l'histoire ?", "de": "Und hast du etwas über die Geschichte gelesen?" },
+      { "who": "Claire", "fr": "Non, {rien}. Je ne sais {rien} !", "de": "Nein, nichts. Ich weiß gar nichts!" }
+    ], "hint": "‚déjà‘ fragt nach ‚schon einmal‘, ‚quelque chose‘ nach ‚etwas‘.", "explain": "Auf ‚déjà‘ antwortet man mit ‚jamais‘, auf ‚quelque chose‘ mit ‚rien‘." },
+    { "id": "u01", "type": "translate", "de": "Ich habe nie in Berlin gewohnt.", "answers": ["Je n'ai jamais habité à Berlin.", "Je n'ai jamais vécu à Berlin."], "hint": "Im passé composé steht ‚jamais‘ vor dem Partizip.", "explain": "‚n'‘ steht vor ‚ai‘, ‚jamais‘ vor ‚habité‘: Je n'ai jamais habité à Berlin." },
+    { "id": "e02", "type": "error", "fr": "Il a déménagé : il n'habite jamais ici.", "wrong": "jamais", "fix": "plus", "de": "Er ist umgezogen: Er wohnt nicht mehr hier.", "hint": "Früher hat er hier gewohnt.", "explain": "Etwas hat aufgehört, also ‚nicht mehr‘: il n'habite plus ici." },
+    { "id": "u02", "type": "translate", "de": "Es gibt nichts zu essen.", "answers": ["Il n'y a rien à manger."], "hint": "‚es gibt‘ heißt ‚il y a‘, ‚zu essen‘ heißt ‚à manger‘.", "explain": "‚ne‘ kommt vor ‚y a‘, ‚rien‘ danach: Il n'y a rien à manger." },
+    { "id": "u03", "type": "translate", "de": "Wir haben keine Zeit mehr.", "answers": ["Nous n'avons plus de temps.", "On n'a plus de temps.", "Nous n'avons plus le temps.", "On n'a plus le temps."], "hint": "Für ‚keine Zeit mehr‘ brauchst du ‚ne‘ und ‚plus‘.", "explain": "‚plus‘ steht nach ‚avons‘, danach ‚de temps‘ (oder fest: le temps)." },
+    { "id": "u04", "type": "translate", "de": "Du rufst mich nie an!", "answers": ["Tu ne m'appelles jamais !", "Tu ne me téléphones jamais !"], "hint": "Das Pronomen ‚me‘ steht zwischen ‚ne‘ und dem Verb.", "explain": "Reihenfolge: ne, m', Verb, jamais: Tu ne m'appelles jamais !" }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Wie hat sich dein Leben verändert? Schreib fünf bis sieben Sätze: Was machst du nicht mehr, was hast du noch nie gemacht, und wann machst du gar nichts?",
+    "minWords": 40,
+    "points": [
+      "mindestens zweimal ne … plus: was du nicht mehr tust",
+      "mindestens einmal ne … jamais im passé composé (je n'ai jamais …)",
+      "mindestens einmal ne … rien",
+      "nach plus und jamais: de statt un, une, du, des"
+    ],
+    "sample": "Ma vie a beaucoup changé. Je n'habite plus chez mes parents et je ne travaille plus dans un bureau. Je ne fume plus et je ne bois plus de café le soir. Je n'ai jamais aimé le sport, mais maintenant je marche beaucoup. Je n'ai jamais vu la mer, alors cet été, je vais à Nice ! Et le dimanche, je ne fais rien du tout : c'est parfait.",
+    "sampleDe": "Mein Leben hat sich sehr verändert. Ich wohne nicht mehr bei meinen Eltern und arbeite nicht mehr in einem Büro. Ich rauche nicht mehr und trinke abends keinen Kaffee mehr. Ich habe Sport nie gemocht, aber jetzt gehe ich viel zu Fuß. Ich habe noch nie das Meer gesehen, deshalb fahre ich diesen Sommer nach Nizza! Und sonntags mache ich gar nichts: Das ist perfekt."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "J'ai des enfants : je {ne} sors {plus} le soir.", "cue": "nicht mehr", "de": "Ich habe Kinder: Ich gehe abends nicht mehr aus.", "hint": "Zwei Teile umschließen das Verb.", "explain": "‚ne‘ steht vor ‚sors‘, ‚plus‘ direkt danach." },
+    { "id": "b02", "type": "cloze", "fr": "Tu {n'as rien} oublié ?", "cue": "avoir, nichts", "de": "Hast du nichts vergessen?", "hint": "Im passé composé umschließt die Verneinung die Form von avoir.", "explain": "Erst ‚n'as‘, dann ‚rien‘ vor dem Partizip ‚oublié‘." },
+    { "id": "b03", "type": "cloze", "fr": "Mon fils {ne} dit {jamais} merci.", "cue": "nie", "de": "Mein Sohn sagt nie danke.", "hint": "‚nie‘ hat im Französischen zwei Teile.", "explain": "‚ne‘ steht vor ‚dit‘, ‚jamais‘ direkt danach." },
+    { "id": "b04", "type": "translate", "de": "Ich habe keinen Hunger mehr.", "answers": ["Je n'ai plus faim."], "hint": "‚Hunger haben‘ heißt ‚avoir faim‘, ohne Artikel.", "explain": "‚plus‘ kommt nach ‚ai‘: Je n'ai plus faim." },
+    { "id": "b05", "type": "translate", "de": "Sie haben nichts gesehen.", "answers": ["Ils n'ont rien vu.", "Elles n'ont rien vu.", "Vous n'avez rien vu."], "hint": "‚rien‘ steht im passé composé vor dem Partizip.", "explain": "‚n'‘ steht vor ‚ont‘, ‚rien‘ vor ‚vu‘: Ils n'ont rien vu." },
+    { "id": "b06", "type": "transform", "task": "Verneine mit ne … jamais.", "from": "Je vais souvent à Paris.", "answers": ["Je ne vais jamais à Paris."], "de": "Ich fahre nie nach Paris.", "hint": "‚souvent‘ fällt weg.", "explain": "‚ne‘ steht vor ‚vais‘, ‚jamais‘ an der Stelle von ‚souvent‘." },
+    { "id": "b07", "type": "transform", "task": "Verneine mit ne … plus.", "from": "Elle a encore des amis à Lyon.", "answers": ["Elle n'a plus d'amis à Lyon."], "de": "Sie hat keine Freunde mehr in Lyon.", "hint": "Achte auf den Artikel und den Vokal danach.", "explain": "Nach ‚plus‘ wird ‚des amis‘ zu ‚d'amis‘." },
+    { "id": "b08", "type": "error", "fr": "Marc ne boit jamais du vin.", "wrong": "du", "fix": "de", "de": "Marc trinkt nie Wein.", "hint": "Nach ‚jamais‘ gilt dieselbe Artikel-Regel wie nach ‚pas‘.", "explain": "Nach ‚jamais‘ wird ‚du vin‘ zu ‚de vin‘." },
+    { "id": "b09", "type": "recognize", "fr": "Tu as vu quelque chose ? – Non, rien.", "question": "Was antwortet die Person?", "options": ["Nein, nichts.", "Nein, nie.", "Nein, nicht mehr."], "correct": 0, "de": "Hast du etwas gesehen? – Nein, nichts.", "hint": "Als kurze Antwort steht das Verneinungswort allein.", "explain": "‚rien‘ allein heißt ‚nichts‘." },
+    { "id": "b10", "type": "build", "de": "Wir haben nie zusammen gegessen.", "answer": "Nous n'avons jamais mangé ensemble.", "extra": ["pas"], "hint": "‚jamais‘ steht zwischen avoir und dem Partizip.", "explain": "‚jamais‘ steht vor ‚mangé‘, ‚ensemble‘ kommt ans Ende." }
+  ]
+}

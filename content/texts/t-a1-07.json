@@ -1,0 +1,62 @@
+{
+  "id": "t-a1-07",
+  "level": "A1",
+  "kind": "info",
+  "title": "Marseille",
+  "titleDe": "Marseille",
+  "rankLimit": 450,
+  "lines": [
+    { "fr": "Marseille est une grande ville du sud de la France, sur la Méditerranée.", "de": "Marseille ist eine große Stadt im Süden Frankreichs, am Mittelmeer." },
+    { "fr": "C'est la plus grande ville du pays après Paris.", "de": "Nach Paris ist sie die größte Stadt des Landes." },
+    { "fr": "C'est aussi la plus vieille : elle a plus de 2 600 ans !", "de": "Sie ist auch die älteste: Sie ist über 2.600 Jahre alt!" },
+    { "fr": "Dans la ville, il y a le Vieux-Port. Le soir, les gens aiment marcher là et boire un verre.", "de": "In der Stadt liegt der Vieux-Port, der Alte Hafen. Abends gehen die Leute dort gern spazieren und trinken etwas." },
+    { "fr": "Ici, il y a du soleil presque 300 jours par an.", "de": "Hier scheint an fast 300 Tagen im Jahr die Sonne." },
+    { "fr": "Depuis toujours, des gens de beaucoup de pays arrivent à Marseille.", "de": "Seit jeher kommen Menschen aus vielen Ländern nach Marseille." },
+    { "fr": "Alors, dans les rues, on n'entend pas seulement le français.", "de": "Deshalb hört man auf den Straßen nicht nur Französisch." },
+    { "fr": "On dit que les gens de Marseille parlent fort et qu'ils aiment raconter des histoires un peu trop belles.", "de": "Man sagt, dass die Leute aus Marseille laut sprechen und gern Geschichten erzählen, die ein bisschen zu schön sind." },
+    { "fr": "Alors, si quelqu'un de Marseille vous dit : « C'est la plus belle ville du monde ! », vous pouvez le croire… un peu.", "de": "Wenn Ihnen also jemand aus Marseille sagt: „Das ist die schönste Stadt der Welt!“, dürfen Sie es glauben … ein bisschen." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Um eine Reise mit dem Schiff nach Marseille",
+        "Um die Stadt Marseille und ihre Menschen",
+        "Um das Leben in einem kleinen Dorf am Meer"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie alt ist Marseille?",
+      "options": [
+        "Etwa 260 Jahre",
+        "Etwa 600 Jahre",
+        "Über 2.600 Jahre"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was machen die Leute abends am Vieux-Port?",
+      "options": [
+        "Sie gehen spazieren und trinken etwas.",
+        "Sie fahren mit dem Boot hinaus.",
+        "Sie kaufen Fisch."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was sagt man über die Leute aus Marseille?",
+      "options": [
+        "Sie sind sehr ruhig und sprechen wenig.",
+        "Sie erzählen gern Geschichten, die ein bisschen zu schön sind.",
+        "Sie verlassen ihre Stadt nie."
+      ],
+      "correct": 1
+    }
+  ],
+  "gloss": { "sud": "der Süden" }
+}

@@ -1,0 +1,20 @@
+[
+ { "id": "rien__n", "set": { "fr": "rien", "bare": true, "de": ["nichts"] }, "unset": ["skip"], "reason": "rien steht sonst nirgends im Stapel (kein rien__pro); Grundwort, ohne Artikel lernen" },
+ { "id": "association__n", "set": { "note": "gemeinnützig, z. B. Hilfsverein", "ex": { "fr": "Ma sœur travaille pour une association.", "de": "Meine Schwester arbeitet für einen Verein." } }, "reason": "Ligatur soeur → sœur im Beispiel; „der Verein“ führt zu club (häufiger)" },
+ { "id": "boeuf__n", "set": { "ex": { "fr": "Je mange du bœuf avec du riz.", "de": "Ich esse Rindfleisch mit Reis." } }, "reason": "Ligatur boeuf → bœuf im Beispiel" },
+ { "id": "avril__n", "set": { "ex": { "fr": "Mon anniversaire est en avril.", "de": "Mein Geburtstag ist im April." } }, "reason": "Beispiel war wortgleich mit octobre („il pleut souvent“)" },
+ { "id": "quai__n", "set": { "ex": { "fr": "J'attends le train sur le quai.", "de": "Ich warte auf dem Bahnsteig auf den Zug." } }, "reason": "„Le train arrive sur le quai“ ist unnatürlich" },
+ { "id": "accueil__n", "set": { "ex": { "fr": "Demande la clé à l'accueil.", "de": "Frag am Empfang nach dem Schlüssel." } }, "reason": "„L'accueil est très gentil“ ist unnatürlich" },
+ { "id": "capitale__n", "set": { "ex": { "fr": "Nous visitons Paris, la capitale de la France.", "de": "Wir besichtigen Paris, die Hauptstadt Frankreichs." } }, "reason": "„La capitale est une grande ville“ ist ein Definitionssatz ohne Inhalt" },
+ { "id": "aussitôt__adv", "set": { "note": "sofort danach" }, "reason": "„sofort“ führt zu immédiatement (häufiger)" },
+ { "id": "quelquefois__adv", "set": { "note": "wie parfois, etwas seltener" }, "reason": "„manchmal“ führt zu parfois (häufiger)" },
+ { "id": "bicyclette__n", "set": { "note": "förmlicher als vélo" }, "reason": "„das Fahrrad“ führt zu vélo (häufiger)" },
+ { "id": "balade__n", "set": { "note": "umgangssprachlich" }, "reason": "„der Spaziergang“ ist de[0] von promenade (häufiger, im selben Stapel)" },
+ { "id": "auprès__adv", "set": { "note": "an der Seite von" }, "reason": "„bei“ führt zu chez (häufiger)" },
+ { "id": "genre__n", "set": { "note": "Sorte, Typ" }, "reason": "„die Art“ führt zu façon und manière (häufiger)" },
+ { "id": "fond__n", "set": { "note": "unterster oder hinterster Teil" }, "reason": "„der Grund“ führt zu raison (häufiger)" },
+ { "id": "parole__n", "set": { "note": "Versprechen, gesprochenes Wort" }, "reason": "„das Wort“ führt zu mot (häufiger)" },
+ { "id": "gamin__n", "set": { "note": "umgangssprachlich" }, "reason": "„der Junge“ führt zu garçon (häufiger)" },
+ { "id": "lancer__v", "set": { "note": "gezielt werfen; auch: starten" }, "reason": "„werfen“ führt zu jeter (häufiger)" },
+ { "id": "chéri__n", "set": { "g": "m" }, "reason": "weibliche Form unterscheidet sich (la chérie), also m wie l'ami" }
+]

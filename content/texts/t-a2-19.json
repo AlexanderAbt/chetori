@@ -1,0 +1,52 @@
+{
+  "id": "t-a2-19",
+  "level": "A2",
+  "kind": "info",
+  "title": "Strasbourg, entre deux pays",
+  "titleDe": "Straßburg, zwischen zwei Ländern",
+  "rankLimit": 1955,
+  "lines": [
+    { "fr": "Strasbourg se trouve dans l'est de la France, en Alsace, tout près de l'Allemagne.", "de": "Straßburg liegt im Osten Frankreichs, im Elsass, ganz nah an Deutschland." },
+    { "fr": "Entre les deux pays, il y a seulement le Rhin : on peut le traverser à pied pour aller à Kehl.", "de": "Zwischen den beiden Ländern liegt nur der Rhein: Man kann ihn zu Fuß überqueren, um nach Kehl zu gehen." },
+    { "fr": "L'histoire de la ville n'a pas toujours été simple.", "de": "Die Geschichte der Stadt war nicht immer einfach." },
+    { "fr": "Entre 1871 et 1918, l'Alsace était allemande, et pendant la Seconde Guerre mondiale, l'armée allemande est revenue.", "de": "Zwischen 1871 und 1918 war das Elsass deutsch, und im Zweiten Weltkrieg kam die deutsche Armee zurück." },
+    { "fr": "Dans beaucoup de familles, les grands-parents parlent encore l'alsacien, une langue proche de l'allemand.", "de": "In vielen Familien sprechen die Großeltern noch Elsässisch, eine Sprache, die dem Deutschen nahe ist." },
+    { "fr": "Aujourd'hui, Strasbourg est une ville très européenne : le Parlement européen s'y trouve.", "de": "Heute ist Straßburg eine sehr europäische Stadt: Das Europäische Parlament hat dort seinen Sitz." },
+    { "fr": "Le symbole de la ville, c'est sa cathédrale.", "de": "Das Wahrzeichen der Stadt ist ihre Kathedrale." },
+    { "fr": "Avec sa tour de 142 mètres, elle a été pendant plus de deux siècles le plus haut bâtiment du monde.", "de": "Mit ihrem 142 Meter hohen Turm war sie mehr als zwei Jahrhunderte lang das höchste Gebäude der Welt." },
+    { "fr": "Tout près, il y a la Petite France, un vieux quartier au bord de l'eau, avec de jolies maisons et des fleurs aux fenêtres.", "de": "Ganz in der Nähe liegt die Petite France, ein altes Viertel am Wasser, mit hübschen Häusern und Blumen an den Fenstern." },
+    { "fr": "En décembre, la ville change de visage : c'est la saison du marché de Noël, qui existe depuis 1570.", "de": "Im Dezember verändert die Stadt ihr Gesicht: Es ist die Zeit des Weihnachtsmarkts, den es seit 1570 gibt." },
+    { "fr": "Des millions de visiteurs viennent boire du vin chaud et acheter des décorations.", "de": "Millionen von Besuchern kommen, um Glühwein zu trinken und Dekoration zu kaufen." },
+    { "fr": "Et qu'est-ce qu'on mange à Strasbourg ? La choucroute, bien sûr, avec de la viande de porc et des pommes de terre.", "de": "Und was isst man in Straßburg? Sauerkraut natürlich, mit Schweinefleisch und Kartoffeln." },
+    { "fr": "Mais beaucoup de gens préfèrent la tarte flambée : une pâte très mince avec de la crème, des oignons et des petits morceaux de porc fumé.", "de": "Aber viele Leute essen lieber Flammkuchen: einen sehr dünnen Teig mit Sahne, Zwiebeln und kleinen Stücken Räucherspeck." },
+    { "fr": "Un dernier conseil : à Strasbourg, laissez la voiture au parking.", "de": "Ein letzter Tipp: Lassen Sie in Straßburg das Auto auf dem Parkplatz." },
+    { "fr": "La ville n'est pas très grande, et à vélo, on va souvent plus vite.", "de": "Die Stadt ist nicht sehr groß, und mit dem Fahrrad ist man oft schneller." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Um eine Stadt im Osten Frankreichs und ihre Besonderheiten", "Um eine Fahrradtour entlang des Rheins", "Um die Geschichte des Europäischen Parlaments"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was war die Kathedrale mehr als zwei Jahrhunderte lang?",
+      "options": ["Die älteste Kirche Frankreichs", "Das höchste Gebäude der Welt", "Der Sitz des Europäischen Parlaments"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was sprechen manche Großeltern noch?",
+      "options": ["Nur Hochdeutsch", "Eine Sprache aus Kehl", "Elsässisch, eine Sprache nah am Deutschen"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Welchen Tipp gibt der Text am Ende?",
+      "options": ["Das Auto stehen lassen und mit dem Fahrrad fahren", "Im Dezember früh ein Hotel reservieren", "Den Flammkuchen nur mittags essen"],
+      "correct": 0
+    }
+  ],
+  "gloss": { "alsacien": "das Elsässische (Sprache)", "choucroute": "das Sauerkraut", "flambée": "tarte flambée: der Flammkuchen" }
+}

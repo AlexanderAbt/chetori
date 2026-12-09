@@ -1,0 +1,441 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "title": "Nein sagen",
+  "grammar": "Verneinung mit ne … pas",
+  "goal": "Du kannst Sätze mit ne … pas verneinen, eine Einladung ablehnen und sagen, was du nicht magst, nicht machst oder nicht hast.",
+  "requires": ["a1-04"],
+  "rankLimit": 550,
+  "newWords": ["week-end__n", "sport__n", "télé__n", "viande__n", "bière__n", "thé__n", "fumer__v", "d'accord__adv"],
+  "dialog": {
+    "title": "Was machen wir am Wochenende?",
+    "scene": "Léa möchte am Wochenende etwas mit ihrem Kollegen Tom unternehmen. Aber Tom sagt zu fast allem Nein.",
+    "lines": [
+      { "who": "Léa", "fr": "Salut Tom ! Tu es libre ce week-end ?", "de": "Hallo Tom! Hast du dieses Wochenende Zeit?" },
+      { "who": "Tom", "fr": "Samedi, non, je travaille. Mais dimanche, je ne travaille pas.", "de": "Am Samstag nicht, da arbeite ich. Aber am Sonntag arbeite ich nicht." },
+      { "who": "Léa", "fr": "Super ! Tu aimes le sport ?", "de": "Super! Magst du Sport?" },
+      { "who": "Tom", "fr": "Non, je n'aime pas le sport. Je préfère regarder la télé.", "de": "Nein, ich mag keinen Sport. Ich sehe lieber fern." },
+      { "who": "Léa", "fr": "Alors, on mange au restaurant ?", "de": "Dann gehen wir ins Restaurant essen?" },
+      { "who": "Tom", "fr": "Oui, mais je ne mange pas de viande.", "de": "Ja, aber ich esse kein Fleisch." },
+      { "who": "Léa", "fr": "Pas de problème. Et après, on boit une bière ?", "de": "Kein Problem. Und danach trinken wir ein Bier?" },
+      { "who": "Tom", "fr": "Non merci, je ne bois pas de bière. Un thé, peut-être ?", "de": "Nein danke, ich trinke kein Bier. Vielleicht einen Tee?" },
+      { "who": "Léa", "fr": "Tu ne bois pas de bière, tu n'aimes pas le sport… Et tu ne fumes pas, c'est ça ?", "de": "Du trinkst kein Bier, du magst keinen Sport … Und du rauchst nicht, stimmt's?" },
+      { "who": "Tom", "fr": "Non, je ne fume pas. Mais je suis très gentil !", "de": "Nein, ich rauche nicht. Aber ich bin sehr nett!" },
+      { "who": "Léa", "fr": "D'accord ! Alors dimanche : restaurant et thé !", "de": "Na gut! Also Sonntag: Restaurant und Tee!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Mais dimanche, je ne travaille pas.", "de": "Aber am Sonntag arbeite ich nicht.", "mark": ["ne", "pas"] },
+      { "fr": "Non, je n'aime pas le sport.", "de": "Nein, ich mag keinen Sport.", "mark": ["n'", "pas"] },
+      { "fr": "Oui, mais je ne mange pas de viande.", "de": "Ja, aber ich esse kein Fleisch.", "mark": ["ne", "pas de"] }
+    ],
+    "question": "Was fällt dir auf? Wo stehen ne und pas, und was passiert vor „aime“? Vergleiche auch „keinen Sport“ und „kein Fleisch“.",
+    "answer": "ne und pas umschließen das Verb wie eine Klammer: ne steht direkt davor, pas direkt dahinter. Vor einem Vokal wird ne zu n' (n'aime). Wo im Deutschen „kein“ steht, heißt es oft pas de (pas de viande), nach aimer bleibt aber der Artikel: pas le sport."
+  },
+  "rule": {
+    "id": "a1-ne-pas",
+    "level": "A1",
+    "title": "Verneinung mit ne … pas",
+    "summary": "Zum Verneinen steht ne direkt vor dem konjugierten Verb (der gebeugten Form, etwa „parle“) und pas direkt dahinter. Vor Vokal oder stummem h wird ne zu n'.",
+    "table": {
+      "head": ["Fall", "bejaht", "verneint"],
+      "rows": [
+        ["Verb mit Konsonant", "Je parle français.", "Je ne parle pas français."],
+        ["Vokal oder stummes h", "Il habite ici.", "Il n'habite pas ici."],
+        ["c'est", "C'est loin.", "Ce n'est pas loin."],
+        ["il y a", "Il y a un problème.", "Il n'y a pas de problème."],
+        ["un, une, des → de", "J'ai une voiture.", "Je n'ai pas de voiture."],
+        ["le, la, les bleiben", "J'aime le sport.", "Je n'aime pas le sport."]
+      ]
+    },
+    "examples": [
+      { "fr": "Il n'est pas là.", "de": "Er ist nicht da." },
+      { "fr": "Je n'ai pas de voiture.", "de": "Ich habe kein Auto." },
+      { "fr": "Je n'aime pas le café.", "de": "Ich mag keinen Kaffee." }
+    ],
+    "notes": [
+      "Nach pas werden un, une, des zu de (vor Vokal d'): pas de voiture, pas d'amis. Le, la, les bleiben, und nach être bleibt auch un: Ce n'est pas un problème.",
+      "Widersprichst du einer verneinten Frage, sagst du si (doch) statt oui: „Tu n'aimes pas le café ? – Si !“",
+      "Im gesprochenen Französisch fällt ne oft weg („Je sais pas“). Beim Schreiben gehört es immer dazu."
+    ]
+  },
+  "drills": [
+    { "verb": "être", "tense": "present" },
+    { "verb": "avoir", "tense": "present" },
+    { "verb": "aimer", "tense": "present" },
+    { "verb": "habiter", "tense": "present" }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Paul {ne} danse pas avec Marie.",
+      "options": ["n'", "non"],
+      "de": "Paul tanzt nicht mit Marie.",
+      "hint": "Vor das Verb gehört ein kleines Wort, nach dem Verb steht pas. Das Verb „danse“ beginnt mit einem Konsonanten.",
+      "explain": "Vor einem Konsonanten bleibt ne ganz: ne danse pas. „non“ ist das allein stehende „nein“."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Vous {n'habitez} pas ici ?",
+      "options": ["ne habitez", "n'habitons"],
+      "de": "Wohnen Sie nicht hier?",
+      "hint": "„habiter“ beginnt mit einem stummen h, das zählt wie ein Vokal. Achte auch auf die Endung zu „vous“.",
+      "explain": "Vor Vokal oder stummem h wird ne zu n', und zu vous gehört -ez: vous n'habitez pas."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Je n'ai pas {de} chien.",
+      "options": ["un", "des"],
+      "de": "Ich habe keinen Hund.",
+      "hint": "Nach einer Verneinung ändert sich der unbestimmte Artikel (un, une, des).",
+      "explain": "Nach pas werden un, une und des zu de: Je n'ai pas de chien."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Je {ne suis} pas d'ici.",
+      "cue": "être",
+      "de": "Ich bin nicht von hier.",
+      "hint": "Setze die Form von être für „je“ ein und verneine sie.",
+      "explain": "ne steht vor „suis“, pas direkt dahinter: je ne suis pas."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Ce {n'est} pas mon chien.",
+      "cue": "être",
+      "de": "Das ist nicht mein Hund.",
+      "hint": "Aus „c'est“ wird in der Verneinung ce plus die verneinte Verbform.",
+      "explain": "„est“ beginnt mit einem Vokal, also n'est: Ce n'est pas mon chien."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Elle n'est pas française.",
+      "question": "Was sagt der Satz?",
+      "options": ["Sie ist Französin.", "Sie ist keine Französin.", "Sie spricht kein Französisch."],
+      "correct": 1,
+      "de": "Sie ist keine Französin.",
+      "hint": "Achte auf die Wörter vor und nach dem Verb.",
+      "explain": "„n'est pas“ heißt „ist nicht“: Sie ist keine Französin."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Tu {n'écoutes} pas !",
+      "cue": "écouter",
+      "de": "Du hörst nicht zu!",
+      "hint": "„écouter“ beginnt mit einem Vokal, und zu „tu“ gehört die Endung -es.",
+      "explain": "Vor Vokal wird ne zu n': tu n'écoutes pas."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Le soir, nous {ne mangeons} pas ensemble.",
+      "cue": "manger",
+      "de": "Abends essen wir nicht zusammen.",
+      "hint": "Zu „nous“ gehört die Endung -ons, bei manger bleibt davor ein e stehen.",
+      "explain": "Die Verneinung umschließt die Verbform: nous ne mangeons pas."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Nous {ne} rentrons {pas} tard.",
+      "de": "Wir kommen nicht spät nach Hause.",
+      "hint": "Zwei Wörter umschließen das Verb.",
+      "explain": "ne steht vor „rentrons“, pas direkt danach."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Mein Freund wohnt nicht in Paris.",
+      "answer": "Mon ami n'habite pas à Paris.",
+      "extra": ["ne"],
+      "hint": "Vor dem stummen h von „habite“ wird ne verkürzt.",
+      "explain": "n' steht vor „habite“, pas direkt danach: Mon ami n'habite pas à Paris."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "Ils ne cherchent pas {de} maison, ils cherchent un appartement.",
+      "de": "Sie suchen kein Haus, sie suchen eine Wohnung.",
+      "hint": "Im verneinten Teil steht nach pas kein un oder une.",
+      "explain": "Aus „une maison“ wird nach der Verneinung „de maison“, im bejahten Teil bleibt „un appartement“."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Le train n'arrive pas.",
+      "question": "Warum steht hier n' und nicht ne?",
+      "options": ["Weil „arrive“ mit einem Vokal beginnt.", "Weil „train“ männlich ist.", "Weil danach pas kommt."],
+      "correct": 0,
+      "de": "Der Zug kommt nicht.",
+      "hint": "Schau auf den ersten Buchstaben des Verbs.",
+      "explain": "Vor einem Vokal wird ne zu n': n'arrive."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Ma sœur n'aime pas {les} chiens.",
+      "de": "Meine Schwester mag keine Hunde.",
+      "hint": "Nach aimer spricht man über Hunde ganz allgemein. Das deutsche „keine“ hilft hier nicht weiter.",
+      "explain": "Nach aimer bleiben le, la, les auch in der Verneinung: n'aime pas les chiens."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Er ist nicht zu Hause.",
+      "answer": "Il n'est pas à la maison.",
+      "extra": ["ne"],
+      "hint": "„zu Hause“ heißt à la maison, die Verneinung umschließt nur das Verb.",
+      "explain": "n'est pas umschließt das Verb, danach folgt à la maison."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "Tu chantes bien.",
+      "answers": ["Tu ne chantes pas bien."],
+      "de": "Du singst nicht gut.",
+      "hint": "„bien“ bleibt hinter der Verneinung stehen.",
+      "explain": "ne vor „chantes“, pas direkt danach, dann bien: Tu ne chantes pas bien."
+    },
+    {
+      "id": "c08",
+      "type": "cloze",
+      "fr": "Marie n'a pas {d'enfants}.",
+      "cue": "des enfants",
+      "de": "Marie hat keine Kinder.",
+      "hint": "Nach pas wird „des“ kürzer, und vor einem Vokal fällt noch ein Buchstabe weg.",
+      "explain": "des wird nach der Verneinung zu de, vor Vokal zu d': pas d'enfants."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Mon père n'aime pas la viande.",
+      "question": "Was bedeutet der Satz?",
+      "options": ["Mein Vater mag kein Fleisch.", "Mein Vater isst kein Fleisch.", "Mein Vater mag Fleisch."],
+      "correct": 0,
+      "de": "Mein Vater mag kein Fleisch.",
+      "hint": "Welches Verb steht hier, mögen oder essen? Und ist der Satz verneint?",
+      "explain": "aimer heißt „mögen“, und „n'aime pas la viande“ heißt „mag kein Fleisch“. Der Artikel la bleibt nach aimer stehen."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "Il y a un hôtel ici.",
+      "answers": ["Il n'y a pas d'hôtel ici."],
+      "de": "Hier gibt es kein Hotel.",
+      "hint": "Bei „il y a“ steht n' vor y, danach ändert sich der Artikel.",
+      "explain": "Aus il y a wird il n'y a pas, und un wird zu de, vor dem stummen h zu d': pas d'hôtel."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Ich habe keine Fragen.",
+      "answer": "Je n'ai pas de questions.",
+      "extra": ["des"],
+      "hint": "Nach der Verneinung steht vor dem Nomen ein kurzes Wort statt des.",
+      "explain": "des wird nach pas zu de: Je n'ai pas de questions."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "C'est un problème.",
+      "answers": ["Ce n'est pas un problème."],
+      "de": "Das ist kein Problem.",
+      "hint": "Achtung: Nach être ändert sich der Artikel nicht.",
+      "explain": "Aus c'est wird ce n'est pas, und nach être bleibt un stehen: Ce n'est pas un problème."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Paul", "fr": "Tu ne parles pas français ?", "de": "Sprichst du kein Französisch?" },
+        { "who": "Anna", "fr": "{Si} ! Je parle français.", "de": "Doch! Ich spreche Französisch." },
+        { "who": "Paul", "fr": "Et tu ne travailles pas aujourd'hui ?", "de": "Und du arbeitest heute nicht?" },
+        { "who": "Anna", "fr": "Non, aujourd'hui, je {ne travaille} pas.", "de": "Nein, heute arbeite ich nicht." }
+      ],
+      "hint": "Anna widerspricht zuerst einer verneinten Frage und stimmt dann einer zu.",
+      "explain": "Gegen eine verneinte Frage sagt man si (doch), nicht oui. Die zweite Antwort ist verneint: je ne travaille pas."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Léa mag keinen Tee, sie mag Kaffee.",
+      "answer": "Léa n'aime pas le thé, elle aime le café.",
+      "extra": ["de"],
+      "hint": "Nach aimer bleibt der Artikel, im verneinten wie im bejahten Teil.",
+      "explain": "aimer behält le auch in der Verneinung: n'aime pas le thé."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Mach den Satz bejahend.",
+      "from": "Il ne regarde pas la télé.",
+      "answers": ["Il regarde la télé."],
+      "de": "Er sieht fern.",
+      "hint": "Beide Teile der Verneinung fallen weg.",
+      "explain": "Ohne ne und pas bleibt der einfache Satz: Il regarde la télé."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Mein Mann raucht nicht.",
+      "answers": ["Mon mari ne fume pas."],
+      "hint": "„rauchen“ heißt fumer, ein Verb auf -er.",
+      "explain": "ne vor das Verb, pas dahinter: Mon mari ne fume pas."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Wir haben keinen Garten.",
+      "answers": ["Nous n'avons pas de jardin.", "On n'a pas de jardin."],
+      "hint": "„kein“ vor einem Nomen wird nach der Verneinung zu einem kurzen Wort.",
+      "explain": "Nach pas wird un zu de: Nous n'avons pas de jardin."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Das ist nicht teuer.",
+      "answers": ["Ce n'est pas cher."],
+      "hint": "Aus c'est wird in der Verneinung ce plus n'est.",
+      "explain": "c'est wird zu ce n'est pas: Ce n'est pas cher."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Wir bleiben nicht hier.",
+      "answers": ["Nous ne restons pas ici.", "On ne reste pas ici."],
+      "hint": "„bleiben“ heißt rester, zu nous gehört die Endung -ons.",
+      "explain": "ne vor das Verb, pas dahinter: Nous ne restons pas ici."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Il y a un problème ?", "de": "Gibt es ein Problem?" },
+        { "who": "Tom", "fr": "Oui, je {n'ai} pas d'argent !", "de": "Ja, ich habe kein Geld!" },
+        { "who": "Léa", "fr": "Ce {n'est} pas grave. C'est pour moi !", "de": "Das macht nichts. Das geht auf mich!" }
+      ],
+      "hint": "Beide Verben beginnen mit einem Vokal.",
+      "explain": "Vor Vokal wird ne zu n': je n'ai pas, ce n'est pas."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Eine neue Kollegin möchte dich kennenlernen. Schreib fünf bis sechs Sätze: Was machst du nicht, was magst du nicht, was hast du nicht? Und eine Sache, die du magst.",
+    "minWords": 25,
+    "points": [
+      "mindestens vier Sätze mit ne … pas (vor Vokal n')",
+      "mindestens einmal pas de, etwa „Je n'ai pas de voiture.“",
+      "einmal aimer verneint, mit le, la oder les",
+      "ein Satz über etwas, das du magst"
+    ],
+    "sample": "Je m'appelle Anna, je suis de Lyon. Je ne fume pas et je ne mange pas de viande. Je n'aime pas le sport, mais j'adore la musique. Je n'ai pas de voiture et je n'ai pas de chien. Le dimanche, je ne travaille pas : je regarde la télé avec ma sœur.",
+    "sampleDe": "Ich heiße Anna und komme aus Lyon. Ich rauche nicht und esse kein Fleisch. Ich mag keinen Sport, aber ich liebe Musik. Ich habe kein Auto und keinen Hund. Sonntags arbeite ich nicht: Ich sehe mit meiner Schwester fern."
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "Elles {n'aiment} pas le froid.",
+      "cue": "aimer",
+      "de": "Sie mögen keine Kälte.",
+      "hint": "Zu „elles“ gehört die Endung -ent, und aimer beginnt mit einem Vokal.",
+      "explain": "Vor Vokal wird ne zu n': elles n'aiment pas."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Il n'y a pas {de} chambre libre.",
+      "de": "Es gibt kein freies Zimmer.",
+      "hint": "Nach „il n'y a pas“ steht kein un oder une.",
+      "explain": "Aus „une chambre“ wird nach der Verneinung „de chambre“."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "Vous {n'êtes} pas d'accord ?",
+      "cue": "être",
+      "de": "Sind Sie nicht einverstanden?",
+      "hint": "Setze die Form von être für „vous“ ein und verneine sie.",
+      "explain": "„êtes“ beginnt mit einem Vokal, also vous n'êtes pas."
+    },
+    {
+      "id": "b04",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "C'est une bonne idée.",
+      "answers": ["Ce n'est pas une bonne idée."],
+      "de": "Das ist keine gute Idee.",
+      "hint": "Nach être bleibt der Artikel, wie er ist.",
+      "explain": "Nach être wird une nicht zu de: Ce n'est pas une bonne idée."
+    },
+    {
+      "id": "b05",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "J'ai des amis à Paris.",
+      "answers": ["Je n'ai pas d'amis à Paris."],
+      "de": "Ich habe keine Freunde in Paris.",
+      "hint": "Aus „j'ai“ wird „je n'ai“, danach ändert sich der Artikel vor dem Vokal.",
+      "explain": "des wird nach pas zu de, vor Vokal zu d': pas d'amis."
+    },
+    {
+      "id": "b06",
+      "type": "recognize",
+      "fr": "Tu n'es pas content ? – Si !",
+      "question": "Was bedeutet „Si“ hier?",
+      "options": ["Doch!", "Nein!", "Vielleicht!"],
+      "correct": 0,
+      "de": "Bist du nicht zufrieden? – Doch!",
+      "hint": "Die Frage ist verneint, die Antwort widerspricht.",
+      "explain": "Auf eine verneinte Frage heißt si „doch“: Ich bin zufrieden."
+    },
+    {
+      "id": "b07",
+      "type": "build",
+      "de": "Paul mag die Stadt nicht.",
+      "answer": "Paul n'aime pas la ville.",
+      "extra": ["de"],
+      "hint": "Nach aimer bleibt der Artikel stehen.",
+      "explain": "n'aime pas umschließt das Verb, und la bleibt: Paul n'aime pas la ville."
+    },
+    {
+      "id": "b08",
+      "type": "translate",
+      "de": "Sie ist nicht hier.",
+      "answers": ["Elle n'est pas ici.", "Elle n'est pas là."],
+      "hint": "„Sie ist“ heißt hier elle est.",
+      "explain": "„est“ beginnt mit einem Vokal, also n'est pas: Elle n'est pas ici."
+    },
+    {
+      "id": "b09",
+      "type": "translate",
+      "de": "Er spricht nicht mit Marie.",
+      "answers": ["Il ne parle pas avec Marie.", "Il ne parle pas à Marie."],
+      "hint": "Die Verneinung umschließt nur das Verb, „mit Marie“ folgt danach.",
+      "explain": "ne parle pas, danach avec Marie: Il ne parle pas avec Marie."
+    },
+    {
+      "id": "b10",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Tu dînes avec nous ce soir ?", "de": "Isst du heute Abend mit uns?" },
+        { "who": "Tom", "fr": "Merci, mais ce soir, je {ne suis} pas libre.", "de": "Danke, aber heute Abend habe ich keine Zeit." },
+        { "who": "Léa", "fr": "Et demain ?", "de": "Und morgen?" },
+        { "who": "Tom", "fr": "Demain, d'accord !", "de": "Morgen gern!" }
+      ],
+      "hint": "Tom lehnt höflich ab, er ist heute Abend nicht frei.",
+      "explain": "Die Verneinung umschließt „suis“: je ne suis pas libre."
+    }
+  ]
+}

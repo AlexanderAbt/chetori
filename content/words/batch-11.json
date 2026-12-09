@@ -1,0 +1,15 @@
+[
+ { "id": "fois__n", "fr": "la fois", "g": "f", "de": ["das Mal"], "ex": { "fr": "Je vais au cinéma une fois par semaine.", "de": "Ich gehe einmal pro Woche ins Kino." }, "theme": "Zahlen & Mengen" },
+ { "id": "mois__n", "fr": "le mois", "g": "m", "de": ["der Monat"], "ex": { "fr": "Je pars en vacances le mois prochain.", "de": "Ich fahre nächsten Monat in den Urlaub." }, "theme": "Wetter & Zeit" },
+ { "id": "fils__n", "fr": "le fils", "g": "m", "de": ["der Sohn"], "ex": { "fr": "Mon fils a dix ans.", "de": "Mein Sohn ist zehn Jahre alt." }, "theme": "Menschen & Familie" },
+ { "id": "parent__n", "fr": "les parents", "g": "m", "de": ["die Eltern"], "ex": { "fr": "Mes parents habitent à Lyon.", "de": "Meine Eltern wohnen in Lyon." }, "theme": "Menschen & Familie" },
+ { "id": "cours__n", "fr": "le cours", "g": "m", "de": ["der Kurs", "der Unterricht"], "ex": { "fr": "Mon cours de français commence à neuf heures.", "de": "Mein Französischkurs beginnt um neun Uhr." }, "theme": "Schule & Lernen" },
+ { "id": "gare__n", "fr": "la gare", "g": "f", "de": ["der Bahnhof"], "ex": { "fr": "Le train arrive à la gare à midi.", "de": "Der Zug kommt um zwölf Uhr am Bahnhof an." }, "theme": "Stadt & Verkehr" },
+ { "id": "deuxième__adj", "fr": "deuxième", "de": ["zweiter", "zweite"], "ex": { "fr": "C'est la deuxième rue à droite.", "de": "Das ist die zweite Straße rechts." }, "theme": "Zahlen & Mengen" },
+ { "id": "seconde__n", "fr": "la seconde", "g": "f", "de": ["die Sekunde"], "ex": { "fr": "Attends une seconde, j'arrive !", "de": "Warte eine Sekunde, ich komme!" }, "theme": "Wetter & Zeit" },
+ { "id": "stylo__n", "fr": "le stylo", "g": "m", "de": ["der Stift", "der Kugelschreiber"], "ex": { "fr": "Tu as un stylo pour moi ?", "de": "Hast du einen Stift für mich?" }, "theme": "Schule & Lernen" },
+ { "id": "manteau__n", "fr": "le manteau", "g": "m", "de": ["der Mantel"], "ex": { "fr": "Mets ton manteau, il fait froid.", "de": "Zieh deinen Mantel an, es ist kalt." }, "theme": "Kleidung & Aussehen" },
+ { "id": "lunette__n", "fr": "les lunettes", "g": "f", "de": ["die Brille"], "ex": { "fr": "Je ne trouve pas mes lunettes.", "de": "Ich finde meine Brille nicht." }, "theme": "Kleidung & Aussehen" },
+ { "id": "troisième__adj", "fr": "troisième", "de": ["dritter", "dritte"], "ex": { "fr": "J'habite au troisième étage.", "de": "Ich wohne im dritten Stock." }, "theme": "Zahlen & Mengen" },
+ { "id": "truc__n", "fr": "le truc", "g": "m", "de": ["das Ding", "die Sache"], "note": "umgangssprachlich", "ex": { "fr": "C'est quoi, ce truc sur la table ?", "de": "Was ist das für ein Ding auf dem Tisch?" }, "theme": "Grundwörter" }
+]

@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Polly",
+    "slug": "polly",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "polly",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.alexanderabt.polly",
+      "appleTeamId": "F3X6KKH39R",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSMicrophoneUsageDescription": "Polly nimmt deine Stimme auf, damit du Aussprache und Gespräche üben kannst.",
+        "NSSpeechRecognitionUsageDescription": "Polly wandelt gesprochenes Französisch in Text um, um dir Rückmeldung zu geben.",
+        "NSLocalNetworkUsageDescription": "Polly gleicht deinen Lernstand mit dem Server im Heimnetz ab.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "lang": "de",
+      "themeColor": "#F25C1F",
+      "backgroundColor": "#F5F5F3",
+      "name": "Polly",
+      "shortName": "Polly"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#F5F5F3"
+        }
+      ],
+      "expo-sqlite",
+      "expo-audio",
+      "expo-speech-recognition",
+      "expo-sharing",
+      "expo-notifications",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

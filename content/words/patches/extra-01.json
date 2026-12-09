@@ -1,0 +1,3 @@
+[
+ { "id": "désoler__v", "unset": ["skip"], "set": { "fr": "désolé", "fem": "désolée", "de": ["tut mir leid", "Entschuldigung"], "ex": { "fr": "Je suis désolé, je suis en retard.", "de": "Es tut mir leid, ich bin zu spät." }, "theme": "Kommunikation" }, "reason": "als Verb selten, als „désolé“ Alltagswort; war übersprungen" }
+]

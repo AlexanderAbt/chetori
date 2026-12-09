@@ -1,0 +1,373 @@
+[
+  {
+    "id": "b2-subjonctif-sentiments",
+    "level": "B2",
+    "title": "subjonctif nach Gefühlen, Wünschen und Zweifel",
+    "summary": "Nach Ausdrücken für Gefühl, Wunsch, Willen, Zweifel oder Bewertung steht im que-Satz der subjonctif (Verbform für Wunsch, Gefühl und Zweifel). Ist das Subjekt in beiden Satzteilen dasselbe, folgt stattdessen der Infinitiv: ‚je suis content de venir‘, ‚je veux partir‘.",
+    "table": {
+      "head": ["Auslöser", "Ausdrücke", "Beispiel"],
+      "rows": [
+        ["Gefühl", "être content que, être triste que", "Je suis content que tu sois là."],
+        ["Gefühl", "avoir peur que, c'est dommage que", "C'est dommage qu'il pleuve."],
+        ["Wunsch, Wille", "vouloir que, souhaiter que, aimer que", "Je veux que tu viennes."],
+        ["Wunsch, Wille", "préférer que, exiger que", "Elle préfère qu'on parte tôt."],
+        ["Zweifel", "douter que, ne pas penser que", "Je doute qu'il ait raison."],
+        ["Möglichkeit", "il est possible que, il se peut que", "Il est possible qu'elle vienne."],
+        ["Bewertung", "il est important que, il vaut mieux que", "Il vaut mieux que tu restes."]
+      ]
+    },
+    "examples": [
+      { "fr": "Je suis ravi que tu puisses venir samedi.", "de": "Ich freue mich sehr, dass du am Samstag kommen kannst." },
+      { "fr": "Mes parents veulent que je fasse des études de médecine.", "de": "Meine Eltern wollen, dass ich Medizin studiere." },
+      { "fr": "Je doute qu'il sache la vérité.", "de": "Ich bezweifle, dass er die Wahrheit kennt." },
+      { "fr": "C'est dommage que vous partiez déjà.", "de": "Schade, dass Sie schon gehen." }
+    ],
+    "notes": [
+      "Bejahtes ‚penser que‘, ‚croire que‘, ‚espérer que‘ und ‚il est probable que‘ verlangen den Indikativ: ‚J'espère que tu viendras.‘ Erst verneint folgt der subjonctif: ‚Je ne pense pas qu'il vienne.‘",
+      "Typischer Fehler: ‚Je veux que tu viens.‘ Das Deutsche hat hier keine eigene Form, im Französischen ist der subjonctif Pflicht: ‚Je veux que tu viennes.‘",
+      "Nach ‚avoir peur que‘ steht in gehobener Sprache oft ein ‚ne‘ ohne verneinende Bedeutung: ‚J'ai peur qu'il ne soit trop tard.‘"
+    ]
+  },
+  {
+    "id": "b2-subjonctif-conjonctions",
+    "level": "B2",
+    "title": "subjonctif nach Konjunktionen",
+    "summary": "Einige Konjunktionen (Bindewörter, die einen Nebensatz einleiten) verlangen den subjonctif, vor allem für Zweck (damit), Einräumung (obwohl), Bedingung und Zeit vor einem Ereignis (bevor, bis). Nach ‚après que‘, ‚parce que‘ und ‚pendant que‘ steht dagegen der Indikativ.",
+    "table": {
+      "head": ["Konjunktion", "Bedeutung", "Beispiel"],
+      "rows": [
+        ["bien que, quoique", "obwohl", "Bien qu'il soit malade, il travaille."],
+        ["pour que, afin que", "damit", "Je parle fort pour qu'on m'entende."],
+        ["avant que", "bevor", "Rentre avant qu'il fasse nuit."],
+        ["jusqu'à ce que", "bis", "Attends jusqu'à ce que je revienne."],
+        ["à condition que", "unter der Bedingung, dass", "Je viens à condition que tu conduises."],
+        ["à moins que", "es sei denn", "On sortira, à moins qu'il pleuve."],
+        ["sans que", "ohne dass", "Il est parti sans que je le voie."],
+        ["pourvu que", "vorausgesetzt, dass; hoffentlich", "Pourvu qu'il fasse beau !"]
+      ]
+    },
+    "examples": [
+      { "fr": "Bien qu'elle habite en France depuis dix ans, elle a gardé son accent.", "de": "Obwohl sie seit zehn Jahren in Frankreich lebt, hat sie ihren Akzent behalten." },
+      { "fr": "Je t'explique tout ça pour que tu comprennes ma décision.", "de": "Ich erkläre dir das alles, damit du meine Entscheidung verstehst." },
+      { "fr": "Finissons ce rapport avant que la directrice revienne.", "de": "Lass uns diesen Bericht fertig machen, bevor die Chefin zurückkommt." },
+      { "fr": "Tu peux prendre ma voiture à condition que tu fasses le plein.", "de": "Du kannst mein Auto nehmen, vorausgesetzt, du tankst voll." }
+    ],
+    "notes": [
+      "Bei gleichem Subjekt steht Präposition + Infinitiv: ‚pour‘, ‚afin de‘, ‚avant de‘, ‚sans‘. Also ‚Je t'appelle avant de partir.‘, nicht ‚avant que je parte‘.",
+      "‚après que‘ verlangt eigentlich den Indikativ (‚après qu'il est parti‘), auch wenn man oft den subjonctif hört. ‚bien que‘ steht dagegen nie mit Indikativ.",
+      "Nach ‚avant que‘ und ‚à moins que‘ steht in gehobener Sprache oft ein ‚ne‘ ohne verneinende Bedeutung: ‚avant qu'il ne soit trop tard‘."
+    ]
+  },
+  {
+    "id": "b2-plus-que-parfait",
+    "level": "B2",
+    "title": "plus-que-parfait: die Vorvergangenheit",
+    "summary": "Das plus-que-parfait (Vorvergangenheit, wie ‚ich hatte gegessen‘) zeigt, dass etwas vor einem anderen Ereignis in der Vergangenheit geschah. Du bildest es mit avoir oder être im imparfait und dem Partizip (‚mangé‘, ‚parti‘), nach denselben Regeln wie das passé composé.",
+    "table": {
+      "head": ["Person", "manger (avoir)", "partir (être)"],
+      "rows": [
+        ["je / j'", "j'avais mangé", "j'étais parti(e)"],
+        ["tu", "tu avais mangé", "tu étais parti(e)"],
+        ["il / elle", "il avait mangé", "elle était partie"],
+        ["nous", "nous avions mangé", "nous étions parti(e)s"],
+        ["vous", "vous aviez mangé", "vous étiez parti(e)(s)"],
+        ["ils / elles", "ils avaient mangé", "elles étaient parties"]
+      ]
+    },
+    "examples": [
+      { "fr": "Quand nous sommes arrivés à la gare, le train était déjà parti.", "de": "Als wir am Bahnhof ankamen, war der Zug schon abgefahren." },
+      { "fr": "Elle m'a rendu le livre que je lui avais prêté.", "de": "Sie hat mir das Buch zurückgegeben, das ich ihr geliehen hatte." },
+      { "fr": "Il était fatigué parce qu'il n'avait pas dormi de la nuit.", "de": "Er war müde, weil er die ganze Nacht nicht geschlafen hatte." },
+      { "fr": "Je n'avais jamais vu la mer avant mes vingt ans.", "de": "Vor meinem zwanzigsten Lebensjahr hatte ich nie das Meer gesehen." }
+    ],
+    "notes": [
+      "Signalwörter: ‚déjà‘ (schon), ‚jamais‘ (nie), ‚avant‘ (vorher). Das spätere Ereignis steht daneben im passé composé oder imparfait.",
+      "Im Deutschen ersetzt man die Vorvergangenheit oft durch das Perfekt, im Französischen ist das plus-que-parfait nötig, sobald die Reihenfolge zählt.",
+      "Es ist auch die Form nach ‚si‘ für Bedingungen in der Vergangenheit: ‚Si j'avais su …‘ (Hätte ich gewusst …, siehe si-Sätze)."
+    ]
+  },
+  {
+    "id": "b2-conditionnel-passe",
+    "level": "B2",
+    "title": "conditionnel passé",
+    "summary": "Das conditionnel passé (Möglichkeitsform der Vergangenheit, wie ‚ich hätte gemacht‘) drückt aus, was hätte geschehen können, aber nicht geschehen ist: Bedauern, Vorwurf oder eine unbestätigte Nachricht. Du bildest es mit avoir oder être im conditionnel und dem Partizip.",
+    "table": {
+      "head": ["Ausdruck", "Bedeutung", "Wozu"],
+      "rows": [
+        ["j'aurais aimé …", "ich hätte gern …", "Bedauern"],
+        ["j'aurais dû …", "ich hätte … sollen", "Bedauern, Selbstkritik"],
+        ["tu aurais pu …", "du hättest … können", "Vorwurf"],
+        ["il aurait fallu …", "man hätte … müssen", "Kritik"],
+        ["je serais venu(e)", "ich wäre gekommen", "irreale Vergangenheit"],
+        ["à ta place, j'aurais …", "an deiner Stelle hätte ich …", "Rat im Nachhinein"],
+        ["il y aurait eu …", "es soll … gegeben haben", "unbestätigte Nachricht"]
+      ]
+    },
+    "examples": [
+      { "fr": "J'aurais aimé te voir avant ton départ.", "de": "Ich hätte dich gern vor deiner Abreise gesehen." },
+      { "fr": "Tu aurais pu me prévenir !", "de": "Du hättest mir Bescheid sagen können!" },
+      { "fr": "À ta place, je ne serais pas parti si tôt.", "de": "An deiner Stelle wäre ich nicht so früh gegangen." },
+      { "fr": "Selon la police, le voleur serait entré par la fenêtre.", "de": "Laut Polizei soll der Dieb durch das Fenster eingestiegen sein." }
+    ],
+    "notes": [
+      "Deutsch ‚Ich hätte gehen sollen‘ ist ‚J'aurais dû partir.‘: Nur devoir steht im conditionnel passé, das zweite Verb bleibt im Infinitiv.",
+      "In Nachrichten zeigt es, dass eine Information nicht bestätigt ist: ‚L'accident aurait fait trois blessés.‘ (Bei dem Unfall soll es drei Verletzte gegeben haben.)",
+      "Zusammen mit ‚si‘ + plus-que-parfait bildet es den irrealen si-Satz der Vergangenheit."
+    ]
+  },
+  {
+    "id": "b2-si-plus-que-parfait",
+    "level": "B2",
+    "title": "si-Sätze: irreale Bedingung in der Vergangenheit",
+    "summary": "Für eine Bedingung, die in der Vergangenheit nicht erfüllt wurde, steht nach ‚si‘ das plus-que-parfait und im Hauptsatz das conditionnel passé. Das entspricht dem deutschen ‚Wenn ich das gewusst hätte, wäre ich gekommen‘.",
+    "table": {
+      "head": ["Bedingung", "si-Satz", "Hauptsatz"],
+      "rows": [
+        ["real", "S'il pleut,", "je reste ici."],
+        ["irreal, Gegenwart", "S'il pleuvait,", "je resterais ici."],
+        ["irreal, Vergangenheit", "S'il avait plu,", "je serais resté ici."],
+        ["gemischt: damals → heute", "Si j'avais pris le train,", "je serais déjà là."]
+      ]
+    },
+    "examples": [
+      { "fr": "Si j'avais su que tu étais malade, je serais venu te voir.", "de": "Wenn ich gewusst hätte, dass du krank bist, wäre ich dich besuchen gekommen." },
+      { "fr": "Si nous étions partis plus tôt, nous n'aurions pas raté le train.", "de": "Wenn wir früher losgefahren wären, hätten wir den Zug nicht verpasst." },
+      { "fr": "Qu'est-ce que tu aurais fait si tu avais perdu ton passeport ?", "de": "Was hättest du gemacht, wenn du deinen Pass verloren hättest?" },
+      { "fr": "Si tu avais écouté mes conseils, tu ne serais pas dans cette situation aujourd'hui.", "de": "Wenn du auf meinen Rat gehört hättest, wärst du heute nicht in dieser Lage." }
+    ],
+    "notes": [
+      "Auch hier nie conditionnel nach ‚si‘: nicht ‚si j'aurais su‘, sondern ‚si j'avais su‘.",
+      "Gemischte Sätze sind häufig: Bedingung in der Vergangenheit (plus-que-parfait), Folge in der Gegenwart (conditionnel présent).",
+      "‚Si seulement‘ + plus-que-parfait drückt Bedauern aus: ‚Si seulement je l'avais su !‘ (Hätte ich das nur gewusst!)"
+    ]
+  },
+  {
+    "id": "b2-futur-anterieur",
+    "level": "B2",
+    "title": "futur antérieur: die vollendete Zukunft",
+    "summary": "Das futur antérieur (vollendete Zukunft, wie ‚ich werde gegessen haben‘) zeigt, dass etwas in der Zukunft vor einem anderen Ereignis abgeschlossen sein wird. Du bildest es mit avoir oder être im futur simple und dem Partizip.",
+    "table": {
+      "head": ["Person", "finir (avoir)", "arriver (être)"],
+      "rows": [
+        ["je / j'", "j'aurai fini", "je serai arrivé(e)"],
+        ["tu", "tu auras fini", "tu seras arrivé(e)"],
+        ["il / elle", "il aura fini", "elle sera arrivée"],
+        ["nous", "nous aurons fini", "nous serons arrivé(e)s"],
+        ["vous", "vous aurez fini", "vous serez arrivé(e)(s)"],
+        ["ils / elles", "ils auront fini", "elles seront arrivées"]
+      ]
+    },
+    "examples": [
+      { "fr": "Quand tu rentreras, j'aurai préparé le dîner.", "de": "Wenn du nach Hause kommst, werde ich das Abendessen schon gemacht haben." },
+      { "fr": "Appelle-moi dès que tu seras arrivé.", "de": "Ruf mich an, sobald du angekommen bist." },
+      { "fr": "D'ici la fin de l'année, ils auront terminé les travaux.", "de": "Bis Ende des Jahres werden sie die Bauarbeiten abgeschlossen haben." },
+      { "fr": "Marc n'est pas là ? Il aura encore raté son bus.", "de": "Marc ist nicht da? Er wird wohl wieder seinen Bus verpasst haben." }
+    ],
+    "notes": [
+      "Typisch nach ‚quand‘, ‚lorsque‘, ‚dès que‘ und ‚une fois que‘, wo das Deutsche das Perfekt benutzt: ‚Dès que j'aurai fini, je t'appellerai.‘ (Sobald ich fertig bin, rufe ich dich an.)",
+      "Signalwörter: ‚d'ici‘ (bis), ‚avant‘, ‚dans deux ans‘: ‚D'ici juin, nous aurons déménagé.‘ (Bis Juni werden wir umgezogen sein.)",
+      "Es kann auch eine Vermutung über Vergangenes ausdrücken, wie das deutsche ‚wird wohl … haben‘: ‚Il aura oublié.‘ (Er wird es wohl vergessen haben.)"
+    ]
+  },
+  {
+    "id": "b2-passif",
+    "level": "B2",
+    "title": "Das Passiv",
+    "summary": "Das Passiv (Leideform: wichtig ist, was geschieht, nicht wer handelt) bildest du mit ‚être‘ in der gewünschten Zeit und dem Partizip, das sich nach dem Subjekt richtet. Wer handelt, wird mit ‚par‘ angeschlossen, bei Gefühlen und Zuständen oft mit ‚de‘.",
+    "table": {
+      "head": ["Zeit", "Aktiv", "Passiv"],
+      "rows": [
+        ["présent", "On répare la route.", "La route est réparée."],
+        ["passé composé", "Le maire a inauguré le musée.", "Le musée a été inauguré par le maire."],
+        ["imparfait", "On lavait les rues chaque jour.", "Les rues étaient lavées chaque jour."],
+        ["futur simple", "On annoncera les résultats lundi.", "Les résultats seront annoncés lundi."],
+        ["plus-que-parfait", "On avait vendu la maison.", "La maison avait été vendue."],
+        ["Infinitiv", "Il faut signer ce contrat.", "Ce contrat doit être signé."]
+      ]
+    },
+    "examples": [
+      { "fr": "Ce château a été construit au XVIe siècle.", "de": "Dieses Schloss wurde im 16. Jahrhundert gebaut." },
+      { "fr": "Les candidats seront informés par e-mail.", "de": "Die Bewerber werden per E-Mail informiert." },
+      { "fr": "Le voleur a été arrêté par la police hier soir.", "de": "Der Dieb wurde gestern Abend von der Polizei festgenommen." },
+      { "fr": "Ce chanteur est connu de tout le monde.", "de": "Dieser Sänger ist allen bekannt." }
+    ],
+    "notes": [
+      "Deutsches ‚werden‘ heißt hier ‚être‘, nie ‚devenir‘: ‚Er wurde verhaftet.‘ = ‚Il a été arrêté.‘",
+      "Das Französische benutzt das Passiv seltener als das Deutsche. Oft klingt ‚on‘ natürlicher (‚On m'a volé mon vélo.‘) oder ein reflexives Verb (‚Ce vin se boit frais.‘).",
+      "‚de‘ statt ‚par‘ nach Verben für Gefühle und Zustände: ‚Elle est aimée de tous.‘, ‚La table est couverte de livres.‘"
+    ]
+  },
+  {
+    "id": "b2-discours-indirect-passe",
+    "level": "B2",
+    "title": "Indirekte Rede in der Vergangenheit: Zeitenfolge",
+    "summary": "Steht das einleitende Verb in einer Vergangenheitszeit (‚il a dit que‘), rücken die Zeiten der direkten Rede einen Schritt in die Vergangenheit. Auch Zeit- und Ortsangaben ändern sich, etwa ‚demain‘ zu ‚le lendemain‘.",
+    "table": {
+      "head": ["Direkte Rede", "Indirekte Rede (il a dit …)"],
+      "rows": [
+        ["présent: « Je suis malade. »", "imparfait: qu'il était malade"],
+        ["passé composé: « J'ai fini. »", "plus-que-parfait: qu'il avait fini"],
+        ["futur simple: « Je viendrai. »", "conditionnel: qu'il viendrait"],
+        ["futur proche: « Je vais partir. »", "aller im imparfait: qu'il allait partir"],
+        ["impératif: « Viens ! »", "de + Infinitiv: de venir"],
+        ["aujourd'hui, hier, demain", "ce jour-là, la veille, le lendemain"],
+        ["la semaine dernière / prochaine", "la semaine précédente / suivante"],
+        ["ici, maintenant", "là, à ce moment-là"]
+      ]
+    },
+    "examples": [
+      { "fr": "Elle m'a dit qu'elle ne pouvait pas venir.", "de": "Sie hat mir gesagt, sie könne nicht kommen." },
+      { "fr": "Paul a expliqué qu'il avait perdu ses clés la veille.", "de": "Paul hat erklärt, er habe am Vortag seine Schlüssel verloren." },
+      { "fr": "Ils nous ont promis qu'ils rappelleraient le lendemain.", "de": "Sie haben uns versprochen, dass sie am nächsten Tag zurückrufen würden." },
+      { "fr": "Je lui ai demandé s'il avait déjà mangé.", "de": "Ich habe ihn gefragt, ob er schon gegessen habe." }
+    ],
+    "notes": [
+      "imparfait, plus-que-parfait und conditionnel bleiben unverändert: « J'étais fatigué. » → Il a dit qu'il était fatigué.",
+      "Wo das Deutsche den Konjunktiv benutzt (‚er sagte, er sei krank‘), steht im Französischen der Indikativ in der verschobenen Zeit: ‚Il a dit qu'il était malade.‘",
+      "Gilt eine Aussage immer noch, darf das Präsens bleiben: ‚Il m'a dit qu'il habite à Nantes.‘ (Er wohnt weiterhin dort.)"
+    ]
+  },
+  {
+    "id": "b2-lequel",
+    "level": "B2",
+    "title": "Relativpronomen lequel nach Präpositionen",
+    "summary": "Nach einer Präposition (Verhältniswort wie avec, pour, sur) steht im Relativsatz für Sachen ‚lequel‘, das sich nach dem Bezugswort richtet: lequel, laquelle, lesquels, lesquelles. Mit ‚à‘ und ‚de‘ verschmilzt es zu auquel, auxquels, auxquelles und duquel, desquels, desquelles, nur ‚laquelle‘ bleibt getrennt.",
+    "table": {
+      "head": ["Grundform", "mit à", "mit de"],
+      "rows": [
+        ["lequel (m. Sg.)", "auquel", "duquel"],
+        ["laquelle (f. Sg.)", "à laquelle", "de laquelle"],
+        ["lesquels (m. Pl.)", "auxquels", "desquels"],
+        ["lesquelles (f. Pl.)", "auxquelles", "desquelles"]
+      ]
+    },
+    "examples": [
+      { "fr": "C'est le stylo avec lequel j'ai signé le contrat.", "de": "Das ist der Kuli, mit dem ich den Vertrag unterschrieben habe." },
+      { "fr": "La raison pour laquelle il est parti reste un mystère.", "de": "Der Grund, weshalb er gegangen ist, bleibt ein Rätsel." },
+      { "fr": "Ce sont des questions auxquelles je n'ai pas de réponse.", "de": "Das sind Fragen, auf die ich keine Antwort habe." },
+      { "fr": "J'habite près d'un parc au milieu duquel il y a un petit lac.", "de": "Ich wohne in der Nähe eines Parks, in dessen Mitte ein kleiner See liegt." }
+    ],
+    "notes": [
+      "Bei Personen ist ‚qui‘ üblicher: ‚la collègue avec qui je travaille‘ (auch: avec laquelle). Nach ‚parmi‘ und ‚entre‘ steht aber immer lequel: ‚les amis parmi lesquels …‘",
+      "‚duquel‘ brauchst du nach Präpositionsgruppen mit ‚de‘ (près de, à côté de, au milieu de). Sonst steht für ‚de‘ einfach dont: ‚le parc près duquel j'habite‘, aber ‚le parc dont je parle‘.",
+      "Typischer Fehler nach dem deutschen ‚der Grund, warum‘: ‚la raison pourquoi‘. Richtig ist ‚la raison pour laquelle‘."
+    ]
+  },
+  {
+    "id": "b2-ce-qui-ce-que",
+    "level": "B2",
+    "title": "ce qui, ce que, ce dont: „was“",
+    "summary": "‚ce qui‘, ‚ce que‘ und ‚ce dont‘ bedeuten ‚(das,) was‘ und beziehen sich auf keine bestimmte Person oder Sache. ‚ce qui‘ ist Subjekt des folgenden Verbs, ‚ce que‘ ist Objekt, ‚ce dont‘ ersetzt eine Ergänzung mit ‚de‘.",
+    "table": {
+      "head": ["Form", "Funktion", "Beispiel"],
+      "rows": [
+        ["ce qui", "Subjekt, danach Verb", "Ce qui m'intéresse, c'est l'histoire."],
+        ["ce que / ce qu'", "Objekt, danach Subjekt + Verb", "Ce que tu dis est vrai."],
+        ["ce dont", "Ergänzung mit de", "Ce dont j'ai besoin, c'est de dormir."],
+        ["ce à quoi", "Ergänzung mit à", "C'est ce à quoi je pensais."],
+        ["tout ce qui / tout ce que", "alles, was", "Prends tout ce que tu veux."]
+      ]
+    },
+    "examples": [
+      { "fr": "Ce qui me plaît dans cette ville, c'est l'ambiance.", "de": "Was mir an dieser Stadt gefällt, ist die Atmosphäre." },
+      { "fr": "Je ne comprends pas ce que tu veux dire.", "de": "Ich verstehe nicht, was du meinst." },
+      { "fr": "Raconte-moi tout ce dont tu te souviens.", "de": "Erzähl mir alles, woran du dich erinnerst." },
+      { "fr": "Il a enfin trouvé du travail, ce qui rassure ses parents.", "de": "Er hat endlich Arbeit gefunden, was seine Eltern beruhigt." }
+    ],
+    "notes": [
+      "In indirekten Fragen ersetzen sie ‚qu'est-ce qui‘ und ‚qu'est-ce que‘: ‚Dis-moi ce que tu veux.‘, nicht ‚Dis-moi qu'est-ce que tu veux.‘",
+      "Typischer Fehler nach dem deutschen ‚alles, was‘: nicht ‚tout que‘ oder ‚tout qui‘, sondern ‚tout ce que‘ und ‚tout ce qui‘.",
+      "Bezieht sich ‚was‘ auf einen ganzen Satz, steht ebenfalls ce qui oder ce que: ‚Il est venu, ce qui m'a surpris.‘ (Er ist gekommen, was mich überrascht hat.)"
+    ]
+  },
+  {
+    "id": "b2-connecteurs",
+    "level": "B2",
+    "title": "Konnektoren: Gegensatz, Folge, Ergänzung",
+    "summary": "Konnektoren (Verbindungswörter zwischen Sätzen) zeigen die Logik eines Textes: Gegensatz, Folge, Begründung oder Ergänzung. Sie stehen meist am Satzanfang mit Komma, seltener nach dem konjugierten Verb, und machen Argumente klar und gut lesbar.",
+    "table": {
+      "head": ["Konnektor", "Bedeutung", "Funktion"],
+      "rows": [
+        ["cependant, pourtant", "jedoch, trotzdem", "Gegensatz"],
+        ["néanmoins, toutefois", "dennoch, allerdings", "Einschränkung"],
+        ["en revanche, par contre", "dagegen, hingegen", "Gegenüberstellung"],
+        ["donc, par conséquent", "also, folglich", "Folge"],
+        ["c'est pourquoi", "deshalb", "Folge"],
+        ["en effet", "nämlich, tatsächlich", "Begründung, Bestätigung"],
+        ["de plus, en outre", "außerdem, zudem", "Ergänzung"],
+        ["d'ailleurs", "übrigens, im Übrigen", "Ergänzung"],
+        ["en fait", "eigentlich, in Wirklichkeit", "Richtigstellung"],
+        ["bref, en somme", "kurz, alles in allem", "Zusammenfassung"]
+      ]
+    },
+    "examples": [
+      { "fr": "Le projet est intéressant. Cependant, il coûte trop cher.", "de": "Das Projekt ist interessant. Es ist jedoch zu teuer." },
+      { "fr": "Paris est très animé ; en revanche, la vie y est chère.", "de": "Paris ist sehr lebendig; das Leben dort ist hingegen teuer." },
+      { "fr": "Il a beaucoup neigé cette nuit. Par conséquent, les écoles sont fermées.", "de": "Heute Nacht hat es viel geschneit. Folglich sind die Schulen geschlossen." },
+      { "fr": "Je ne viendrai pas ce soir. En effet, je dois terminer un rapport.", "de": "Ich komme heute Abend nicht. Ich muss nämlich einen Bericht fertigstellen." }
+    ],
+    "notes": [
+      "‚en effet‘ bestätigt oder begründet das Gesagte (nämlich, tatsächlich), ‚en fait‘ korrigiert es (eigentlich). Deutschsprachige verwechseln die beiden oft.",
+      "‚par contre‘ ist eher mündlich, ‚en revanche‘ gilt als gepflegter. Im Aufsatz klingen ‚cependant‘ und ‚en revanche‘ besser.",
+      "Nicht verwechseln mit Konjunktionen wie ‚alors que‘ oder ‚bien que‘, die einen Nebensatz einleiten. Konnektoren verbinden zwei eigenständige Sätze."
+    ]
+  },
+  {
+    "id": "b2-participe-present",
+    "level": "B2",
+    "title": "participe présent: die Form auf -ant ohne en",
+    "summary": "Das participe présent (Verbform auf -ant ohne ‚en‘) ersetzt vor allem in geschriebener Sprache einen Relativsatz mit ‚qui‘ oder einen Nebensatz des Grundes. Es wird wie das gérondif aus der nous-Form gebildet und bleibt unverändert.",
+    "table": {
+      "head": ["Langform", "participe présent", "Bedeutung"],
+      "rows": [
+        ["les étudiants qui parlent français", "les étudiants parlant français", "Studierende, die Französisch sprechen"],
+        ["Comme il était malade, il est resté.", "Étant malade, il est resté.", "Da er krank war, blieb er."],
+        ["Comme elle n'avait pas le temps, …", "N'ayant pas le temps, elle …", "Da sie keine Zeit hatte, …"],
+        ["une rue qui mène à la gare", "une rue menant à la gare", "eine Straße, die zum Bahnhof führt"]
+      ]
+    },
+    "examples": [
+      { "fr": "Nous cherchons une personne parlant couramment l'anglais.", "de": "Wir suchen eine Person, die fließend Englisch spricht." },
+      { "fr": "Étant fatiguée, Julie est rentrée tôt.", "de": "Da Julie müde war, ist sie früh nach Hause gegangen." },
+      { "fr": "N'ayant pas reçu de réponse, je vous écris à nouveau.", "de": "Da ich keine Antwort erhalten habe, schreibe ich Ihnen erneut." },
+      { "fr": "Les personnes souhaitant participer doivent s'inscrire avant vendredi.", "de": "Personen, die teilnehmen möchten, müssen sich vor Freitag anmelden." }
+    ],
+    "notes": [
+      "Unterschied zum gérondif: ‚J'ai vu Marie en sortant du cinéma.‘ (ich kam heraus) und ‚J'ai vu Marie sortant du cinéma.‘ (Marie kam heraus).",
+      "Das participe présent ist unveränderlich, das Adjektiv auf -ant wird angeglichen und manchmal anders geschrieben: ‚fatiguant‘ (participe) gegenüber ‚fatigant‘ (Adjektiv: une journée fatigante).",
+      "Typisch für Anzeigen, Verwaltung und Nachrichten: ‚appartement donnant sur la mer‘. Im Gespräch klingt ein Relativsatz natürlicher."
+    ]
+  },
+  {
+    "id": "b2-passe-simple",
+    "level": "B2",
+    "title": "passé simple: nur erkennen",
+    "summary": "Das passé simple (historische Vergangenheit) steht fast nur in Romanen, Märchen, Biografien und Geschichtsbüchern und übernimmt dort die Rolle des passé composé. Du musst es nicht selbst bilden, aber die Formen beim Lesen erkennen, meist in der dritten Person.",
+    "table": {
+      "head": ["Infinitiv", "il / elle", "ils / elles"],
+      "rows": [
+        ["parler", "il parla", "ils parlèrent"],
+        ["finir", "il finit", "ils finirent"],
+        ["prendre", "il prit", "ils prirent"],
+        ["être", "il fut", "ils furent"],
+        ["avoir", "il eut", "ils eurent"],
+        ["faire", "il fit", "ils firent"],
+        ["aller", "il alla", "ils allèrent"],
+        ["venir", "il vint", "ils vinrent"],
+        ["voir", "il vit", "ils virent"],
+        ["pouvoir", "il put", "ils purent"]
+      ]
+    },
+    "examples": [
+      { "fr": "Le roi appela ses trois filles.", "de": "Der König rief seine drei Töchter zu sich." },
+      { "fr": "Victor Hugo naquit à Besançon en 1802.", "de": "Victor Hugo wurde 1802 in Besançon geboren." },
+      { "fr": "Elle ouvrit la porte et poussa un cri.", "de": "Sie öffnete die Tür und stieß einen Schrei aus." },
+      { "fr": "Ils se marièrent et eurent beaucoup d'enfants.", "de": "Sie heirateten und bekamen viele Kinder." }
+    ],
+    "notes": [
+      "Vier Endungstypen: -a/-èrent (Verben auf -er), -it/-irent, -ut/-urent und -int/-inrent (venir, tenir).",
+      "Verwechslungsgefahr: ‚il finit‘ und ‚il dit‘ sehen aus wie das Präsens, ‚il vit‘ kann von voir (er sah) oder vivre (er lebt) kommen. Der Zusammenhang entscheidet.",
+      "Im Text erzählt es die Ereignisse wie sonst das passé composé, daneben beschreibt das imparfait den Hintergrund."
+    ]
+  }
+]

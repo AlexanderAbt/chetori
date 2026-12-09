@@ -1,0 +1,439 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 15,
+  "title": "Gerade eben",
+  "grammar": "passé récent (venir de)",
+  "goal": "Du kannst erzählen, was gerade eben passiert ist: „Je viens de rentrer.“",
+  "requires": ["a2-01"],
+  "rankLimit": 1430,
+  "newWords": ["rater__v", "déménager__v", "réparer__v", "nettoyer__v", "douche__n", "appel__n", "prévenir__v"],
+  "dialog": {
+    "title": "Du hast sie gerade verpasst!",
+    "scene": "Léa kommt am Abend nach Hause. Sie und ihr Mitbewohner Hugo sind gerade erst in eine neue Wohnung gezogen. Hugo erzählt, was eben passiert ist.",
+    "lines": [
+      { "who": "Hugo", "fr": "Salut, Léa ! Tu viens de rater ta mère. Elle vient de partir.", "de": "Hallo, Léa! Du hast deine Mutter gerade verpasst. Sie ist eben gegangen." },
+      { "who": "Léa", "fr": "Quoi ? Elle est venue ici ? Pourquoi ?", "de": "Was? Sie war hier? Warum?" },
+      { "who": "Hugo", "fr": "Elle a apporté un gâteau. Nous venons de déménager, c'est pour fêter ça !", "de": "Sie hat einen Kuchen mitgebracht. Wir sind gerade umgezogen, das ist zum Feiern!" },
+      { "who": "Léa", "fr": "C'est gentil ! Et toi, ça va ? Tu as l'air fatigué.", "de": "Wie lieb! Und du, alles gut? Du siehst müde aus." },
+      { "who": "Hugo", "fr": "Oui, je viens de réparer la douche et de nettoyer la cuisine.", "de": "Ja, ich habe gerade die Dusche repariert und die Küche geputzt." },
+      { "who": "Léa", "fr": "Bravo ! Moi, je viens de recevoir un appel de l'université.", "de": "Bravo! Ich habe gerade einen Anruf von der Uni bekommen." },
+      { "who": "Hugo", "fr": "Et alors ?", "de": "Und?" },
+      { "who": "Léa", "fr": "J'ai réussi mon examen !", "de": "Ich habe meine Prüfung bestanden!" },
+      { "who": "Hugo", "fr": "Génial ! Tu as prévenu ta mère ?", "de": "Super! Hast du deiner Mutter schon Bescheid gesagt?" },
+      { "who": "Léa", "fr": "Pas encore. Je viens d'envoyer un message à maman, mais elle ne répond pas.", "de": "Noch nicht. Ich habe Mama gerade eine Nachricht geschickt, aber sie antwortet nicht." },
+      { "who": "Hugo", "fr": "Normal, elle vient de prendre le métro.", "de": "Kein Wunder, sie ist gerade in die U-Bahn gestiegen." },
+      { "who": "Léa", "fr": "Bon, alors je vais téléphoner ce soir.", "de": "Gut, dann rufe ich heute Abend an." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Elle vient de partir.", "de": "Sie ist eben gegangen.", "mark": ["vient de partir"] },
+      { "fr": "Nous venons de déménager.", "de": "Wir sind gerade umgezogen.", "mark": ["venons de déménager"] },
+      { "fr": "Je viens de recevoir un appel de l'université.", "de": "Ich habe gerade einen Anruf von der Uni bekommen.", "mark": ["viens de recevoir"] },
+      { "fr": "Tu viens de rater ta mère.", "de": "Du hast deine Mutter gerade verpasst.", "mark": ["viens de rater"] }
+    ],
+    "question": "Was fällt dir auf? Welches Verb steht vor ‚de‘, und in welcher Form steht das Verb danach?",
+    "answer": "Vor ‚de‘ steht eine Präsensform von ‚venir‘ (kommen): viens, vient, venons. Danach folgt das zweite Verb in der Grundform, dem Infinitiv (partir, déménager). Zusammen heißt das ‚gerade eben‘: Auf Deutsch sagt man dafür meist das Perfekt mit ‚gerade‘."
+  },
+  "rule": {
+    "id": "a2-passe-recent",
+    "level": "A2",
+    "title": "Passé récent: gerade eben (venir de + Infinitiv)",
+    "summary": "Was gerade eben passiert ist, sagst du mit ‚venir‘ im Präsens + ‚de‘ + Infinitiv (Grundform des Verbs). Auf Deutsch entspricht das meist dem Perfekt mit ‚gerade‘: ‚Je viens de manger‘ = ‚Ich habe gerade gegessen‘.",
+    "table": {
+      "head": ["Person", "venir", "de + Infinitiv"],
+      "rows": [
+        ["je", "viens", "de partir"],
+        ["tu", "viens", "de manger"],
+        ["il / elle / on", "vient", "d'arriver"],
+        ["nous", "venons", "de déménager"],
+        ["vous", "venez", "de rentrer"],
+        ["ils / elles", "viennent", "d'appeler"]
+      ]
+    },
+    "examples": [
+      { "fr": "Le film vient de commencer.", "de": "Der Film hat gerade angefangen." },
+      { "fr": "Je viens d'acheter du pain.", "de": "Ich habe gerade Brot gekauft." },
+      { "fr": "Ils viennent de vendre leur maison.", "de": "Sie haben gerade ihr Haus verkauft." }
+    ],
+    "notes": [
+      "Vor Vokal oder stummem h wird ‚de‘ zu ‚d'‘: ‚Elle vient d'arriver.‘",
+      "Ohne ‚de‘ heißt ‚venir‘ einfach ‚kommen‘: ‚Il vient manger‘ = ‚Er kommt zum Essen‘. Erst ‚Il vient de manger‘ heißt ‚Er hat gerade gegessen‘.",
+      "Das Gegenstück ist das futur proche (nahe Zukunft mit ‚aller‘): ‚Je vais manger‘ = gleich, ‚Je viens de manger‘ = gerade eben."
+    ]
+  },
+  "drills": [
+    { "verb": "venir", "tense": "present" },
+    { "verb": "arriver", "tense": "passe-recent" },
+    { "verb": "partir", "tense": "passe-recent" },
+    { "verb": "manger", "tense": "passe-recent" },
+    { "verb": "finir", "tense": "passe-recent" },
+    { "verb": "rentrer", "tense": "passe-recent" }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Le magasin {vient} de fermer.",
+      "options": ["viens", "viennent"],
+      "de": "Das Geschäft hat gerade zugemacht.",
+      "hint": "‚Le magasin‘ ist eine Sache, also wie ‚il‘: 3. Person Singular.",
+      "explain": "Zu ‚le magasin‘ (er) gehört ‚vient‘; ‚viens‘ passt zu je und tu, ‚viennent‘ zu ils und elles."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Nous {venons} de manger.",
+      "options": ["venez", "viennent"],
+      "de": "Wir haben gerade gegessen.",
+      "hint": "Nach ‚nous‘ endet das Verb fast immer auf -ons.",
+      "explain": "Zu ‚nous‘ gehört ‚venons‘; ‚venez‘ ist die Form für ‚vous‘."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Ma sœur vient {d'}arriver.",
+      "options": ["de", "à"],
+      "de": "Meine Schwester ist gerade angekommen.",
+      "hint": "Für ‚gerade eben‘ steht nach ‚venir‘ immer dasselbe kleine Wort, und ‚arriver‘ beginnt mit einem Vokal.",
+      "explain": "Das passé récent heißt ‚venir de‘; vor Vokal wird ‚de‘ zu ‚d'‘: ‚vient d'arriver‘."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Je {viens} de parler avec le médecin.",
+      "cue": "venir",
+      "de": "Ich habe gerade mit dem Arzt gesprochen.",
+      "hint": "Bei ‚venir‘ haben ‚je‘ und ‚tu‘ dieselbe Form.",
+      "explain": "Zu ‚je‘ gehört ‚viens‘: ‚je viens de parler‘."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Vous {venez} d'acheter un vélo ?",
+      "cue": "venir",
+      "de": "Habt ihr gerade ein Fahrrad gekauft?",
+      "hint": "Nach ‚vous‘ endet das Verb fast immer auf -ez.",
+      "explain": "Zu ‚vous‘ gehört ‚venez‘: ‚vous venez d'acheter‘."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Les enfants {viennent} de rentrer de l'école.",
+      "cue": "venir",
+      "de": "Die Kinder sind gerade aus der Schule nach Hause gekommen.",
+      "hint": "‚Les enfants‘ sind mehrere Personen, also wie ‚ils‘.",
+      "explain": "Zu ‚ils‘ gehört ‚viennent‘, mit doppeltem n."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Le bus vient de passer.",
+      "question": "Was ist mit dem Bus?",
+      "options": ["Er ist gerade vorbeigefahren.", "Er kommt gleich.", "Er kommt heute nicht."],
+      "correct": 0,
+      "de": "Der Bus ist gerade vorbeigefahren.",
+      "hint": "‚venir de‘ mit Infinitiv blickt zurück.",
+      "explain": "‚vient de passer‘ ist passé récent: Der Bus ist gerade eben vorbeigefahren."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Marie vient dîner ce soir.",
+      "question": "Was bedeutet der Satz?",
+      "options": ["Marie kommt heute Abend zum Essen.", "Marie hat gerade zu Abend gegessen.", "Marie isst heute Abend allein."],
+      "correct": 0,
+      "de": "Marie kommt heute Abend zum Essen.",
+      "hint": "Schau genau hin: Steht nach ‚vient‘ ein ‚de‘?",
+      "explain": "Ohne ‚de‘ ist ‚venir‘ ganz normal ‚kommen‘; ‚gerade gegessen‘ hieße ‚Marie vient de dîner‘."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Tu {viens de rater} le bus !",
+      "cue": "rater",
+      "de": "Du hast gerade den Bus verpasst!",
+      "hint": "Gesucht ist das passé récent: Form von ‚venir‘, dann ‚de‘, dann die Grundform.",
+      "explain": "‚Gerade verpasst‘ heißt ‚tu viens de rater‘: venir im Präsens + de + Infinitiv."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Je {viens de recevoir} ton message.",
+      "cue": "recevoir",
+      "de": "Ich habe gerade deine Nachricht bekommen.",
+      "hint": "Das zweite Verb bleibt in der Grundform, egal wer spricht.",
+      "explain": "Passé récent mit ‚je‘: ‚je viens de recevoir‘, das Verb nach ‚de‘ im Infinitiv."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "Nous {venons d'arriver} à l'hôtel.",
+      "cue": "arriver",
+      "de": "Wir sind gerade im Hotel angekommen.",
+      "hint": "‚arriver‘ beginnt mit einem Vokal.",
+      "explain": "‚nous venons de‘ + ‚arriver‘ wird zu ‚nous venons d'arriver‘, weil ‚de‘ vor Vokal zu ‚d'‘ wird."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Ich habe gerade ein Foto von dir gesehen.",
+      "answer": "Je viens de voir une photo de toi.",
+      "extra": ["vu"],
+      "hint": "Nach ‚venir de‘ steht das zweite Verb in der Grundform.",
+      "explain": "Es heißt ‚je viens de voir‘ mit dem Infinitiv ‚voir‘, nicht mit dem Partizip ‚vu‘."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Mein Bruder hat gerade das Auto geputzt.",
+      "answer": "Mon frère vient de nettoyer la voiture.",
+      "extra": ["nettoyé"],
+      "hint": "Die Reihenfolge ist: Person, venir, de, Infinitiv.",
+      "explain": "‚Mon frère vient de nettoyer‘: Nach ‚de‘ folgt der Infinitiv ‚nettoyer‘, nicht ‚nettoyé‘."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Wir haben gerade einen Brief von Paul bekommen.",
+      "answer": "Nous venons de recevoir une lettre de Paul.",
+      "extra": ["venez"],
+      "hint": "Zu ‚nous‘ passt nur eine Form von ‚venir‘.",
+      "explain": "Zu ‚nous‘ gehört ‚venons‘; ‚venez‘ ist die Form für ‚vous‘."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Sie hat gerade ihre Schlüssel gefunden.",
+      "answer": "Elle vient de trouver ses clés.",
+      "extra": ["à"],
+      "hint": "Für ‚gerade eben‘ steht nach ‚venir‘ immer dasselbe kleine Wort.",
+      "explain": "Das passé récent braucht ‚de‘: ‚elle vient de trouver‘."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Sag, dass es gerade eben passiert ist (passé récent).",
+      "from": "La réunion commence.",
+      "answers": ["La réunion vient de commencer."],
+      "de": "Die Besprechung hat gerade angefangen.",
+      "hint": "Aus dem konjugierten Verb wird ein Infinitiv, davor kommt ‚venir de‘.",
+      "explain": "‚commence‘ wird zu ‚vient de commencer‘: venir im Präsens + de + Infinitiv."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Sag mit dem passé récent, dass es gerade eben passiert ist.",
+      "from": "J'ai fini mon travail.",
+      "answers": ["Je viens de finir mon travail."],
+      "de": "Ich bin gerade mit meiner Arbeit fertig geworden.",
+      "hint": "Statt ‚avoir‘ + Partizip brauchst du ‚venir‘ + ‚de‘ + Grundform.",
+      "explain": "Aus ‚j'ai fini‘ wird ‚je viens de finir‘: Das Partizip ‚fini‘ wird wieder zum Infinitiv ‚finir‘."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Setze den Satz ins futur proche (nahe Zukunft: ‚gleich‘).",
+      "from": "Nous venons de dîner.",
+      "answers": ["Nous allons dîner."],
+      "de": "Wir essen gleich zu Abend.",
+      "hint": "Das futur proche bildest du mit ‚aller‘ + Infinitiv, ohne ‚de‘.",
+      "explain": "‚venons de dîner‘ (gerade eben) wird zu ‚allons dîner‘ (gleich)."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Hugo", "fr": "Allô, maman ? Tu es où ?", "de": "Hallo, Mama? Wo bist du?" },
+        { "who": "Maman", "fr": "Je {viens} d'arriver à la maison.", "de": "Ich bin gerade zu Hause angekommen." },
+        { "who": "Hugo", "fr": "Et papa ?", "de": "Und Papa?" },
+        { "who": "Maman", "fr": "Il {vient} de sortir avec le chien.", "de": "Er ist gerade mit dem Hund rausgegangen." }
+      ],
+      "hint": "Achte darauf, über wen Maman spricht: erst über sich selbst, dann über Papa.",
+      "explain": "Die Form von ‚venir‘ richtet sich nach der Person: ‚je viens‘, aber ‚il vient‘."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Pourquoi la porte est ouverte ?", "de": "Warum ist die Tür offen?" },
+        { "who": "Paul", "fr": "Nous {venons} de rentrer du marché.", "de": "Wir sind gerade vom Markt zurückgekommen." },
+        { "who": "Léa", "fr": "Vous avez faim ?", "de": "Habt ihr Hunger?" },
+        { "who": "Paul", "fr": "Non, nous {venons de manger} une crêpe.", "de": "Nein, wir haben gerade eine Crêpe gegessen." }
+      ],
+      "hint": "Paul antwortet für mehrere Personen mit ‚nous‘.",
+      "explain": "Zu ‚nous‘ gehört ‚venons‘, danach ‚de‘ und der Infinitiv: ‚nous venons de manger‘."
+    },
+    {
+      "id": "e01",
+      "type": "error",
+      "fr": "Il vient de mangé une pomme.",
+      "wrong": "mangé",
+      "fix": "manger",
+      "de": "Er hat gerade einen Apfel gegessen.",
+      "hint": "Nach ‚venir de‘ steht das zweite Verb immer in derselben Form.",
+      "explain": "Nach ‚de‘ folgt der Infinitiv ‚manger‘, nicht das Partizip ‚mangé‘; beide klingen gleich."
+    },
+    {
+      "id": "e02",
+      "type": "error",
+      "fr": "Nous venez de rentrer de vacances.",
+      "wrong": "venez",
+      "fix": "venons",
+      "de": "Wir sind gerade aus dem Urlaub zurückgekommen.",
+      "hint": "Prüfe, ob die Form von ‚venir‘ zur Person passt.",
+      "explain": "Zu ‚nous‘ gehört ‚venons‘; ‚venez‘ ist die Form für ‚vous‘."
+    },
+    {
+      "id": "e03",
+      "type": "error",
+      "fr": "Le bus va de partir, on prend un taxi ?",
+      "wrong": "va",
+      "fix": "vient",
+      "de": "Der Bus ist gerade abgefahren, nehmen wir ein Taxi?",
+      "hint": "Der Bus ist schon weg, es geht also um die Vergangenheit.",
+      "explain": "‚Gerade eben‘ heißt ‚venir de‘: ‚le bus vient de partir‘; ‚aller‘ steht für die nahe Zukunft und ohne ‚de‘."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Ich habe gerade geduscht.",
+      "answers": ["Je viens de prendre une douche.", "Je viens de prendre ma douche."],
+      "hint": "‚Duschen‘ heißt auf Französisch ‚eine Dusche nehmen‘.",
+      "explain": "Passé récent: ‚je viens de‘ + ‚prendre une douche‘."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Hast du gerade den Film gesehen?",
+      "answers": ["Tu viens de voir le film ?", "Est-ce que tu viens de voir le film ?", "Viens-tu de voir le film ?"],
+      "hint": "Die Frage kannst du einfach mit der Satzmelodie stellen.",
+      "explain": "‚Gerade gesehen‘ heißt ‚viens de voir‘, mit ‚voir‘ in der Grundform."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Mein Freund ist gerade umgezogen.",
+      "answers": ["Mon ami vient de déménager.", "Mon copain vient de déménager."],
+      "hint": "Im Deutschen steht hier ‚sein‘, im passé récent brauchst du trotzdem nur ‚venir de‘.",
+      "explain": "Es heißt ‚il vient de déménager‘: Das passé récent gibt es nur mit ‚venir‘, nie mit ‚être‘ oder ‚avoir‘."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Wir haben gerade den Zug verpasst.",
+      "answers": ["Nous venons de rater le train.", "On vient de rater le train."],
+      "hint": "‚Verpassen‘ heißt ‚rater‘; ‚wir‘ kann ‚nous‘ oder ‚on‘ sein.",
+      "explain": "‚Nous venons de rater‘ oder ‚on vient de rater‘: venir im Präsens + de + Infinitiv."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Du bist gerade von einer Reise zurückgekommen. Schreib einer Freundin eine kurze Nachricht: Was ist gerade eben passiert, und was machst du gleich?",
+    "minWords": 40,
+    "points": [
+      "mindestens vier Sätze mit ‚venir de‘ + Infinitiv",
+      "verschiedene Personen: je, nous, il oder elle",
+      "ein Satz im futur proche: was du gleich machst",
+      "ein Gruß am Anfang und am Ende"
+    ],
+    "sample": "Salut Julie ! Nous venons de rentrer de Lyon. Le train vient d'arriver à Paris avec une heure de retard. Paul vient de partir chercher le chien chez sa mère, et moi, je viens de prendre une douche. Je viens aussi de voir ton message : merci pour l'invitation ! Ce soir, je vais dormir tôt. Bisous, Léa",
+    "sampleDe": "Hallo Julie! Wir sind gerade aus Lyon zurückgekommen. Der Zug ist eben mit einer Stunde Verspätung in Paris angekommen. Paul ist gerade los, um den Hund bei seiner Mutter abzuholen, und ich habe gerade geduscht. Ich habe auch gerade deine Nachricht gesehen: Danke für die Einladung! Heute Abend gehe ich früh schlafen. Küsschen, Léa"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "La banque {vient} de fermer.",
+      "cue": "venir",
+      "de": "Die Bank hat gerade geschlossen.",
+      "hint": "‚La banque‘ ist wie ‚elle‘: 3. Person Singular.",
+      "explain": "Zu ‚elle‘ gehört ‚vient‘: ‚la banque vient de fermer‘."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Tu {viens d'appeler} ta mère ?",
+      "cue": "appeler",
+      "de": "Hast du gerade deine Mutter angerufen?",
+      "hint": "‚appeler‘ beginnt mit einem Vokal.",
+      "explain": "‚tu viens de‘ + ‚appeler‘ wird zu ‚tu viens d'appeler‘."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "Mes amis {viennent de partir}.",
+      "cue": "partir",
+      "de": "Meine Freunde sind gerade gegangen.",
+      "hint": "‚Mes amis‘ sind mehrere Personen, also wie ‚ils‘.",
+      "explain": "Zu ‚ils‘ gehört ‚viennent‘, danach ‚de‘ und der Infinitiv: ‚viennent de partir‘."
+    },
+    {
+      "id": "b04",
+      "type": "recognize",
+      "fr": "Ils viennent voir l'appartement samedi.",
+      "question": "Was bedeutet der Satz?",
+      "options": ["Sie kommen am Samstag die Wohnung ansehen.", "Sie haben gerade die Wohnung angesehen.", "Sie haben die Wohnung am Samstag angesehen."],
+      "correct": 0,
+      "de": "Sie kommen am Samstag die Wohnung ansehen.",
+      "hint": "Achte darauf, ob nach ‚viennent‘ ein ‚de‘ steht.",
+      "explain": "Ohne ‚de‘ heißt ‚venir‘ ‚kommen‘; ‚gerade angesehen‘ wäre ‚ils viennent de voir‘."
+    },
+    {
+      "id": "b05",
+      "type": "transform",
+      "task": "Sag mit dem passé récent, dass es gerade eben passiert ist.",
+      "from": "Il a téléphoné.",
+      "answers": ["Il vient de téléphoner."],
+      "de": "Er hat gerade telefoniert.",
+      "hint": "Statt ‚avoir‘ + Partizip brauchst du ‚venir‘ + ‚de‘ + Grundform.",
+      "explain": "Aus ‚il a téléphoné‘ wird ‚il vient de téléphoner‘."
+    },
+    {
+      "id": "b06",
+      "type": "transform",
+      "task": "Setze den Satz ins passé récent (gerade eben).",
+      "from": "Je vais écrire à Julie.",
+      "answers": ["Je viens d'écrire à Julie."],
+      "de": "Ich habe Julie gerade geschrieben.",
+      "hint": "Tausche ‚aller‘ gegen ‚venir de‘ und denk an den Vokal danach.",
+      "explain": "‚je vais écrire‘ (gleich) wird zu ‚je viens d'écrire‘ (gerade eben); vor Vokal wird ‚de‘ zu ‚d'‘."
+    },
+    {
+      "id": "b07",
+      "type": "translate",
+      "de": "Die Kinder haben gerade gegessen.",
+      "answers": ["Les enfants viennent de manger."],
+      "hint": "‚Die Kinder‘ sind wie ‚ils‘.",
+      "explain": "‚Les enfants viennent de manger‘: viennent + de + Infinitiv."
+    },
+    {
+      "id": "b08",
+      "type": "translate",
+      "de": "Der Arzt hat gerade angerufen.",
+      "answers": ["Le médecin vient d'appeler.", "Le médecin vient de téléphoner."],
+      "hint": "‚Anrufen‘ heißt ‚appeler‘ oder ‚téléphoner‘.",
+      "explain": "‚Le médecin vient d'appeler‘: passé récent mit ‚vient‘, vor Vokal ‚d'‘."
+    },
+    {
+      "id": "b09",
+      "type": "build",
+      "de": "Wir haben gerade das Geschenk geöffnet.",
+      "answer": "Nous venons d'ouvrir le cadeau.",
+      "extra": ["ouvert"],
+      "hint": "Nach ‚venir de‘ steht das zweite Verb in der Grundform.",
+      "explain": "Es heißt ‚nous venons d'ouvrir‘ mit dem Infinitiv ‚ouvrir‘, nicht mit dem Partizip ‚ouvert‘."
+    },
+    {
+      "id": "b10",
+      "type": "error",
+      "fr": "Mon père viens de rentrer du travail.",
+      "wrong": "viens",
+      "fix": "vient",
+      "de": "Mein Vater ist gerade von der Arbeit nach Hause gekommen.",
+      "hint": "‚Mon père‘ ist wie ‚il‘.",
+      "explain": "Zu ‚il‘ gehört ‚vient‘ mit -t; ‚viens‘ ist die Form für je und tu."
+    }
+  ]
+}

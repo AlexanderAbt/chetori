@@ -1,0 +1,19 @@
+[
+ { "id": "marron__adj", "set": { "note": "Dinge, Augen; unveränderlich" }, "reason": "„braun“ führt sonst zu brun (Stapel 06)" },
+ { "id": "latin__adj", "set": { "ex": { "fr": "Ce mot est d'origine latine.", "de": "Dieses Wort hat einen lateinischen Ursprung." } }, "reason": "langue latine heißt romanische Sprache, die Übersetzung „lateinische Sprache“ war falsch" },
+ { "id": "restau__n", "set": { "skip": "Schreibvariante von resto (Stapel 08)" }, "reason": "Dublette: gleiche Karte wie resto, Antwort wäre nicht eindeutig" },
+ { "id": "décontracter__v", "set": { "note": "auch: locker werden" }, "reason": "„sich entspannen“ führt sonst zu se détendre" },
+ { "id": "colorer__v", "set": { "de": ["färben"], "ex": { "fr": "Le soleil colore le ciel en rouge.", "de": "Die Sonne färbt den Himmel rot." }, "theme": "Alltag & Tätigkeiten" }, "reason": "„anmalen“ ist colorier; colorer heißt färben" },
+ { "id": "hors-d'oeuvre__n", "set": { "ex": { "fr": "Comme hors-d'œuvre, je prends une salade.", "de": "Als Vorspeise nehme ich einen Salat." } }, "reason": "Ligatur œ auch im Beispielsatz" },
+ { "id": "hypermarché__n", "set": { "de": ["der Hypermarkt", "der Verbrauchermarkt"], "ex": { "fr": "Nous achetons tout à l'hypermarché.", "de": "Wir kaufen alles im großen Supermarkt." } }, "reason": "„Großmarkt“ ist Großhandel, irreführend" },
+ { "id": "docteur__n", "set": { "de": ["der Doktor", "der Arzt"] }, "reason": "„der Arzt“ führt zu médecin; Beispiel zeigt den Titel Doktor" },
+ { "id": "amener__v", "set": { "note": "Personen, Tiere" }, "reason": "„mitbringen“ führt sonst zu apporter/rapporter" },
+ { "id": "état__n", "set": { "ex": { "fr": "L'État paie une partie des études.", "de": "Der Staat zahlt einen Teil des Studiums." } }, "reason": "der Staat schreibt sich l'État" },
+ { "id": "pareil__adj", "set": { "note": "gleichartig, genauso" }, "reason": "„gleich“ führt sonst zu même" },
+ { "id": "paraître__v", "set": { "note": "auch: erscheinen (Buch, Zeitung)" }, "reason": "gleiche Übersetzungen wie sembler" },
+ { "id": "supposer__v", "set": { "note": "im Sinne von vermuten" }, "reason": "„annehmen“ führt sonst zu accepter" },
+ { "id": "espèce__n", "set": { "note": "Tier-, Pflanzenart" }, "reason": "„die Art“ führt sonst zu façon, manière, genre, sorte" },
+ { "id": "sorte__n", "set": { "de": ["die Sorte", "die Art"], "ex": { "fr": "Quelle sorte de gâteau veux-tu ?", "de": "Welche Sorte Kuchen möchtest du?" } }, "reason": "„die Art“ führt zu façon, manière, genre, espèce" },
+ { "id": "mériter__v", "set": { "note": "zu Recht bekommen, nicht Geld" }, "reason": "„verdienen“ führt sonst zu gagner" },
+ { "id": "rejoindre__v", "set": { "note": "zu jemandem stoßen, nachkommen" }, "reason": "„treffen“ führt sonst zu rencontrer" }
+]

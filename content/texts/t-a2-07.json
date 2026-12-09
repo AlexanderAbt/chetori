@@ -1,0 +1,59 @@
+{
+  "id": "t-a2-07",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Le dîner chez les parents",
+  "titleDe": "Das Abendessen bei den Eltern",
+  "rankLimit": 1415,
+  "lines": [
+    { "who": "Emma", "fr": "Ce soir, tu vas enfin rencontrer mes parents. Tu es prêt ?", "de": "Heute Abend lernst du endlich meine Eltern kennen. Bist du bereit?" },
+    { "who": "Jonas", "fr": "Je crois. Mais je suis un peu nerveux, quand même.", "de": "Ich glaube schon. Aber ein bisschen nervös bin ich trotzdem." },
+    { "who": "Emma", "fr": "Écoute, c'est simple. Je vais te donner quelques conseils.", "de": "Hör zu, das ist ganz einfach. Ich gebe dir ein paar Tipps." },
+    { "who": "Jonas", "fr": "Vas-y, je t'écoute.", "de": "Schieß los, ich höre." },
+    { "who": "Emma", "fr": "D'abord, apporte une bonne bouteille de vin rouge. Mon père adore ça.", "de": "Erstens: Bring eine gute Flasche Rotwein mit. Mein Vater liebt das." },
+    { "who": "Jonas", "fr": "D'accord. Un vin de Bordeaux ?", "de": "Einverstanden. Einen Bordeaux?" },
+    { "who": "Emma", "fr": "Non, surtout pas ! Il vient de Bourgogne. Pour lui, les vins de Bordeaux sont moins bons que les vins de Bourgogne.", "de": "Nein, bloß nicht! Er kommt aus Burgund. Für ihn sind Bordeaux-Weine schlechter als Burgunder." },
+    { "who": "Jonas", "fr": "Compris. Quoi d'autre ?", "de": "Verstanden. Was noch?" },
+    { "who": "Emma", "fr": "Ne parle pas de politique avec lui. Jamais.", "de": "Rede mit ihm nicht über Politik. Niemals." },
+    { "who": "Jonas", "fr": "Et avec ta mère ?", "de": "Und mit deiner Mutter?" },
+    { "who": "Emma", "fr": "Ma mère va te poser mille questions : ton travail, ta famille, tes projets... Réponds à tout et souris.", "de": "Meine Mutter wird dir tausend Fragen stellen: zu deiner Arbeit, deiner Familie, deinen Plänen … Beantworte alles und lächle." },
+    { "who": "Jonas", "fr": "Et pendant le repas ?", "de": "Und beim Essen?" },
+    { "who": "Emma", "fr": "Mange tout ce qu'on te donne, et reprends du fromage. Chez nous, c'est important.", "de": "Iss alles, was man dir gibt, und nimm noch einmal Käse. Bei uns ist das wichtig." },
+    { "who": "Jonas", "fr": "Pas de problème, j'adore le fromage. Mais il y a une chose que je ne t'ai jamais dite...", "de": "Kein Problem, ich liebe Käse. Aber es gibt etwas, das ich dir nie gesagt habe …" },
+    { "who": "Emma", "fr": "Quoi ?", "de": "Was denn?" },
+    { "who": "Jonas", "fr": "Je ne mange pas de viande.", "de": "Ich esse kein Fleisch." },
+    { "who": "Emma", "fr": "Tu plaisantes ? Mon père prépare un bœuf bourguignon depuis ce matin !", "de": "Machst du Witze? Mein Vater bereitet seit heute Morgen ein Bœuf bourguignon zu!" },
+    { "who": "Jonas", "fr": "Depuis ce matin ?", "de": "Seit heute Morgen?" },
+    { "who": "Emma", "fr": "C'est sa spécialité ! Il le fait seulement pour les invités importants.", "de": "Das ist seine Spezialität! Er macht es nur für wichtige Gäste." },
+    { "who": "Jonas", "fr": "Bon... Alors ce soir, je mange de la viande. Une fois, ce n'est pas grave.", "de": "Na gut … Dann esse ich heute Abend eben Fleisch. Einmal ist nicht schlimm." },
+    { "who": "Emma", "fr": "Merci ! Et dis-lui que c'est le meilleur bœuf bourguignon de ta vie.", "de": "Danke! Und sag ihm, dass es das beste Bœuf bourguignon deines Lebens ist." },
+    { "who": "Jonas", "fr": "Ça, ce n'est pas difficile : c'est le premier !", "de": "Das ist nicht schwer: Es ist das erste!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Emma bereitet Jonas auf das erste Treffen mit ihren Eltern vor.", "Emma und Jonas planen ein Essen in einem Restaurant.", "Jonas lädt Emmas Eltern zu sich nach Hause ein."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum soll Jonas keinen Bordeaux mitbringen?",
+      "options": ["Emmas Vater trinkt keinen Alkohol.", "Emmas Vater kommt aus Burgund und findet Burgunder besser.", "Bordeaux ist zu teuer."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was soll Jonas beim Essen tun?",
+      "options": ["Über Politik sprechen", "Nur wenig essen", "Alles essen und noch einmal Käse nehmen"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was hat Jonas Emma nie gesagt?",
+      "options": ["Dass er keinen Käse mag", "Dass er kein Fleisch isst", "Dass er Emmas Vater schon kennt"],
+      "correct": 1
+    }
+  ],
+  "gloss": { "bourguignon": "nach Burgunder Art (Rindfleisch in Rotwein)" }
+}

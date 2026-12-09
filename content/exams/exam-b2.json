@@ -1,0 +1,237 @@
+{
+  "id": "exam-b2",
+  "level": "B2",
+  "title": "Probeprüfung B2",
+  "listening": [
+    {
+      "intro": "Sie hören ein Radiointerview mit einer Stadtplanerin über das Konzept der „Stadt der Viertelstunde“.",
+      "lines": [
+        { "who": "Journaliste", "fr": "Bonjour Isabelle Fournier. Vous êtes urbaniste et vous conseillez plusieurs municipalités sur ce qu'on appelle la « ville du quart d'heure ». De quoi s'agit-il exactement ?" },
+        { "who": "Isabelle Fournier", "fr": "L'idée est simple : chaque habitant devrait pouvoir accéder à l'essentiel – travail, commerces, écoles, soins, loisirs – en un quart d'heure à pied ou à vélo. Il ne s'agit pas de construire de nouveaux quartiers, mais de transformer ceux qui existent, en rapprochant les services des habitants plutôt que l'inverse." },
+        { "who": "Journaliste", "fr": "Concrètement, qu'est-ce que cela change ?" },
+        { "who": "Isabelle Fournier", "fr": "Prenez une cour d'école. Elle est fermée le soir, le week-end et pendant les vacances, c'est-à-dire la plupart du temps. À Paris, certaines cours ont été végétalisées et sont désormais ouvertes au public le samedi. Un même lieu sert alors à plusieurs usages, et cela ne coûte presque rien." },
+        { "who": "Journaliste", "fr": "Vos détracteurs affirment que ce modèle ne fonctionne que dans les centres-villes denses et aisés. Que leur répondez-vous ?" },
+        { "who": "Isabelle Fournier", "fr": "Ils n'ont pas complètement tort. Dans une zone rurale ou un quartier pavillonnaire, on ne va pas ouvrir une boulangerie tous les cinq cents mètres. Mais on peut raisonner à une autre échelle, celle de la demi-heure, avec de bons transports en commun. Le principe reste le même : réduire les déplacements subis." },
+        { "who": "Journaliste", "fr": "Certains y voient même une atteinte à la liberté, comme si l'on voulait enfermer les gens dans leur quartier…" },
+        { "who": "Isabelle Fournier", "fr": "C'est un contresens total. Personne n'interdit à qui que ce soit de traverser la ville ! Il s'agit au contraire de libérer du temps. Quand vous passez une heure et demie par jour dans les embouteillages, ce n'est pas vraiment un choix. La vraie liberté, c'est de se déplacer parce qu'on en a envie, et non parce qu'on y est obligé." },
+        { "who": "Journaliste", "fr": "Dernière question : quel est aujourd'hui le principal obstacle ?" },
+        { "who": "Isabelle Fournier", "fr": "Le prix du logement, sans hésiter. Si les familles modestes sont repoussées toujours plus loin parce qu'elles ne peuvent plus payer leur loyer, la ville du quart d'heure deviendra un privilège réservé à quelques-uns. Sans politique du logement, ce projet n'a pas de sens." }
+      ],
+      "questions": [
+        {
+          "q": "Selon Isabelle Fournier, la « ville du quart d'heure » consiste avant tout à…",
+          "options": ["construire de nouveaux quartiers plus proches des centres-villes.", "rapprocher les services des habitants dans les quartiers existants.", "limiter fortement la place de la voiture dans les centres-villes."],
+          "correct": 1
+        },
+        {
+          "q": "Pourquoi cite-t-elle l'exemple des cours d'école ?",
+          "options": ["Pour montrer qu'un même lieu peut servir à plusieurs usages pour un coût très faible.", "Pour dénoncer le manque d'espaces verts à Paris.", "Pour expliquer que les écoles doivent être construites plus près des logements."],
+          "correct": 0
+        },
+        {
+          "q": "Comment réagit-elle à la critique selon laquelle ce modèle ne convient qu'aux centres-villes denses ?",
+          "options": ["Elle la rejette en bloc.", "Elle admet que le modèle doit être abandonné hors des grandes villes.", "Elle lui donne en partie raison et propose d'adapter l'échelle."],
+          "correct": 2
+        },
+        {
+          "q": "Pour elle, la vraie liberté consiste à…",
+          "options": ["pouvoir circuler en voiture sans contrainte.", "se déplacer par choix et non par obligation.", "ne plus avoir besoin de quitter son quartier."],
+          "correct": 1
+        },
+        {
+          "q": "Quel est, selon elle, le principal obstacle à ce projet ?",
+          "options": ["Le prix du logement.", "Le coût des travaux d'aménagement.", "Le manque de transports en commun."],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "intro": "Sie hören eine Radioreportage über den Ärztemangel in einem Dorf in Mittelfrankreich.",
+      "lines": [
+        { "who": "Journaliste", "fr": "À Montjoie, petit village du centre de la France, le dernier médecin généraliste est parti à la retraite il y a deux ans. Depuis, les mille huit cents habitants doivent faire quarante minutes de route pour consulter. Pour les personnes âgées qui ne conduisent plus, c'est parfois tout simplement impossible." },
+        { "who": "Le maire", "fr": "Nous avons tout essayé : un cabinet gratuit, un logement, nous avons même aidé le conjoint à trouver un emploi. Les jeunes médecins viennent visiter, ils trouvent le village charmant… et ils repartent." },
+        { "who": "Journaliste", "fr": "Pourquoi ces refus ? Pour le docteur Anne Vasseur, installée depuis un an dans une maison de santé à une trentaine de kilomètres, l'argent n'est pas le problème." },
+        { "who": "Anne Vasseur", "fr": "Ce qui fait peur, c'est l'isolement. Travailler seul, être joignable jour et nuit, ne jamais partir en vacances parce que personne ne peut vous remplacer… Ici, nous sommes cinq médecins, deux infirmières et un kiné. Nous partageons le secrétariat, nous nous remplaçons et nous discutons des cas difficiles. C'est ce qui m'a convaincue de venir." },
+        { "who": "Journaliste", "fr": "Faut-il alors obliger les jeunes médecins à s'installer là où l'on manque de praticiens ? Plusieurs députés le proposent. Les syndicats de médecins, eux, s'y opposent fermement : selon eux, la contrainte dissuaderait encore davantage les étudiants de choisir la médecine générale." },
+        { "who": "Journaliste", "fr": "En attendant, Montjoie expérimente une autre solution : une cabine de téléconsultation installée à la pharmacie, où le pharmacien aide les patients à joindre un médecin à distance. C'est pratique pour renouveler une ordonnance, reconnaît le maire, mais cela ne remplacera jamais un vrai médecin de famille." }
+      ],
+      "questions": [
+        {
+          "q": "Quelle est la situation à Montjoie ?",
+          "options": ["Le seul médecin du village va bientôt partir à la retraite.", "Les habitants attendent deux ans pour obtenir un rendez-vous.", "Le village n'a plus de médecin généraliste depuis deux ans."],
+          "correct": 2
+        },
+        {
+          "q": "Qu'a proposé la commune pour attirer un médecin ?",
+          "options": ["Un cabinet gratuit et un logement.", "Un salaire supérieur à la moyenne.", "Une place dans une maison de santé."],
+          "correct": 0
+        },
+        {
+          "q": "Selon le docteur Vasseur, qu'est-ce qui décourage surtout les jeunes médecins ?",
+          "options": ["Le niveau des revenus à la campagne.", "La perspective de travailler seuls.", "Le manque d'équipement médical."],
+          "correct": 1
+        },
+        {
+          "q": "Quelle est la position des syndicats de médecins ?",
+          "options": ["Ils acceptent une obligation, à condition qu'elle soit limitée à quelques années.", "Ils préfèrent développer la téléconsultation dans les zones rurales.", "Ils pensent qu'une obligation rendrait la médecine générale encore moins attractive."],
+          "correct": 2
+        },
+        {
+          "q": "Que pense le maire de la cabine de téléconsultation ?",
+          "options": ["C'est la solution idéale pour les personnes âgées qui ne conduisent plus.", "C'est une aide utile, mais qui ne remplace pas un médecin de famille.", "C'est une idée intéressante, mais beaucoup trop chère pour un petit village."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie hören einen kurzen Kommentar aus einer Radiosendung über das Recht auf Nichterreichbarkeit nach Feierabend.",
+      "lines": [
+        { "who": "Chroniqueur", "fr": "Depuis 2017, les salariés français ont un « droit à la déconnexion » : en dehors de leurs heures de travail, ils ne sont pas tenus de répondre aux messages professionnels. Formidable sur le papier. Dans les faits, une enquête récente montre que près de six cadres sur dix consultent leur messagerie pendant leurs vacances." },
+        { "who": "Chroniqueur", "fr": "Faut-il en conclure que la loi ne sert à rien ? Pas tout à fait. Elle a au moins le mérite d'avoir posé une question que l'on n'osait pas poser. Mais elle laisse aux entreprises le soin de fixer elles-mêmes les règles, et beaucoup se contentent d'une charte que personne ne lit." },
+        { "who": "Chroniqueur", "fr": "Le problème, au fond, n'est pas technique. On peut bloquer les serveurs le soir, comme le font certaines entreprises allemandes. Mais tant que celui qui répond à minuit sera perçu comme plus motivé que les autres, aucune règle ne suffira. C'est la culture du travail qu'il faut changer, et cela prend plus de temps qu'une loi." }
+      ],
+      "questions": [
+        {
+          "q": "D'après le chroniqueur, le droit à la déconnexion…",
+          "options": ["est appliqué strictement dans la plupart des entreprises.", "existe dans la loi, mais il est peu respecté dans les faits.", "a été supprimé sous la pression des entreprises."],
+          "correct": 1
+        },
+        {
+          "q": "Quel mérite reconnaît-il malgré tout à la loi ?",
+          "options": ["Elle a permis de poser ouvertement la question.", "Elle a fait baisser le nombre de messages envoyés le soir.", "Elle oblige les entreprises à bloquer leurs serveurs."],
+          "correct": 0
+        },
+        {
+          "q": "Selon lui, que faut-il changer avant tout ?",
+          "options": ["Les outils techniques utilisés par les entreprises.", "La loi, qui devrait prévoir des sanctions.", "La manière dont on juge l'engagement des salariés."],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Sie hören eine Meldung aus den Radionachrichten über eine Studie zum Schlaf von Jugendlichen.",
+      "lines": [
+        { "who": "Présentatrice", "fr": "Les adolescents manquent-ils de sommeil ? Oui, et de beaucoup, selon une étude publiée ce matin par une équipe de chercheurs lyonnais, qui a suivi pendant trois ans plus de deux mille collégiens et lycéens. En semaine, ils dorment en moyenne sept heures par nuit, soit une heure et demie de moins que ce que recommandent les médecins." },
+        { "who": "Présentatrice", "fr": "Principal accusé : le téléphone, que huit jeunes sur dix consultent au lit. Mais les auteurs de l'étude refusent d'en faire le seul coupable. Selon eux, les cours, qui commencent souvent à 8 heures, ne sont pas adaptés au rythme biologique des adolescents, qui ont naturellement tendance à s'endormir plus tard." },
+        { "who": "Présentatrice", "fr": "Les chercheurs recommandent donc de retarder d'une heure le début des cours, comme cela se fait déjà dans certains pays. Une proposition jugée « intéressante » par le ministère de l'Éducation, qui ne s'est toutefois engagé à rien." }
+      ],
+      "questions": [
+        {
+          "q": "Combien de temps les adolescents dorment-ils en semaine, selon l'étude ?",
+          "options": ["Sept heures par nuit en moyenne.", "Huit heures et demie par nuit en moyenne.", "Une heure et demie de moins qu'il y a dix ans."],
+          "correct": 0
+        },
+        {
+          "q": "D'après les chercheurs, le manque de sommeil s'explique…",
+          "options": ["uniquement par l'usage du téléphone au lit.", "surtout par la quantité de devoirs.", "aussi par des cours qui commencent trop tôt."],
+          "correct": 2
+        },
+        {
+          "q": "Comment le ministère a-t-il réagi à la proposition des chercheurs ?",
+          "options": ["Il l'a rejetée.", "Il s'est montré intéressé, sans rien promettre.", "Il a annoncé un changement d'horaires dès la rentrée."],
+          "correct": 1
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "intro": "Sie lesen einen Zeitungsartikel über die Rückkehr der Nachtzüge in Europa.",
+      "text": "Trains de nuit : le retour en grâce\n\nIl y a quelques années, on les croyait condamnés. Jugés trop lents, coûteux à exploiter et boudés par les voyageurs, les trains de nuit disparaissaient les uns après les autres des réseaux européens, victimes de la concurrence des compagnies aériennes à bas prix. En France, il n'en restait plus que deux lignes en 2020.\n\nDepuis, la tendance s'est inversée. Plusieurs liaisons ont rouvert, notamment vers la Côte d'Azur et les Pyrénées, et l'opérateur autrichien ÖBB, pionnier du secteur, a commandé des dizaines de voitures de nouvelle génération, avec cabines individuelles et douches. Ce renouveau s'explique d'abord par la prise de conscience climatique : pour un même trajet, le train émet bien moins de CO2 que l'avion. S'y ajoute un argument plus terre à terre : partir le soir et arriver le matin en centre-ville permet d'économiser une nuit d'hôtel.\n\nLe succès n'est pourtant pas garanti. Les trains de nuit restent structurellement déficitaires : une voiture-couchettes transporte bien moins de passagers qu'une voiture classique, et elle n'effectue qu'un trajet par jour. Sans subventions publiques, la plupart des lignes ne survivraient pas. Les voyageurs, eux, se plaignent de retards fréquents et de prix parfois supérieurs à ceux de l'avion, en particulier pendant les vacances.\n\nPour les défenseurs du rail, cette comparaison est faussée. « Le kérosène n'est pas taxé, alors que le train paie chaque kilomètre de voie qu'il emprunte, rappelle le porte-parole d'une association d'usagers. Tant que l'avion ne paiera pas le coût réel de sa pollution, le train partira avec un handicap. » Les associations réclament aussi un véritable réseau européen, avec une billetterie commune : aujourd'hui, réserver un Paris-Vienne relève encore parfois du parcours du combattant.\n\nLes pouvoirs publics semblent avoir entendu le message, du moins en partie. L'État a promis une dizaine de nouvelles lignes d'ici 2030, mais le calendrier a déjà glissé, faute de matériel roulant : les usines capables de fabriquer des voitures-lits sont rares en Europe, et leurs carnets de commandes sont pleins. Le train de nuit a gagné la bataille de l'image ; il lui reste à gagner celle de la rentabilité.",
+      "questions": [
+        {
+          "q": "D'après l'article, pourquoi les trains de nuit avaient-ils presque disparu ?",
+          "options": ["Ils étaient jugés dangereux et peu confortables.", "Ils souffraient de la concurrence des vols à bas prix.", "L'Union européenne avait interdit de les subventionner."],
+          "correct": 1
+        },
+        {
+          "q": "Quels arguments expliquent leur retour ?",
+          "options": ["L'enjeu climatique et l'économie d'une nuit d'hôtel.", "La vitesse et le confort des nouvelles voitures.", "La baisse du prix des billets et la ponctualité des trains."],
+          "correct": 0
+        },
+        {
+          "q": "Pourquoi les trains de nuit sont-ils difficiles à rentabiliser ?",
+          "options": ["Parce que les billets sont vendus moins cher que ceux des trains de jour.", "Parce que le personnel de bord, présent toute la nuit, coûte très cher.", "Parce qu'ils transportent peu de passagers et ne font qu'un trajet par jour."],
+          "correct": 2
+        },
+        {
+          "q": "Selon l'association d'usagers, la comparaison des prix avec l'avion est injuste parce que…",
+          "options": ["l'avion ne paie pas le coût réel de la pollution qu'il cause.", "les compagnies aériennes reçoivent davantage de subventions.", "les prix des billets de train sont fixés par l'État."],
+          "correct": 0
+        },
+        {
+          "q": "Pourquoi le calendrier promis par l'État a-t-il pris du retard ?",
+          "options": ["Parce que l'État n'a pas trouvé l'argent nécessaire aux subventions.", "À cause de l'opposition des compagnies aériennes et de leurs alliés.", "Parce qu'il manque des voitures et que peu d'usines peuvent en fabriquer."],
+          "correct": 2
+        },
+        {
+          "q": "Quelle conclusion l'auteur tire-t-il ?",
+          "options": ["Le train de nuit est désormais un modèle économique solide et rentable.", "Le train de nuit a une bonne image, mais son avenir économique reste incertain.", "Le train de nuit risque de disparaître de nouveau, faute de voyageurs."],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie lesen einen Meinungsbeitrag (une tribune) aus einer französischen Zeitung über Online-Bewertungen.",
+      "text": "Cinq étoiles, sinon rien\n\nLe chauffeur de taxi, le restaurant, le plombier, le médecin, jusqu'au livreur qui a sonné chez vous il y a dix minutes : aujourd'hui, tout se note. À peine le service rendu, une notification nous invite à « partager notre expérience ». On s'exécute, par politesse ou par agacement, et l'on contribue sans y penser à un système dont on mesure mal les effets.\n\nSoyons justes : les avis en ligne ont rendu de vrais services. Ils ont donné du pouvoir aux consommateurs, qui ne dépendent plus seulement de la publicité ou du bouche-à-oreille. Un hôtel sale ou un artisan malhonnête ne peut plus prospérer bien longtemps. Il serait absurde de vouloir revenir en arrière.\n\nMais ce progrès a un prix, que paient d'abord ceux qui sont notés. Pour un chauffeur de VTC, une moyenne qui passe de 4,8 à 4,5 peut signifier moins de courses, voire la désactivation de son compte. Autrement dit, les quatre étoiles que le client croit généreuses sont en réalité une sanction. Le système produit ainsi une inflation permanente : tout ce qui n'est pas parfait devient suspect, si bien que l'on finit par mettre cinq étoiles à tout, ce qui ôte aux notes toute signification.\n\nIl y a plus grave. La note réduit une relation humaine à un chiffre et transforme chaque client en petit inspecteur. Le serveur qui sourit le fait-il par gentillesse ou parce qu'il redoute un commentaire assassin ? On ne le sait plus, et peut-être l'ignore-t-il lui-même. Quant aux avis, ils sont de plus en plus souvent achetés, rédigés par des robots ou écrits sous le coup de la colère, sans réelle possibilité de réponse.\n\nFaut-il pour autant interdire la notation ? Ce serait illusoire. Rien n'empêche, en revanche, les plateformes de cesser de faire dépendre le revenu d'un travailleur d'une moyenne calculée au centième près, ni de vérifier que l'auteur d'un avis a bel et bien utilisé le service. Et rien ne nous empêche, nous, de nous demander avant de noter si nous accepterions d'être jugés de la même façon à la fin de chaque journée de travail.",
+      "questions": [
+        {
+          "q": "Quelle est l'attitude générale de l'auteur envers les avis en ligne ?",
+          "options": ["Il les rejette totalement et souhaite leur interdiction.", "Il en reconnaît l'utilité, mais en critique les excès.", "Il les juge indispensables et sans réel danger."],
+          "correct": 1
+        },
+        {
+          "q": "Quel avantage des avis en ligne l'auteur reconnaît-il ?",
+          "options": ["Ils ont renforcé le pouvoir des consommateurs.", "Ils ont fait baisser le prix des services.", "Ils ont complètement remplacé la publicité."],
+          "correct": 0
+        },
+        {
+          "q": "Pourquoi une note de quatre étoiles est-elle, selon l'auteur, « une sanction » ?",
+          "options": ["Parce que les clients ne donnent presque jamais plus de trois étoiles.", "Parce que les plateformes prélèvent alors une amende sur les gains du travailleur.", "Parce qu'elle fait baisser la moyenne du travailleur et peut lui coûter du travail."],
+          "correct": 2
+        },
+        {
+          "q": "Que veut dire l'auteur quand il parle d'« inflation permanente » ?",
+          "options": ["Tout le monde finit par donner la note maximale, qui ne signifie alors plus rien.", "Les entreprises bien notées en profitent pour augmenter fortement leurs prix.", "Le nombre de plateformes et d'avis publiés en ligne ne cesse de croître."],
+          "correct": 0
+        },
+        {
+          "q": "Quel effet de la notation sur les relations humaines l'auteur décrit-il ?",
+          "options": ["Les clients deviennent plus polis avec le personnel.", "On ne sait plus si l'amabilité est sincère ou intéressée.", "Les employés refusent de servir les clients mécontents."],
+          "correct": 1
+        },
+        {
+          "q": "Que propose l'auteur à la fin du texte ?",
+          "options": ["Interdire la notation des personnes.", "Permettre aux travailleurs de noter aussi leurs clients.", "Mieux encadrer les plateformes et réfléchir avant de noter."],
+          "correct": 2
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "task": "Ihre französische Stadt hat diese Mitteilung veröffentlicht: « La municipalité envisage de rendre le centre-ville entièrement piéton dès l'année prochaine. Avant toute décision, les habitants sont invités à donner leur avis par écrit. » Schreiben Sie einen Brief an die Bürgermeisterin (mindestens 250 Wörter). Nehmen Sie klar Stellung, begründen Sie Ihre Position mit Argumenten und Beispielen und gehen Sie auf mögliche Einwände ein.",
+      "minWords": 250,
+      "points": [
+        "Textsorte Brief eingehalten (Anrede, Einleitung, Schluss, Grußformel), mindestens 250 Wörter",
+        "Klarer Standpunkt, mit mehreren Argumenten und konkreten Beispielen gestützt",
+        "Gegenargumente aufgegriffen und widerlegt oder abgewogen",
+        "Klarer Aufbau mit Konnektoren (certes … mais, en effet, néanmoins, par conséquent)",
+        "Präziser, abwechslungsreicher Wortschatz und sichere Grammatik (subjonctif, conditionnel, Relativsätze)"
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "task": "Standpunkt vertreten (30 Minuten Vorbereitung): Lesen Sie den kurzen Text. Stellen Sie das Problem vor, das er aufwirft, und vertreten Sie etwa fünf Minuten lang einen klaren, begründeten Standpunkt. Danach verteidigen Sie ihn im Gespräch gegen die Einwände der Prüferin. « Plusieurs écoles ont décidé de supprimer les devoirs à la maison : selon elles, ils creusent les inégalités entre les élèves aidés par leurs parents et les autres. »",
+      "seconds": 600,
+      "points": [
+        "Problem des Textes erkennen und knapp vorstellen",
+        "Eigenen Standpunkt klar vertreten und mit Argumenten und Beispielen stützen",
+        "Auf Einwände eingehen, nuancieren und überzeugen",
+        "Gegliederter Vortrag (Einleitung, Hauptteil, Schluss) mit Konnektoren",
+        "Wortschatz, Grammatik und Aussprache sicher und differenziert"
+      ]
+    }
+  ]
+}

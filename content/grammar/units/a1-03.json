@@ -1,0 +1,132 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "title": "Was ich habe",
+  "grammar": "avoir, Alter, il y a",
+  "goal": "Du kannst sagen, was du hast und wie alt jemand ist, und beschreiben, was es in deinem Viertel gibt.",
+  "requires": ["a1-01"],
+  "rankLimit": 350,
+  "newWords": ["appartement__n", "jardin__n", "quartier__n", "chat__n", "anniversaire__n", "faim__n"],
+  "dialog": {
+    "title": "Die neue Wohnung",
+    "scene": "Léa und Paul arbeiten zusammen. In der Kaffeepause erzählt Paul von seiner neuen Wohnung, seiner Familie und seinem Geburtstag.",
+    "lines": [
+      { "who": "Léa", "fr": "Alors, Paul, tu as un appartement à Lyon maintenant ?", "de": "Und, Paul, hast du jetzt eine Wohnung in Lyon?" },
+      { "who": "Paul", "fr": "Oui, nous avons un appartement avec un jardin. Et dans le quartier, il y a une école.", "de": "Ja, wir haben eine Wohnung mit Garten. Und im Viertel gibt es eine Schule." },
+      { "who": "Léa", "fr": "Une école ? Tu as des enfants ?", "de": "Eine Schule? Hast du Kinder?" },
+      { "who": "Paul", "fr": "Oui, un garçon et une fille.", "de": "Ja, einen Jungen und ein Mädchen." },
+      { "who": "Léa", "fr": "Ils ont quel âge ?", "de": "Wie alt sind sie?" },
+      { "who": "Paul", "fr": "Le petit a 6 ans et la grande a 9 ans. Et ils ont un chat !", "de": "Der Kleine ist 6 und die Große 9. Und sie haben eine Katze!" },
+      { "who": "Léa", "fr": "Et toi, tu as quel âge ?", "de": "Und du, wie alt bist du?" },
+      { "who": "Paul", "fr": "J'ai 39 ans. Mais demain, j'ai 40 ans : c'est mon anniversaire !", "de": "Ich bin 39. Aber morgen werde ich 40: Da habe ich Geburtstag!" },
+      { "who": "Léa", "fr": "40 ans ! Il y a une fête ?", "de": "40! Gibt es eine Feier?" },
+      { "who": "Paul", "fr": "Oui, samedi soir, dans le jardin. Il y a beaucoup de choses à manger. Vous avez le temps, toi et ton mari ?", "de": "Ja, am Samstagabend, im Garten. Es gibt viel zu essen. Habt ihr Zeit, du und dein Mann?" },
+      { "who": "Léa", "fr": "Oui, nous avons le temps. Et j'ai déjà faim !", "de": "Ja, wir haben Zeit. Und ich habe jetzt schon Hunger!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Oui, nous avons un appartement avec un jardin.", "de": "Ja, wir haben eine Wohnung mit Garten.", "mark": ["avons"] },
+      { "fr": "Le petit a 6 ans et la grande a 9 ans.", "de": "Der Kleine ist 6 und die Große 9.", "mark": ["a 6 ans", "a 9 ans"] },
+      { "fr": "J'ai 39 ans.", "de": "Ich bin 39.", "mark": ["J'ai", "ans"] },
+      { "fr": "Dans le quartier, il y a une école.", "de": "Im Viertel gibt es eine Schule.", "mark": ["il y a"] }
+    ],
+    "question": "Was fällt dir auf? Mit welchem Verb sagt man auf Französisch, wie alt jemand ist, und was könnte „il y a“ bedeuten?",
+    "answer": "Das Alter sagt man mit avoir (haben) und „ans“ (Jahre): „J'ai 39 ans“ heißt wörtlich „Ich habe 39 Jahre“. Dabei ändert avoir seine Form: j'ai, il a, nous avons. Die feste Wendung „il y a“ bedeutet „es gibt“."
+  },
+  "rule": {
+    "id": "a1-avoir",
+    "level": "A1",
+    "title": "avoir, das Alter und il y a",
+    "summary": "avoir (haben) ist unregelmäßig: j'ai, tu as, il a, nous avons, vous avez, ils ont. Mit avoir sagst du auch dein Alter (J'ai 30 ans), und „il y a“ heißt „es gibt“.",
+    "table": {
+      "head": ["Person", "avoir", "Beispiel"],
+      "rows": [
+        ["je (j')", "ai", "J'ai un chat."],
+        ["tu", "as", "Tu as quel âge ?"],
+        ["il / elle / on", "a", "Elle a 30 ans."],
+        ["nous", "avons", "Nous avons un jardin."],
+        ["vous", "avez", "Vous avez des enfants ?"],
+        ["ils / elles", "ont", "Ils ont une maison."]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu as quel âge ? – J'ai 30 ans.", "de": "Wie alt bist du? – Ich bin 30." },
+      { "fr": "Nous avons un appartement avec un jardin.", "de": "Wir haben eine Wohnung mit Garten." },
+      { "fr": "Dans le quartier, il y a deux écoles.", "de": "Im Viertel gibt es zwei Schulen." }
+    ],
+    "notes": [
+      "Das Alter steht immer mit avoir und „ans“ (Jahre): J'ai 30 ans. Typischer Fehler: „Je suis 30“. Auch Hunger und Angst „hat“ man: j'ai faim, j'ai peur.",
+      "„il y a“ (es gibt) bleibt immer gleich, auch bei mehreren Dingen: il y a un café, il y a trois cafés.",
+      "Vor Vokal wird „je“ zu „j'“: j'ai. Bei nous avons, vous avez, ils ont wird das -s weich gebunden wie in „Rose“; so klingt „ils ont“ (sie haben) anders als „ils sont“ (sie sind) mit scharfem s."
+    ]
+  },
+  "drills": [
+    { "verb": "avoir", "tense": "present" },
+    { "verb": "être", "tense": "present" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Tu {as} un chat ?", "options": ["a", "ai"], "de": "Hast du eine Katze?", "hint": "„tu“ ist die 2. Person Singular, also das „du“.", "explain": "Zu „tu“ gehört „as“; das -s spricht man nicht." },
+    { "id": "k02", "type": "bank", "fr": "Nous {avons} un petit jardin.", "options": ["avez", "ont"], "de": "Wir haben einen kleinen Garten.", "hint": "Nach „nous“ endet das Verb fast immer auf -ons.", "explain": "Zu „nous“ gehört „avons“; „avez“ gehört zu „vous“, „ont“ zu „ils“." },
+    { "id": "k03", "type": "bank", "fr": "Elle {a} 30 ans.", "options": ["est", "as"], "de": "Sie ist 30 Jahre alt.", "hint": "Das Alter sagt man auf Französisch mit „haben“.", "explain": "Das Alter steht mit avoir: „elle a 30 ans“, wörtlich „sie hat 30 Jahre“." },
+    { "id": "c01", "type": "cloze", "fr": "Vous {avez} des enfants ?", "cue": "avoir", "de": "Haben Sie Kinder?", "hint": "„vous“ ist „ihr“ oder die höfliche Anrede „Sie“.", "explain": "Zu „vous“ gehört „avez“." },
+    { "id": "c02", "type": "cloze", "fr": "Mon frère {a} 16 ans.", "cue": "avoir", "de": "Mein Bruder ist 16.", "hint": "„mon frère“ ist eine Person, also dieselbe Form wie bei „il“.", "explain": "Für eine Person (il, elle, mon frère) heißt die Form „a“: il a 16 ans." },
+    { "id": "c03", "type": "cloze", "fr": "Ils {ont} une maison à Lyon.", "cue": "avoir", "de": "Sie haben ein Haus in Lyon.", "hint": "„ils“ steht für mehrere Personen.", "explain": "Zu „ils“ gehört „ont“; nicht verwechseln mit „sont“ von être (sein)." },
+    { "id": "c04", "type": "cloze", "fr": "Tu {as} quel âge ?", "cue": "avoir", "de": "Wie alt bist du?", "hint": "Nach dem Alter fragt man mit „haben“, wörtlich: Welches Alter hast du?", "explain": "Zu „tu“ gehört „as“: Tu as quel âge ?" },
+    { "id": "r01", "type": "recognize", "fr": "Ils ont une voiture.", "question": "Von welchem Verb kommt „ont“?", "options": ["avoir (haben)", "être (sein)"], "correct": 0, "de": "Sie haben ein Auto.", "hint": "Achte darauf, ob die Verbform mit s anfängt.", "explain": "„ils ont“ heißt „sie haben“ (avoir); „ils sont“ hieße „sie sind“ (être)." },
+    { "id": "r02", "type": "recognize", "fr": "Il y a trois chambres.", "question": "Was bedeutet „il y a“ hier?", "options": ["er hat", "es gibt", "er ist"], "correct": 1, "de": "Es gibt drei Zimmer.", "hint": "„il“ steht hier für keine Person, wie das deutsche „es“ in „es regnet“.", "explain": "„il y a“ ist eine feste Wendung und bedeutet „es gibt“." },
+    { "id": "s01", "type": "build", "de": "Meine Tochter ist 8 Jahre alt.", "answer": "Ma fille a 8 ans.", "extra": ["est"], "hint": "Für das Alter nimmt man avoir und das Wort für „Jahre“.", "explain": "Das Alter steht mit avoir: „ma fille a 8 ans“, nicht „est“." },
+    { "id": "s02", "type": "build", "de": "Gibt es hier ein Café?", "answer": "Il y a un café ici ?", "extra": ["est"], "hint": "„Es gibt“ besteht auf Französisch aus drei kleinen Wörtern; die Frage erkennt man nur an der Satzmelodie.", "explain": "„il y a“ heißt „es gibt“; für die Frage reicht das Fragezeichen: Il y a un café ici ?" },
+    { "id": "c05", "type": "cloze", "fr": "Nous {avons} un chat et vous {avez} un chien.", "cue": "avoir", "de": "Wir haben eine Katze und ihr habt einen Hund.", "hint": "Zwei verschiedene Personen, also zwei verschiedene Formen.", "explain": "„nous avons“ heißt „wir haben“, „vous avez“ heißt „ihr habt“." },
+    { "id": "c06", "type": "cloze", "fr": "Dans la rue, il y {a} beaucoup de voitures.", "cue": "avoir", "de": "In der Straße gibt es viele Autos.", "hint": "„il y a“ ändert sich nicht, auch wenn es um mehrere Dinge geht.", "explain": "„il y a“ ist fest: Auch bei „beaucoup de voitures“ heißt es „il y a“." },
+    { "id": "t01", "type": "transform", "task": "Setze den Satz in die Mehrzahl (nous).", "from": "J'ai une idée.", "answers": ["Nous avons une idée."], "de": "Wir haben eine Idee.", "hint": "Pronomen und Verbform ändern sich beide.", "explain": "Aus „j'ai“ wird in der Mehrzahl „nous avons“." },
+    { "id": "t02", "type": "transform", "task": "Sprich die Person höflich mit „vous“ an.", "from": "Tu as un appartement ?", "answers": ["Vous avez un appartement ?"], "de": "Haben Sie eine Wohnung?", "hint": "Statt „tu“ steht „vous“, und das Verb passt sich an.", "explain": "Zu „vous“ gehört „avez“: Vous avez un appartement ?" },
+    { "id": "r03", "type": "recognize", "fr": "Nous avons deux filles.", "question": "Wer hat zwei Töchter?", "options": ["ich", "wir", "ihr", "sie"], "correct": 1, "de": "Wir haben zwei Töchter.", "hint": "Die Endung -ons gehört zu einer bestimmten Person.", "explain": "„nous avons“ heißt „wir haben“." },
+    { "id": "s03", "type": "build", "de": "Hast du einen Freund in Paris?", "answer": "Tu as un ami à Paris ?", "extra": ["es"], "hint": "„haben“ heißt avoir; die Frage erkennt man an der Satzmelodie.", "explain": "„tu as“ heißt „du hast“; „es“ kommt von être (sein)." },
+    { "id": "c07", "type": "cloze", "fr": "Paul et Marie {ont} une fille. Elle {a} 3 ans.", "cue": "avoir", "de": "Paul und Marie haben eine Tochter. Sie ist 3 Jahre alt.", "hint": "Erst geht es um zwei Personen, dann um eine.", "explain": "„Paul et Marie“ sind „ils“, also „ont“; zu „elle“ gehört „a“." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu as une sœur, Tom ?", "de": "Hast du eine Schwester, Tom?" },
+      { "who": "Tom", "fr": "Oui, elle {a} 17 ans. Et moi, j'{ai} 15 ans.", "de": "Ja, sie ist 17. Und ich bin 15." }
+    ], "hint": "Tom spricht erst über seine Schwester, dann über sich selbst.", "explain": "Für die Schwester heißt es „elle a“, für Tom selbst „j'ai“." },
+    { "id": "t03", "type": "transform", "task": "Ersetze „Léa“ durch „Léa et Marie“.", "from": "Léa a 20 ans.", "answers": ["Léa et Marie ont 20 ans."], "de": "Léa und Marie sind 20 Jahre alt.", "hint": "Zwei Frauen sind zusammen „elles“.", "explain": "„Léa et Marie“ sind „elles“, also „ont“." },
+    { "id": "u01", "type": "translate", "de": "Ich habe Hunger.", "answers": ["J'ai faim."], "hint": "Hunger „hat“ man auch auf Französisch, und zwar ohne Artikel.", "explain": "„avoir faim“ heißt „Hunger haben“: J'ai faim." },
+    { "id": "u02", "type": "translate", "de": "Er ist 18 Jahre alt.", "answers": ["Il a 18 ans."], "hint": "Beim Alter wird aus „sein“ auf Französisch „haben“.", "explain": "Das Alter steht mit avoir und „ans“: Il a 18 ans." },
+    { "id": "s04", "type": "build", "de": "In meinem Viertel gibt es drei Schulen.", "answer": "Dans mon quartier, il y a trois écoles.", "extra": ["sont"], "hint": "„es gibt“ ist eine feste Wendung, die sich bei mehreren Dingen nicht ändert.", "explain": "Auch bei „trois écoles“ heißt es „il y a“, nicht „sont“." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Marie", "fr": "Bonjour, vous {avez} une chambre pour ce soir ?", "de": "Guten Tag, haben Sie ein Zimmer für heute Abend?" },
+      { "who": "Hotel", "fr": "Oui, nous {avons} une petite chambre.", "de": "Ja, wir haben ein kleines Zimmer." },
+      { "who": "Marie", "fr": "Très bien, merci !", "de": "Sehr gut, danke!" }
+    ], "hint": "Marie spricht das Hotel höflich mit „vous“ an, das Hotel antwortet mit „nous“.", "explain": "„vous avez“ heißt „Sie haben“, „nous avons“ heißt „wir haben“." },
+    { "id": "u03", "type": "translate", "de": "Gibt es ein Problem?", "answers": ["Il y a un problème ?", "Est-ce qu'il y a un problème ?", "Y a-t-il un problème ?"], "hint": "„es gibt“ ist auch in der Frage dieselbe feste Wendung.", "explain": "„il y a“ heißt „es gibt“: Il y a un problème ?" },
+    { "id": "u04", "type": "translate", "de": "Meine Schwester hat ein Haus mit Garten.", "answers": ["Ma sœur a une maison avec un jardin.", "Ma sœur a une maison avec jardin."], "hint": "„meine Schwester“ ist eine Person, also dieselbe Form wie bei „elle“.", "explain": "„ma sœur“ steht für „elle“, also „a“: Ma sœur a une maison avec un jardin." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Schreib in vier bis fünf Sätzen über dich: Wie alt bist du, was hast du (Wohnung, Tiere, Familie), und was gibt es in deinem Viertel?",
+    "minWords": 25,
+    "points": [
+      "Dein Alter mit „J'ai … ans“",
+      "Zwei Dinge oder Personen, die du hast (j'ai, nous avons …)",
+      "Eine Person aus deiner Familie mit Alter (il a … ans, elle a … ans)",
+      "Mindestens ein Satz mit „il y a“ über dein Viertel oder deine Stadt"
+    ],
+    "sample": "Bonjour ! Je m'appelle Anna et j'ai 34 ans. Mon mari et moi, nous avons un petit appartement à Berlin. Nous avons aussi un chat : il a 5 ans. Mon frère a 30 ans et il a deux enfants. Dans mon quartier, il y a une école et beaucoup de cafés.",
+    "sampleDe": "Hallo! Ich heiße Anna und bin 34 Jahre alt. Mein Mann und ich haben eine kleine Wohnung in Berlin. Wir haben auch eine Katze: Sie ist 5 Jahre alt. Mein Bruder ist 30 und hat zwei Kinder. In meinem Viertel gibt es eine Schule und viele Cafés."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Vous {avez} une question ?", "cue": "avoir", "de": "Haben Sie eine Frage?", "hint": "„vous“ ist hier die höfliche Anrede.", "explain": "Zu „vous“ gehört „avez“." },
+    { "id": "b02", "type": "cloze", "fr": "Mes enfants {ont} un chat.", "cue": "avoir", "de": "Meine Kinder haben eine Katze.", "hint": "„mes enfants“ sind mehrere Personen, also wie „ils“.", "explain": "Zu „ils“ (mes enfants) gehört „ont“." },
+    { "id": "b03", "type": "cloze", "fr": "Dans la chambre, il y {a} deux lits.", "cue": "avoir", "de": "Im Zimmer gibt es zwei Betten.", "hint": "Die Wendung für „es gibt“ bleibt bei mehreren Dingen gleich.", "explain": "Es heißt immer „il y a“, auch bei „deux lits“." },
+    { "id": "b04", "type": "recognize", "fr": "Ma mère a 60 ans.", "question": "Was sagt der Satz?", "options": ["Meine Mutter ist 60 Jahre alt.", "Meine Mutter hat 60 Euro.", "Meine Mutter ist seit 60 Tagen hier."], "correct": 0, "de": "Meine Mutter ist 60 Jahre alt.", "hint": "„ans“ bedeutet „Jahre“.", "explain": "„avoir … ans“ gibt das Alter an: Ma mère a 60 ans." },
+    { "id": "b05", "type": "build", "de": "Er hat einen Bruder und eine Schwester.", "answer": "Il a un frère et une sœur.", "extra": ["est"], "hint": "„haben“ heißt avoir, und für eine Person gibt es eine eigene Form.", "explain": "Zu „il“ gehört „a“: Il a un frère et une sœur." },
+    { "id": "b06", "type": "transform", "task": "Setze den Satz in die Mehrzahl (elles).", "from": "Elle a un appartement à Paris.", "answers": ["Elles ont un appartement à Paris."], "de": "Sie haben eine Wohnung in Paris.", "hint": "Pronomen und Verbform ändern sich beide.", "explain": "Aus „elle a“ wird in der Mehrzahl „elles ont“." },
+    { "id": "b07", "type": "translate", "de": "Hast du Angst?", "answers": ["Tu as peur ?", "Est-ce que tu as peur ?", "As-tu peur ?"], "hint": "Angst „hat“ man auch auf Französisch, und zwar ohne Artikel.", "explain": "„avoir peur“ heißt „Angst haben“: Tu as peur ?" },
+    { "id": "b08", "type": "translate", "de": "Hier gibt es viele Leute.", "answers": ["Il y a beaucoup de gens ici.", "Ici, il y a beaucoup de gens.", "Il y a beaucoup de monde ici.", "Ici, il y a beaucoup de monde."], "hint": "„viele“ heißt „beaucoup de“, und „es gibt“ ist eine feste Wendung.", "explain": "„il y a“ heißt „es gibt“: Il y a beaucoup de gens ici." },
+    { "id": "b09", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu as des frères et sœurs ?", "de": "Hast du Geschwister?" },
+      { "who": "Marc", "fr": "Oui, j'{ai} deux frères. Ils {ont} 20 et 22 ans.", "de": "Ja, ich habe zwei Brüder. Sie sind 20 und 22." }
+    ], "hint": "Marc spricht erst über sich, dann über seine Brüder.", "explain": "Für Marc selbst heißt es „j'ai“, für die zwei Brüder „ils ont“." },
+    { "id": "b10", "type": "cloze", "fr": "Nous {sommes} à Lyon et nous {avons} un petit appartement.", "cue": "être, avoir", "de": "Wir sind in Lyon und haben eine kleine Wohnung.", "hint": "Der erste Teil sagt, wo ihr seid, der zweite, was ihr habt.", "explain": "„nous sommes“ heißt „wir sind“ (être), „nous avons“ heißt „wir haben“ (avoir)." }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "title": "Meine Familie",
+  "grammar": "Possessivbegleiter (mon, ma, mes …)",
+  "goal": "Du kannst deine Familie vorstellen und sagen, wem etwas gehört: mon frère, sa femme, nos enfants.",
+  "requires": ["a1-02"],
+  "rankLimit": 750,
+  "newWords": ["grand-mère__n", "grand-père__n", "grands-parents__n", "oncle__n", "tante__n", "cousin__n", "célibataire__adj"],
+  "dialog": {
+    "title": "Ein Foto vom Geburtstag",
+    "scene": "Léa zeigt ihrem Kollegen Tom auf dem Handy ein Foto vom Geburtstag ihrer Großmutter.",
+    "lines": [
+      { "who": "Tom", "fr": "C'est une photo de ta famille ?", "de": "Ist das ein Foto von deiner Familie?" },
+      { "who": "Léa", "fr": "Oui, c'est l'anniversaire de ma grand-mère. Elle a 80 ans !", "de": "Ja, das ist der Geburtstag meiner Großmutter. Sie ist 80!" },
+      { "who": "Tom", "fr": "Et l'homme à côté d'elle, c'est son mari ?", "de": "Und der Mann neben ihr, ist das ihr Mann?" },
+      { "who": "Léa", "fr": "Oui, c'est mon grand-père. Mes grands-parents habitent à Lyon. Leur maison est très grande.", "de": "Ja, das ist mein Großvater. Meine Großeltern wohnen in Lyon. Ihr Haus ist sehr groß." },
+      { "who": "Tom", "fr": "Et les enfants devant, ce sont tes frères et sœurs ?", "de": "Und die Kinder vorne, sind das deine Geschwister?" },
+      { "who": "Léa", "fr": "Non, ce sont mes cousins. Leur mère, c'est ma tante Sophie.", "de": "Nein, das sind meine Cousins. Ihre Mutter ist meine Tante Sophie." },
+      { "who": "Tom", "fr": "Ton oncle n'est pas là ?", "de": "Ist dein Onkel nicht da?" },
+      { "who": "Léa", "fr": "Non, il travaille à Paris. Mais mon frère est derrière, avec sa femme et ses deux filles.", "de": "Nein, er arbeitet in Paris. Aber mein Bruder ist hinten, mit seiner Frau und seinen zwei Töchtern." },
+      { "who": "Tom", "fr": "Et ta sœur ?", "de": "Und deine Schwester?" },
+      { "who": "Léa", "fr": "Elle est là, à côté de notre chien. Elle est célibataire.", "de": "Sie ist da, neben unserem Hund. Sie ist Single." },
+      { "who": "Tom", "fr": "Votre famille est vraiment grande !", "de": "Eure Familie ist wirklich groß!" },
+      { "who": "Léa", "fr": "Oui ! Et nos fêtes de famille sont toujours très longues.", "de": "Ja! Und unsere Familienfeste sind immer sehr lang." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "C'est l'anniversaire de ma grand-mère.", "de": "Das ist der Geburtstag meiner Großmutter.", "mark": ["ma grand-mère"] },
+      { "fr": "Et l'homme à côté d'elle, c'est son mari ?", "de": "Und der Mann neben ihr, ist das ihr Mann?", "mark": ["son mari"] },
+      { "fr": "Mon frère est derrière, avec sa femme et ses deux filles.", "de": "Mein Bruder ist hinten, mit seiner Frau und seinen zwei Töchtern.", "mark": ["Mon frère", "sa femme", "ses deux filles"] },
+      { "fr": "Mes grands-parents habitent à Lyon. Leur maison est très grande.", "de": "Meine Großeltern wohnen in Lyon. Ihr Haus ist sehr groß.", "mark": ["Mes grands-parents", "Leur maison"] }
+    ],
+    "question": "Was fällt dir auf? Bei der Großmutter steht ‚son mari‘, beim Bruder ‚sa femme‘. Wonach richtet sich die Form?",
+    "answer": "Die Possessivbegleiter (die Wörter für ‚mein, dein, sein …‘) richten sich nach dem Nomen, das folgt: ‚son mari‘ (männlich), ‚sa femme‘ (weiblich), ‚ses filles‘ (Mehrzahl). Wem etwas gehört, spielt keine Rolle: ‚son mari‘ heißt hier ‚ihr Mann‘, ‚sa femme‘ heißt ‚seine Frau‘. Gehört etwas mehreren Personen, steht ‚leur‘."
+  },
+  "rule": {
+    "id": "a1-possessifs",
+    "level": "A1",
+    "title": "Possessivbegleiter: mon, ma, mes …",
+    "summary": "Possessivbegleiter (die Wörter für ‚mein, dein, sein …‘) stehen vor dem Nomen und richten sich nach dessen Geschlecht und Zahl, nicht nach dem Besitzer.",
+    "table": {
+      "head": ["Besitzer", "männlich", "weiblich", "Mehrzahl"],
+      "rows": [
+        ["je (mein)", "mon", "ma", "mes"],
+        ["tu (dein)", "ton", "ta", "tes"],
+        ["il, elle (sein, ihr)", "son", "sa", "ses"],
+        ["nous (unser)", "notre", "notre", "nos"],
+        ["vous (euer, Ihr)", "votre", "votre", "vos"],
+        ["ils, elles (ihr)", "leur", "leur", "leurs"]
+      ]
+    },
+    "examples": [
+      { "fr": "Mon frère et ma sœur habitent à Paris.", "de": "Mein Bruder und meine Schwester wohnen in Paris." },
+      { "fr": "Marie parle avec son père.", "de": "Marie spricht mit ihrem Vater." },
+      { "fr": "Mon amie s'appelle Julie.", "de": "Meine Freundin heißt Julie." }
+    ],
+    "notes": [
+      "Vor einem weiblichen Nomen mit Vokal oder stummem h steht mon, ton, son statt ma, ta, sa: mon amie, ton école, son histoire.",
+      "Typischer Fehler: son und sa heißen ‚sein‘ und ‚ihr‘. Entscheidend ist nur das Nomen danach: sa mère ist seine oder ihre Mutter, son père sein oder ihr Vater.",
+      "notre, votre und leur bleiben bei männlichen und weiblichen Nomen gleich, in der Mehrzahl heißen sie nos, vos, leurs. votre und vos sind auch das höfliche ‚Ihr‘."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Je cherche {mes} clés.", "options": ["mon", "ma"], "de": "Ich suche meine Schlüssel.", "hint": "Schau, ob ‚clés‘ in der Einzahl oder in der Mehrzahl steht.", "explain": "‚clés‘ steht in der Mehrzahl, deshalb heißt ‚meine‘ hier ‚mes‘." },
+    { "id": "k02", "type": "bank", "fr": "Paul parle avec {sa} sœur.", "options": ["son", "ses"], "de": "Paul spricht mit seiner Schwester.", "hint": "Die Form richtet sich nach ‚sœur‘, nicht nach Paul.", "explain": "‚sœur‘ ist weiblich und steht in der Einzahl, also ‚sa‘, auch wenn Paul ein Mann ist." },
+    { "id": "k03", "type": "bank", "fr": "Les enfants jouent avec {leur} chien.", "options": ["leurs", "notre"], "de": "Die Kinder spielen mit ihrem Hund.", "hint": "Es gibt mehrere Besitzer, aber nur einen Hund.", "explain": "Zu mehreren Besitzern gehört ‚leur‘; bei einem einzigen Hund steht es ohne -s." },
+    { "id": "c01", "type": "cloze", "fr": "J'aime beaucoup {ma} grand-mère.", "de": "Ich mag meine Großmutter sehr.", "hint": "‚grand-mère‘ ist weiblich und beginnt mit einem Konsonanten.", "explain": "Vor einem weiblichen Nomen heißt ‚mein‘ ‚ma‘: ma grand-mère." },
+    { "id": "c02", "type": "cloze", "fr": "Tu habites avec {ton} frère ?", "de": "Wohnst du mit deinem Bruder zusammen?", "hint": "Es geht um ‚dein‘, und ‚frère‘ ist männlich.", "explain": "Zu ‚tu‘ gehört vor einem männlichen Nomen ‚ton‘: ton frère." },
+    { "id": "c03", "type": "cloze", "fr": "Marie vient avec {son} mari.", "de": "Marie kommt mit ihrem Mann.", "hint": "Entscheidend ist das Nomen ‚mari‘, nicht Marie.", "explain": "‚mari‘ ist männlich, also ‚son‘, auch wenn es auf Deutsch ‚ihr Mann‘ heißt." },
+    { "id": "c04", "type": "cloze", "fr": "Nous aimons beaucoup {notre} quartier.", "de": "Wir mögen unser Viertel sehr.", "hint": "Es gibt nur ein Viertel, also Einzahl.", "explain": "‚unser‘ heißt vor einem Nomen in der Einzahl ‚notre‘, egal ob männlich oder weiblich." },
+    { "id": "r01", "type": "recognize", "fr": "Léa aime beaucoup son travail.", "question": "Warum steht hier ‚son‘?", "options": ["Weil ‚travail‘ im Französischen männlich ist", "Weil die Besitzerin eine Frau ist", "Weil ‚Arbeit‘ im Deutschen weiblich ist"], "correct": 0, "de": "Léa mag ihre Arbeit sehr.", "hint": "Achte auf das Nomen nach ‚son‘.", "explain": "‚son‘ richtet sich nach ‚travail‘, und das ist im Französischen männlich; Léa spielt keine Rolle." },
+    { "id": "r02", "type": "recognize", "fr": "Ce sont leurs enfants.", "question": "Was bedeutet ‚leurs‘ hier?", "options": ["ihre: mehrere Eltern, mehrere Kinder", "ihre: eine Mutter, mehrere Kinder", "eure: mehrere Kinder"], "correct": 0, "de": "Das sind ihre Kinder.", "hint": "‚leur‘ gehört zu ‚ils‘ und ‚elles‘, das -s zeigt die Mehrzahl.", "explain": "‚leurs‘ heißt ‚ihre‘ bei mehreren Besitzern; das -s zeigt, dass es mehrere Kinder sind." },
+    { "id": "c05", "type": "cloze", "fr": "Ma fille adore {son} école.", "de": "Meine Tochter liebt ihre Schule.", "hint": "‚école‘ ist weiblich, beginnt aber mit einem Vokal.", "explain": "Vor einem weiblichen Nomen mit Vokal steht ‚son‘ statt ‚sa‘: son école." },
+    { "id": "c06", "type": "cloze", "fr": "Mon oncle et ma tante adorent {leurs} enfants.", "de": "Mein Onkel und meine Tante lieben ihre Kinder über alles.", "hint": "Zwei Besitzer, mehrere Kinder.", "explain": "Haben mehrere Besitzer mehrere Kinder, heißt es ‚leurs‘ mit -s: leurs enfants." },
+    { "id": "c07", "type": "cloze", "fr": "Madame, c'est {votre} chien ? – Non, ce n'est pas {mon} chien.", "de": "Ist das Ihr Hund, Madame? – Nein, das ist nicht mein Hund.", "hint": "Die erste Person spricht höflich mit ‚vous‘, die zweite spricht über sich selbst.", "explain": "Das höfliche ‚Ihr‘ heißt ‚votre‘; ‚mein‘ heißt vor einem männlichen Nomen ‚mon‘." },
+    { "id": "c08", "type": "cloze", "fr": "Paul téléphone souvent à {ses} cousins.", "de": "Paul ruft oft seine Cousins an.", "hint": "‚cousins‘ steht in der Mehrzahl.", "explain": "Vor einem Nomen in der Mehrzahl heißt ‚sein‘ ‚ses‘: ses cousins." },
+    { "id": "r03", "type": "recognize", "fr": "Ma grand-mère raconte son histoire.", "question": "Warum steht hier ‚son‘, obwohl ‚histoire‘ weiblich ist?", "options": ["Weil ‚histoire‘ mit stummem h beginnt, also wie mit einem Vokal", "Weil die Großmutter eine Frau ist", "Weil ‚histoire‘ in der Mehrzahl steht"], "correct": 0, "de": "Meine Großmutter erzählt ihre Geschichte.", "hint": "Sprich ‚sa histoire‘ einmal laut aus.", "explain": "Vor einem weiblichen Nomen mit Vokal oder stummem h steht ‚son‘ statt ‚sa‘, damit es sich gut sprechen lässt." },
+    { "id": "s01", "type": "build", "de": "Mein Vater und meine Mutter arbeiten zusammen.", "answer": "Mon père et ma mère travaillent ensemble.", "extra": ["mes"], "hint": "‚père‘ ist männlich, ‚mère‘ ist weiblich.", "explain": "‚mein‘ heißt vor ‚père‘ ‚mon‘ und vor ‚mère‘ ‚ma‘." },
+    { "id": "s02", "type": "build", "de": "Das sind unsere Kinder.", "answer": "Ce sont nos enfants.", "extra": ["notre"], "hint": "‚Kinder‘ steht in der Mehrzahl.", "explain": "Vor einem Nomen in der Mehrzahl heißt ‚unser‘ ‚nos‘." },
+    { "id": "s03", "type": "build", "de": "Sie wohnt bei ihren Großeltern.", "answer": "Elle habite chez ses grands-parents.", "extra": ["leurs"], "hint": "‚sie wohnt‘ ist eine einzelne Person.", "explain": "Eine Besitzerin, mehrere Großeltern: ‚ses‘; ‚leurs‘ bräuchte mehrere Besitzer." },
+    { "id": "s04", "type": "build", "de": "Paul wohnt mit seiner Frau und seinen Kindern zusammen.", "answer": "Paul habite avec sa femme et ses enfants.", "extra": ["son"], "hint": "‚femme‘ ist weiblich, ‚enfants‘ steht in der Mehrzahl.", "explain": "Paul ist der Besitzer, aber die Form richtet sich nach dem Nomen: sa femme, ses enfants." },
+    { "id": "t01", "type": "transform", "task": "Setze den Satz in die Mehrzahl (mehrere Brüder).", "from": "C'est mon frère.", "answers": ["Ce sont mes frères."], "de": "Das sind meine Brüder.", "hint": "Aus ‚c'est‘ wird ‚ce sont‘, und auch der Begleiter ändert sich.", "explain": "In der Mehrzahl wird ‚mon‘ zu ‚mes‘: ce sont mes frères." },
+    { "id": "t02", "type": "transform", "task": "Ersetze ‚je‘ durch ‚Marie‘.", "from": "Je cherche mon sac.", "answers": ["Marie cherche son sac."], "de": "Marie sucht ihre Tasche.", "hint": "Die Besitzerin ist jetzt Marie, das Nomen bleibt ‚sac‘.", "explain": "‚sac‘ ist männlich, also ‚son sac‘, auch wenn Marie eine Frau ist." },
+    { "id": "t03", "type": "transform", "task": "Sprich höflich: Ersetze ‚tu‘ durch ‚vous‘.", "from": "Tu as ton téléphone ?", "answers": ["Vous avez votre téléphone ?"], "de": "Haben Sie Ihr Telefon dabei?", "hint": "Verb und Begleiter ändern sich beide.", "explain": "Zu ‚vous‘ gehört ‚votre‘ vor einem Nomen in der Einzahl: votre téléphone." },
+    { "id": "t04", "type": "transform", "task": "Ersetze ‚Marie‘ durch ‚Marie et Paul‘.", "from": "Marie adore sa voiture.", "answers": ["Marie et Paul adorent leur voiture."], "de": "Marie und Paul lieben ihr Auto.", "hint": "Jetzt gibt es zwei Besitzer, aber nur ein Auto.", "explain": "Bei mehreren Besitzern steht ‚leur‘; ein Auto, also ohne -s." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Monsieur Blanc", "fr": "Vous habitez ici avec {votre} famille ?", "de": "Wohnen Sie hier mit Ihrer Familie?" },
+      { "who": "Madame Roche", "fr": "Oui, avec {mon} mari et {nos} trois enfants.", "de": "Ja, mit meinem Mann und unseren drei Kindern." }
+    ], "hint": "Monsieur Blanc spricht höflich mit ‚vous‘; Madame Roche spricht über ihren Mann und über die Kinder der beiden.", "explain": "Höflich ‚Ihre‘ heißt ‚votre‘; ‚mari‘ ist männlich (mon), und die Kinder gehören beiden in der Mehrzahl (nos)." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Tom", "fr": "Tes cousins habitent où ?", "de": "Wo wohnen deine Cousins?" },
+      { "who": "Léa", "fr": "À Lyon, chez {leur} mère.", "de": "In Lyon, bei ihrer Mutter." },
+      { "who": "Tom", "fr": "Et {leur} père ?", "de": "Und ihr Vater?" },
+      { "who": "Léa", "fr": "Il habite à Marseille avec {sa} nouvelle femme.", "de": "Er wohnt mit seiner neuen Frau in Marseille." }
+    ], "hint": "Mutter und Vater gehören den Cousins, also mehreren Personen; die neue Frau gehört nur dem Vater.", "explain": "Eine Mutter und ein Vater für mehrere Cousins: ‚leur‘; ‚femme‘ ist weiblich, also ‚sa‘." },
+    { "id": "u01", "type": "translate", "de": "Mein Bruder ist Single.", "answers": ["Mon frère est célibataire."], "hint": "‚Bruder‘ ist männlich.", "explain": "Vor einem männlichen Nomen heißt ‚mein‘ ‚mon‘: mon frère." },
+    { "id": "u02", "type": "translate", "de": "Seine Tochter heißt Emma.", "answers": ["Sa fille s'appelle Emma."], "hint": "‚Tochter‘ ist weiblich; wem sie gehört, spielt keine Rolle.", "explain": "‚fille‘ ist weiblich, also ‚sa fille‘, auch für ‚seine Tochter‘." },
+    { "id": "u03", "type": "translate", "de": "Wie ist Ihre Adresse?", "answers": ["Quelle est votre adresse ?"], "hint": "‚Ihre‘ mit großem I ist die höfliche Form.", "explain": "Das höfliche ‚Ihr‘ heißt ‚votre‘, bei männlichen und weiblichen Nomen: votre adresse." },
+    { "id": "u04", "type": "translate", "de": "Das ist unser Onkel, und das sind unsere Cousins.", "answers": ["C'est notre oncle, et ce sont nos cousins.", "C'est notre oncle et ce sont nos cousins."], "hint": "‚Onkel‘ steht in der Einzahl, ‚Cousins‘ in der Mehrzahl.", "explain": "‚unser‘ heißt vor einem Nomen in der Einzahl ‚notre‘, in der Mehrzahl ‚nos‘." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Stell deine Familie in fünf bis sechs Sätzen vor: Wer gehört dazu, wie heißen die Personen und wo wohnen sie?",
+    "minWords": 30,
+    "points": [
+      "mindestens drei Familienmitglieder mit mon, ma oder mes",
+      "eine Person mit Partner oder Kindern: son, sa oder ses",
+      "einmal notre, nos, leur oder leurs"
+    ],
+    "sample": "Ma famille n'est pas très grande. Mon père s'appelle Marc et ma mère s'appelle Anne. Ils habitent à Lyon. Mon frère Paul habite à Paris avec sa femme et ses deux enfants. Leur fille a 5 ans. Ma grand-mère habite avec nous. Notre chien s'appelle Max.",
+    "sampleDe": "Meine Familie ist nicht sehr groß. Mein Vater heißt Marc und meine Mutter heißt Anne. Sie wohnen in Lyon. Mein Bruder Paul wohnt mit seiner Frau und seinen zwei Kindern in Paris. Ihre Tochter ist 5 Jahre alt. Meine Großmutter wohnt bei uns. Unser Hund heißt Max."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Je téléphone à {ma} mère tous les soirs.", "de": "Ich rufe jeden Abend meine Mutter an.", "hint": "‚mère‘ ist weiblich.", "explain": "Vor einem weiblichen Nomen mit Konsonant heißt ‚mein‘ ‚ma‘: ma mère." },
+    { "id": "b02", "type": "cloze", "fr": "Tu as {son} adresse ?", "de": "Hast du seine Adresse?", "hint": "‚adresse‘ ist weiblich, beginnt aber mit einem Vokal.", "explain": "Vor einem Vokal steht ‚son‘ statt ‚sa‘, auch bei weiblichen Nomen: son adresse." },
+    { "id": "b03", "type": "cloze", "fr": "Mes voisins vendent {leur} maison.", "de": "Meine Nachbarn verkaufen ihr Haus.", "hint": "Mehrere Besitzer, aber nur ein Haus.", "explain": "Ein Haus für mehrere Besitzer: ‚leur‘ ohne -s." },
+    { "id": "b04", "type": "cloze", "fr": "Vous venez avec {vos} enfants ?", "de": "Kommen Sie mit Ihren Kindern?", "hint": "Höfliche Anrede, und ‚enfants‘ steht in der Mehrzahl.", "explain": "Das höfliche ‚Ihre‘ heißt vor einem Nomen in der Mehrzahl ‚vos‘." },
+    { "id": "b05", "type": "recognize", "fr": "Ma tante et son mari habitent à Lyon.", "question": "Wer ist ‚son mari‘?", "options": ["der Mann meiner Tante", "mein Mann", "der Mann meiner Mutter"], "correct": 0, "de": "Meine Tante und ihr Mann wohnen in Lyon.", "hint": "‚son‘ bezieht sich auf eine Person, die schon im Satz steht.", "explain": "‚son mari‘ ist der Mann der Tante; ‚son‘ steht, weil ‚mari‘ männlich ist." },
+    { "id": "b06", "type": "build", "de": "Unsere Tochter wohnt in Paris.", "answer": "Notre fille habite à Paris.", "extra": ["Nos"], "hint": "Es gibt nur eine Tochter.", "explain": "Vor einem Nomen in der Einzahl heißt ‚unser‘ ‚notre‘." },
+    { "id": "b07", "type": "transform", "task": "Ersetze ‚je‘ durch ‚tu‘.", "from": "Je parle souvent avec mes cousins.", "answers": ["Tu parles souvent avec tes cousins."], "de": "Du sprichst oft mit deinen Cousins.", "hint": "Verb und Begleiter ändern sich beide.", "explain": "Zu ‚tu‘ gehört vor einem Nomen in der Mehrzahl ‚tes‘: tes cousins." },
+    { "id": "b08", "type": "translate", "de": "Mein Großvater heißt Pierre.", "answers": ["Mon grand-père s'appelle Pierre."], "hint": "‚Großvater‘ ist männlich.", "explain": "‚grand-père‘ ist männlich, also ‚mon grand-père‘." },
+    { "id": "b09", "type": "translate", "de": "Wo ist eure Katze?", "answers": ["Où est votre chat ?", "Votre chat est où ?"], "hint": "‚eure‘ gehört zu ‚vous‘.", "explain": "Zu ‚vous‘ gehört vor einem Nomen in der Einzahl ‚votre‘: votre chat." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Julie", "fr": "C'est ton cousin, sur la photo ?", "de": "Ist das dein Cousin auf dem Foto?" },
+      { "who": "Marc", "fr": "Non, c'est {mon} oncle. Et à côté de lui, c'est {sa} femme.", "de": "Nein, das ist mein Onkel. Und neben ihm ist seine Frau." }
+    ], "hint": "Marc spricht zuerst über sich, dann über seinen Onkel.", "explain": "‚oncle‘ ist männlich: mon oncle; ‚femme‘ ist weiblich: sa femme." }
+  ]
+}

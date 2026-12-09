@@ -1,0 +1,58 @@
+{
+  "id": "t-a2-18",
+  "level": "A2",
+  "kind": "story",
+  "title": "Un paquet qui sent fort",
+  "titleDe": "Ein Paket, das streng riecht",
+  "rankLimit": 1910,
+  "lines": [
+    { "fr": "Un lundi de juillet, Paul a trouvé un paquet devant sa porte.", "de": "An einem Montag im Juli fand Paul ein Paket vor seiner Tür." },
+    { "fr": "C'était pour Madame Leroy, sa voisine, qui était partie deux semaines en Corse.", "de": "Es war für Frau Leroy, seine Nachbarin, die für zwei Wochen nach Korsika gefahren war." },
+    { "fr": "Paul l'a pris chez lui pour le lui donner à son retour.", "de": "Paul nahm es mit zu sich, um es ihr bei ihrer Rückkehr zu geben." },
+    { "fr": "Il faisait très chaud, et Paul a vite oublié le paquet.", "de": "Es war sehr heiß, und Paul vergaß das Paket schnell." },
+    { "fr": "Le mercredi, il a remarqué une odeur bizarre dans l'appartement.", "de": "Am Mittwoch bemerkte er einen seltsamen Geruch in der Wohnung." },
+    { "fr": "Il a ouvert les fenêtres et il a lavé la cuisine.", "de": "Er öffnete die Fenster und putzte die Küche." },
+    { "fr": "Le jeudi, l'odeur était encore plus forte, et son chat ne voulait plus passer devant le paquet.", "de": "Am Donnerstag war der Geruch noch stärker, und seine Katze wollte nicht mehr an dem Paket vorbeigehen." },
+    { "fr": "Paul a compris et il a appelé sa voisine.", "de": "Paul verstand und rief seine Nachbarin an." },
+    { "fr": "« Pardon de vous déranger en vacances, mais votre paquet… sent très fort. »", "de": "„Entschuldigen Sie, dass ich Sie im Urlaub störe, aber Ihr Paket … riecht sehr streng.“" },
+    { "fr": "Madame Leroy a ri : « Ah, c'est mon fromage ! Je l'ai commandé en Normandie pour l'anniversaire de mon mari. »", "de": "Frau Leroy lachte: „Ach, das ist mein Käse! Ich habe ihn in der Normandie für den Geburtstag meines Mannes bestellt.“" },
+    { "fr": "« Un fromage ? Mais il fait plus de trente degrés ! Il ne va pas tenir dix jours. »", "de": "„Ein Käse? Aber es sind über dreißig Grad! Der hält keine zehn Tage mehr durch.“" },
+    { "fr": "« Vous avez raison. Mangez-le, Paul ! C'est un cadeau. »", "de": "„Sie haben recht. Essen Sie ihn, Paul! Das ist ein Geschenk.“" },
+    { "fr": "Le soir, Paul a ouvert le paquet : un camembert énorme et une bouteille de cidre !", "de": "Am Abend öffnete Paul das Paket: ein riesiger Camembert und eine Flasche Cidre!" },
+    { "fr": "Il a invité des amis, et ils ont tout mangé. C'était délicieux.", "de": "Er lud Freunde ein, und sie aßen alles auf. Es war köstlich." },
+    { "fr": "Dix jours plus tard, Madame Leroy a sonné chez Paul.", "de": "Zehn Tage später klingelte Frau Leroy bei Paul." },
+    { "fr": "« Merci encore, Paul. Mais j'ai un petit problème. »", "de": "„Nochmals danke, Paul. Aber ich habe ein kleines Problem.“" },
+    { "fr": "« Lequel ? »", "de": "„Welches?“" },
+    { "fr": "« Mon mari est rentré lui aussi, et il demande où est son cadeau. »", "de": "„Mein Mann ist auch zurückgekommen, und er fragt, wo sein Geschenk ist.“" },
+    { "fr": "Paul a regardé sa voisine, puis il a pris son sac.", "de": "Paul sah seine Nachbarin an, dann nahm er seine Tasche." },
+    { "fr": "« Attendez-moi ici. Je vais au marché. »", "de": "„Warten Sie hier auf mich. Ich gehe auf den Markt.“" },
+    { "fr": "« Prenez le même, s'il vous plaît, a dit Madame Leroy. Mon mari l'adore… et vous aussi, je crois. »", "de": "„Nehmen Sie bitte den gleichen“, sagte Frau Leroy. „Mein Mann liebt ihn … und Sie auch, glaube ich.“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Paul bestellt einen Käse für den Geburtstag seiner Nachbarin.", "Paul verliert ein Paket, das für ihn bestimmt war.", "Paul nimmt ein Paket für seine Nachbarin an, und es fängt an zu riechen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist in dem Paket?",
+      "options": ["Ein Camembert und eine Flasche Cidre", "Kleidung für den Urlaub in Korsika", "Ein Kuchen und eine Flasche Wein"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was sagt Frau Leroy am Telefon?",
+      "options": ["Paul soll das Paket zurückschicken.", "Paul soll den Käse essen.", "Paul soll den Käse in den Keller bringen."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum geht Paul am Ende auf den Markt?",
+      "options": ["Er will Brot für seine Freunde kaufen.", "Er muss einen neuen Käse für Herrn Leroy kaufen.", "Er will Frau Leroy ein Geschenk aus Korsika kaufen."],
+      "correct": 1
+    }
+  ],
+  "gloss": { "camembert": "der Camembert (Käse)" }
+}

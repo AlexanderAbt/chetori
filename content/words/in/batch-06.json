@@ -1,0 +1,1596 @@
+[
+ {
+  "id": "original__adj",
+  "lemma": "original",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "oʁiʒinal"
+ },
+ {
+  "id": "touriste__n",
+  "lemma": "touriste",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "tuʁist"
+ },
+ {
+  "id": "gras__adj",
+  "lemma": "gras",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "ɡʁa"
+ },
+ {
+  "id": "voisin__adj",
+  "lemma": "voisin",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "vwazɛ̃"
+ },
+ {
+  "id": "âne__n",
+  "lemma": "âne",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "an"
+ },
+ {
+  "id": "composer__v",
+  "lemma": "composer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "kɔ̃poze"
+ },
+ {
+  "id": "quai__n",
+  "lemma": "quai",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "kɛ"
+ },
+ {
+  "id": "pratiquer__v",
+  "lemma": "pratiquer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pʁatike"
+ },
+ {
+  "id": "accueil__n",
+  "lemma": "accueil",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "akœj"
+ },
+ {
+  "id": "mondial__adj",
+  "lemma": "mondial",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "mɔ̃djal"
+ },
+ {
+  "id": "mairie__n",
+  "lemma": "mairie",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "meʁi"
+ },
+ {
+  "id": "vallée__n",
+  "lemma": "vallée",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "vale"
+ },
+ {
+  "id": "aussitôt__adv",
+  "lemma": "aussitôt",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "osito"
+ },
+ {
+  "id": "pull__n",
+  "lemma": "pull",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "pyl"
+ },
+ {
+  "id": "dessert__n",
+  "lemma": "dessert",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "desɛʁ"
+ },
+ {
+  "id": "juin__n",
+  "lemma": "juin",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʒɥɛ̃"
+ },
+ {
+  "id": "planche__n",
+  "lemma": "planche",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "plɑ̃ʃ"
+ },
+ {
+  "id": "capitale__n",
+  "lemma": "capitale",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "kapital"
+ },
+ {
+  "id": "musicien__n",
+  "lemma": "musicien",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "myzisjɛ̃"
+ },
+ {
+  "id": "paysage__n",
+  "lemma": "paysage",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "peizaʒ"
+ },
+ {
+  "id": "brun__adj",
+  "lemma": "brun",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "bʁœ̃"
+ },
+ {
+  "id": "commercial__adj",
+  "lemma": "commercial",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "komɛʁsjal"
+ },
+ {
+  "id": "août__n",
+  "lemma": "août",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ut"
+ },
+ {
+  "id": "chômage__n",
+  "lemma": "chômage",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʃomaʒ"
+ },
+ {
+  "id": "découverte__n",
+  "lemma": "découverte",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "dekuvɛʁt"
+ },
+ {
+  "id": "exposition__n",
+  "lemma": "exposition",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɛkspozisjɔ̃"
+ },
+ {
+  "id": "grotte__n",
+  "lemma": "grotte",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɡʁɔt"
+ },
+ {
+  "id": "supermarché__n",
+  "lemma": "supermarché",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "sypɛʁmaʁʃe"
+ },
+ {
+  "id": "association__n",
+  "lemma": "association",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "asosjasjɔ̃"
+ },
+ {
+  "id": "province__n",
+  "lemma": "province",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "pʁovɛ̃s"
+ },
+ {
+  "id": "juillet__n",
+  "lemma": "juillet",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʒɥijɛ"
+ },
+ {
+  "id": "quelquefois__adv",
+  "lemma": "quelquefois",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "kɛlkəfwa"
+ },
+ {
+  "id": "octobre__n",
+  "lemma": "octobre",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɔktɔbʁ"
+ },
+ {
+  "id": "collège__n",
+  "lemma": "collège",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "kolɛʒ"
+ },
+ {
+  "id": "cheminée__n",
+  "lemma": "cheminée",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ʃəmine"
+ },
+ {
+  "id": "tennis__n",
+  "lemma": "tennis",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tenis"
+ },
+ {
+  "id": "onze__num",
+  "lemma": "onze",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "ɔ̃z"
+ },
+ {
+  "id": "avril__n",
+  "lemma": "avril",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "avʁil"
+ },
+ {
+  "id": "menu__n",
+  "lemma": "menu",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "məny"
+ },
+ {
+  "id": "indépendant__adj",
+  "lemma": "indépendant",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "ɛ̃depɑ̃dɑ̃"
+ },
+ {
+  "id": "destination__n",
+  "lemma": "destination",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "destinasjɔ̃"
+ },
+ {
+  "id": "maths__n",
+  "lemma": "maths",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "pl": true,
+  "ipa": "mat"
+ },
+ {
+  "id": "terrasse__n",
+  "lemma": "terrasse",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "tɛʁas"
+ },
+ {
+  "id": "situer__v",
+  "lemma": "situer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "sitɥe"
+ },
+ {
+  "id": "boeuf__n",
+  "lemma": "boeuf",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "bœf"
+ },
+ {
+  "id": "environnement__n",
+  "lemma": "environnement",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɑ̃viʁɔnəmɑ̃"
+ },
+ {
+  "id": "litre__n",
+  "lemma": "litre",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "litʁ"
+ },
+ {
+  "id": "spécialité__n",
+  "lemma": "spécialité",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "spesjalite"
+ },
+ {
+  "id": "euro__n",
+  "lemma": "euro",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "øʁo"
+ },
+ {
+  "id": "mule__n",
+  "lemma": "mule",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "myl"
+ },
+ {
+  "id": "européen__adj",
+  "lemma": "européen",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "øʁopeɛ̃"
+ },
+ {
+  "id": "cinquante__num",
+  "lemma": "cinquante",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "sɛ̃kɑ̃t"
+ },
+ {
+  "id": "novembre__n",
+  "lemma": "novembre",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "novɑ̃bʁ"
+ },
+ {
+  "id": "avenue__n",
+  "lemma": "avenue",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "avəny"
+ },
+ {
+  "id": "décembre__n",
+  "lemma": "décembre",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "desɑ̃bʁ"
+ },
+ {
+  "id": "décorer__v",
+  "lemma": "décorer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dekoʁe"
+ },
+ {
+  "id": "littérature__n",
+  "lemma": "littérature",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "liteʁatyʁ"
+ },
+ {
+  "id": "crêpe__n",
+  "lemma": "crêpe",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "kʁɛp"
+ },
+ {
+  "id": "janvier__n",
+  "lemma": "janvier",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʒɑ̃vje"
+ },
+ {
+  "id": "quarante__num",
+  "lemma": "quarante",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "kaʁɑ̃t"
+ },
+ {
+  "id": "décoration__n",
+  "lemma": "décoration",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "dekoʁasjɔ̃"
+ },
+ {
+  "id": "bicyclette__n",
+  "lemma": "bicyclette",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "bisiklɛt"
+ },
+ {
+  "id": "février__n",
+  "lemma": "février",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "fevʁije"
+ },
+ {
+  "id": "farine__n",
+  "lemma": "farine",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "faʁin"
+ },
+ {
+  "id": "banlieue__n",
+  "lemma": "banlieue",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "bɑ̃ljø"
+ },
+ {
+  "id": "moulin__n",
+  "lemma": "moulin",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mulɛ̃"
+ },
+ {
+  "id": "sportif__adj",
+  "lemma": "sportif",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "spɔʁtif"
+ },
+ {
+  "id": "balade__n",
+  "lemma": "balade",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "balad"
+ },
+ {
+  "id": "seize__num",
+  "lemma": "seize",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "sɛz"
+ },
+ {
+  "id": "confiture__n",
+  "lemma": "confiture",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "kɔ̃fityʁ"
+ },
+ {
+  "id": "rien__n",
+  "lemma": "rien",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʁjɛ̃"
+ },
+ {
+  "id": "moyenne__n",
+  "lemma": "moyenne",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "mwajɛn"
+ },
+ {
+  "id": "climat__n",
+  "lemma": "climat",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "klima"
+ },
+ {
+  "id": "pâté__n",
+  "lemma": "pâté",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "pate"
+ },
+ {
+  "id": "inscription__n",
+  "lemma": "inscription",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɛ̃skʁipsjɔ̃"
+ },
+ {
+  "id": "pape__n",
+  "lemma": "pape",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "pap"
+ },
+ {
+  "id": "blouson__n",
+  "lemma": "blouson",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "bluzɔ̃"
+ },
+ {
+  "id": "pyramide__n",
+  "lemma": "pyramide",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "piʁamid"
+ },
+ {
+  "id": "scolaire__adj",
+  "lemma": "scolaire",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "skolɛʁ"
+ },
+ {
+  "id": "treize__num",
+  "lemma": "treize",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "tʁɛz"
+ },
+ {
+  "id": "buffet__n",
+  "lemma": "buffet",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "byfɛ"
+ },
+ {
+  "id": "continent__n",
+  "lemma": "continent",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "kɔ̃tinɑ̃"
+ },
+ {
+  "id": "sapin__n",
+  "lemma": "sapin",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "sapɛ̃"
+ },
+ {
+  "id": "solde__n",
+  "lemma": "solde",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "sɔld"
+ },
+ {
+  "id": "quatorze__num",
+  "lemma": "quatorze",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "katɔʁz"
+ },
+ {
+  "id": "monument__n",
+  "lemma": "monument",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "monymɑ̃"
+ },
+ {
+  "id": "jean__n",
+  "lemma": "jean",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "dʒin"
+ },
+ {
+  "id": "office__n",
+  "lemma": "office",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "ofis"
+ },
+ {
+  "id": "culturel__adj",
+  "lemma": "culturel",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "kyltyʁɛl"
+ },
+ {
+  "id": "falaise__n",
+  "lemma": "falaise",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "falɛz"
+ },
+ {
+  "id": "passionner__v",
+  "lemma": "passionner",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pasjone"
+ },
+ {
+  "id": "internet__n",
+  "lemma": "internet",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "ɛ̃tɛʁnɛt"
+ },
+ {
+  "id": "obligatoire__adj",
+  "lemma": "obligatoire",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "obliɡatwaʁ"
+ },
+ {
+  "id": "africain__adj",
+  "lemma": "africain",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "afʁikɛ̃"
+ },
+ {
+  "id": "coopération__n",
+  "lemma": "coopération",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "koopeʁasjɔ̃"
+ },
+ {
+  "id": "loisir__n",
+  "lemma": "loisir",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "lwaziʁ"
+ },
+ {
+  "id": "antiquité__n",
+  "lemma": "antiquité",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɑ̃tikite"
+ },
+ {
+  "id": "boulevard__n",
+  "lemma": "boulevard",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "buləvaʁ"
+ },
+ {
+  "id": "cathédrale__n",
+  "lemma": "cathédrale",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "katedʁal"
+ },
+ {
+  "id": "réveillon__n",
+  "lemma": "réveillon",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʁevɛjɔ̃"
+ },
+ {
+  "id": "orange__adj",
+  "lemma": "orange",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "oʁɑ̃ʒ"
+ },
+ {
+  "id": "informatique__n",
+  "lemma": "informatique",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ɛ̃fɔʁmatik"
+ },
+ {
+  "id": "grands-parents__n",
+  "lemma": "grands-parents",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "pl": true,
+  "ipa": "ɡʁɑ̃paʁɑ̃"
+ },
+ {
+  "id": "cantine__n",
+  "lemma": "cantine",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "kɑ̃tin"
+ },
+ {
+  "id": "camping__n",
+  "lemma": "camping",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "kɑ̃piŋ"
+ },
+ {
+  "id": "soixante__num",
+  "lemma": "soixante",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "swasɑ̃t"
+ },
+ {
+  "id": "bise__n",
+  "lemma": "bise",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "biz"
+ },
+ {
+  "id": "république__n",
+  "lemma": "république",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ʁepyblik"
+ },
+ {
+  "id": "parce__conj",
+  "lemma": "parce",
+  "pos": "conj",
+  "level": "A1",
+  "ipa": "paʁs"
+ },
+ {
+  "id": "agriculture__n",
+  "lemma": "agriculture",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "aɡʁikyltyʁ"
+ },
+ {
+  "id": "apéritif__n",
+  "lemma": "apéritif",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "apeʁitif"
+ },
+ {
+  "id": "mail__n",
+  "lemma": "mail",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mɛjl"
+ },
+ {
+  "id": "nationalité__n",
+  "lemma": "nationalité",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "nasjonalite"
+ },
+ {
+  "id": "inauguration__n",
+  "lemma": "inauguration",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "inoɡyʁasjɔ̃"
+ },
+ {
+  "id": "sportif__n",
+  "lemma": "sportif",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "spɔʁtif"
+ },
+ {
+  "id": "belge__adj",
+  "lemma": "belge",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "bɛlʒ"
+ },
+ {
+  "id": "tourisme__n",
+  "lemma": "tourisme",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tuʁizm"
+ },
+ {
+  "id": "continu__adj",
+  "lemma": "continu",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "kɔ̃tiny"
+ },
+ {
+  "id": "animateur__n",
+  "lemma": "animateur",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "animatœʁ"
+ },
+ {
+  "id": "varier__v",
+  "lemma": "varier",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "vaʁje"
+ },
+ {
+  "id": "dynamique__adj",
+  "lemma": "dynamique",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "dinamik"
+ },
+ {
+  "id": "tartine__n",
+  "lemma": "tartine",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "taʁtin"
+ },
+ {
+  "id": "parisien__n",
+  "lemma": "parisien",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "paʁizjɛ̃"
+ },
+ {
+  "id": "bis__adj",
+  "lemma": "bis",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "bis"
+ },
+ {
+  "id": "informaticien__n",
+  "lemma": "informaticien",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɛ̃fɔʁmatisjɛ̃"
+ },
+ {
+  "id": "arrondissement__n",
+  "lemma": "arrondissement",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "aʁɔ̃disəmɑ̃"
+ },
+ {
+  "id": "pers__adj",
+  "lemma": "pers",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "pɛʁ"
+ },
+ {
+  "id": "auprès__adv",
+  "lemma": "auprès",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "opʁɛ"
+ },
+ {
+  "id": "francophone__adj",
+  "lemma": "francophone",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "fʁɑ̃kofɔn"
+ },
+ {
+  "id": "tommy__n",
+  "lemma": "tommy",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tɔmi"
+ },
+ {
+  "id": "après-midi__n",
+  "lemma": "après-midi",
+  "pos": "n",
+  "level": "A1"
+ },
+ {
+  "id": "d'accord__adv",
+  "lemma": "d'accord",
+  "pos": "adv",
+  "level": "A1"
+ },
+ {
+  "id": "tuer__v",
+  "lemma": "tuer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "tɥe"
+ },
+ {
+  "id": "accord__n",
+  "lemma": "accord",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "akɔʁ"
+ },
+ {
+  "id": "payer__v",
+  "lemma": "payer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "peje"
+ },
+ {
+  "id": "sang__n",
+  "lemma": "sang",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "sɑ̃"
+ },
+ {
+  "id": "corps__n",
+  "lemma": "corps",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kɔʁ"
+ },
+ {
+  "id": "suffire__v",
+  "lemma": "suffire",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "syfiʁ"
+ },
+ {
+  "id": "point__n",
+  "lemma": "point",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pwɛ̃"
+ },
+ {
+  "id": "genre__n",
+  "lemma": "genre",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʒɑ̃ʁ"
+ },
+ {
+  "id": "agir__v",
+  "lemma": "agir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "aʒiʁ"
+ },
+ {
+  "id": "instant__n",
+  "lemma": "instant",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɛ̃stɑ̃"
+ },
+ {
+  "id": "mentir__v",
+  "lemma": "mentir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "mɑ̃tiʁ"
+ },
+ {
+  "id": "dehors__adv",
+  "lemma": "dehors",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "døɔʁ"
+ },
+ {
+  "id": "ramener__v",
+  "lemma": "ramener",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁaməne"
+ },
+ {
+  "id": "enlever__v",
+  "lemma": "enlever",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ɑ̃ləve"
+ },
+ {
+  "id": "chéri__n",
+  "lemma": "chéri",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "ʃeʁi"
+ },
+ {
+  "id": "casser__v",
+  "lemma": "casser",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "kase"
+ },
+ {
+  "id": "ignorer__v",
+  "lemma": "ignorer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "iɲoʁe"
+ },
+ {
+  "id": "taire__v",
+  "lemma": "taire",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "tɛʁ"
+ },
+ {
+  "id": "autant__adv",
+  "lemma": "autant",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "otɑ̃"
+ },
+ {
+  "id": "force__n",
+  "lemma": "force",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "fɔʁs"
+ },
+ {
+  "id": "dès__prep",
+  "lemma": "dès",
+  "pos": "prep",
+  "level": "A2",
+  "ipa": "dɛ"
+ },
+ {
+  "id": "président__n",
+  "lemma": "président",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "pʁezidɑ̃"
+ },
+ {
+  "id": "patron__n",
+  "lemma": "patron",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "patʁɔ̃"
+ },
+ {
+  "id": "équipe__n",
+  "lemma": "équipe",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ekip"
+ },
+ {
+  "id": "ailleurs__adv",
+  "lemma": "ailleurs",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "ajœʁ"
+ },
+ {
+  "id": "pousser__v",
+  "lemma": "pousser",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "puse"
+ },
+ {
+  "id": "général__n",
+  "lemma": "général",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ʒeneʁal"
+ },
+ {
+  "id": "sauter__v",
+  "lemma": "sauter",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "sote"
+ },
+ {
+  "id": "balle__n",
+  "lemma": "balle",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "bal"
+ },
+ {
+  "id": "papier__n",
+  "lemma": "papier",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "papje"
+ },
+ {
+  "id": "sujet__n",
+  "lemma": "sujet",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "syʒɛ"
+ },
+ {
+  "id": "sécurité__n",
+  "lemma": "sécurité",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "sekyʁite"
+ },
+ {
+  "id": "attraper__v",
+  "lemma": "attraper",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "atʁape"
+ },
+ {
+  "id": "abandonner__v",
+  "lemma": "abandonner",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "abɑ̃done"
+ },
+ {
+  "id": "vérifier__v",
+  "lemma": "vérifier",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "veʁifje"
+ },
+ {
+  "id": "brûler__v",
+  "lemma": "brûler",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "bʁyle"
+ },
+ {
+  "id": "or__n",
+  "lemma": "or",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɔʁ"
+ },
+ {
+  "id": "loi__n",
+  "lemma": "loi",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "lwa"
+ },
+ {
+  "id": "fond__n",
+  "lemma": "fond",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "fɔ̃"
+ },
+ {
+  "id": "sauf__prep",
+  "lemma": "sauf",
+  "pos": "prep",
+  "level": "A2",
+  "ipa": "sof"
+ },
+ {
+  "id": "doute__n",
+  "lemma": "doute",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "dut"
+ },
+ {
+  "id": "scène__n",
+  "lemma": "scène",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "sɛn"
+ },
+ {
+  "id": "soldat__n",
+  "lemma": "soldat",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "sɔlda"
+ },
+ {
+  "id": "garde__n",
+  "lemma": "garde",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "ɡaʁd"
+ },
+ {
+  "id": "parole__n",
+  "lemma": "parole",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "paʁɔl"
+ },
+ {
+  "id": "mener__v",
+  "lemma": "mener",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "məne"
+ },
+ {
+  "id": "attaquer__v",
+  "lemma": "attaquer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "atake"
+ },
+ {
+  "id": "diable__n",
+  "lemma": "diable",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "djabl"
+ },
+ {
+  "id": "gamin__n",
+  "lemma": "gamin",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɡamɛ̃"
+ },
+ {
+  "id": "obliger__v",
+  "lemma": "obliger",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "obliʒe"
+ },
+ {
+  "id": "impression__n",
+  "lemma": "impression",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ɛ̃pʁesjɔ̃"
+ },
+ {
+  "id": "bouche__n",
+  "lemma": "bouche",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "buʃ"
+ },
+ {
+  "id": "prouver__v",
+  "lemma": "prouver",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "pʁuve"
+ },
+ {
+  "id": "peau__n",
+  "lemma": "peau",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "po"
+ },
+ {
+  "id": "plaisanter__v",
+  "lemma": "plaisanter",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "plɛzɑ̃te"
+ },
+ {
+  "id": "doigt__n",
+  "lemma": "doigt",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "dwa"
+ },
+ {
+  "id": "surveiller__v",
+  "lemma": "surveiller",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "syʁveje"
+ },
+ {
+  "id": "simplement__adv",
+  "lemma": "simplement",
+  "pos": "adv",
+  "level": "A2",
+  "ipa": "sɛ̃pləmɑ̃"
+ },
+ {
+  "id": "robe__n",
+  "lemma": "robe",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʁɔb"
+ },
+ {
+  "id": "signe__n",
+  "lemma": "signe",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "siɲ"
+ },
+ {
+  "id": "appartenir__v",
+  "lemma": "appartenir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "apaʁtəniʁ"
+ },
+ {
+  "id": "radio__n",
+  "lemma": "radio",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "ʁadjo"
+ },
+ {
+  "id": "camarade__n",
+  "lemma": "camarade",
+  "pos": "n",
+  "level": "A2",
+  "ipa": "kamaʁad"
+ },
+ {
+  "id": "capable__adj",
+  "lemma": "capable",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "kapabl"
+ },
+ {
+  "id": "entier__adj",
+  "lemma": "entier",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "ɑ̃tje"
+ },
+ {
+  "id": "libérer__v",
+  "lemma": "libérer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "libeʁe"
+ },
+ {
+  "id": "sentiment__n",
+  "lemma": "sentiment",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "sɑ̃timɑ̃"
+ },
+ {
+  "id": "lancer__v",
+  "lemma": "lancer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "lɑ̃se"
+ },
+ {
+  "id": "relation__n",
+  "lemma": "relation",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "ʁəlasjɔ̃"
+ },
+ {
+  "id": "moitié__n",
+  "lemma": "moitié",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "mwatje"
+ },
+ {
+  "id": "beauté__n",
+  "lemma": "beauté",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "bote"
+ },
+ {
+  "id": "stupide__adj",
+  "lemma": "stupide",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "stypid"
+ },
+ {
+  "id": "retenir__v",
+  "lemma": "retenir",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "ʁətəniʁ"
+ },
+ {
+  "id": "liste__n",
+  "lemma": "liste",
+  "pos": "n",
+  "level": "A2",
+  "g": "f",
+  "ipa": "list"
+ },
+ {
+  "id": "moquer__v",
+  "lemma": "moquer",
+  "pos": "v",
+  "level": "A2",
+  "ipa": "moke"
+ },
+ {
+  "id": "contact__n",
+  "lemma": "contact",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "kɔ̃takt"
+ },
+ {
+  "id": "inspecteur__n",
+  "lemma": "inspecteur",
+  "pos": "n",
+  "level": "A2",
+  "g": "m",
+  "ipa": "ɛ̃spɛktœʁ"
+ },
+ {
+  "id": "mignon__adj",
+  "lemma": "mignon",
+  "pos": "adj",
+  "level": "A2",
+  "ipa": "miɲɔ̃"
+ }
+]

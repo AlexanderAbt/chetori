@@ -1,0 +1,67 @@
+{
+  "id": "t-a1-01",
+  "level": "A1",
+  "kind": "dialog",
+  "title": "On se connaît ?",
+  "titleDe": "Kennen wir uns?",
+  "rankLimit": 150,
+  "lines": [
+    { "who": "Hugo", "fr": "Bonjour ! On se connaît, non ?", "de": "Hallo! Kennen wir uns nicht?" },
+    { "who": "Claire", "fr": "Je ne crois pas.", "de": "Ich glaube nicht." },
+    { "who": "Hugo", "fr": "Mais si ! Vous êtes Julie, la fille de Monsieur Martin ?", "de": "Doch! Sie sind Julie, die Tochter von Herrn Martin?" },
+    { "who": "Claire", "fr": "Non, je ne suis pas Julie.", "de": "Nein, ich bin nicht Julie." },
+    { "who": "Hugo", "fr": "Alors vous travaillez avec ma mère, peut-être ?", "de": "Dann arbeiten Sie vielleicht mit meiner Mutter zusammen?" },
+    { "who": "Claire", "fr": "Non plus. Je ne connais pas votre mère.", "de": "Auch nicht. Ich kenne Ihre Mutter nicht." },
+    { "who": "Hugo", "fr": "Mais je suis sûr : je connais ces yeux !", "de": "Aber ich bin sicher: Ich kenne diese Augen!" },
+    { "who": "Claire", "fr": "Je vois. Vous dites « On se connaît ? » à toutes les femmes ?", "de": "Verstehe. Sagen Sie „Kennen wir uns?“ zu allen Frauen?" },
+    { "who": "Hugo", "fr": "Non ! Bon… pas à toutes.", "de": "Nein! Na ja … nicht zu allen." },
+    { "who": "Claire", "fr": "Bon, je dois partir.", "de": "Gut, ich muss gehen." },
+    { "who": "Hugo", "fr": "Attendez ! Vous ne voulez pas me dire votre nom ?", "de": "Warten Sie! Wollen Sie mir nicht Ihren Namen sagen?" },
+    { "who": "Claire", "fr": "Mon nom ? Mais vous le savez, Hugo.", "de": "Meinen Namen? Den kennen Sie doch, Hugo." },
+    { "who": "Hugo", "fr": "Comment vous connaissez mon nom ?", "de": "Woher kennen Sie meinen Namen?" },
+    { "who": "Claire", "fr": "On se connaît, Hugo. Je suis la femme de votre ami Paul.", "de": "Wir kennen uns, Hugo. Ich bin die Frau Ihres Freundes Paul." },
+    { "who": "Claire", "fr": "Et ce soir, vous venez manger chez nous. À ce soir !", "de": "Und heute Abend kommen Sie zu uns zum Essen. Bis heute Abend!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein Mann glaubt, eine Frau zu kennen – und sie kennt ihn wirklich.",
+        "Eine Frau sucht auf einem Fest ihren Mann Paul.",
+        "Zwei Kolleginnen sprechen über ihre Arbeit."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Für wen hält Hugo die Frau zuerst?",
+      "options": [
+        "Für eine Kollegin seiner Mutter",
+        "Für Julie, die Tochter von Herrn Martin",
+        "Für die Frau seines Freundes Paul"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was denkt Claire über den Satz „On se connaît ?“?",
+      "options": [
+        "Dass Hugo sie mit ihrer Schwester verwechselt",
+        "Dass Hugo ihren Namen vergessen hat",
+        "Dass Hugo ihn zu allen Frauen sagt"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert heute Abend?",
+      "options": [
+        "Claire geht mit Hugo ins Kino.",
+        "Hugo isst bei Claire und Paul.",
+        "Claire und Paul besuchen Hugos Mutter."
+      ],
+      "correct": 1
+    }
+  ]
+}

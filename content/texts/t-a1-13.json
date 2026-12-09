@@ -1,0 +1,52 @@
+{
+  "id": "t-a1-13",
+  "level": "A1",
+  "kind": "info",
+  "title": "Le dimanche",
+  "titleDe": "Der Sonntag",
+  "rankLimit": 750,
+  "lines": [
+    { "fr": "En France, le dimanche est un jour calme.", "de": "In Frankreich ist der Sonntag ein ruhiger Tag." },
+    { "fr": "Beaucoup de magasins sont fermés, mais le matin, on peut encore acheter du pain.", "de": "Viele Geschäfte sind geschlossen, aber morgens kann man noch Brot kaufen." },
+    { "fr": "On dort plus longtemps, puis on prépare le grand repas de la semaine.", "de": "Man schläft länger und bereitet dann das große Essen der Woche vor." },
+    { "fr": "Souvent, toute la famille mange ensemble à midi, chez les parents ou chez la grand-mère.", "de": "Oft isst die ganze Familie mittags zusammen, bei den Eltern oder bei der Großmutter." },
+    { "fr": "Le repas dure longtemps : deux heures, parfois trois.", "de": "Das Essen dauert lange: zwei Stunden, manchmal drei." },
+    { "fr": "On mange, on boit, on parle de tout… et on n'est pas toujours d'accord !", "de": "Man isst, man trinkt, man redet über alles … und ist sich nicht immer einig!" },
+    { "fr": "Après le repas, on va se promener : en forêt, au bord de l'eau ou en ville.", "de": "Nach dem Essen geht man spazieren: im Wald, am Wasser oder in der Stadt." },
+    { "fr": "Certains font du vélo, d'autres dorment devant la télé.", "de": "Manche fahren Fahrrad, andere schlafen vor dem Fernseher." },
+    { "fr": "Dans les grandes villes, certains magasins sont maintenant ouverts le dimanche.", "de": "In den großen Städten haben manche Geschäfte inzwischen auch sonntags geöffnet." },
+    { "fr": "Mais pour beaucoup de Français, le dimanche reste un jour pour la famille.", "de": "Aber für viele Franzosen bleibt der Sonntag ein Tag für die Familie." },
+    { "fr": "Le soir, on mange peu et on se couche tôt.", "de": "Abends isst man wenig und geht früh ins Bett." },
+    { "fr": "Pourquoi ? Parce que demain, c'est lundi !", "de": "Warum? Weil morgen Montag ist!" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es im Text?",
+      "options": [
+        "Warum Geschäfte in Frankreich nie geöffnet haben",
+        "Wie man ein Familienessen kocht",
+        "Wie viele Franzosen den Sonntag verbringen"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was kann man am Sonntagmorgen noch kaufen?",
+      "options": ["Kleidung", "Brot", "Bücher"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie lange dauert das Familienessen?",
+      "options": ["Zwei oder drei Stunden", "Eine halbe Stunde", "Den ganzen Tag"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum geht man am Sonntagabend früh ins Bett?",
+      "options": ["Weil man zu viel gegessen hat", "Weil im Fernsehen nichts läuft", "Weil am nächsten Tag Montag ist"],
+      "correct": 2
+    }
+  ]
+}

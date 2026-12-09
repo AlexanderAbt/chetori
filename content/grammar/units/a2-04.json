@@ -1,0 +1,688 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 14,
+  "title": "Früher war alles anders",
+  "grammar": "imparfait zur Beschreibung",
+  "goal": "Du kannst erzählen, wie dein Leben früher war: wo du gewohnt hast, wie es dort aussah und was du regelmäßig gemacht hast.",
+  "requires": [
+    "a2-02"
+  ],
+  "rankLimit": 1360,
+  "newWords": [
+    "grandir__v",
+    "ferme__n",
+    "pauvre__adj",
+    "jouet__n",
+    "ballon__n",
+    "sévère__adj"
+  ],
+  "dialog": {
+    "title": "Alte Fotos",
+    "scene": "Emma schaut mit ihrem Großvater Louis alte Fotos an. Er erzählt, wie er als Kind auf dem Land gelebt hat.",
+    "lines": [
+      {
+        "who": "Emma",
+        "fr": "Grand-père, c'est toi sur la photo ? Tu étais petit !",
+        "de": "Opa, bist du das auf dem Foto? Du warst ja klein!"
+      },
+      {
+        "who": "Louis",
+        "fr": "Oui, j'avais six ans. J'ai grandi dans une ferme, à la campagne.",
+        "de": "Ja, da war ich sechs. Ich bin auf einem Bauernhof aufgewachsen, auf dem Land."
+      },
+      {
+        "who": "Emma",
+        "fr": "C'était comment ?",
+        "de": "Wie war das?"
+      },
+      {
+        "who": "Louis",
+        "fr": "C'était simple. Nous étions pauvres, mais nous étions heureux.",
+        "de": "Es war einfach. Wir waren arm, aber wir waren glücklich."
+      },
+      {
+        "who": "Emma",
+        "fr": "Vous aviez la télé ?",
+        "de": "Hattet ihr einen Fernseher?"
+      },
+      {
+        "who": "Louis",
+        "fr": "Non ! Il n'y avait pas de télé et pas de téléphone. Le soir, mon père lisait le journal et ma mère chantait.",
+        "de": "Nein! Es gab keinen Fernseher und kein Telefon. Abends las mein Vater die Zeitung, und meine Mutter sang."
+      },
+      {
+        "who": "Emma",
+        "fr": "Et tu avais des jouets ?",
+        "de": "Und hattest du Spielzeug?"
+      },
+      {
+        "who": "Louis",
+        "fr": "Pas beaucoup. J'avais un vieux ballon, et tous les jours, je jouais au foot avec mes cousins.",
+        "de": "Nicht viel. Ich hatte einen alten Ball, und jeden Tag spielte ich mit meinen Cousins Fußball."
+      },
+      {
+        "who": "Emma",
+        "fr": "Et l'école ? Tu aimais l'école ?",
+        "de": "Und die Schule? Bist du gern hingegangen?"
+      },
+      {
+        "who": "Louis",
+        "fr": "Non, le maître était très sévère ! Et l'école était loin : nous marchions une heure le matin.",
+        "de": "Nein, der Lehrer war sehr streng! Und die Schule war weit weg: Morgens liefen wir eine Stunde."
+      },
+      {
+        "who": "Emma",
+        "fr": "Une heure ? Moi, je prends le bus et c'est déjà trop long !",
+        "de": "Eine Stunde? Ich fahre mit dem Bus, und das ist mir schon zu lang!"
+      },
+      {
+        "who": "Louis",
+        "fr": "Tu vois, avant, tout était différent !",
+        "de": "Siehst du, früher war alles anders!"
+      }
+    ]
+  },
+  "discover": {
+    "examples": [
+      {
+        "fr": "J'avais six ans.",
+        "de": "Ich war sechs Jahre alt.",
+        "mark": [
+          "avais"
+        ]
+      },
+      {
+        "fr": "Nous étions pauvres, mais nous étions heureux.",
+        "de": "Wir waren arm, aber wir waren glücklich.",
+        "mark": [
+          "étions"
+        ]
+      },
+      {
+        "fr": "Le soir, mon père lisait le journal.",
+        "de": "Abends las mein Vater die Zeitung.",
+        "mark": [
+          "lisait"
+        ]
+      },
+      {
+        "fr": "Tous les jours, je jouais au foot avec mes cousins.",
+        "de": "Jeden Tag spielte ich mit meinen Cousins Fußball.",
+        "mark": [
+          "jouais"
+        ]
+      }
+    ],
+    "question": "Erzählen diese Sätze, was einmal passiert ist, oder beschreiben sie, wie es früher war und was immer wieder geschah? Welche Endungen siehst du?",
+    "answer": "Alle Sätze beschreiben Zustände und Gewohnheiten von früher: wie alt Louis war, wie die Familie lebte, was jeden Abend oder jeden Tag geschah. Dafür benutzt man das imparfait, eine Vergangenheitsform mit den Endungen -ais, -ait, -ions, -iez, -aient. Was einmal passiert ist, erzählt man dagegen im passé composé."
+  },
+  "rule": {
+    "id": "a2-imparfait",
+    "level": "A2",
+    "title": "Das imparfait: wie es früher war",
+    "summary": "Das imparfait beschreibt Zustände, Situationen und Gewohnheiten in der Vergangenheit, also wie es früher war und was regelmäßig geschah. Man nimmt den Stamm der nous-Form im Präsens (nous jouons → jou-) und hängt -ais, -ais, -ait, -ions, -iez, -aient an.",
+    "table": {
+      "head": [
+        "Person",
+        "Endung",
+        "jouer (nous jouons)",
+        "être"
+      ],
+      "rows": [
+        [
+          "je",
+          "-ais",
+          "je jouais",
+          "j'étais"
+        ],
+        [
+          "tu",
+          "-ais",
+          "tu jouais",
+          "tu étais"
+        ],
+        [
+          "il / elle / on",
+          "-ait",
+          "il jouait",
+          "elle était"
+        ],
+        [
+          "nous",
+          "-ions",
+          "nous jouions",
+          "nous étions"
+        ],
+        [
+          "vous",
+          "-iez",
+          "vous jouiez",
+          "vous étiez"
+        ],
+        [
+          "ils / elles",
+          "-aient",
+          "ils jouaient",
+          "elles étaient"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "fr": "Avant, mon grand-père travaillait à la ferme.",
+        "de": "Früher arbeitete mein Großvater auf dem Bauernhof."
+      },
+      {
+        "fr": "À la ferme, il y avait des chiens et des chats.",
+        "de": "Auf dem Bauernhof gab es Hunde und Katzen."
+      },
+      {
+        "fr": "Le dimanche, nous mangions tous ensemble.",
+        "de": "Sonntags aßen wir alle zusammen."
+      }
+    ],
+    "notes": [
+      "Den Stamm liefert die nous-Form: nous faisons → je faisais, nous avons → j'avais, nous prenons → je prenais. Einzige Ausnahme ist être mit dem Stamm ét-: j'étais, c'était.",
+      "Bei Verben auf -ger und -cer ändert sich die Schreibung vor a: je mangeais, je commençais, aber nous mangions, nous commencions. -ais, -ait und -aient klingen gleich.",
+      "Typische Signalwörter: avant, quand j'étais petit, souvent, tous les jours, le samedi. Was einmal passiert ist, steht im passé composé: Un jour, je suis allé à Paris."
+    ]
+  },
+  "drills": [
+    {
+      "verb": "être",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "avoir",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "faire",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "aller",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "jouer",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "manger",
+      "tense": "imparfait"
+    },
+    {
+      "verb": "prendre",
+      "tense": "imparfait"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Avant, nous {habitions} dans un village.",
+      "options": [
+        "habitons",
+        "habitaient"
+      ],
+      "de": "Früher wohnten wir in einem Dorf.",
+      "hint": "‚Avant‘ zeigt, dass es um früher geht, und das Subjekt ist ‚nous‘.",
+      "explain": "imparfait mit nous: Stamm habit- + -ions, also nous habitions."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Quand il était petit, Paul {jouait} souvent avec son chien.",
+      "options": [
+        "joue",
+        "jouaient"
+      ],
+      "de": "Als Paul klein war, spielte er oft mit seinem Hund.",
+      "hint": "Es geht um eine Gewohnheit von früher, und Paul ist eine einzelne Person.",
+      "explain": "Gewohnheit in der Vergangenheit, Subjekt ‚il‘: imparfait mit -ait, also jouait."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Le samedi, mes cousins {venaient} à la maison.",
+      "options": [
+        "venait",
+        "viennent"
+      ],
+      "de": "Samstags kamen meine Cousins zu uns.",
+      "hint": "Die Cousins sind mehrere Personen, und es geht um eine Gewohnheit von früher.",
+      "explain": "Mehrere Personen (ils) im imparfait: Stamm von ‚nous venons‘ plus -aient, also venaient."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Tu {avais} un vélo quand tu étais petit ?",
+      "cue": "avoir",
+      "de": "Hattest du ein Fahrrad, als du klein warst?",
+      "hint": "Den Stamm bildest du aus ‚nous avons‘.",
+      "explain": "nous avons → av- + -ais: tu avais."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Avant, il y {avait} une école dans le village.",
+      "cue": "avoir",
+      "de": "Früher gab es im Dorf eine Schule.",
+      "hint": "‚il y a‘ (es gibt) bekommt im imparfait die Endung der dritten Person.",
+      "explain": "‚il y avait‘ ist das imparfait von ‚il y a‘ und heißt ‚es gab‘."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Le soir, nous regardions souvent la télé.",
+      "question": "Was drückt das imparfait hier aus?",
+      "options": [
+        "eine einmalige Handlung",
+        "eine Gewohnheit, die sich oft wiederholte",
+        "einen Plan für die Zukunft"
+      ],
+      "correct": 1,
+      "de": "Abends sahen wir oft fern.",
+      "hint": "Achte auf ‚le soir‘ und ‚souvent‘.",
+      "explain": "‚souvent‘ zeigt eine Wiederholung; Gewohnheiten von früher stehen im imparfait."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Ma grand-mère {faisait} du pain tous les jours.",
+      "cue": "faire",
+      "de": "Meine Großmutter backte jeden Tag Brot.",
+      "hint": "Der Stamm kommt von ‚nous faisons‘.",
+      "explain": "nous faisons → fais- + -ait: elle faisait."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Avec mes cousins, nous {partagions} tout.",
+      "cue": "partager",
+      "de": "Mit meinen Cousins teilten wir alles.",
+      "hint": "Das e nach g braucht man nur vor a und o.",
+      "explain": "Vor -ions steht kein zusätzliches e: nous voyagions (aber je voyageais)."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Früher hatten wir kein Auto.",
+      "answer": "Avant, nous n'avions pas de voiture.",
+      "extra": [
+        "n'avons"
+      ],
+      "hint": "Es geht um früher, und nach der Verneinung wird ‚une‘ zu ‚de‘.",
+      "explain": "imparfait von avoir mit nous: avions; verneint: n'avions pas de voiture."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Les enfants {étaient} heureux à la ferme.",
+      "cue": "être",
+      "de": "Die Kinder waren auf dem Bauernhof glücklich.",
+      "hint": "être hat im imparfait einen eigenen Stamm: ét-.",
+      "explain": "être → ét- + -aient: ils étaient."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Léa",
+          "fr": "Tu habitais où quand tu étais petit ?",
+          "de": "Wo hast du gewohnt, als du klein warst?"
+        },
+        {
+          "who": "Paul",
+          "fr": "J'{habitais} à Lyon, dans une petite maison.",
+          "de": "Ich habe in Lyon gewohnt, in einem kleinen Haus."
+        }
+      ],
+      "hint": "Paul antwortet in derselben Zeit, aber über sich selbst.",
+      "explain": "Auf ‚tu habitais‘ antwortet man mit ‚j'habitais‘: dieselbe Endung -ais."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "Avant, vous {preniez} le bus pour aller à l'école ?",
+      "cue": "prendre",
+      "de": "Seid ihr früher mit dem Bus zur Schule gefahren?",
+      "hint": "Den Stamm liefert ‚nous prenons‘.",
+      "explain": "nous prenons → pren- + -iez: vous preniez."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Als ich klein war, habe ich viel gelesen.",
+      "answer": "Quand j'étais petit, je lisais beaucoup.",
+      "extra": [
+        "lis"
+      ],
+      "hint": "Beide Verben beschreiben eine Zeit und eine Gewohnheit von früher.",
+      "explain": "Beschreibung und Gewohnheit stehen im imparfait: j'étais, je lisais."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Ils travaillaient à Paris.",
+      "question": "Welche Form ist ‚travaillaient‘?",
+      "options": [
+        "Präsens, sie (Plural)",
+        "imparfait, er",
+        "imparfait, sie (Plural)"
+      ],
+      "correct": 2,
+      "de": "Sie arbeiteten in Paris.",
+      "hint": "Achte auf die Endung und auf das Pronomen.",
+      "explain": "-aient ist die Endung des imparfait für ils und elles."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "À la campagne, l'école {commençait} à huit heures.",
+      "cue": "commencer",
+      "de": "Auf dem Land fing die Schule um acht Uhr an.",
+      "hint": "Vor a braucht das c ein Häkchen, damit es weich bleibt.",
+      "explain": "Vor -ait wird c zu ç: l'école commençait."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Setze den Satz ins imparfait.",
+      "from": "Nous avons un grand jardin.",
+      "answers": [
+        "Nous avions un grand jardin."
+      ],
+      "de": "Wir hatten einen großen Garten.",
+      "hint": "Nimm den Stamm von ‚nous avons‘ und die Endung für nous.",
+      "explain": "nous avons → av- + -ions: nous avions."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Mein Bruder war sehr nett.",
+      "answer": "Mon frère était très gentil.",
+      "extra": [
+        "étais"
+      ],
+      "hint": "‚Mon frère‘ ist eine einzelne Person, die du beschreibst.",
+      "explain": "être im imparfait mit il: était; Beschreibungen von früher stehen im imparfait."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Setze den Satz ins imparfait.",
+      "from": "Il fait froid et les enfants restent à la maison.",
+      "answers": [
+        "Il faisait froid et les enfants restaient à la maison."
+      ],
+      "de": "Es war kalt, und die Kinder blieben zu Hause.",
+      "hint": "Beide Verben ändern sich, und jedes behält seine Person.",
+      "explain": "il fait → il faisait, ils restent → ils restaient: Beide beschreiben die Situation."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Il faisait beau quand Paul est arrivé.",
+      "question": "Welcher Teil beschreibt den Hintergrund, also die Situation?",
+      "options": [
+        "Il faisait beau",
+        "Paul est arrivé"
+      ],
+      "correct": 0,
+      "de": "Das Wetter war schön, als Paul ankam.",
+      "hint": "Ein Teil steht im imparfait, der andere im passé composé.",
+      "explain": "‚Il faisait beau‘ (imparfait) beschreibt den Rahmen; ‚Paul est arrivé‘ (passé composé) ist das Ereignis."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Setze den Satz ins imparfait.",
+      "from": "Ma sœur est timide.",
+      "answers": [
+        "Ma sœur était timide."
+      ],
+      "de": "Meine Schwester war schüchtern.",
+      "hint": "être hat im imparfait einen besonderen Stamm.",
+      "explain": "être → ét- + -ait: elle était."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Jeden Tag fuhr ich mit dem Fahrrad zur Schule.",
+      "answer": "Tous les jours, j'allais à l'école à vélo.",
+      "extra": [
+        "suis"
+      ],
+      "hint": "‚Tous les jours‘ zeigt eine Gewohnheit.",
+      "explain": "Gewohnheiten von früher stehen im imparfait: j'allais, nicht ‚je suis allé‘."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Emma",
+          "fr": "Qu'est-ce que vous faisiez le soir, sans télé ?",
+          "de": "Was habt ihr abends ohne Fernseher gemacht?"
+        },
+        {
+          "who": "Louis",
+          "fr": "Nous {jouions} aux cartes, et nous {parlions} beaucoup.",
+          "de": "Wir spielten Karten, und wir redeten viel."
+        }
+      ],
+      "hint": "Louis beschreibt, was jeden Abend geschah; das Subjekt ist ‚nous‘.",
+      "explain": "Gewohnheit mit nous: Stamm + -ions, also nous jouions, nous parlions."
+    },
+    {
+      "id": "e01",
+      "type": "error",
+      "fr": "Avant, les enfants jouait dans la rue.",
+      "wrong": "jouait",
+      "fix": "jouaient",
+      "de": "Früher spielten die Kinder auf der Straße.",
+      "hint": "Wie viele Personen sind ‚les enfants‘?",
+      "explain": "‚Les enfants‘ ist Plural (ils), also Endung -aient: jouaient."
+    },
+    {
+      "id": "e02",
+      "type": "error",
+      "fr": "Ma grand-mère étais toujours calme.",
+      "wrong": "étais",
+      "fix": "était",
+      "de": "Meine Großmutter war immer ruhig.",
+      "hint": "Ersetze ‚ma grand-mère‘ durch ein Pronomen und prüfe die Endung.",
+      "explain": "‚Ma grand-mère‘ ist ‚elle‘, dazu gehört die Endung -ait: était."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Früher war mein Vater Lehrer.",
+      "answers": [
+        "Avant, mon père était professeur.",
+        "Avant, mon père était prof.",
+        "Mon père était professeur avant.",
+        "Mon père était prof avant."
+      ],
+      "hint": "‚früher‘ heißt hier ‚avant‘; Berufe stehen nach être ohne Artikel.",
+      "explain": "Ein Zustand von früher steht im imparfait: mon père était professeur."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Mein Großvater war sehr groß und trug einen Hut.",
+      "answers": [
+        "Mon grand-père était très grand et il portait un chapeau.",
+        "Mon grand-père était très grand et portait un chapeau."
+      ],
+      "hint": "Es ist eine Beschreibung einer Person von früher.",
+      "explain": "Aussehen und Kleidung von früher beschreibt man im imparfait: était, portait."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Wir wohnten in der Stadt.",
+      "answers": [
+        "Nous habitions en ville.",
+        "On habitait en ville.",
+        "Nous vivions en ville.",
+        "On vivait en ville."
+      ],
+      "hint": "‚wir‘ kann nous oder on sein; achte auf die passende Endung.",
+      "explain": "imparfait mit nous: nous habitions; mit on: on habitait."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Was hast du als Kind gern gemacht?",
+      "answers": [
+        "Qu'est-ce que tu aimais faire quand tu étais petit ?",
+        "Qu'est-ce que tu aimais faire quand tu étais petite ?",
+        "Qu'est-ce que tu aimais faire quand tu étais enfant ?",
+        "Tu aimais faire quoi quand tu étais petit ?",
+        "Tu aimais faire quoi quand tu étais petite ?",
+        "Tu aimais faire quoi quand tu étais enfant ?"
+      ],
+      "hint": "‚gern machen‘ heißt ‚aimer faire‘; ‚als Kind‘ heißt ‚quand tu étais petit‘.",
+      "explain": "Vorlieben und Zustände von früher stehen im imparfait: tu aimais, tu étais."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreibe, wie dein Leben als Kind war: Wo hast du gewohnt, wie sah es dort aus, was hast du jeden Tag oder jedes Wochenende gemacht? Was gab es damals noch nicht?",
+    "minWords": 50,
+    "points": [
+      "mindestens sechs Verben im imparfait (j'habitais, c'était, il y avait …)",
+      "eine Beschreibung von Ort, Wohnung oder Menschen",
+      "zwei Gewohnheiten mit Signalwörtern wie tous les jours, le samedi, souvent",
+      "einen Vergleich mit heute (avant … maintenant …)"
+    ],
+    "sample": "Quand j'étais petite, j'habitais dans un village près de Lyon. Notre maison était vieille, mais il y avait un grand jardin. Mon père travaillait à la poste et ma mère était professeur. Tous les jours, j'allais à l'école à pied avec mon frère. Le samedi, nous jouions dans le jardin avec le chien. Il n'y avait pas d'internet et nous regardions peu la télé. Maintenant, tout est différent !",
+    "sampleDe": "Als ich klein war, wohnte ich in einem Dorf in der Nähe von Lyon. Unser Haus war alt, aber es gab einen großen Garten. Mein Vater arbeitete bei der Post, und meine Mutter war Lehrerin. Jeden Tag ging ich mit meinem Bruder zu Fuß zur Schule. Samstags spielten wir mit dem Hund im Garten. Es gab kein Internet, und wir sahen wenig fern. Heute ist alles anders!"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "Avant, je {buvais} un café tous les matins.",
+      "cue": "boire",
+      "de": "Früher trank ich jeden Morgen einen Kaffee.",
+      "hint": "Den Stamm liefert ‚nous buvons‘.",
+      "explain": "nous buvons → buv- + -ais: je buvais."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Quand nous étions jeunes, nous {sortions} tous les samedis.",
+      "cue": "sortir",
+      "de": "Als wir jung waren, gingen wir jeden Samstag aus.",
+      "hint": "Eine Gewohnheit von früher, das Subjekt ist ‚nous‘.",
+      "explain": "nous sortons → sort- + -ions: nous sortions."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "Mon ami Paul {disait} toujours la vérité.",
+      "cue": "dire",
+      "de": "Mein Freund Paul sagte immer die Wahrheit.",
+      "hint": "Den Stamm liefert ‚nous disons‘.",
+      "explain": "nous disons → dis- + -ait: il disait."
+    },
+    {
+      "id": "b04",
+      "type": "recognize",
+      "fr": "Elle lisait un livre.",
+      "question": "In welcher Zeit steht der Satz?",
+      "options": [
+        "Präsens",
+        "passé composé",
+        "imparfait"
+      ],
+      "correct": 2,
+      "de": "Sie las ein Buch.",
+      "hint": "Schau auf die Endung des Verbs.",
+      "explain": "Die Endung -ait zeigt das imparfait: elle lisait."
+    },
+    {
+      "id": "b05",
+      "type": "build",
+      "de": "Mein Vater erzählte immer Geschichten.",
+      "answer": "Mon père racontait toujours des histoires.",
+      "extra": [
+        "raconte"
+      ],
+      "hint": "‚immer‘ zeigt eine Gewohnheit von früher.",
+      "explain": "Gewohnheit von früher, Subjekt ‚il‘: imparfait racontait."
+    },
+    {
+      "id": "b06",
+      "type": "transform",
+      "task": "Setze den Satz ins imparfait.",
+      "from": "Mes cousins ont un chien.",
+      "answers": [
+        "Mes cousins avaient un chien."
+      ],
+      "de": "Meine Cousins hatten einen Hund.",
+      "hint": "Nimm den Stamm von ‚nous avons‘ und die Endung für ‚ils‘.",
+      "explain": "nous avons → av- + -aient: ils avaient."
+    },
+    {
+      "id": "b07",
+      "type": "translate",
+      "de": "Früher war die Straße ruhig.",
+      "answers": [
+        "Avant, la rue était calme.",
+        "Avant, la rue était tranquille.",
+        "La rue était calme avant.",
+        "La rue était tranquille avant."
+      ],
+      "hint": "Ein Zustand in der Vergangenheit: Welche Zeit beschreibt?",
+      "explain": "Beschreibung von früher im imparfait: la rue était calme."
+    },
+    {
+      "id": "b08",
+      "type": "error",
+      "fr": "Quand j'étais petit, nous travaillons beaucoup à la ferme.",
+      "wrong": "travaillons",
+      "fix": "travaillions",
+      "de": "Als ich klein war, arbeiteten wir viel auf dem Bauernhof.",
+      "hint": "Der ganze Satz spielt früher; prüfe beide Verben.",
+      "explain": "‚travaillons‘ ist Präsens; im imparfait heißt es nous travaillions, mit -ions."
+    },
+    {
+      "id": "b09",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Léa",
+          "fr": "Ta grand-mère habitait où ?",
+          "de": "Wo hat deine Großmutter gewohnt?"
+        },
+        {
+          "who": "Paul",
+          "fr": "Elle {vivait|habitait} à la campagne. Elle {avait} des chats et un vieux cheval.",
+          "de": "Sie lebte auf dem Land. Sie hatte Katzen und ein altes Pferd."
+        }
+      ],
+      "hint": "Paul beschreibt, wie es bei seiner Großmutter war.",
+      "explain": "Beschreibung von früher im imparfait: elle vivait, elle avait (Endung -ait für elle)."
+    },
+    {
+      "id": "b10",
+      "type": "translate",
+      "de": "Meine Freundin hatte lange Haare.",
+      "answers": [
+        "Mon amie avait les cheveux longs.",
+        "Mon amie avait de longs cheveux.",
+        "Ma copine avait les cheveux longs.",
+        "Ma copine avait de longs cheveux."
+      ],
+      "hint": "Aussehen von früher beschreibt man im imparfait.",
+      "explain": "avoir im imparfait mit elle: avait; ‚lange Haare‘ heißt ‚les cheveux longs‘."
+    }
+  ]
+}

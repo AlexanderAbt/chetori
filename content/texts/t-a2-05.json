@@ -1,0 +1,74 @@
+{
+  "id": "t-a2-05",
+  "level": "A2",
+  "kind": "story",
+  "title": "Une soirée sans clés",
+  "titleDe": "Ein Abend ohne Schlüssel",
+  "rankLimit": 1325,
+  "long": true,
+  "lines": [
+    { "fr": "Un vendredi soir de novembre, Lucie est rentrée du travail à neuf heures, très fatiguée.", "de": "An einem Freitagabend im November kam Lucie um neun Uhr von der Arbeit nach Hause, sehr müde." },
+    { "fr": "Elle avait envie d'une seule chose : prendre un bain chaud et dormir.", "de": "Sie hatte nur auf eins Lust: ein heißes Bad nehmen und schlafen." },
+    { "fr": "Devant sa porte, au dernier étage, elle a ouvert son sac pour prendre ses clés.", "de": "Vor ihrer Tür im obersten Stock öffnete sie ihre Tasche, um ihre Schlüssel herauszunehmen." },
+    { "fr": "Pas de clés.", "de": "Keine Schlüssel." },
+    { "fr": "Elle a cherché partout. Rien. Puis elle s'est souvenue : ce matin, elle a laissé les clés sur la table de la cuisine.", "de": "Sie suchte überall. Nichts. Dann fiel es ihr wieder ein: Heute Morgen hatte sie die Schlüssel auf dem Küchentisch liegen lassen." },
+    { "fr": "Elle a appelé son propriétaire. Pas de réponse.", "de": "Sie rief ihren Vermieter an. Keine Antwort." },
+    { "fr": "Elle a appelé sa sœur, mais sa sœur habite à Lille, à 800 kilomètres.", "de": "Sie rief ihre Schwester an, aber ihre Schwester wohnt in Lille, 800 Kilometer entfernt." },
+    { "fr": "Lucie s'est assise dans l'escalier. Elle avait froid, elle avait faim, et elle avait envie de pleurer.", "de": "Lucie setzte sich auf die Treppe. Ihr war kalt, sie hatte Hunger, und sie hätte am liebsten geweint." },
+    { "fr": "Tout à coup, la porte d'en face s'est ouverte.", "de": "Plötzlich ging die Tür gegenüber auf." },
+    { "fr": "C'était Mme Garnier, sa voisine de 80 ans.", "de": "Es war Frau Garnier, ihre achtzigjährige Nachbarin." },
+    { "fr": "Lucie ne la connaissait pas bien.", "de": "Lucie kannte sie nicht gut." },
+    { "fr": "Mme Garnier ne disait jamais bonjour dans l'escalier, et elle avait toujours l'air de mauvaise humeur.", "de": "Frau Garnier grüßte nie im Treppenhaus und sah immer schlecht gelaunt aus." },
+    { "fr": "« Qu'est-ce que vous faites là, dans le noir ? » a demandé la vieille dame.", "de": "„Was machen Sie denn da im Dunkeln?“, fragte die alte Dame." },
+    { "fr": "Lucie a tout expliqué.", "de": "Lucie erklärte alles." },
+    { "fr": "« Bon. Entrez. Vous avez mangé ? »", "de": "„Na gut. Kommen Sie rein. Haben Sie schon gegessen?“" },
+    { "fr": "« Non, mais je ne veux pas vous déranger... »", "de": "„Nein, aber ich möchte Sie nicht stören …“" },
+    { "fr": "« Entrez, je vous dis. J'ai fait de la soupe. »", "de": "„Kommen Sie rein, sage ich. Ich habe Suppe gekocht.“" },
+    { "fr": "L'appartement de Mme Garnier était plein de livres, de photos et de plantes.", "de": "Die Wohnung von Frau Garnier war voller Bücher, Fotos und Pflanzen." },
+    { "fr": "Elles ont mangé la soupe dans la cuisine. Elle était délicieuse.", "de": "Sie aßen die Suppe in der Küche. Sie war köstlich." },
+    { "fr": "Puis Mme Garnier a ouvert une bouteille de vin et elle a raconté sa vie.", "de": "Dann öffnete Frau Garnier eine Flasche Wein und erzählte aus ihrem Leben." },
+    { "fr": "Dans les années 60, elle chantait le soir dans les cafés de Paris.", "de": "In den Sechzigerjahren sang sie abends in den Cafés von Paris." },
+    { "fr": "Ensuite, elle a vécu dix ans à New York, puis elle est revenue à Bordeaux pour s'occuper de sa mère.", "de": "Danach lebte sie zehn Jahre in New York, dann kam sie nach Bordeaux zurück, um sich um ihre Mutter zu kümmern." },
+    { "fr": "Elle a montré à Lucie de vieilles photos en noir et blanc : une jeune femme magnifique, avec un grand sourire.", "de": "Sie zeigte Lucie alte Schwarz-Weiß-Fotos: eine wunderschöne junge Frau mit einem breiten Lächeln." },
+    { "fr": "« C'est vous ? »", "de": "„Sind Sie das?“" },
+    { "fr": "« Oui. À l'époque, je souriais plus souvent. »", "de": "„Ja. Damals habe ich öfter gelächelt.“" },
+    { "fr": "Lucie a ri. Puis elle a raconté sa vie, elle aussi : son travail, son ancien copain, ses rêves.", "de": "Lucie lachte. Dann erzählte auch sie aus ihrem Leben: von ihrer Arbeit, ihrem Ex-Freund, ihren Träumen." },
+    { "fr": "Quand Lucie a regardé sa montre, il était déjà une heure du matin.", "de": "Als Lucie auf die Uhr sah, war es schon ein Uhr nachts." },
+    { "fr": "« Mon Dieu, il est tard ! Et je n'ai toujours pas de clés... Je vais dormir à l'hôtel. »", "de": "„Oh Gott, es ist spät! Und ich habe immer noch keine Schlüssel … Ich werde im Hotel schlafen.“" },
+    { "fr": "Mme Garnier s'est levée, a ouvert un tiroir et a sorti une petite clé.", "de": "Frau Garnier stand auf, öffnete eine Schublade und holte einen kleinen Schlüssel heraus." },
+    { "fr": "« Tenez. C'est la clé de votre appartement. »", "de": "„Hier, bitte. Das ist der Schlüssel zu Ihrer Wohnung.“" },
+    { "fr": "Lucie l'a regardée sans comprendre.", "de": "Lucie sah sie verständnislos an." },
+    { "fr": "« La dame qui habitait chez vous avant me l'a donnée il y a vingt ans, pour les plantes pendant les vacances. »", "de": "„Die Dame, die vor Ihnen dort gewohnt hat, hat ihn mir vor zwanzig Jahren gegeben, für die Pflanzen in den Ferien.“" },
+    { "fr": "« Mais... vous l'avez depuis le début de la soirée ? Pourquoi est-ce que vous ne me l'avez pas donnée tout de suite ? »", "de": "„Aber … den haben Sie schon den ganzen Abend? Warum haben Sie ihn mir nicht sofort gegeben?“" },
+    { "fr": "La vieille dame a souri, pour la première fois.", "de": "Die alte Dame lächelte, zum ersten Mal." },
+    { "fr": "« Parce que je n'avais pas envie de manger seule ce soir. »", "de": "„Weil ich heute Abend keine Lust hatte, allein zu essen.“" },
+    { "fr": "Depuis ce soir-là, Lucie et Mme Garnier dînent ensemble chaque vendredi.", "de": "Seit jenem Abend essen Lucie und Frau Garnier jeden Freitag zusammen zu Abend." },
+    { "fr": "Et la petite clé reste dans le tiroir... au cas où.", "de": "Und der kleine Schlüssel bleibt in der Schublade … für alle Fälle." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Eine junge Frau hat sich ausgesperrt und verbringt den Abend bei ihrer Nachbarin.", "Eine junge Frau sucht eine neue Wohnung in Bordeaux.", "Eine alte Dame verliert ihre Schlüssel und bittet ihre Nachbarin um Hilfe."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wo sind Lucies Schlüssel?",
+      "options": ["In ihrer Jacke", "Auf dem Küchentisch in ihrer Wohnung", "Bei ihrer Schwester in Lille"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was hat Frau Garnier in den Sechzigerjahren gemacht?",
+      "options": ["Sie hat als Köchin in New York gearbeitet.", "Sie hat Fotos für Zeitungen gemacht.", "Sie hat abends in Pariser Cafés gesungen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Warum gibt Frau Garnier den Schlüssel erst so spät heraus?",
+      "options": ["Sie wollte an diesem Abend nicht allein essen.", "Sie hatte ihn vergessen.", "Sie musste ihn erst lange suchen."],
+      "correct": 0
+    }
+  ]
+}

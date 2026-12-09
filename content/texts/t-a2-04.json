@@ -1,0 +1,57 @@
+{
+  "id": "t-a2-04",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Les soldes",
+  "titleDe": "Der Schlussverkauf",
+  "rankLimit": 1280,
+  "lines": [
+    { "who": "Inès", "fr": "Regarde ce pull bleu ! Avant, il coûtait 80 euros, et maintenant, il est à 40.", "de": "Schau mal, dieser blaue Pulli! Vorher hat er 80 Euro gekostet, und jetzt kostet er 40." },
+    { "who": "Hugo", "fr": "Il est joli, mais tu as déjà trois pulls bleus.", "de": "Er ist hübsch, aber du hast schon drei blaue Pullis." },
+    { "who": "Inès", "fr": "Oui, mais celui-là est plus doux que les autres. Touche !", "de": "Ja, aber dieser ist weicher als die anderen. Fühl mal!" },
+    { "who": "Hugo", "fr": "C'est vrai. Et ce pantalon gris, il te plaît ?", "de": "Stimmt. Und diese graue Hose, gefällt sie dir?" },
+    { "who": "Inès", "fr": "Il est moins beau que le noir, mais il est aussi moins cher.", "de": "Sie ist weniger schön als die schwarze, aber auch billiger." },
+    { "who": "Hugo", "fr": "Alors essaie les deux, et choisis après.", "de": "Dann probier beide an und entscheide danach." },
+    { "who": "Inès", "fr": "Le gris est trop petit. Tu peux me donner la taille au-dessus ?", "de": "Die graue ist zu klein. Kannst du mir die nächste Größe geben?" },
+    { "who": "Hugo", "fr": "Voilà. Et alors ?", "de": "Bitte. Und?" },
+    { "who": "Inès", "fr": "Parfait, je le prends ! Et le noir aussi, il me va très bien.", "de": "Perfekt, die nehme ich! Und die schwarze auch, die steht mir sehr gut." },
+    { "who": "Hugo", "fr": "Tu prends les deux pantalons et le pull ?", "de": "Du nimmst beide Hosen und den Pulli?" },
+    { "who": "Inès", "fr": "Bien sûr ! Avec les soldes, je gagne de l'argent. 40 euros de moins pour le pull, 30 pour chaque pantalon...", "de": "Natürlich! Beim Schlussverkauf verdiene ich Geld. 40 Euro weniger für den Pulli, 30 für jede Hose …" },
+    { "who": "Hugo", "fr": "Donc tu as gagné combien ?", "de": "Und wie viel hast du also verdient?" },
+    { "who": "Inès", "fr": "100 euros !", "de": "100 Euro!" },
+    { "who": "Hugo", "fr": "Et tu vas payer combien ?", "de": "Und wie viel wirst du bezahlen?" },
+    { "who": "Inès", "fr": "Euh... 130 euros.", "de": "Äh … 130 Euro." },
+    { "who": "Hugo", "fr": "Alors tu ne gagnes pas 100 euros. Tu perds 130 euros !", "de": "Dann verdienst du keine 100 Euro. Du verlierst 130 Euro!" },
+    { "who": "Inès", "fr": "Tu ne comprends rien aux soldes. Bon, à toi ! Tu cherchais un blouson, non ?", "de": "Du verstehst nichts vom Schlussverkauf. Gut, jetzt du! Du hast doch eine Jacke gesucht, oder?" },
+    { "who": "Hugo", "fr": "Oui, mais tous les blousons sont plus chers que l'année dernière. Ah, celui-là n'est pas mal. Il coûte combien ?", "de": "Ja, aber alle Jacken sind teurer als letztes Jahr. Ah, die da ist nicht schlecht. Was kostet sie?" },
+    { "who": "Inès", "fr": "200 euros. Mais aujourd'hui, il est à moitié prix !", "de": "200 Euro. Aber heute kostet sie nur die Hälfte!" },
+    { "who": "Hugo", "fr": "100 euros de moins ? Super, je gagne 100 euros ! Je le prends.", "de": "100 Euro weniger? Super, ich verdiene 100 Euro! Die nehme ich." },
+    { "who": "Inès", "fr": "Tu vois ? Tu commences à comprendre les soldes.", "de": "Siehst du? Du fängst an, den Schlussverkauf zu verstehen." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Ein Paar kauft beim Schlussverkauf ein und streitet über das Sparen.", "Ein Paar bringt kaputte Kleidung ins Geschäft zurück.", "Ein Verkäufer erklärt die Preise im Geschäft."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum will Inès den blauen Pulli, obwohl sie schon drei hat?",
+      "options": ["Er ist größer als die anderen.", "Er ist weicher als die anderen.", "Er ist ein Geschenk für Hugo."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viel bezahlt Inès insgesamt?",
+      "options": ["Hundert Euro", "Achtzig Euro", "Hundertdreißig Euro"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht Hugo am Ende?",
+      "options": ["Er kauft eine Jacke zum halben Preis.", "Er geht ohne etwas aus dem Geschäft.", "Er bezahlt die Sachen von Inès."],
+      "correct": 0
+    }
+  ]
+}

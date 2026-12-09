@@ -1,0 +1,55 @@
+{
+  "id": "t-a2-01",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Un bruit bizarre",
+  "titleDe": "Ein seltsames Geräusch",
+  "rankLimit": 1145,
+  "lines": [
+    { "who": "Claire", "fr": "Bonjour monsieur, excusez-moi de vous déranger.", "de": "Guten Tag, entschuldigen Sie bitte die Störung." },
+    { "who": "M. Blanc", "fr": "Bonjour ! Vous êtes la nouvelle voisine, c'est ça ?", "de": "Guten Tag! Sie sind die neue Nachbarin, richtig?" },
+    { "who": "Claire", "fr": "Oui, j'habite juste sous votre appartement. Je voudrais vous parler d'un petit problème.", "de": "Ja, ich wohne direkt unter Ihrer Wohnung. Ich möchte mit Ihnen über ein kleines Problem sprechen." },
+    { "who": "M. Blanc", "fr": "Un problème ? Quel problème ?", "de": "Ein Problem? Was für ein Problem?" },
+    { "who": "Claire", "fr": "Chaque matin, à cinq heures, j'entends un bruit terrible chez vous. Boum, boum, boum !", "de": "Jeden Morgen um fünf Uhr höre ich bei Ihnen einen schrecklichen Lärm. Bumm, bumm, bumm!" },
+    { "who": "Claire", "fr": "Ça dure une demi-heure, et après, je ne peux plus dormir.", "de": "Das dauert eine halbe Stunde, und danach kann ich nicht mehr schlafen." },
+    { "who": "M. Blanc", "fr": "Mon Dieu, pardon ! C'est ma mère.", "de": "Oh Gott, Entschuldigung! Das ist meine Mutter." },
+    { "who": "Claire", "fr": "Votre mère ? Mais elle a quel âge ?", "de": "Ihre Mutter? Aber wie alt ist sie denn?" },
+    { "who": "M. Blanc", "fr": "Quatre-vingt-onze ans. Elle habite avec moi depuis l'hiver dernier.", "de": "Einundneunzig. Sie wohnt seit letztem Winter bei mir." },
+    { "who": "Claire", "fr": "Et qu'est-ce qu'elle fait à cinq heures du matin ?", "de": "Und was macht sie um fünf Uhr morgens?" },
+    { "who": "M. Blanc", "fr": "Du sport ! Elle danse. Elle dit que c'est le secret d'une longue vie.", "de": "Sport! Sie tanzt. Sie sagt, das ist das Geheimnis eines langen Lebens." },
+    { "who": "Claire", "fr": "Elle danse ? À cinq heures ?", "de": "Sie tanzt? Um fünf Uhr?" },
+    { "who": "M. Blanc", "fr": "Avant, elle travaillait à la campagne, et elle se levait toujours très tôt. Elle n'a jamais changé ses habitudes.", "de": "Früher hat sie auf dem Land gearbeitet und ist immer sehr früh aufgestanden. Ihre Gewohnheiten hat sie nie geändert." },
+    { "who": "Claire", "fr": "Je comprends, mais moi, je travaille tard le soir dans un restaurant.", "de": "Das verstehe ich, aber ich arbeite abends lange in einem Restaurant." },
+    { "who": "M. Blanc", "fr": "Bien sûr. Je vais lui parler. Elle peut aussi danser à huit heures, par exemple.", "de": "Natürlich. Ich werde mit ihr reden. Sie kann ja auch um acht Uhr tanzen, zum Beispiel." },
+    { "who": "Claire", "fr": "Merci, c'est très gentil.", "de": "Danke, das ist sehr nett." },
+    { "who": "M. Blanc", "fr": "Ou alors... vous venez danser avec elle ! Elle cherche quelqu'un depuis longtemps.", "de": "Oder ... Sie kommen und tanzen mit ihr! Sie sucht schon lange jemanden." },
+    { "who": "Claire", "fr": "À cinq heures du matin ? Non merci ! Mais à huit heures... pourquoi pas.", "de": "Um fünf Uhr morgens? Nein danke! Aber um acht ... warum nicht." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Zwei Nachbarn planen zusammen ein Fest.", "Eine Nachbarin beschwert sich über Lärm am frühen Morgen.", "Ein Nachbar sucht eine neue Wohnung für seine Mutter."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wer macht jeden Morgen den Lärm?",
+      "options": ["Die Mutter von Herrn Blanc", "Herr Blanc selbst", "Der Hund von Herrn Blanc"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum steht die Mutter so früh auf?",
+      "options": ["Sie muss früh zur Arbeit.", "Sie kann nachts nicht schlafen.", "Sie hat früher auf dem Land gearbeitet und ist es so gewohnt."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was schlägt Herr Blanc am Ende vor?",
+      "options": ["Claire soll in eine andere Wohnung ziehen.", "Claire soll mit seiner Mutter tanzen.", "Seine Mutter soll abends tanzen."],
+      "correct": 1
+    }
+  ],
+  "gloss": { "boum": "bumm (Geräusch)" }
+}

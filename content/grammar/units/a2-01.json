@@ -1,0 +1,146 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 11,
+  "title": "Vom Wochenende erzählen",
+  "grammar": "passé composé mit avoir",
+  "goal": "Du kannst erzählen, was du am Wochenende gemacht hast, und andere danach fragen.",
+  "requires": ["a1-10"],
+  "rankLimit": 1150,
+  "newWords": ["randonnée__n", "pétanque__n", "bavarder__v", "croissant__n", "boulangerie__n", "ennuyeux__adj"],
+  "dialog": {
+    "title": "Montagmorgen im Büro",
+    "scene": "Montagmorgen in einem Büro in Lyon. Léa und Thomas sind Kollegen und erzählen sich beim ersten Kaffee von ihrem Wochenende.",
+    "lines": [
+      { "who": "Thomas", "fr": "Salut Léa ! Tu as passé un bon week-end ?", "de": "Hallo Léa! Hattest du ein schönes Wochenende?" },
+      { "who": "Léa", "fr": "Oui, super ! Samedi, j'ai fait une randonnée avec mon frère.", "de": "Ja, super! Am Samstag habe ich mit meinem Bruder eine Wanderung gemacht." },
+      { "who": "Thomas", "fr": "Vraiment ? Vous avez marché longtemps ?", "de": "Wirklich? Seid ihr lange gelaufen?" },
+      { "who": "Léa", "fr": "Oui, cinq heures ! Le soir, j'ai dormi comme un bébé. Et toi, qu'est-ce que tu as fait ?", "de": "Ja, fünf Stunden! Am Abend habe ich geschlafen wie ein Baby. Und du, was hast du gemacht?" },
+      { "who": "Thomas", "fr": "Samedi, j'ai joué à la pétanque avec des amis.", "de": "Am Samstag habe ich mit Freunden Pétanque gespielt." },
+      { "who": "Léa", "fr": "Et tu as gagné ?", "de": "Und, hast du gewonnen?" },
+      { "who": "Thomas", "fr": "Non, j'ai perdu ! Mais après, on a bu un verre et on a bavardé pendant des heures.", "de": "Nein, ich habe verloren! Aber danach haben wir etwas getrunken und stundenlang geplaudert." },
+      { "who": "Léa", "fr": "Et dimanche ?", "de": "Und am Sonntag?" },
+      { "who": "Thomas", "fr": "Le matin, j'ai acheté des croissants à la boulangerie. L'après-midi, ma copine et moi, nous avons regardé un film.", "de": "Am Morgen habe ich in der Bäckerei Croissants gekauft. Am Nachmittag haben meine Freundin und ich einen Film angesehen." },
+      { "who": "Léa", "fr": "Il est bien, ce film ?", "de": "Ist er gut, der Film?" },
+      { "who": "Thomas", "fr": "Non, nous avons trouvé le film très ennuyeux. Ma copine a dormi du début à la fin !", "de": "Nein, wir fanden den Film sehr langweilig. Meine Freundin hat von Anfang bis Ende geschlafen!" },
+      { "who": "Léa", "fr": "Comme moi samedi soir !", "de": "Wie ich am Samstagabend!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Samedi, j'ai fait une randonnée avec mon frère.", "de": "Am Samstag habe ich mit meinem Bruder eine Wanderung gemacht.", "mark": ["j'ai fait"] },
+      { "fr": "Vous avez marché longtemps ?", "de": "Seid ihr lange gelaufen?", "mark": ["avez marché"] },
+      { "fr": "On a bavardé pendant des heures.", "de": "Wir haben stundenlang geplaudert.", "mark": ["a bavardé"] },
+      { "fr": "Ma copine a dormi du début à la fin !", "de": "Meine Freundin hat von Anfang bis Ende geschlafen!", "mark": ["a dormi"] }
+    ],
+    "question": "Was fällt dir auf? Aus welchen zwei Teilen besteht die Vergangenheit, und welcher Teil ändert sich mit der Person?",
+    "answer": "Die Vergangenheit hat zwei Teile: eine Präsensform von avoir (ai, as, a, avons, avez, ont) und das Partizip, also die Form ‚gemacht‘ oder ‚geschlafen‘. Nur avoir ändert sich mit der Person, das Partizip bleibt gleich. Und: Auch bei marcher steht avoir, obwohl man im Deutschen ‚seid ihr gelaufen‘ sagt."
+  },
+  "rule": {
+    "id": "a2-passe-compose-avoir",
+    "level": "A2",
+    "title": "Passé composé mit avoir",
+    "summary": "Mit dem passé composé erzählst du, was passiert ist, zum Beispiel am Wochenende. Du bildest es wie das deutsche Perfekt: Präsens von avoir plus Partizip, also die Form ‚gegessen‘.",
+    "table": {
+      "head": ["Person", "passé composé", "Deutsch"],
+      "rows": [
+        ["je", "j'ai mangé", "ich habe gegessen"],
+        ["tu", "tu as mangé", "du hast gegessen"],
+        ["il / elle / on", "il a mangé", "er hat gegessen"],
+        ["nous", "nous avons mangé", "wir haben gegessen"],
+        ["vous", "vous avez mangé", "ihr habt / Sie haben gegessen"],
+        ["ils / elles", "ils ont mangé", "sie haben gegessen"]
+      ]
+    },
+    "examples": [
+      { "fr": "Hier soir, nous avons mangé chez Paul.", "de": "Gestern Abend haben wir bei Paul gegessen." },
+      { "fr": "Tu as vu ce film ?", "de": "Hast du diesen Film gesehen?" },
+      { "fr": "Je n'ai pas compris la question.", "de": "Ich habe die Frage nicht verstanden." }
+    ],
+    "notes": [
+      "Partizip: -er wird zu -é (parlé), -ir meist zu -i (fini, dormi), -re meist zu -u (attendu). Unregelmäßig: avoir → eu, faire → fait, voir → vu, prendre → pris, boire → bu, lire → lu.",
+      "Verneinung: ne … pas umschließt nur avoir, das Partizip folgt danach: Je n'ai pas mangé.",
+      "Deutsche Falle: Auch wo man im Deutschen ‚sein‘ sagt, steht bei vielen Verben avoir: j'ai marché (ich bin gelaufen), j'ai voyagé (ich bin gereist)."
+    ]
+  },
+  "drills": [
+    { "verb": "avoir", "tense": "present" },
+    { "verb": "manger", "tense": "passe-compose" },
+    { "verb": "finir", "tense": "passe-compose" },
+    { "verb": "attendre", "tense": "passe-compose" },
+    { "verb": "faire", "tense": "passe-compose" },
+    { "verb": "prendre", "tense": "passe-compose" },
+    { "verb": "voir", "tense": "passe-compose" },
+    { "verb": "boire", "tense": "passe-compose" }
+  ],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Hier soir, j'{ai} téléphoné à mon frère.", "options": ["as", "a"], "de": "Gestern Abend habe ich meinen Bruder angerufen.", "hint": "Das passé composé beginnt mit einer Präsensform von avoir, passend zur Person.", "explain": "Zu ‚je‘ (vor Vokal verkürzt zu j') gehört ‚ai‘: j'ai téléphoné." },
+    { "id": "k02", "type": "bank", "fr": "Tu {as} parlé avec Marie ?", "options": ["a", "avez"], "de": "Hast du mit Marie gesprochen?", "hint": "Die Form von avoir richtet sich nach ‚tu‘.", "explain": "Zu ‚tu‘ gehört ‚as‘: tu as parlé." },
+    { "id": "k03", "type": "bank", "fr": "Ma mère a {acheté} un livre.", "options": ["acheter", "achète"], "de": "Meine Mutter hat ein Buch gekauft.", "hint": "Nach der Form von avoir folgt das Partizip, also die Form ‚gekauft‘.", "explain": "Verben auf -er bilden das Partizip mit -é: acheté. Es klingt wie der Infinitiv, wird aber anders geschrieben." },
+    { "id": "c01", "type": "cloze", "fr": "Vous {avez} trouvé le café ?", "cue": "avoir", "de": "Habt ihr das Café gefunden?", "hint": "Zu ‚vous‘ gehört eine eigene Form von avoir.", "explain": "Zu ‚vous‘ gehört ‚avez‘: vous avez trouvé." },
+    { "id": "c02", "type": "cloze", "fr": "Elle a {regardé} un film avec son frère.", "cue": "regarder", "de": "Sie hat mit ihrem Bruder einen Film angesehen.", "hint": "Verben auf -er bilden das Partizip mit -é.", "explain": "regarder → regardé: Aus -er wird -é." },
+    { "id": "c03", "type": "cloze", "fr": "J'ai {fini} mon livre ce matin.", "cue": "finir", "de": "Ich habe heute Morgen mein Buch ausgelesen.", "hint": "Viele Verben auf -ir bilden das Partizip mit -i.", "explain": "finir → fini: Das -r fällt weg." },
+    { "id": "r01", "type": "recognize", "fr": "On va jouer à la pétanque.", "question": "Wann passiert das?", "options": ["Es ist schon passiert.", "Es passiert gerade jetzt.", "Es passiert bald."], "correct": 2, "de": "Wir spielen gleich Pétanque.", "hint": "Achte auf das erste Verb: avoir oder aller?", "explain": "aller plus Infinitiv ist das futur proche, also die nahe Zukunft. Für die Vergangenheit bräuchte man ‚on a joué‘." },
+    { "id": "c04", "type": "cloze", "fr": "Nous avons {attendu} Paul pendant une heure.", "cue": "attendre", "de": "Wir haben eine Stunde lang auf Paul gewartet.", "hint": "Verben auf -re bilden das Partizip meist mit -u.", "explain": "attendre → attendu: Aus -re wird -u." },
+    { "id": "c05", "type": "cloze", "fr": "Tu as {fait} les courses ?", "cue": "faire", "de": "Hast du eingekauft?", "hint": "faire hat ein unregelmäßiges Partizip, das man auswendig lernt.", "explain": "Das Partizip von faire heißt ‚fait‘: tu as fait." },
+    { "id": "s01", "type": "build", "de": "Ich habe meiner Mutter einen Brief geschrieben.", "answer": "J'ai écrit une lettre à ma mère.", "extra": ["écrire"], "hint": "Erst die Form von avoir, dann das Partizip, dann der Rest.", "explain": "Im passé composé steht avoir vor dem Partizip: j'ai écrit (von écrire)." },
+    { "id": "t01", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Je mange un croissant.", "answers": ["J'ai mangé un croissant."], "de": "Ich habe ein Croissant gegessen.", "hint": "Aus einem Verb werden zwei Teile: avoir und das Partizip.", "explain": "je mange → j'ai mangé: avoir im Präsens plus Partizip auf -é, und vor ‚ai‘ wird je zu j'." },
+    { "id": "c06", "type": "cloze", "fr": "Ils {ont} {pris} beaucoup de photos.", "cue": "prendre", "de": "Sie haben viele Fotos gemacht.", "hint": "Zuerst die Form von avoir für ‚ils‘, dann das unregelmäßige Partizip von prendre.", "explain": "ils ont plus Partizip: Das Partizip von prendre heißt ‚pris‘." },
+    { "id": "c07", "type": "cloze", "fr": "Qu'est-ce que vous avez {bu} ?", "cue": "boire", "de": "Was habt ihr getrunken?", "hint": "boire hat ein kurzes, unregelmäßiges Partizip auf -u.", "explain": "boire → bu: vous avez bu." },
+    { "id": "r02", "type": "recognize", "fr": "Paul a lu la lettre de Marie.", "question": "Was bedeutet ‚lu‘?", "options": ["gelesen", "gesehen", "getrunken"], "correct": 0, "de": "Paul hat den Brief von Marie gelesen.", "hint": "‚lu‘ ist das Partizip eines Verbs, das du schon kennst.", "explain": "‚lu‘ ist das Partizip von lire (lesen): il a lu heißt ‚er hat gelesen‘." },
+    { "id": "s02", "type": "build", "de": "Wir haben das Museum nicht gefunden.", "answer": "Nous n'avons pas trouvé le musée.", "extra": ["trouver"], "hint": "Die Verneinung umschließt nur avoir.", "explain": "Die Verneinung steht um avoir herum, das Partizip kommt danach: nous n'avons pas trouvé." },
+    { "id": "t02", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Nous prenons le train.", "answers": ["Nous avons pris le train."], "de": "Wir haben den Zug genommen.", "hint": "prendre hat ein unregelmäßiges Partizip.", "explain": "nous prenons → nous avons pris." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Marie", "fr": "Qu'est-ce que tu as fait dimanche ?", "de": "Was hast du am Sonntag gemacht?" },
+      { "who": "Paul", "fr": "J'ai {fait} une randonnée avec mon chien.", "de": "Ich habe mit meinem Hund eine Wanderung gemacht." },
+      { "who": "Marie", "fr": "Et le soir ?", "de": "Und am Abend?" },
+      { "who": "Paul", "fr": "J'{ai} {lu} un bon livre.", "de": "Ich habe ein gutes Buch gelesen." }
+    ], "hint": "Paul erzählt von sich selbst. faire und lire haben unregelmäßige Partizipien.", "explain": "j'ai fait (von faire) und j'ai lu (von lire): avoir im Präsens plus Partizip." },
+    { "id": "u01", "type": "translate", "de": "Habt ihr Marie gesehen?", "answers": ["Vous avez vu Marie ?", "Est-ce que vous avez vu Marie ?", "Avez-vous vu Marie ?"], "hint": "voir hat ein kurzes, unregelmäßiges Partizip; ‚ihr‘ ist vous.", "explain": "‚habt ihr gesehen‘ heißt vous avez vu: vu ist das Partizip von voir." },
+    { "id": "s03", "type": "build", "de": "Am Sonntag haben meine Freunde einen Kuchen gebacken.", "answer": "Dimanche, mes amis ont fait un gâteau.", "extra": ["sont"], "hint": "Zu ‚mes amis‘ gehört die 3. Person Plural von avoir.", "explain": "‚mes amis‘ entspricht ‚ils‘, also ‚ont fait‘; ‚sont‘ ist eine Form von être." },
+    { "id": "t03", "type": "transform", "task": "Verneine den Satz.", "from": "Paul a répondu à mon message.", "answers": ["Paul n'a pas répondu à mon message."], "de": "Paul hat nicht auf meine Nachricht geantwortet.", "hint": "Im passé composé umschließt die Verneinung nur avoir.", "explain": "Die Verneinung steht um ‚a‘ herum: Paul n'a pas répondu." },
+    { "id": "e01", "type": "error", "fr": "Samedi, nous avons danser toute la nuit.", "wrong": "danser", "fix": "dansé", "de": "Am Samstag haben wir die ganze Nacht getanzt.", "hint": "Nach avoir steht im passé composé nicht der Infinitiv.", "explain": "Auf avoir folgt das Partizip: dansé, nicht der Infinitiv danser." },
+    { "id": "u02", "type": "translate", "de": "Am Samstag haben wir Pétanque gespielt.", "answers": ["Samedi, nous avons joué à la pétanque.", "Samedi, on a joué à la pétanque.", "Nous avons joué à la pétanque samedi.", "On a joué à la pétanque samedi."], "hint": "Ein Spiel spielen heißt ‚jouer à‘; ‚wir‘ geht mit nous oder on.", "explain": "nous avons joué oder on a joué: avoir plus Partizip auf -é." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Julie", "fr": "Vous avez passé une bonne journée à Paris, Paul et toi ?", "de": "Hattet ihr einen schönen Tag in Paris, Paul und du?" },
+      { "who": "Thomas", "fr": "Oui ! Nous {avons} {visité} un musée.", "de": "Ja! Wir haben ein Museum besichtigt." },
+      { "who": "Julie", "fr": "Et après ?", "de": "Und danach?" },
+      { "who": "Thomas", "fr": "Après, on {a} bu un verre au café.", "de": "Danach haben wir im Café etwas getrunken." }
+    ], "hint": "Thomas spricht für sich und Paul: erst mit ‚nous‘, dann mit ‚on‘.", "explain": "nous avons visité, aber on a bu: ‚on‘ hat die Form der 3. Person Singular." },
+    { "id": "t04", "type": "transform", "task": "Erzähl es als Vergangenheit: Setze den Satz ins passé composé.", "from": "Ils vont dormir chez Marie.", "answers": ["Ils ont dormi chez Marie."], "de": "Sie haben bei Marie geschlafen.", "hint": "Statt aller plus Infinitiv brauchst du avoir plus Partizip.", "explain": "ils vont dormir (nahe Zukunft) wird zu ils ont dormi (Vergangenheit)." },
+    { "id": "s04", "type": "build", "de": "Wir haben stundenlang Musik gehört.", "answer": "Nous avons écouté de la musique pendant des heures.", "extra": ["écouter"], "hint": "Erst avoir, dann das Partizip auf -é.", "explain": "écouter → écouté: nous avons écouté." },
+    { "id": "u03", "type": "translate", "de": "Ich habe Marie ein Geschenk gegeben.", "answers": ["J'ai donné un cadeau à Marie."], "hint": "donner ist ein Verb auf -er.", "explain": "donner → donné: j'ai donné un cadeau à Marie." },
+    { "id": "e02", "type": "error", "fr": "Dimanche, nous sommes marché pendant trois heures.", "wrong": "sommes", "fix": "avons", "de": "Am Sonntag sind wir drei Stunden lang gelaufen.", "hint": "Achte auf das Hilfsverb: Das Deutsche führt hier in die Irre.", "explain": "marcher bildet das passé composé mit avoir: nous avons marché, auch wenn man im Deutschen ‚sind gelaufen‘ sagt." },
+    { "id": "u04", "type": "translate", "de": "Ich habe nicht gut geschlafen.", "answers": ["Je n'ai pas bien dormi.", "J'ai mal dormi."], "hint": "dormir ist ein Verb auf -ir; die Verneinung umschließt avoir.", "explain": "Je n'ai pas bien dormi: Die Verneinung steht um ‚ai‘, danach kommen bien und das Partizip dormi." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Schreib einer Freundin eine kurze Nachricht: Was hast du letztes Wochenende gemacht? Erzähl vom Samstag und vom Sonntag und frag sie nach ihrem Wochenende.",
+    "minWords": 40,
+    "points": [
+      "mindestens fünf Verben im passé composé mit avoir",
+      "mindestens ein unregelmäßiges Partizip (fait, vu, pris, bu, lu …)",
+      "ein verneinter Satz (Je n'ai pas …)",
+      "eine Frage an die Freundin (Et toi, qu'est-ce que tu as fait ?)"
+    ],
+    "sample": "Salut Marie ! Mon week-end ? Samedi matin, j'ai fait les courses au marché et j'ai acheté des fleurs. L'après-midi, j'ai joué au tennis avec Paul. Le soir, nous avons mangé chez ma mère et nous avons regardé un film. Dimanche, j'ai lu un livre et j'ai beaucoup dormi. Je n'ai pas travaillé ! Et toi, qu'est-ce que tu as fait ? Bises, Léa",
+    "sampleDe": "Hallo Marie! Mein Wochenende? Am Samstagmorgen war ich auf dem Markt einkaufen und habe Blumen gekauft. Am Nachmittag habe ich mit Paul Tennis gespielt. Am Abend haben wir bei meiner Mutter gegessen und einen Film angesehen. Am Sonntag habe ich ein Buch gelesen und viel geschlafen. Ich habe nicht gearbeitet! Und du, was hast du gemacht? Liebe Grüße, Léa"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Tu {as} écouté le message de Paul ?", "cue": "avoir", "de": "Hast du dir die Nachricht von Paul angehört?", "hint": "Die Form von avoir passt zur Person.", "explain": "Zu ‚tu‘ gehört ‚as‘: tu as écouté." },
+    { "id": "b02", "type": "cloze", "fr": "Marie a {choisi} un cadeau pour Paul.", "cue": "choisir", "de": "Marie hat ein Geschenk für Paul ausgesucht.", "hint": "choisir ist ein Verb auf -ir wie finir.", "explain": "choisir → choisi: Das -r fällt weg." },
+    { "id": "b03", "type": "cloze", "fr": "Vous avez {perdu} à la pétanque ?", "cue": "perdre", "de": "Habt ihr beim Pétanque verloren?", "hint": "perdre ist ein Verb auf -re.", "explain": "perdre → perdu: Aus -re wird -u." },
+    { "id": "b04", "type": "transform", "task": "Setze den Satz ins passé composé.", "from": "Je vois mes amis au café.", "answers": ["J'ai vu mes amis au café."], "de": "Ich habe meine Freunde im Café gesehen.", "hint": "voir hat ein unregelmäßiges Partizip.", "explain": "je vois → j'ai vu." },
+    { "id": "b05", "type": "build", "de": "Wir haben die Musik nicht gehört.", "answer": "Nous n'avons pas entendu la musique.", "extra": ["entendre"], "hint": "Die Verneinung umschließt avoir; entendre ist ein Verb auf -re.", "explain": "nous n'avons pas entendu: Die Verneinung steht um avoir, danach das Partizip auf -u." },
+    { "id": "b06", "type": "translate", "de": "Meine Mutter hat zwei Kaffee getrunken.", "answers": ["Ma mère a bu deux cafés.", "Ma mère a bu 2 cafés.", "Ma mère a pris deux cafés.", "Ma mère a pris 2 cafés."], "hint": "boire hat ein kurzes, unregelmäßiges Partizip.", "explain": "boire → bu: ma mère a bu." },
+    { "id": "b07", "type": "error", "fr": "Hier, j'ai prendu le train de 8 heures.", "wrong": "prendu", "fix": "pris", "de": "Gestern habe ich den Zug um 8 Uhr genommen.", "hint": "prendre hat ein unregelmäßiges Partizip.", "explain": "Das Partizip von prendre heißt ‚pris‘, nicht ‚prendu‘." },
+    { "id": "b08", "type": "recognize", "fr": "Nous avons eu un problème avec la voiture.", "question": "Von welchem Verb kommt ‚eu‘?", "options": ["avoir", "être", "aller"], "correct": 0, "de": "Wir hatten ein Problem mit dem Auto.", "hint": "‚eu‘ ist das Partizip eines sehr häufigen Verbs.", "explain": "‚eu‘ ist das Partizip von avoir: nous avons eu heißt ‚wir hatten‘ oder ‚wir haben gehabt‘." },
+    { "id": "b09", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu as aimé le livre ?", "de": "Hat dir das Buch gefallen?" },
+      { "who": "Marc", "fr": "Oui, j'{ai} adoré !", "de": "Ja, ich fand es toll!" },
+      { "who": "Léa", "fr": "Et Julie ?", "de": "Und Julie?" },
+      { "who": "Marc", "fr": "Elle {a} {trouvé} le livre ennuyeux.", "de": "Sie fand das Buch langweilig." }
+    ], "hint": "Marc spricht erst über sich, dann über Julie. ‚fand‘ heißt hier trouver, wie im Einstiegsdialog.", "explain": "j'ai adoré (je) und elle a trouvé (elle): Die Form von avoir passt sich der Person an." },
+    { "id": "b10", "type": "translate", "de": "Habt ihr den Film verstanden?", "answers": ["Vous avez compris le film ?", "Est-ce que vous avez compris le film ?", "Avez-vous compris le film ?"], "hint": "comprendre bildet das Partizip wie prendre.", "explain": "comprendre → compris: vous avez compris." }
+  ]
+}

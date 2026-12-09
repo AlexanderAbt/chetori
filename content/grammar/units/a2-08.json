@@ -1,0 +1,131 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 18,
+  "title": "Ich kenne ihn",
+  "grammar": "direkte Objektpronomen (le, la, les, me, te …)",
+  "goal": "Du kannst über Menschen und Dinge sprechen, ohne sie ständig zu wiederholen: Je le connais, je ne la vois pas, je vais les inviter.",
+  "requires": ["a2-01"],
+  "rankLimit": 1640,
+  "newWords": ["guitare__n", "beau-frère__n", "chaleureux__adj", "jumeau__n", "souriant__adj", "écharpe__n"],
+  "dialog": {
+    "title": "La fête de Marie",
+    "scene": "Marie feiert Geburtstag. Hugo kennt fast niemanden auf dem Fest, Léa erklärt ihm, wer wer ist. Dann kommt Marie dazu.",
+    "lines": [
+      { "who": "Hugo", "fr": "Léa, tu connais l'homme là-bas, avec la guitare ?", "de": "Léa, kennst du den Mann da drüben mit der Gitarre?" },
+      { "who": "Léa", "fr": "Oui, je le connais bien. C'est Marc, le beau-frère de Marie.", "de": "Ja, ich kenne ihn gut. Das ist Marc, Maries Schwager." },
+      { "who": "Hugo", "fr": "Je le trouve un peu timide.", "de": "Ich finde ihn ein bisschen schüchtern." },
+      { "who": "Léa", "fr": "Marc, timide ? Pas du tout, il est très chaleureux. Tu veux le rencontrer ?", "de": "Marc, schüchtern? Überhaupt nicht, er ist sehr herzlich. Willst du ihn kennenlernen?" },
+      { "who": "Hugo", "fr": "Oui, plus tard. Et les deux jeunes près de la fenêtre ?", "de": "Ja, später. Und die beiden jungen Leute am Fenster?" },
+      { "who": "Léa", "fr": "Ce sont les jumeaux de Paul. Je les vois souvent à la piscine.", "de": "Das sind Pauls Zwillinge. Ich sehe sie oft im Schwimmbad." },
+      { "who": "Hugo", "fr": "Et la femme souriante, à côté de Marie ? Tu la connais ?", "de": "Und die lächelnde Frau neben Marie? Kennst du sie?" },
+      { "who": "Léa", "fr": "Non, je ne la connais pas. C'est peut-être la sœur de Paul.", "de": "Nein, ich kenne sie nicht. Vielleicht ist das Pauls Schwester." },
+      { "who": "Marie", "fr": "Hugo, enfin ! Je te cherche depuis une heure !", "de": "Hugo, endlich! Ich suche dich seit einer Stunde!" },
+      { "who": "Hugo", "fr": "Bon anniversaire, Marie ! Tiens, c'est pour toi. Tu l'ouvres ?", "de": "Alles Gute zum Geburtstag, Marie! Hier, das ist für dich. Machst du es auf?" },
+      { "who": "Marie", "fr": "Une écharpe ! Je l'adore, merci ! Vous m'aidez avec le gâteau ?", "de": "Ein Schal! Ich liebe ihn, danke! Helft ihr mir mit dem Kuchen?" },
+      { "who": "Léa", "fr": "Bien sûr, on t'aide !", "de": "Klar, wir helfen dir!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Oui, je le connais bien.", "de": "Ja, ich kenne ihn gut.", "mark": ["le connais"] },
+      { "fr": "Je les vois souvent à la piscine.", "de": "Ich sehe sie oft im Schwimmbad.", "mark": ["les vois"] },
+      { "fr": "Non, je ne la connais pas.", "de": "Nein, ich kenne sie nicht.", "mark": ["ne la connais pas"] },
+      { "fr": "Tu veux le rencontrer ?", "de": "Willst du ihn kennenlernen?", "mark": ["le rencontrer"] }
+    ],
+    "question": "Im Deutschen steht „ihn“ oder „sie“ nach dem Verb. Wo stehen le, la und les im Französischen?",
+    "answer": "Le, la und les ersetzen eine Person oder Sache und stehen vor dem gebeugten Verb: je le connais. Bei der Verneinung stehen sie zwischen ne und dem Verb, bei einem Infinitiv (Grundform) direkt vor dem Infinitiv: tu veux le rencontrer."
+  },
+  "rule": {
+    "id": "a2-objektpronomen",
+    "level": "A2",
+    "title": "Direkte Objektpronomen",
+    "summary": "Direkte Objektpronomen ersetzen das Objekt, das auf „wen oder was?“ antwortet: Je connais Marc → Je le connais. Sie stehen vor dem gebeugten Verb, bei einem Infinitiv (Grundform) direkt vor diesem.",
+    "table": {
+      "head": ["Pronomen", "steht für", "Beispiel"],
+      "rows": [
+        ["me (m')", "mich", "Tu m'aides ?"],
+        ["te (t')", "dich", "Je te cherche."],
+        ["le (l')", "männliches Nomen in der Einzahl", "Je le connais."],
+        ["la (l')", "weibliches Nomen in der Einzahl", "Je la vois."],
+        ["nous", "uns", "Il nous invite."],
+        ["vous", "euch, Sie", "Je vous attends."],
+        ["les", "Nomen in der Mehrzahl", "Je les aime."]
+      ]
+    },
+    "examples": [
+      { "fr": "Le voisin ? Je ne le connais pas.", "de": "Der Nachbar? Den kenne ich nicht." },
+      { "fr": "L'écharpe ? Je vais la chercher.", "de": "Der Schal? Ich hole ihn." },
+      { "fr": "Ta sœur ? Je l'ai vue hier.", "de": "Deine Schwester? Ich habe sie gestern gesehen." }
+    ],
+    "notes": [
+      "Das Pronomen steht vor dem gebeugten Verb, auch bei der Verneinung (je ne le connais pas) und im passé composé vor avoir (je l'ai vu).",
+      "Es zählt das Geschlecht des französischen Nomens: la clé → je la cherche (ich suche ihn). Steht la oder les vor avoir, richtet sich das Partizip danach: je l'ai trouvée.",
+      "Aider, attendre, écouter und chercher haben ein direktes Objekt, anders als im Deutschen: je t'aide (ich helfe dir), je t'attends (ich warte auf dich)."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Tu connais Marc ? Oui, je {le} connais.", "options": ["la", "les"], "de": "Kennst du Marc? Ja, ich kenne ihn.", "hint": "Das Pronomen ersetzt ‚Marc‘, also einen Mann.", "explain": "Für eine männliche Person in der Einzahl steht ‚le‘: je le connais." },
+    { "id": "k02", "type": "bank", "fr": "La voisine ? Je {la} vois souvent.", "options": ["le", "les"], "de": "Die Nachbarin? Ich sehe sie oft.", "hint": "Das Pronomen ersetzt ‚la voisine‘.", "explain": "‚la voisine‘ ist weiblich und Einzahl, also ‚la‘: je la vois." },
+    { "id": "k03", "type": "bank", "fr": "Tes amis ? Je {les} trouve très chaleureux.", "options": ["le", "la"], "de": "Deine Freunde? Ich finde sie sehr herzlich.", "hint": "Das Pronomen ersetzt ‚tes amis‘, also mehrere Personen.", "explain": "Für mehrere Personen oder Dinge steht ‚les‘: je les trouve chaleureux." },
+    { "id": "c01", "type": "cloze", "fr": "Le film ? Nous {le} regardons ce soir.", "de": "Der Film? Den sehen wir heute Abend.", "hint": "‚le film‘ ist männlich und Einzahl.", "explain": "Ein männliches Nomen in der Einzahl ersetzt man mit ‚le‘, vor dem Verb: nous le regardons." },
+    { "id": "c02", "type": "cloze", "fr": "Cette guitare, tu {l'}achètes ?", "de": "Diese Gitarre – kaufst du sie?", "hint": "‚guitare‘ ist weiblich, und das Verb beginnt mit einem Vokal.", "explain": "Vor einem Vokal wird ‚la‘ zu ‚l'‘: tu l'achètes." },
+    { "id": "c03", "type": "cloze", "fr": "Paul et Léa ? Je {les} invite demain.", "de": "Paul und Léa? Ich lade sie morgen ein.", "hint": "Das Pronomen ersetzt zwei Personen.", "explain": "Für mehrere Personen steht ‚les‘: je les invite." },
+    { "id": "r01", "type": "recognize", "fr": "Je la rencontre au café.", "question": "Wen trifft die Person?", "options": ["Marc", "Marie", "Marc und Marie"], "correct": 1, "de": "Ich treffe sie im Café.", "hint": "Achte auf die Form des Pronomens: le, la oder les?", "explain": "‚la‘ ersetzt eine weibliche Person in der Einzahl, also Marie." },
+    { "id": "c04", "type": "cloze", "fr": "Tu {m'}entends bien ?", "de": "Hörst du mich gut?", "hint": "Gemeint ist die Person, die spricht, und das Verb beginnt mit einem Vokal.", "explain": "‚mich‘ heißt ‚me‘, vor einem Vokal ‚m'‘: tu m'entends." },
+    { "id": "c05", "type": "cloze", "fr": "Je ne {te} comprends pas bien.", "de": "Ich verstehe dich nicht gut.", "hint": "Bei der Verneinung steht das Pronomen zwischen ‚ne‘ und dem Verb.", "explain": "‚dich‘ heißt ‚te‘ und steht zwischen ne und dem Verb: je ne te comprends pas." },
+    { "id": "r02", "type": "recognize", "fr": "Je l'attends à la piscine.", "question": "Was kann ‚l'‘ hier bedeuten?", "options": ["nur ‚ihn‘", "‚ihn‘ oder ‚sie‘ (eine Person)", "‚sie‘ (mehrere Personen)"], "correct": 1, "de": "Ich warte im Schwimmbad auf ihn / auf sie.", "hint": "Vor einem Vokal verlieren ‚le‘ und ‚la‘ ihren Vokal.", "explain": "‚l'‘ kann für ‚le‘ oder ‚la‘ stehen; erst der Zusammenhang zeigt, ob ‚ihn‘ oder ‚sie‘ gemeint ist." },
+    { "id": "c06", "type": "cloze", "fr": "Les photos ? Je vais {les} envoyer ce soir.", "de": "Die Fotos? Ich schicke sie heute Abend.", "hint": "Bei ‚aller‘ + Infinitiv gehört das Pronomen zum Infinitiv.", "explain": "Das Pronomen steht direkt vor dem Infinitiv: je vais les envoyer." },
+    { "id": "c07", "type": "cloze", "fr": "Nous {vous} attendons devant l'école.", "de": "Wir warten vor der Schule auf euch.", "hint": "‚attendre‘ hat im Französischen ein direktes Objekt, ohne Präposition.", "explain": "‚auf euch warten‘ heißt ‚vous attendre‘: nous vous attendons." },
+    { "id": "s01", "type": "build", "de": "Ich kenne sie nicht.", "answer": "Je ne la connais pas.", "extra": ["le"], "hint": "Bei der Verneinung steht das Pronomen zwischen ‚ne‘ und dem Verb.", "explain": "Die Reihenfolge ist: je – ne – la – connais – pas." },
+    { "id": "s02", "type": "build", "de": "Ich werde ihn morgen sehen.", "answer": "Je vais le voir demain.", "hint": "Das Pronomen gehört zum Infinitiv ‚voir‘.", "explain": "Bei aller + Infinitiv steht das Pronomen vor dem Infinitiv: je vais le voir." },
+    { "id": "s03", "type": "build", "de": "Mein Bruder hilft uns viel.", "answer": "Mon frère nous aide beaucoup.", "hint": "‚aider‘ hat ein direktes Objekt, und das Pronomen steht vor dem Verb.", "explain": "‚uns‘ heißt ‚nous‘ und steht vor dem Verb: mon frère nous aide." },
+    { "id": "s04", "type": "build", "de": "Deine Mutter sucht dich.", "answer": "Ta mère te cherche.", "extra": ["toi"], "hint": "‚chercher‘ hat ein direktes Objekt, und das Pronomen steht vor dem Verb.", "explain": "Als Objekt vor dem Verb heißt ‚dich‘ ‚te‘: ta mère te cherche." },
+    { "id": "t01", "type": "transform", "task": "Ersetze ‚la fenêtre‘ durch ein Pronomen.", "from": "Hugo ouvre la fenêtre.", "answers": ["Hugo l'ouvre."], "de": "Hugo macht es auf.", "hint": "‚fenêtre‘ ist im Französischen weiblich, und das Verb beginnt mit einem Vokal.", "explain": "‚la fenêtre‘ wird zu ‚la‘, vor Vokal ‚l'‘: Hugo l'ouvre." },
+    { "id": "t02", "type": "transform", "task": "Ersetze ‚ma clé‘ durch ein Pronomen.", "from": "Je ne trouve pas ma clé.", "answers": ["Je ne la trouve pas."], "de": "Ich finde ihn nicht.", "hint": "‚clé‘ ist im Französischen weiblich, und in der Verneinung steht das Pronomen nach ‚ne‘.", "explain": "‚ma clé‘ ist weiblich, also ‚la‘, zwischen ne und dem Verb: je ne la trouve pas." },
+    { "id": "t03", "type": "transform", "task": "Ersetze ‚les enfants‘ durch ein Pronomen.", "from": "Nous allons chercher les enfants à l'école.", "answers": ["Nous allons les chercher à l'école."], "de": "Wir holen sie von der Schule ab.", "hint": "Bei aller + Infinitiv gehört das Pronomen zum Infinitiv.", "explain": "Das Pronomen steht vor dem Infinitiv: nous allons les chercher." },
+    { "id": "t04", "type": "transform", "task": "Ersetze ‚ce film‘ durch ein Pronomen.", "from": "J'ai vu ce film.", "answers": ["Je l'ai vu."], "de": "Ich habe ihn gesehen.", "hint": "Im passé composé steht das Pronomen vor der Form von ‚avoir‘.", "explain": "Das Pronomen steht vor ‚ai‘, und ‚le‘ wird vor Vokal zu ‚l'‘: je l'ai vu." },
+    { "id": "u01", "type": "translate", "de": "Ich rufe dich heute Abend an.", "answers": ["Je t'appelle ce soir."], "hint": "‚anrufen‘ heißt ‚appeler‘, das Pronomen steht davor.", "explain": "‚dich‘ heißt ‚te‘, vor einem Vokal ‚t'‘: je t'appelle." },
+    { "id": "u02", "type": "translate", "de": "Kannst du mir helfen?", "answers": ["Tu peux m'aider ?", "Est-ce que tu peux m'aider ?", "Peux-tu m'aider ?"], "hint": "‚aider‘ hat im Französischen ein direktes Objekt, und das Pronomen gehört zum Infinitiv.", "explain": "‚mir helfen‘ heißt ‚m'aider‘, das Pronomen steht vor dem Infinitiv: tu peux m'aider." },
+    { "id": "u03", "type": "translate", "de": "Meine Cousins? Ich sehe sie nicht oft.", "answers": ["Mes cousins ? Je ne les vois pas souvent."], "hint": "‚mes cousins‘ ist Mehrzahl, und der Satz ist verneint.", "explain": "Für ‚mes cousins‘ steht ‚les‘, zwischen ne und dem Verb: je ne les vois pas." },
+    { "id": "u04", "type": "translate", "de": "Wir haben ihn gestern eingeladen.", "answers": ["Nous l'avons invité hier.", "On l'a invité hier."], "hint": "Im passé composé steht das Pronomen vor der Form von ‚avoir‘.", "explain": "Das Pronomen steht vor ‚avons‘, vor Vokal als ‚l'‘: nous l'avons invité." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu connais ma sœur ?", "de": "Kennst du meine Schwester?" },
+      { "who": "Hugo", "fr": "Oui, je {la} connais bien.", "de": "Ja, ich kenne sie gut." },
+      { "who": "Léa", "fr": "Elle {nous} attend au café ce soir.", "de": "Sie wartet heute Abend im Café auf uns." }
+    ], "hint": "Erst ersetzt das Pronomen Léas Schwester, dann Léa und Hugo zusammen.", "explain": "‚ma sœur‘ wird zu ‚la‘; ‚auf uns warten‘ heißt ‚nous attendre‘: elle nous attend." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Sophie", "fr": "Bonjour, vous cherchez quelque chose ?", "de": "Guten Tag, suchen Sie etwas?" },
+      { "who": "Hugo", "fr": "Oui, cette écharpe. Je {la} prends.", "de": "Ja, diesen Schal. Ich nehme ihn." },
+      { "who": "Sophie", "fr": "Très bien, je {vous} remercie !", "de": "Sehr gut, ich danke Ihnen!" }
+    ], "hint": "‚écharpe‘ ist im Französischen weiblich, und Sophie siezt Hugo.", "explain": "‚cette écharpe‘ wird zu ‚la‘ (im Deutschen ‚ihn‘); ‚remercier‘ hat ein direktes Objekt: je vous remercie." },
+    { "id": "e01", "type": "error", "fr": "Ta clé ? Je l'ai trouvé dans la voiture.", "wrong": "trouvé", "fix": "trouvée", "de": "Dein Schlüssel? Ich habe ihn im Auto gefunden.", "hint": "Steht ein direktes Objektpronomen vor ‚avoir‘, richtet sich das Partizip danach.", "explain": "‚l'‘ steht für ‚ta clé‘ (weiblich), also bekommt das Partizip ein -e: trouvée." },
+    { "id": "e02", "type": "error", "fr": "Tes enfants ? Je la vois souvent à l'école.", "wrong": "la", "fix": "les", "de": "Deine Kinder? Ich sehe sie oft in der Schule.", "hint": "Das Pronomen muss zu ‚tes enfants‘ passen.", "explain": "‚tes enfants‘ ist Mehrzahl, also ‚les‘: je les vois." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Du zeigst einer Freundin ein Foto von einem Fest. Schreib, wer darauf zu sehen ist und was du über diese Menschen denkst. Ersetze die Personen, wo es passt, durch le, la, les, me oder te.",
+    "minWords": 45,
+    "points": [
+      "mindestens drei Personen vorstellen (C'est … / Ce sont …)",
+      "mindestens vier Objektpronomen: je le connais, je la trouve …, je les vois …",
+      "einmal die Verneinung: je ne la connais pas",
+      "einmal ein Pronomen vor einem Infinitiv: je veux le rencontrer"
+    ],
+    "sample": "Voici une photo de la fête de Marie. L'homme avec la guitare, c'est Marc. Je le connais bien, je le trouve très drôle. Les deux garçons, ce sont ses enfants. Je les vois souvent au parc. La femme à côté de Marie, je ne la connais pas. Mais elle est très souriante, et je veux la rencontrer ! Et la fille en rouge, c'est moi. Tu me reconnais ?",
+    "sampleDe": "Hier ist ein Foto von Maries Fest. Der Mann mit der Gitarre ist Marc. Ich kenne ihn gut, ich finde ihn sehr lustig. Die beiden Jungen sind seine Kinder. Ich sehe sie oft im Park. Die Frau neben Marie kenne ich nicht. Aber sie lächelt so freundlich, und ich will sie kennenlernen! Und das Mädchen in Rot, das bin ich. Erkennst du mich?"
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Ce gâteau ? Je {le} fais pour l'anniversaire de Léa.", "de": "Dieser Kuchen? Den backe ich für Léas Geburtstag.", "hint": "‚gâteau‘ ist männlich und Einzahl.", "explain": "‚ce gâteau‘ wird zu ‚le‘, vor dem Verb: je le fais." },
+    { "id": "b02", "type": "cloze", "fr": "Ma sœur {m'}appelle tous les soirs.", "de": "Meine Schwester ruft mich jeden Abend an.", "hint": "Gemeint ist die Person, die spricht, und das Verb beginnt mit einem Vokal.", "explain": "‚mich‘ heißt ‚me‘, vor einem Vokal ‚m'‘: elle m'appelle." },
+    { "id": "b03", "type": "cloze", "fr": "Les enfants ? Je ne {les} entends pas.", "de": "Die Kinder? Ich höre sie nicht.", "hint": "Das Pronomen ersetzt mehrere Personen und steht nach ‚ne‘.", "explain": "‚les enfants‘ wird zu ‚les‘, zwischen ne und dem Verb: je ne les entends pas." },
+    { "id": "b04", "type": "transform", "task": "Ersetze ‚les photos‘ durch ein Pronomen.", "from": "Tu regardes les photos ?", "answers": ["Tu les regardes ?"], "de": "Siehst du sie dir an?", "hint": "‚les photos‘ steht in der Mehrzahl.", "explain": "‚les photos‘ wird zu ‚les‘ und steht vor dem Verb: tu les regardes." },
+    { "id": "b05", "type": "transform", "task": "Ersetze ‚Marie‘ durch ein Pronomen.", "from": "Je vais attendre Marie.", "answers": ["Je vais l'attendre."], "de": "Ich werde auf sie warten.", "hint": "Das Pronomen gehört zum Infinitiv, und ‚attendre‘ beginnt mit einem Vokal.", "explain": "‚Marie‘ wird zu ‚la‘, vor dem Infinitiv und vor Vokal als ‚l'‘: je vais l'attendre." },
+    { "id": "b06", "type": "translate", "de": "Ich liebe dich.", "answers": ["Je t'aime."], "hint": "Das Pronomen steht vor dem Verb.", "explain": "‚dich‘ heißt ‚te‘, vor einem Vokal ‚t'‘: je t'aime." },
+    { "id": "b07", "type": "translate", "de": "Dieses Buch? Ich habe es nicht gelesen.", "answers": ["Ce livre ? Je ne l'ai pas lu."], "hint": "Im passé composé steht das Pronomen vor ‚avoir‘, die Verneinung umschließt beides.", "explain": "‚ce livre‘ wird zu ‚l'‘ vor ‚ai‘, und ne … pas umschließt ‚l'ai‘: je ne l'ai pas lu." },
+    { "id": "b08", "type": "error", "fr": "Mon frère ? Tu la connais ?", "wrong": "la", "fix": "le", "de": "Mein Bruder? Kennst du ihn?", "hint": "Das Pronomen muss zu ‚mon frère‘ passen.", "explain": "‚mon frère‘ ist männlich, also ‚le‘: tu le connais." },
+    { "id": "b09", "type": "recognize", "fr": "Il nous attend devant la maison.", "question": "Was bedeutet der Satz?", "options": ["Er wartet vor dem Haus auf uns.", "Wir warten vor dem Haus auf ihn.", "Er wartet mit uns vor dem Haus."], "correct": 0, "de": "Er wartet vor dem Haus auf uns.", "hint": "‚il‘ ist das Subjekt, ‚nous‘ steht vor dem Verb.", "explain": "‚il‘ wartet, ‚nous‘ ist das Objekt: Er wartet auf uns." },
+    { "id": "b10", "type": "build", "de": "Ich möchte dich nicht stören.", "answer": "Je ne veux pas te déranger.", "extra": ["toi"], "hint": "Das Pronomen gehört zum Infinitiv, die Verneinung zu ‚veux‘.", "explain": "‚ne … pas‘ umschließt ‚veux‘, und ‚te‘ steht vor dem Infinitiv: je ne veux pas te déranger." }
+  ]
+}

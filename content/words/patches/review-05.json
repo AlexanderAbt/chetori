@@ -1,0 +1,22 @@
+[
+ { "id": "jusque__prep", "set": { "alt": ["jusqu'à"], "ex": { "fr": "Je t'accompagne jusque chez toi.", "de": "Ich begleite dich bis zu dir nach Hause." } }, "reason": "„jusque demain“ ist falsch (richtig: jusqu'à demain); jusqu'à als Antwort zulassen" },
+ { "id": "trente__num", "set": { "ex": { "fr": "Mon père travaille ici depuis trente ans.", "de": "Mein Vater arbeitet seit dreißig Jahren hier." } }, "reason": "„avoir trente ans de travail“ ist unnatürlich" },
+ { "id": "immeuble__n", "set": { "de": ["das Wohnhaus", "das Mehrfamilienhaus", "das Gebäude"], "ex": { "fr": "J'habite dans un grand immeuble.", "de": "Ich wohne in einem großen Wohnhaus." } }, "reason": "„das Gebäude“ ist schon de[0] von bâtiment im selben Stapel" },
+ { "id": "amusant__adj", "set": { "de": ["unterhaltsam", "lustig", "amüsant"], "ex": { "fr": "Ce film est vraiment amusant.", "de": "Dieser Film ist wirklich unterhaltsam." } }, "reason": "„lustig“ führt zu drôle (häufiger)" },
+ { "id": "véritable__adj", "set": { "note": "wie vrai, nur betonter" }, "reason": "„wahr“ führt zu vrai (häufiger)" },
+ { "id": "quart__n", "set": { "note": "Bruchteil, Uhrzeit" }, "reason": "„das Viertel“ führt zu quartier (häufiger)" },
+ { "id": "complet__adj", "set": { "de": ["vollständig", "ausgebucht", "voll"], "ex": { "fr": "Écris ton nom complet, s'il te plaît.", "de": "Schreib bitte deinen vollständigen Namen." } }, "reason": "Beispiel zeigte „voll“ statt de[0] „vollständig“; ausgebucht ergänzt" },
+ { "id": "matière__n", "set": { "de": ["das Fach", "das Material", "der Stoff"] }, "reason": "Beispiel zeigt Schulfach, de[0] war „der Stoff“" },
+ { "id": "télévision__n", "set": { "alt": ["la télé"] }, "reason": "„das Fernsehen“ führt auch zu la télé (häufiger); Kurzform zulassen" },
+ { "id": "foot__n", "set": { "alt": ["le football"] }, "reason": "Langform le football als Antwort zulassen" },
+ { "id": "sympathique__adj", "set": { "alt": ["sympa"] }, "reason": "„sympathisch“ führt auch zu sympa (häufiger); Kurzform zulassen" },
+ { "id": "émotion__n", "set": { "de": ["die Emotion", "die Rührung"] }, "reason": "„das Gefühl“ ist de[0] von sentiment" },
+ { "id": "électricité__n", "set": { "note": "elektrischer Strom" }, "reason": "„der Strom“ führt zu fleuve (häufiger)" },
+ { "id": "âgé__adj", "set": { "note": "höflich, von Personen" }, "reason": "„alt“ führt zu vieux (häufiger)" },
+ { "id": "particulier__adj", "set": { "note": "eigen, eigentümlich; auch privat" }, "reason": "„besonders“ führt zu spécial (häufiger)" },
+ { "id": "rapidement__adv", "set": { "note": "Adverb auf -ment, nicht vite" }, "reason": "„schnell“ führt zu vite und rapide (häufiger)" },
+ { "id": "boutique__n", "set": { "note": "kleines Geschäft" }, "reason": "„der Laden“ führt auch zu magasin (häufiger)" },
+ { "id": "italien__n", "set": { "de": ["Italienisch", "der Italiener"] }, "reason": "Beispiel zeigt die Sprache; wie français__n ohne Artikel" },
+ { "id": "espagnol__n", "set": { "de": ["Spanisch", "der Spanier"] }, "reason": "Beispiel zeigt die Sprache; wie français__n ohne Artikel" },
+ { "id": "adulte__n", "set": { "ex": { "fr": "Ce film est pour les adultes.", "de": "Dieser Film ist für Erwachsene." } }, "reason": "„Cet adulte aide les enfants“ klingt unnatürlich" }
+]

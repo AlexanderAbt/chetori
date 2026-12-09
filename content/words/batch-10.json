@@ -1,0 +1,2774 @@
+[
+ {
+  "id": "ennemi__n",
+  "fr": "l'ennemi",
+  "g": "m",
+  "fem": "l'ennemie",
+  "de": [
+   "der Feind"
+  ],
+  "ex": {
+   "fr": "Cet homme est mon ennemi depuis longtemps.",
+   "de": "Dieser Mann ist schon lange mein Feind."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "debout__adv",
+  "fr": "debout",
+  "de": [
+   "aufrecht",
+   "auf den Beinen"
+  ],
+  "note": "stehend, nicht sitzend",
+  "ex": {
+   "fr": "Je reste debout dans le train.",
+   "de": "Ich bleibe im Zug stehen."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "trou__n",
+  "fr": "le trou",
+  "g": "m",
+  "de": [
+   "das Loch"
+  ],
+  "ex": {
+   "fr": "Il y a un trou dans le mur.",
+   "de": "In der Wand ist ein Loch."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "idiot__n",
+  "fr": "l'idiot",
+  "g": "m",
+  "fem": "l'idiote",
+  "de": [
+   "der Idiot",
+   "der Dummkopf"
+  ],
+  "ex": {
+   "fr": "Ne fais pas l'idiot devant tout le monde.",
+   "de": "Spiel nicht den Idioten vor allen Leuten."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "oser__v",
+  "fr": "oser",
+  "de": [
+   "wagen"
+  ],
+  "ex": {
+   "fr": "Je n'ose pas lui parler.",
+   "de": "Ich traue mich nicht, mit ihm zu sprechen."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "ligne__n",
+  "fr": "la ligne",
+  "g": "f",
+  "de": [
+   "die Linie",
+   "die Zeile"
+  ],
+  "ex": {
+   "fr": "Écris ton nom sur cette ligne.",
+   "de": "Schreib deinen Namen auf diese Zeile."
+  },
+  "theme": "Schule & Lernen"
+ },
+ {
+  "id": "absolument__adv",
+  "fr": "absolument",
+  "de": [
+   "unbedingt",
+   "absolut"
+  ],
+  "ex": {
+   "fr": "Il faut absolument partir ce soir.",
+   "de": "Wir müssen heute Abend unbedingt gehen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "obtenir__v",
+  "fr": "obtenir",
+  "de": [
+   "bekommen",
+   "erhalten"
+  ],
+  "ex": {
+   "fr": "Elle veut obtenir un bon travail.",
+   "de": "Sie will eine gute Arbeit bekommen."
+  },
+  "theme": "Arbeit & Beruf",
+  "note": "durch eigene Bemühung"
+ },
+ {
+  "id": "éviter__v",
+  "fr": "éviter",
+  "de": [
+   "vermeiden"
+  ],
+  "ex": {
+   "fr": "Je veux éviter les problèmes.",
+   "de": "Ich will Probleme vermeiden."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "exact__adj",
+  "fr": "exact",
+  "fem": "exacte",
+  "de": [
+   "genau",
+   "richtig"
+  ],
+  "ex": {
+   "fr": "Ce n'est pas le prix exact.",
+   "de": "Das ist nicht der genaue Preis."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "supporter__v",
+  "fr": "supporter",
+  "de": [
+   "ertragen",
+   "aushalten"
+  ],
+  "ex": {
+   "fr": "Je ne supporte pas le bruit.",
+   "de": "Ich ertrage den Lärm nicht."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "étrange__adj",
+  "fr": "étrange",
+  "de": [
+   "merkwürdig",
+   "seltsam"
+  ],
+  "ex": {
+   "fr": "J'ai entendu un bruit étrange dans la nuit.",
+   "de": "Ich habe nachts ein seltsames Geräusch gehört."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "mission__n",
+  "fr": "la mission",
+  "g": "f",
+  "de": [
+   "die Aufgabe",
+   "der Auftrag"
+  ],
+  "ex": {
+   "fr": "Sa mission est difficile mais importante.",
+   "de": "Seine Aufgabe ist schwierig, aber wichtig."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "moi-même__pro",
+  "fr": "moi-même",
+  "de": [
+   "ich selbst",
+   "selbst"
+  ],
+  "ex": {
+   "fr": "Je l'ai fait moi-même.",
+   "de": "Ich habe es selbst gemacht."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "parier__v",
+  "fr": "parier",
+  "de": [
+   "wetten"
+  ],
+  "ex": {
+   "fr": "Je parie qu'il arrive en retard.",
+   "de": "Ich wette, dass er zu spät kommt."
+  },
+  "theme": "Freizeit & Sport"
+ },
+ {
+  "id": "intérêt__n",
+  "fr": "l'intérêt",
+  "g": "m",
+  "de": [
+   "das Interesse",
+   "der Nutzen"
+  ],
+  "ex": {
+   "fr": "Il n'a aucun intérêt pour le sport.",
+   "de": "Er hat kein Interesse am Sport."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "danger__n",
+  "fr": "le danger",
+  "g": "m",
+  "de": [
+   "die Gefahr"
+  ],
+  "ex": {
+   "fr": "Il y a du danger sur cette route.",
+   "de": "Auf dieser Straße ist es gefährlich."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "rater__v",
+  "fr": "rater",
+  "de": [
+   "verpassen"
+  ],
+  "ex": {
+   "fr": "Dépêche-toi, tu vas rater le train.",
+   "de": "Beeil dich, du verpasst sonst den Zug."
+  },
+  "theme": "Reisen & Urlaub"
+ },
+ {
+  "id": "tenter__v",
+  "fr": "tenter",
+  "de": [
+   "versuchen"
+  ],
+  "ex": {
+   "fr": "Je veux tenter ma chance.",
+   "de": "Ich will mein Glück versuchen."
+  },
+  "theme": "Alltag & Tätigkeiten",
+  "note": "auch: in Versuchung führen"
+ },
+ {
+  "id": "règle__n",
+  "fr": "la règle",
+  "g": "f",
+  "de": [
+   "die Regel",
+   "das Lineal"
+  ],
+  "ex": {
+   "fr": "Il faut respecter les règles du jeu.",
+   "de": "Man muss die Spielregeln beachten."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "fier__adj",
+  "fr": "fier",
+  "fem": "fière",
+  "de": [
+   "stolz"
+  ],
+  "ex": {
+   "fr": "Je suis fier de mon fils.",
+   "de": "Ich bin stolz auf meinen Sohn."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "dossier__n",
+  "fr": "le dossier",
+  "g": "m",
+  "de": [
+   "die Akte",
+   "der Ordner"
+  ],
+  "ex": {
+   "fr": "Le dossier est sur mon bureau.",
+   "de": "Die Akte liegt auf meinem Schreibtisch."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "ressentir__v",
+  "fr": "ressentir",
+  "de": [
+   "empfinden",
+   "spüren"
+  ],
+  "ex": {
+   "fr": "Je ressens une grande joie.",
+   "de": "Ich empfinde große Freude."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "but__n",
+  "fr": "le but",
+  "g": "m",
+  "de": [
+   "das Ziel",
+   "das Tor"
+  ],
+  "ex": {
+   "fr": "Mon but est de réussir l'examen.",
+   "de": "Mein Ziel ist es, die Prüfung zu bestehen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "haut__n",
+  "fr": "le haut",
+  "g": "m",
+  "de": [
+   "das Obere",
+   "der obere Teil"
+  ],
+  "ex": {
+   "fr": "Le haut de la montagne est blanc.",
+   "de": "Der obere Teil des Berges ist weiß."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "douter__v",
+  "fr": "douter",
+  "de": [
+   "zweifeln"
+  ],
+  "ex": {
+   "fr": "Je doute qu'il dise la vérité.",
+   "de": "Ich bezweifle, dass er die Wahrheit sagt."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "apprécier__v",
+  "fr": "apprécier",
+  "de": [
+   "schätzen",
+   "mögen"
+  ],
+  "ex": {
+   "fr": "J'apprécie beaucoup ton aide.",
+   "de": "Ich schätze deine Hilfe sehr."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "système__n",
+  "fr": "le système",
+  "g": "m",
+  "de": [
+   "das System"
+  ],
+  "ex": {
+   "fr": "Ce système est très simple.",
+   "de": "Dieses System ist sehr einfach."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "ferme__n",
+  "fr": "la ferme",
+  "g": "f",
+  "de": [
+   "der Bauernhof"
+  ],
+  "ex": {
+   "fr": "Mes grands-parents habitent dans une ferme.",
+   "de": "Meine Großeltern wohnen auf einem Bauernhof."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "fuir__v",
+  "fr": "fuir",
+  "de": [
+   "fliehen"
+  ],
+  "ex": {
+   "fr": "Le voleur essaie de fuir.",
+   "de": "Der Dieb versucht zu fliehen."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "ennui__n",
+  "fr": "l'ennui",
+  "g": "m",
+  "de": [
+   "die Langeweile",
+   "der Ärger"
+  ],
+  "ex": {
+   "fr": "Je regarde la télé par ennui.",
+   "de": "Ich sehe aus Langeweile fern."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "dedans__adv",
+  "fr": "dedans",
+  "de": [
+   "drinnen",
+   "darin"
+  ],
+  "ex": {
+   "fr": "La boîte est vide, il n'y a rien dedans.",
+   "de": "Die Schachtel ist leer, nichts ist darin."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "pitié__n",
+  "fr": "la pitié",
+  "g": "f",
+  "de": [
+   "das Mitleid",
+   "die Gnade"
+  ],
+  "ex": {
+   "fr": "Il a pitié de ce pauvre chien.",
+   "de": "Er hat Mitleid mit diesem armen Hund."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "respirer__v",
+  "fr": "respirer",
+  "de": [
+   "atmen"
+  ],
+  "ex": {
+   "fr": "Respire bien avant de courir.",
+   "de": "Atme gut, bevor du losrennst."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "récupérer__v",
+  "fr": "récupérer",
+  "de": [
+   "zurückbekommen",
+   "abholen"
+  ],
+  "ex": {
+   "fr": "Je dois récupérer mes clés demain.",
+   "de": "Ich muss morgen meine Schlüssel abholen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "témoin__n",
+  "fr": "le témoin",
+  "g": "m",
+  "de": [
+   "der Zeuge"
+  ],
+  "ex": {
+   "fr": "Le témoin a tout vu.",
+   "de": "Der Zeuge hat alles gesehen."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "acteur__n",
+  "fr": "l'acteur",
+  "g": "m",
+  "fem": "l'actrice",
+  "de": [
+   "der Schauspieler"
+  ],
+  "ex": {
+   "fr": "Cet acteur joue dans mon film préféré.",
+   "de": "Dieser Schauspieler spielt in meinem Lieblingsfilm mit."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "idiot__adj",
+  "fr": "idiot",
+  "fem": "idiote",
+  "de": [
+   "dumm"
+  ],
+  "ex": {
+   "fr": "Cette idée est idiote.",
+   "de": "Diese Idee ist dumm."
+  },
+  "theme": "Eigenschaften",
+  "skip": "Dublette von idiot (Nomen), gleiche Bedeutung"
+ },
+ {
+  "id": "là-dedans__adv",
+  "fr": "là-dedans",
+  "de": [
+   "da drin",
+   "darin"
+  ],
+  "ex": {
+   "fr": "Qu'est-ce qu'il y a là-dedans ?",
+   "de": "Was ist da drin?"
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "deviner__v",
+  "fr": "deviner",
+  "de": [
+   "erraten",
+   "ahnen"
+  ],
+  "ex": {
+   "fr": "Peux-tu deviner mon âge ?",
+   "de": "Kannst du mein Alter erraten?"
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "inutile__adj",
+  "fr": "inutile",
+  "de": [
+   "nutzlos",
+   "unnötig"
+  ],
+  "ex": {
+   "fr": "Cette question est inutile.",
+   "de": "Diese Frage ist unnötig."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "avenir__n",
+  "fr": "l'avenir",
+  "g": "m",
+  "de": [
+   "die Zukunft"
+  ],
+  "ex": {
+   "fr": "Je pense souvent à mon avenir.",
+   "de": "Ich denke oft an meine Zukunft."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "expérience__n",
+  "fr": "l'expérience",
+  "g": "f",
+  "de": [
+   "die Erfahrung"
+  ],
+  "ex": {
+   "fr": "Elle a beaucoup d'expérience dans ce travail.",
+   "de": "Sie hat viel Erfahrung in dieser Arbeit."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "soin__n",
+  "fr": "le soin",
+  "g": "m",
+  "de": [
+   "die Sorgfalt",
+   "die Pflege"
+  ],
+  "ex": {
+   "fr": "Il écrit sa lettre avec soin.",
+   "de": "Er schreibt seinen Brief sorgfältig."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "hors__prep",
+  "fr": "hors",
+  "de": [
+   "außerhalb"
+  ],
+  "note": "hors de: außerhalb von",
+  "ex": {
+   "fr": "Il habite hors de la ville.",
+   "de": "Er wohnt außerhalb der Stadt."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "bas__n",
+  "fr": "le bas",
+  "g": "m",
+  "de": [
+   "das Untere",
+   "der untere Teil"
+  ],
+  "ex": {
+   "fr": "Le bas de la porte est sale.",
+   "de": "Der untere Teil der Tür ist schmutzig."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "secours__n",
+  "fr": "le secours",
+  "g": "m",
+  "de": [
+   "die Hilfe",
+   "die Rettung"
+  ],
+  "ex": {
+   "fr": "Au secours ! Il y a un accident !",
+   "de": "Hilfe! Es gibt einen Unfall!"
+  },
+  "theme": "Alltag & Tätigkeiten",
+  "note": "im Notfall"
+ },
+ {
+  "id": "probablement__adv",
+  "fr": "probablement",
+  "de": [
+   "wahrscheinlich"
+  ],
+  "ex": {
+   "fr": "Il va probablement pleuvoir demain.",
+   "de": "Morgen wird es wahrscheinlich regnen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "risque__n",
+  "fr": "le risque",
+  "g": "m",
+  "de": [
+   "das Risiko"
+  ],
+  "ex": {
+   "fr": "Je ne veux pas prendre de risque.",
+   "de": "Ich will kein Risiko eingehen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "action__n",
+  "fr": "l'action",
+  "g": "f",
+  "de": [
+   "die Handlung",
+   "die Aktion"
+  ],
+  "ex": {
+   "fr": "J'aime les films d'action.",
+   "de": "Ich mag Actionfilme."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "ange__n",
+  "fr": "l'ange",
+  "g": "m",
+  "de": [
+   "der Engel"
+  ],
+  "ex": {
+   "fr": "Ma petite fille est un ange.",
+   "de": "Meine kleine Tochter ist ein Engel."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "avance__n",
+  "fr": "l'avance",
+  "g": "f",
+  "de": [
+   "der Vorsprung"
+  ],
+  "note": "en avance: zu früh",
+  "ex": {
+   "fr": "Le train est en avance aujourd'hui.",
+   "de": "Der Zug ist heute zu früh."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "emporter__v",
+  "fr": "emporter",
+  "de": [
+   "mitnehmen"
+  ],
+  "ex": {
+   "fr": "Je vais emporter mon sac au bureau.",
+   "de": "Ich nehme meine Tasche mit ins Büro."
+  },
+  "theme": "Alltag & Tätigkeiten",
+  "note": "Sachen, Dinge"
+ },
+ {
+  "id": "cesser__v",
+  "fr": "cesser",
+  "de": [
+   "aufhören"
+  ],
+  "ex": {
+   "fr": "Il a cessé de pleuvoir.",
+   "de": "Es hat aufgehört zu regnen."
+  },
+  "theme": "Alltag & Tätigkeiten",
+  "note": "gehoben"
+ },
+ {
+  "id": "tort__n",
+  "fr": "le tort",
+  "g": "m",
+  "de": [
+   "das Unrecht"
+  ],
+  "note": "avoir tort: unrecht haben",
+  "ex": {
+   "fr": "Tu as tort, Marie.",
+   "de": "Du hast unrecht, Marie."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "là-haut__adv",
+  "fr": "là-haut",
+  "de": [
+   "dort oben"
+  ],
+  "ex": {
+   "fr": "Regarde, là-haut, il y a un oiseau.",
+   "de": "Schau, dort oben ist ein Vogel."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "machine__n",
+  "fr": "la machine",
+  "g": "f",
+  "de": [
+   "die Maschine"
+  ],
+  "ex": {
+   "fr": "Cette machine ne marche plus.",
+   "de": "Diese Maschine funktioniert nicht mehr."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "signifier__v",
+  "fr": "signifier",
+  "de": [
+   "bedeuten"
+  ],
+  "ex": {
+   "fr": "Que signifie ce mot ?",
+   "de": "Was bedeutet dieses Wort?"
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "réparer__v",
+  "fr": "réparer",
+  "de": [
+   "reparieren"
+  ],
+  "ex": {
+   "fr": "Mon père va réparer la voiture.",
+   "de": "Mein Vater wird das Auto reparieren."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "bête__n",
+  "fr": "la bête",
+  "g": "f",
+  "de": [
+   "das Tier"
+  ],
+  "ex": {
+   "fr": "Cette bête est dangereuse.",
+   "de": "Dieses Tier ist gefährlich."
+  },
+  "theme": "Natur & Tiere",
+  "note": "auch: Biest, Untier"
+ },
+ {
+  "id": "présent__n",
+  "fr": "le présent",
+  "g": "m",
+  "de": [
+   "die Gegenwart",
+   "das Präsens"
+  ],
+  "ex": {
+   "fr": "Il vit dans le présent.",
+   "de": "Er lebt in der Gegenwart."
+  },
+  "theme": "Wetter & Zeit"
+ },
+ {
+  "id": "maladie__n",
+  "fr": "la maladie",
+  "g": "f",
+  "de": [
+   "die Krankheit"
+  ],
+  "ex": {
+   "fr": "Ma mère a une grave maladie.",
+   "de": "Meine Mutter hat eine schwere Krankheit."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "travers__n",
+  "fr": "le travers",
+  "g": "m",
+  "de": [
+   "die Schwäche"
+  ],
+  "ex": {
+   "fr": "Il a un travers : il arrive toujours en retard.",
+   "de": "Er hat eine Schwäche: Er kommt immer zu spät."
+  },
+  "theme": "Gefühle & Charakter",
+  "skip": "kommt fast nur in Wendungen (à travers, de travers) vor"
+ },
+ {
+  "id": "dommage__n",
+  "fr": "le dommage",
+  "g": "m",
+  "de": [
+   "der Schaden"
+  ],
+  "note": "c'est dommage: schade",
+  "ex": {
+   "fr": "C'est dommage, tu pars déjà.",
+   "de": "Schade, du gehst schon."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "cigarette__n",
+  "fr": "la cigarette",
+  "g": "f",
+  "de": [
+   "die Zigarette"
+  ],
+  "ex": {
+   "fr": "Il fume une cigarette devant la porte.",
+   "de": "Er raucht vor der Tür eine Zigarette."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "traîner__v",
+  "fr": "traîner",
+  "de": [
+   "herumtrödeln",
+   "schleppen"
+  ],
+  "ex": {
+   "fr": "Ne traîne pas, nous allons être en retard.",
+   "de": "Trödle nicht, sonst kommen wir zu spät."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "époux__n",
+  "fr": "l'époux",
+  "g": "m",
+  "fem": "l'épouse",
+  "de": [
+   "der Ehemann",
+   "der Gatte"
+  ],
+  "ex": {
+   "fr": "Madame Dupont et son époux habitent ici.",
+   "de": "Frau Dupont und ihr Ehemann wohnen hier."
+  },
+  "theme": "Menschen & Familie",
+  "note": "gehoben, amtlich"
+ },
+ {
+  "id": "tas__n",
+  "fr": "le tas",
+  "g": "m",
+  "de": [
+   "der Haufen"
+  ],
+  "ex": {
+   "fr": "Il y a un tas de livres sur la table.",
+   "de": "Auf dem Tisch liegt ein Haufen Bücher."
+  },
+  "theme": "Zahlen & Mengen"
+ },
+ {
+  "id": "enfuir__v",
+  "fr": "s'enfuir",
+  "de": [
+   "weglaufen",
+   "fliehen",
+   "davonlaufen"
+  ],
+  "ex": {
+   "fr": "Quand il me voit, il s'enfuit.",
+   "de": "Wenn er mich sieht, läuft er weg."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "fil__n",
+  "fr": "le fil",
+  "g": "m",
+  "de": [
+   "der Faden",
+   "das Kabel"
+  ],
+  "ex": {
+   "fr": "J'ai besoin d'un fil bleu.",
+   "de": "Ich brauche einen blauen Faden."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "poursuivre__v",
+  "fr": "poursuivre",
+  "de": [
+   "verfolgen",
+   "weiterführen"
+  ],
+  "ex": {
+   "fr": "La police poursuit le voleur.",
+   "de": "Die Polizei verfolgt den Dieb."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "forcer__v",
+  "fr": "forcer",
+  "de": [
+   "zwingen"
+  ],
+  "ex": {
+   "fr": "Personne ne peut te forcer à partir.",
+   "de": "Niemand kann dich zwingen zu gehen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "espoir__n",
+  "fr": "l'espoir",
+  "g": "m",
+  "de": [
+   "die Hoffnung"
+  ],
+  "ex": {
+   "fr": "J'ai de l'espoir pour demain.",
+   "de": "Ich habe Hoffnung für morgen."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "grandir__v",
+  "fr": "grandir",
+  "de": [
+   "wachsen",
+   "aufwachsen"
+  ],
+  "ex": {
+   "fr": "Mon fils grandit très vite.",
+   "de": "Mein Sohn wird sehr schnell groß."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "baisser__v",
+  "fr": "baisser",
+  "de": [
+   "senken",
+   "herunterlassen"
+  ],
+  "ex": {
+   "fr": "Peux-tu baisser la musique, s'il te plaît ?",
+   "de": "Kannst du bitte die Musik leiser machen?"
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "enterrer__v",
+  "fr": "enterrer",
+  "de": [
+   "begraben"
+  ],
+  "ex": {
+   "fr": "Ils vont enterrer leur chien dans le jardin.",
+   "de": "Sie werden ihren Hund im Garten begraben."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "causer__v",
+  "fr": "causer",
+  "de": [
+   "verursachen",
+   "plaudern"
+  ],
+  "ex": {
+   "fr": "La pluie a causé un accident.",
+   "de": "Der Regen hat einen Unfall verursacht."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "survivre__v",
+  "fr": "survivre",
+  "de": [
+   "überleben"
+  ],
+  "ex": {
+   "fr": "Il a survécu à l'accident.",
+   "de": "Er hat den Unfall überlebt."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "match__n",
+  "fr": "le match",
+  "g": "m",
+  "de": [
+   "das Spiel",
+   "das Match"
+  ],
+  "ex": {
+   "fr": "Nous regardons le match ce soir.",
+   "de": "Wir sehen uns heute Abend das Spiel an."
+  },
+  "theme": "Freizeit & Sport",
+  "note": "Sport, Wettkampf"
+ },
+ {
+  "id": "secret__adj",
+  "fr": "secret",
+  "fem": "secrète",
+  "de": [
+   "geheim"
+  ],
+  "ex": {
+   "fr": "C'est un lieu secret.",
+   "de": "Das ist ein geheimer Ort."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "monstre__n",
+  "fr": "le monstre",
+  "g": "m",
+  "de": [
+   "das Monster",
+   "das Ungeheuer"
+  ],
+  "ex": {
+   "fr": "Mon fils a peur du monstre.",
+   "de": "Mein Sohn hat Angst vor dem Monster."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "contraire__n",
+  "fr": "le contraire",
+  "g": "m",
+  "de": [
+   "das Gegenteil"
+  ],
+  "ex": {
+   "fr": "Mon fils fait toujours le contraire.",
+   "de": "Mein Sohn macht immer das Gegenteil."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "atteindre__v",
+  "fr": "atteindre",
+  "de": [
+   "erreichen"
+  ],
+  "ex": {
+   "fr": "Nous allons atteindre la ville ce soir.",
+   "de": "Wir werden die Stadt heute Abend erreichen."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "débarrasser__v",
+  "fr": "se débarrasser",
+  "de": [
+   "loswerden",
+   "entsorgen"
+  ],
+  "note": "se débarrasser de qc: etw. loswerden",
+  "ex": {
+   "fr": "Je veux me débarrasser de ces vieux livres.",
+   "de": "Ich will diese alten Bücher loswerden."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "cerveau__n",
+  "fr": "le cerveau",
+  "g": "m",
+  "de": [
+   "das Gehirn"
+  ],
+  "ex": {
+   "fr": "Le cerveau est important pour tout le corps.",
+   "de": "Das Gehirn ist für den ganzen Körper wichtig."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "excuse__n",
+  "fr": "l'excuse",
+  "g": "f",
+  "de": [
+   "die Entschuldigung",
+   "die Ausrede"
+  ],
+  "ex": {
+   "fr": "Je te fais mes excuses.",
+   "de": "Ich entschuldige mich bei dir."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "regard__n",
+  "fr": "le regard",
+  "g": "m",
+  "de": [
+   "der Blick"
+  ],
+  "ex": {
+   "fr": "Elle a un regard très doux.",
+   "de": "Sie hat einen sehr sanften Blick."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "plaindre__v",
+  "fr": "se plaindre",
+  "de": [
+   "sich beklagen",
+   "sich beschweren"
+  ],
+  "ex": {
+   "fr": "Il se plaint toujours du travail.",
+   "de": "Er beklagt sich immer über die Arbeit."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "contrôler__v",
+  "fr": "contrôler",
+  "de": [
+   "kontrollieren"
+  ],
+  "ex": {
+   "fr": "La police contrôle les voitures.",
+   "de": "Die Polizei kontrolliert die Autos."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "planète__n",
+  "fr": "la planète",
+  "g": "f",
+  "de": [
+   "der Planet"
+  ],
+  "ex": {
+   "fr": "La Terre est une planète.",
+   "de": "Die Erde ist ein Planet."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "taper__v",
+  "fr": "taper",
+  "de": [
+   "tippen",
+   "schlagen",
+   "klopfen"
+  ],
+  "ex": {
+   "fr": "Elle tape un message sur son téléphone.",
+   "de": "Sie tippt eine Nachricht auf ihrem Handy."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "mensonge__n",
+  "fr": "le mensonge",
+  "g": "m",
+  "de": [
+   "die Lüge"
+  ],
+  "ex": {
+   "fr": "Je déteste les mensonges.",
+   "de": "Ich hasse Lügen."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "mémoire__n",
+  "fr": "la mémoire",
+  "g": "f",
+  "de": [
+   "das Gedächtnis",
+   "die Erinnerung"
+  ],
+  "ex": {
+   "fr": "Mon grand-père a une très bonne mémoire.",
+   "de": "Mein Großvater hat ein sehr gutes Gedächtnis."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "trace__n",
+  "fr": "la trace",
+  "g": "f",
+  "de": [
+   "die Spur"
+  ],
+  "ex": {
+   "fr": "On voit des traces dans la neige.",
+   "de": "Man sieht Spuren im Schnee."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "attaque__n",
+  "fr": "l'attaque",
+  "g": "f",
+  "de": [
+   "der Angriff"
+  ],
+  "ex": {
+   "fr": "L'attaque a commencé à midi.",
+   "de": "Der Angriff hat um zwölf Uhr begonnen."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "résultat__n",
+  "fr": "le résultat",
+  "g": "m",
+  "de": [
+   "das Ergebnis"
+  ],
+  "ex": {
+   "fr": "Le résultat de l'examen est bon.",
+   "de": "Das Ergebnis der Prüfung ist gut."
+  },
+  "theme": "Schule & Lernen"
+ },
+ {
+  "id": "renvoyer__v",
+  "fr": "renvoyer",
+  "de": [
+   "zurückschicken",
+   "entlassen"
+  ],
+  "ex": {
+   "fr": "Je renvoie la lettre à Marie.",
+   "de": "Ich schicke den Brief an Marie zurück."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "puisque__conj",
+  "fr": "puisque",
+  "de": [
+   "da ja",
+   "da",
+   "weil"
+  ],
+  "ex": {
+   "fr": "Puisque tu es là, aide-moi.",
+   "de": "Da du ja da bist, hilf mir."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "refaire__v",
+  "fr": "refaire",
+  "de": [
+   "noch einmal machen",
+   "neu machen"
+  ],
+  "ex": {
+   "fr": "Je dois refaire mon travail.",
+   "de": "Ich muss meine Arbeit noch einmal machen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "couteau__n",
+  "fr": "le couteau",
+  "g": "m",
+  "de": [
+   "das Messer"
+  ],
+  "ex": {
+   "fr": "Passe-moi le couteau, s'il te plaît.",
+   "de": "Gib mir bitte das Messer."
+  },
+  "theme": "Wohnen & Haushalt"
+ },
+ {
+  "id": "pensée__n",
+  "fr": "la pensée",
+  "g": "f",
+  "de": [
+   "der Gedanke"
+  ],
+  "ex": {
+   "fr": "Elle a de belles pensées.",
+   "de": "Sie hat schöne Gedanken."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "gêner__v",
+  "fr": "gêner",
+  "de": [
+   "stören"
+  ],
+  "ex": {
+   "fr": "Le bruit me gêne.",
+   "de": "Der Lärm stört mich."
+  },
+  "theme": "Gefühle & Charakter",
+  "note": "auch: behindern, peinlich sein"
+ },
+ {
+  "id": "importance__n",
+  "fr": "l'importance",
+  "g": "f",
+  "de": [
+   "die Bedeutung",
+   "die Wichtigkeit"
+  ],
+  "ex": {
+   "fr": "Cette réunion a beaucoup d'importance.",
+   "de": "Dieses Treffen ist sehr wichtig."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "rapporter__v",
+  "fr": "rapporter",
+  "de": [
+   "zurückbringen",
+   "mitbringen"
+  ],
+  "ex": {
+   "fr": "Je dois rapporter ce livre à la bibliothèque.",
+   "de": "Ich muss dieses Buch in die Bibliothek zurückbringen."
+  },
+  "theme": "Alltag & Tätigkeiten",
+  "note": "Sachen, Dinge"
+ },
+ {
+  "id": "malheur__n",
+  "fr": "le malheur",
+  "g": "m",
+  "de": [
+   "das Unglück"
+  ],
+  "ex": {
+   "fr": "Un grand malheur est arrivé hier.",
+   "de": "Gestern ist ein großes Unglück passiert."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "miracle__n",
+  "fr": "le miracle",
+  "g": "m",
+  "de": [
+   "das Wunder"
+  ],
+  "ex": {
+   "fr": "C'est un vrai miracle !",
+   "de": "Das ist ein wahres Wunder!"
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "sacré__adj",
+  "fr": "sacré",
+  "fem": "sacrée",
+  "de": [
+   "heilig",
+   "verdammt"
+  ],
+  "ex": {
+   "fr": "Cette église est un lieu sacré.",
+   "de": "Diese Kirche ist ein heiliger Ort."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "acte__n",
+  "fr": "l'acte",
+  "g": "m",
+  "de": [
+   "die Tat",
+   "die Handlung"
+  ],
+  "ex": {
+   "fr": "C'est un acte courageux.",
+   "de": "Das ist eine mutige Tat."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "bête__adj",
+  "fr": "bête",
+  "de": [
+   "dumm",
+   "blöd"
+  ],
+  "ex": {
+   "fr": "Ce n'est pas bête, ton idée.",
+   "de": "Deine Idee ist gar nicht dumm."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "livrer__v",
+  "fr": "livrer",
+  "de": [
+   "liefern"
+  ],
+  "ex": {
+   "fr": "On va livrer la table demain matin.",
+   "de": "Man liefert den Tisch morgen früh."
+  },
+  "theme": "Einkaufen & Geld"
+ },
+ {
+  "id": "caméra__n",
+  "fr": "la caméra",
+  "g": "f",
+  "de": [
+   "die Kamera"
+  ],
+  "ex": {
+   "fr": "Il y a une caméra devant la porte.",
+   "de": "Vor der Tür hängt eine Kamera."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "juger__v",
+  "fr": "juger",
+  "de": [
+   "urteilen",
+   "beurteilen"
+  ],
+  "ex": {
+   "fr": "Il ne faut pas juger les gens.",
+   "de": "Man soll Menschen nicht beurteilen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "membre__n",
+  "fr": "le membre",
+  "g": "m",
+  "de": [
+   "das Mitglied"
+  ],
+  "ex": {
+   "fr": "Il est membre du club.",
+   "de": "Er ist Mitglied im Club."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "voie__n",
+  "fr": "la voie",
+  "g": "f",
+  "de": [
+   "das Gleis",
+   "der Weg",
+   "die Fahrspur"
+  ],
+  "ex": {
+   "fr": "Le train arrive sur la voie trois.",
+   "de": "Der Zug fährt auf Gleis drei ein."
+  },
+  "theme": "Stadt & Verkehr"
+ },
+ {
+  "id": "haïr__v",
+  "fr": "haïr",
+  "de": [
+   "hassen"
+  ],
+  "ex": {
+   "fr": "Je hais le froid.",
+   "de": "Ich hasse die Kälte."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "test__n",
+  "fr": "le test",
+  "g": "m",
+  "de": [
+   "der Test"
+  ],
+  "ex": {
+   "fr": "Nous avons un test lundi.",
+   "de": "Wir haben am Montag einen Test."
+  },
+  "theme": "Schule & Lernen"
+ },
+ {
+  "id": "assassin__n",
+  "fr": "l'assassin",
+  "g": "m",
+  "de": [
+   "der Mörder"
+  ],
+  "ex": {
+   "fr": "La police cherche l'assassin.",
+   "de": "Die Polizei sucht den Mörder."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "officier__n",
+  "fr": "l'officier",
+  "g": "m",
+  "de": [
+   "der Offizier"
+  ],
+  "ex": {
+   "fr": "L'officier parle aux hommes.",
+   "de": "Der Offizier spricht zu den Männern."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "briser__v",
+  "fr": "briser",
+  "de": [
+   "zerbrechen",
+   "brechen"
+  ],
+  "ex": {
+   "fr": "Le garçon a brisé la fenêtre.",
+   "de": "Der Junge hat das Fenster zerbrochen."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "chasser__v",
+  "fr": "chasser",
+  "de": [
+   "jagen",
+   "vertreiben"
+  ],
+  "ex": {
+   "fr": "Mon oncle aime chasser dans la forêt.",
+   "de": "Mein Onkel jagt gern im Wald."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "attirer__v",
+  "fr": "attirer",
+  "de": [
+   "anziehen",
+   "anlocken"
+  ],
+  "ex": {
+   "fr": "Cette lumière attire les oiseaux.",
+   "de": "Dieses Licht lockt die Vögel an."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "respect__n",
+  "fr": "le respect",
+  "g": "m",
+  "de": [
+   "der Respekt"
+  ],
+  "ex": {
+   "fr": "Il faut avoir du respect pour les autres.",
+   "de": "Man muss Respekt vor anderen haben."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "écraser__v",
+  "fr": "écraser",
+  "de": [
+   "zerquetschen",
+   "überfahren"
+  ],
+  "ex": {
+   "fr": "Attention, tu vas écraser la fleur !",
+   "de": "Vorsicht, du zertrittst die Blume!"
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "mien__pro",
+  "fr": "le mien",
+  "g": "m",
+  "fem": "la mienne",
+  "de": [
+   "meiner",
+   "meins"
+  ],
+  "ex": {
+   "fr": "Ce sac n'est pas le mien.",
+   "de": "Diese Tasche ist nicht meine."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "honnête__adj",
+  "fr": "honnête",
+  "de": [
+   "ehrlich"
+  ],
+  "ex": {
+   "fr": "C'est un homme honnête.",
+   "de": "Das ist ein ehrlicher Mann."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "mêler__v",
+  "fr": "se mêler",
+  "de": [
+   "sich einmischen",
+   "sich mischen"
+  ],
+  "note": "se mêler de qc: sich einmischen",
+  "ex": {
+   "fr": "Ne te mêle pas de mes affaires.",
+   "de": "Misch dich nicht in meine Angelegenheiten ein."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "énerver__v",
+  "fr": "énerver",
+  "de": [
+   "nerven",
+   "aufregen"
+  ],
+  "ex": {
+   "fr": "Ce bruit m'énerve.",
+   "de": "Dieser Lärm nervt mich."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "exploser__v",
+  "fr": "exploser",
+  "de": [
+   "explodieren"
+  ],
+  "ex": {
+   "fr": "La bouteille va exploser.",
+   "de": "Die Flasche wird gleich explodieren."
+  },
+  "theme": "Technik & Dinge"
+ },
+ {
+  "id": "supplier__v",
+  "fr": "supplier",
+  "de": [
+   "anflehen",
+   "inständig bitten"
+  ],
+  "ex": {
+   "fr": "Je t'en supplie, aide-moi !",
+   "de": "Ich flehe dich an, hilf mir!"
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "méchant__adj",
+  "fr": "méchant",
+  "fem": "méchante",
+  "de": [
+   "böse",
+   "gemein"
+  ],
+  "ex": {
+   "fr": "Ce chien n'est pas méchant.",
+   "de": "Dieser Hund ist nicht böse."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "contrat__n",
+  "fr": "le contrat",
+  "g": "m",
+  "de": [
+   "der Vertrag"
+  ],
+  "ex": {
+   "fr": "Il signe le contrat demain.",
+   "de": "Er unterschreibt morgen den Vertrag."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "destin__n",
+  "fr": "le destin",
+  "g": "m",
+  "de": [
+   "das Schicksal"
+  ],
+  "ex": {
+   "fr": "On ne choisit pas son destin.",
+   "de": "Sein Schicksal sucht man sich nicht aus."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "urgence__n",
+  "fr": "l'urgence",
+  "g": "f",
+  "de": [
+   "der Notfall",
+   "die Dringlichkeit"
+  ],
+  "ex": {
+   "fr": "Appelle l'hôpital, c'est une urgence !",
+   "de": "Ruf das Krankenhaus an, das ist ein Notfall!"
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "accuser__v",
+  "fr": "accuser",
+  "de": [
+   "beschuldigen",
+   "anklagen"
+  ],
+  "ex": {
+   "fr": "Ils accusent cet homme du vol.",
+   "de": "Sie beschuldigen diesen Mann des Diebstahls."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "nourrir__v",
+  "fr": "nourrir",
+  "de": [
+   "ernähren",
+   "füttern"
+  ],
+  "ex": {
+   "fr": "Elle nourrit son chat le matin.",
+   "de": "Sie füttert ihre Katze am Morgen."
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "folie__n",
+  "fr": "la folie",
+  "g": "f",
+  "de": [
+   "der Wahnsinn",
+   "die Verrücktheit"
+  ],
+  "ex": {
+   "fr": "Partir sans argent, c'est de la folie.",
+   "de": "Ohne Geld zu verreisen ist Wahnsinn."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "accorder__v",
+  "fr": "accorder",
+  "de": [
+   "gewähren",
+   "zugestehen"
+  ],
+  "ex": {
+   "fr": "Le patron lui accorde une semaine de vacances.",
+   "de": "Der Chef gewährt ihm eine Woche Urlaub."
+  },
+  "theme": "Arbeit & Beruf"
+ },
+ {
+  "id": "baiser__n",
+  "fr": "le baiser",
+  "g": "m",
+  "de": [
+   "der Kuss"
+  ],
+  "ex": {
+   "fr": "Elle donne un baiser à son bébé.",
+   "de": "Sie gibt ihrem Baby einen Kuss."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "arrière__n",
+  "fr": "l'arrière",
+  "g": "m",
+  "de": [
+   "die Rückseite",
+   "der hintere Teil"
+  ],
+  "ex": {
+   "fr": "Le jardin est à l'arrière de la maison.",
+   "de": "Der Garten liegt hinter dem Haus."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "reculer__v",
+  "fr": "reculer",
+  "de": [
+   "zurückweichen",
+   "rückwärtsfahren"
+  ],
+  "ex": {
+   "fr": "Recule un peu, je ne vois pas.",
+   "de": "Geh ein Stück zurück, ich sehe nichts."
+  },
+  "theme": "Bewegung & Orte"
+ },
+ {
+  "id": "sexe__n",
+  "fr": "le sexe",
+  "g": "m",
+  "de": [
+   "das Geschlecht"
+  ],
+  "ex": {
+   "fr": "Quel est le sexe du bébé ?",
+   "de": "Welches Geschlecht hat das Baby?"
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "élever__v",
+  "fr": "élever",
+  "de": [
+   "erziehen",
+   "aufziehen"
+  ],
+  "ex": {
+   "fr": "Elle élève seule ses trois enfants.",
+   "de": "Sie zieht ihre drei Kinder allein groß."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "prêtre__n",
+  "fr": "le prêtre",
+  "g": "m",
+  "de": [
+   "der Priester"
+  ],
+  "ex": {
+   "fr": "Le prêtre parle dans l'église.",
+   "de": "Der Priester spricht in der Kirche."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "accrocher__v",
+  "fr": "accrocher",
+  "de": [
+   "aufhängen"
+  ],
+  "ex": {
+   "fr": "Je vais accrocher ce tableau au mur.",
+   "de": "Ich werde dieses Bild an der Wand aufhängen."
+  },
+  "theme": "Wohnen & Haushalt"
+ },
+ {
+  "id": "fiancé__n",
+  "fr": "le fiancé",
+  "g": "m",
+  "fem": "la fiancée",
+  "de": [
+   "der Verlobte"
+  ],
+  "ex": {
+   "fr": "Son fiancé travaille à Paris.",
+   "de": "Ihr Verlobter arbeitet in Paris."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "costume__n",
+  "fr": "le costume",
+  "g": "m",
+  "de": [
+   "der Anzug",
+   "das Kostüm"
+  ],
+  "ex": {
+   "fr": "Il porte un costume noir.",
+   "de": "Er trägt einen schwarzen Anzug."
+  },
+  "theme": "Kleidung & Aussehen"
+ },
+ {
+  "id": "intention__n",
+  "fr": "l'intention",
+  "g": "f",
+  "de": [
+   "die Absicht"
+  ],
+  "ex": {
+   "fr": "Je n'ai pas l'intention de partir.",
+   "de": "Ich habe nicht die Absicht zu gehen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "serrer__v",
+  "fr": "serrer",
+  "de": [
+   "fest drücken",
+   "festziehen"
+  ],
+  "ex": {
+   "fr": "Elle serre son fils dans ses bras.",
+   "de": "Sie drückt ihren Sohn fest an sich."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "valise__n",
+  "fr": "la valise",
+  "g": "f",
+  "de": [
+   "der Koffer"
+  ],
+  "ex": {
+   "fr": "Ma valise est trop lourde.",
+   "de": "Mein Koffer ist zu schwer."
+  },
+  "theme": "Reisen & Urlaub"
+ },
+ {
+  "id": "défense__n",
+  "fr": "la défense",
+  "g": "f",
+  "de": [
+   "die Verteidigung",
+   "das Verbot"
+  ],
+  "ex": {
+   "fr": "Notre équipe a une bonne défense.",
+   "de": "Unsere Mannschaft hat eine gute Verteidigung."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "arrêt__n",
+  "fr": "l'arrêt",
+  "g": "m",
+  "de": [
+   "die Haltestelle",
+   "der Halt"
+  ],
+  "ex": {
+   "fr": "L'arrêt de bus est devant l'école.",
+   "de": "Die Bushaltestelle ist vor der Schule."
+  },
+  "theme": "Stadt & Verkehr"
+ },
+ {
+  "id": "coupable__adj",
+  "fr": "coupable",
+  "de": [
+   "schuldig"
+  ],
+  "ex": {
+   "fr": "Il se sent coupable.",
+   "de": "Er fühlt sich schuldig."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "piquer__v",
+  "fr": "piquer",
+  "de": [
+   "stechen"
+  ],
+  "ex": {
+   "fr": "Attention, ça pique un peu.",
+   "de": "Achtung, das sticht ein bisschen."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "admettre__v",
+  "fr": "admettre",
+  "de": [
+   "zugeben",
+   "zulassen"
+  ],
+  "ex": {
+   "fr": "Il faut admettre qu'il a raison.",
+   "de": "Man muss zugeben, dass er recht hat."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "trésor__n",
+  "fr": "le trésor",
+  "g": "m",
+  "de": [
+   "der Schatz"
+  ],
+  "ex": {
+   "fr": "Les enfants cherchent un trésor.",
+   "de": "Die Kinder suchen einen Schatz."
+  },
+  "theme": "Freizeit & Sport"
+ },
+ {
+  "id": "tombe__n",
+  "fr": "la tombe",
+  "g": "f",
+  "de": [
+   "das Grab"
+  ],
+  "ex": {
+   "fr": "Elle porte des fleurs sur sa tombe.",
+   "de": "Sie bringt Blumen zu seinem Grab."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "poche__n",
+  "fr": "la poche",
+  "g": "f",
+  "de": [
+   "die Tasche"
+  ],
+  "ex": {
+   "fr": "J'ai mes clés dans ma poche.",
+   "de": "Ich habe meine Schlüssel in der Tasche."
+  },
+  "theme": "Kleidung & Aussehen"
+ },
+ {
+  "id": "menacer__v",
+  "fr": "menacer",
+  "de": [
+   "bedrohen",
+   "drohen"
+  ],
+  "ex": {
+   "fr": "Il menace de partir.",
+   "de": "Er droht damit zu gehen."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "gâcher__v",
+  "fr": "gâcher",
+  "de": [
+   "verderben",
+   "verschwenden"
+  ],
+  "ex": {
+   "fr": "La pluie a gâché notre journée.",
+   "de": "Der Regen hat uns den Tag verdorben."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "fusil__n",
+  "fr": "le fusil",
+  "g": "m",
+  "de": [
+   "das Gewehr"
+  ],
+  "ex": {
+   "fr": "Le soldat a un fusil.",
+   "de": "Der Soldat hat ein Gewehr."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "fantôme__n",
+  "fr": "le fantôme",
+  "g": "m",
+  "de": [
+   "das Gespenst",
+   "der Geist"
+  ],
+  "ex": {
+   "fr": "Les enfants ont peur des fantômes.",
+   "de": "Die Kinder haben Angst vor Gespenstern."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "mine__n",
+  "fr": "la mine",
+  "g": "f",
+  "de": [
+   "die Miene",
+   "das Aussehen"
+  ],
+  "note": "bonne mine: gesundes Aussehen",
+  "ex": {
+   "fr": "Tu as bonne mine aujourd'hui.",
+   "de": "Du siehst heute gut aus."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "hasard__n",
+  "fr": "le hasard",
+  "g": "m",
+  "de": [
+   "der Zufall"
+  ],
+  "ex": {
+   "fr": "Je l'ai rencontré par hasard.",
+   "de": "Ich habe ihn zufällig getroffen."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "soigner__v",
+  "fr": "soigner",
+  "de": [
+   "pflegen",
+   "behandeln"
+  ],
+  "ex": {
+   "fr": "Le médecin soigne les malades.",
+   "de": "Der Arzt behandelt die Kranken."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "chasse__n",
+  "fr": "la chasse",
+  "g": "f",
+  "de": [
+   "die Jagd"
+  ],
+  "ex": {
+   "fr": "Mon oncle part à la chasse.",
+   "de": "Mein Onkel geht auf die Jagd."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "vache__n",
+  "fr": "la vache",
+  "g": "f",
+  "de": [
+   "die Kuh"
+  ],
+  "ex": {
+   "fr": "La vache mange de l'herbe.",
+   "de": "Die Kuh frisst Gras."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "passe__n",
+  "fr": "la passe",
+  "g": "f",
+  "de": [
+   "der Pass",
+   "die Passage"
+  ],
+  "note": "im Sport: der Pass",
+  "ex": {
+   "fr": "Il fait une belle passe à Paul.",
+   "de": "Er spielt Paul einen schönen Pass zu."
+  },
+  "theme": "Freizeit & Sport"
+ },
+ {
+  "id": "couler__v",
+  "fr": "couler",
+  "de": [
+   "fließen",
+   "sinken"
+  ],
+  "ex": {
+   "fr": "La rivière coule près de la maison.",
+   "de": "Der Fluss fließt nahe am Haus."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "sol__n",
+  "fr": "le sol",
+  "g": "m",
+  "de": [
+   "der Boden"
+  ],
+  "ex": {
+   "fr": "Il y a de l'eau sur le sol.",
+   "de": "Auf dem Boden ist Wasser."
+  },
+  "theme": "Wohnen & Haushalt"
+ },
+ {
+  "id": "volonté__n",
+  "fr": "la volonté",
+  "g": "f",
+  "de": [
+   "der Wille"
+  ],
+  "ex": {
+   "fr": "Elle a beaucoup de volonté.",
+   "de": "Sie hat viel Willenskraft."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "public__n",
+  "fr": "le public",
+  "g": "m",
+  "de": [
+   "das Publikum"
+  ],
+  "ex": {
+   "fr": "Le public aime ce chanteur.",
+   "de": "Das Publikum mag diesen Sänger."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "ventre__n",
+  "fr": "le ventre",
+  "g": "m",
+  "de": [
+   "der Bauch"
+  ],
+  "ex": {
+   "fr": "J'ai mal au ventre.",
+   "de": "Ich habe Bauchschmerzen."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "débrouiller__v",
+  "fr": "se débrouiller",
+  "de": [
+   "zurechtkommen",
+   "sich zu helfen wissen"
+  ],
+  "ex": {
+   "fr": "Ne t'inquiète pas, je me débrouille.",
+   "de": "Keine Sorge, ich komme zurecht."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "fâcher__v",
+  "fr": "se fâcher",
+  "de": [
+   "sich ärgern",
+   "sich streiten"
+  ],
+  "ex": {
+   "fr": "Il se fâche quand je suis en retard.",
+   "de": "Er wird wütend, wenn ich zu spät komme."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "malgré__prep",
+  "fr": "malgré",
+  "de": [
+   "trotz"
+  ],
+  "ex": {
+   "fr": "Il sort malgré la pluie.",
+   "de": "Er geht trotz des Regens hinaus."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "source__n",
+  "fr": "la source",
+  "g": "f",
+  "de": [
+   "die Quelle"
+  ],
+  "ex": {
+   "fr": "Il y a une source près de la ferme.",
+   "de": "In der Nähe des Bauernhofs gibt es eine Quelle."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "joindre__v",
+  "fr": "joindre",
+  "de": [
+   "verbinden",
+   "erreichen"
+  ],
+  "ex": {
+   "fr": "Je n'arrive pas à te joindre.",
+   "de": "Ich erreiche dich nicht."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "sexuel__adj",
+  "fr": "sexuel",
+  "fem": "sexuelle",
+  "de": [
+   "sexuell"
+  ],
+  "ex": {
+   "fr": "Le médecin parle de la vie sexuelle.",
+   "de": "Der Arzt spricht über das Sexualleben."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "nommer__v",
+  "fr": "nommer",
+  "de": [
+   "nennen",
+   "ernennen"
+  ],
+  "ex": {
+   "fr": "Ils vont nommer leur chien Max.",
+   "de": "Sie werden ihren Hund Max nennen."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "conscience__n",
+  "fr": "la conscience",
+  "g": "f",
+  "de": [
+   "das Gewissen",
+   "das Bewusstsein"
+  ],
+  "ex": {
+   "fr": "Il a mauvaise conscience.",
+   "de": "Er hat ein schlechtes Gewissen."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "parfaitement__adv",
+  "fr": "parfaitement",
+  "de": [
+   "perfekt",
+   "genau"
+  ],
+  "ex": {
+   "fr": "Je comprends parfaitement ton idée.",
+   "de": "Ich verstehe deine Idee vollkommen."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "unique__adj",
+  "fr": "unique",
+  "de": [
+   "einzig",
+   "einzigartig"
+  ],
+  "ex": {
+   "fr": "C'est ma seule et unique chance.",
+   "de": "Das ist meine einzige Chance."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "désir__n",
+  "fr": "le désir",
+  "g": "m",
+  "de": [
+   "der Wunsch",
+   "das Verlangen"
+  ],
+  "ex": {
+   "fr": "Mon désir est de voyager.",
+   "de": "Mein Wunsch ist es zu reisen."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "obéir__v",
+  "fr": "obéir",
+  "de": [
+   "gehorchen"
+  ],
+  "ex": {
+   "fr": "Le chien obéit à son maître.",
+   "de": "Der Hund gehorcht seinem Herrn."
+  },
+  "theme": "Menschen & Familie"
+ },
+ {
+  "id": "mets__n",
+  "fr": "le mets",
+  "g": "m",
+  "de": [
+   "die Speise",
+   "das Gericht"
+  ],
+  "ex": {
+   "fr": "Ce mets est très bon.",
+   "de": "Dieses Gericht ist sehr gut."
+  },
+  "theme": "Essen & Trinken"
+ },
+ {
+  "id": "présence__n",
+  "fr": "la présence",
+  "g": "f",
+  "de": [
+   "die Anwesenheit"
+  ],
+  "ex": {
+   "fr": "Ta présence me fait plaisir.",
+   "de": "Deine Anwesenheit freut mich."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "sein__n",
+  "fr": "le sein",
+  "g": "m",
+  "de": [
+   "die Brust"
+  ],
+  "ex": {
+   "fr": "Elle donne le sein à son bébé.",
+   "de": "Sie stillt ihr Baby."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "mordre__v",
+  "fr": "mordre",
+  "de": [
+   "beißen"
+  ],
+  "ex": {
+   "fr": "Mon chien ne mord pas.",
+   "de": "Mein Hund beißt nicht."
+  },
+  "theme": "Natur & Tiere"
+ },
+ {
+  "id": "public__adj",
+  "fr": "public",
+  "fem": "publique",
+  "de": [
+   "öffentlich"
+  ],
+  "ex": {
+   "fr": "Le jardin est public.",
+   "de": "Der Garten ist öffentlich."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "guérir__v",
+  "fr": "guérir",
+  "de": [
+   "heilen",
+   "genesen"
+  ],
+  "ex": {
+   "fr": "Il va guérir très vite.",
+   "de": "Er wird sehr schnell gesund."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "détendre__v",
+  "fr": "se détendre",
+  "de": [
+   "sich entspannen"
+  ],
+  "ex": {
+   "fr": "Je me détends dans mon bain.",
+   "de": "Ich entspanne mich in meinem Bad."
+  },
+  "theme": "Freizeit & Sport"
+ },
+ {
+  "id": "faillir__v",
+  "fr": "faillir",
+  "de": [
+   "beinahe tun"
+  ],
+  "note": "faillir + Inf.: beinahe etwas tun",
+  "ex": {
+   "fr": "J'ai failli tomber dans la rue.",
+   "de": "Ich wäre beinahe auf der Straße gestürzt."
+  },
+  "theme": "Alltag & Tätigkeiten"
+ },
+ {
+  "id": "talent__n",
+  "fr": "le talent",
+  "g": "m",
+  "de": [
+   "das Talent"
+  ],
+  "ex": {
+   "fr": "Cette fille a du talent.",
+   "de": "Dieses Mädchen hat Talent."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "condamner__v",
+  "fr": "condamner",
+  "de": [
+   "verurteilen"
+  ],
+  "ex": {
+   "fr": "Le juge va condamner cet homme.",
+   "de": "Der Richter wird diesen Mann verurteilen."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "cou__n",
+  "fr": "le cou",
+  "g": "m",
+  "de": [
+   "der Hals"
+  ],
+  "ex": {
+   "fr": "Il porte une écharpe autour du cou.",
+   "de": "Er trägt einen Schal um den Hals."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "don__n",
+  "fr": "le don",
+  "g": "m",
+  "de": [
+   "die Gabe",
+   "die Spende"
+  ],
+  "ex": {
+   "fr": "Il a un don pour la musique.",
+   "de": "Er hat eine Gabe für Musik."
+  },
+  "theme": "Kultur & Medien"
+ },
+ {
+  "id": "militaire__adj",
+  "fr": "militaire",
+  "de": [
+   "militärisch"
+  ],
+  "ex": {
+   "fr": "Mon frère fait son service militaire.",
+   "de": "Mein Bruder macht seinen Militärdienst."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "chemise__n",
+  "fr": "la chemise",
+  "g": "f",
+  "de": [
+   "das Hemd"
+  ],
+  "ex": {
+   "fr": "Il porte une chemise blanche.",
+   "de": "Er trägt ein weißes Hemd."
+  },
+  "theme": "Kleidung & Aussehen"
+ },
+ {
+  "id": "imbécile__n",
+  "fr": "l'imbécile",
+  "g": "mf",
+  "de": [
+   "der Dummkopf",
+   "der Idiot"
+  ],
+  "ex": {
+   "fr": "Ne sois pas imbécile, écoute-moi.",
+   "de": "Sei kein Dummkopf, hör mir zu."
+  },
+  "theme": "Gefühle & Charakter"
+ },
+ {
+  "id": "commissaire__n",
+  "fr": "le commissaire",
+  "g": "mf",
+  "fem": "la commissaire",
+  "de": [
+   "der Kommissar"
+  ],
+  "ex": {
+   "fr": "Le commissaire parle au témoin.",
+   "de": "Der Kommissar spricht mit dem Zeugen."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "apparemment__adv",
+  "fr": "apparemment",
+  "de": [
+   "offenbar",
+   "anscheinend"
+  ],
+  "ex": {
+   "fr": "Il est apparemment malade.",
+   "de": "Er ist anscheinend krank."
+  },
+  "theme": "Grundwörter"
+ },
+ {
+  "id": "combattre__v",
+  "fr": "combattre",
+  "de": [
+   "bekämpfen",
+   "kämpfen"
+  ],
+  "ex": {
+   "fr": "Ils veulent combattre la maladie.",
+   "de": "Sie wollen die Krankheit bekämpfen."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "effort__n",
+  "fr": "l'effort",
+  "g": "m",
+  "de": [
+   "die Anstrengung",
+   "die Mühe"
+  ],
+  "ex": {
+   "fr": "Il fait beaucoup d'efforts à l'école.",
+   "de": "Er gibt sich in der Schule viel Mühe."
+  },
+  "theme": "Schule & Lernen"
+ },
+ {
+  "id": "dépasser__v",
+  "fr": "dépasser",
+  "de": [
+   "überholen",
+   "übersteigen"
+  ],
+  "ex": {
+   "fr": "Ne dépasse pas cette voiture.",
+   "de": "Überhol dieses Auto nicht."
+  },
+  "theme": "Stadt & Verkehr"
+ },
+ {
+  "id": "profond__adj",
+  "fr": "profond",
+  "fem": "profonde",
+  "de": [
+   "tief"
+  ],
+  "ex": {
+   "fr": "Cette rivière est très profonde.",
+   "de": "Dieser Fluss ist sehr tief."
+  },
+  "theme": "Eigenschaften"
+ },
+ {
+  "id": "repos__n",
+  "fr": "le repos",
+  "g": "m",
+  "de": [
+   "die Ruhe",
+   "die Erholung"
+  ],
+  "ex": {
+   "fr": "Après le travail, j'ai besoin de repos.",
+   "de": "Nach der Arbeit brauche ich Ruhe."
+  },
+  "theme": "Körper & Gesundheit"
+ },
+ {
+  "id": "renoncer__v",
+  "fr": "renoncer",
+  "de": [
+   "verzichten",
+   "aufgeben"
+  ],
+  "ex": {
+   "fr": "Je renonce à ce voyage.",
+   "de": "Ich verzichte auf diese Reise."
+  },
+  "theme": "Denken & Meinung"
+ },
+ {
+  "id": "confier__v",
+  "fr": "confier",
+  "de": [
+   "anvertrauen"
+  ],
+  "ex": {
+   "fr": "Elle me confie son secret.",
+   "de": "Sie vertraut mir ihr Geheimnis an."
+  },
+  "theme": "Kommunikation"
+ },
+ {
+  "id": "violence__n",
+  "fr": "la violence",
+  "g": "f",
+  "de": [
+   "die Gewalt"
+  ],
+  "ex": {
+   "fr": "Je déteste la violence.",
+   "de": "Ich hasse Gewalt."
+  },
+  "theme": "Gesellschaft & Staat"
+ },
+ {
+  "id": "ministre__n",
+  "fr": "le ministre",
+  "g": "mf",
+  "fem": "la ministre",
+  "de": [
+   "der Minister"
+  ],
+  "ex": {
+   "fr": "Le ministre parle à la télé.",
+   "de": "Der Minister spricht im Fernsehen."
+  },
+  "theme": "Gesellschaft & Staat"
+ }
+]

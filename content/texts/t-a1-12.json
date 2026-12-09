@@ -1,0 +1,61 @@
+{
+  "id": "t-a1-12",
+  "level": "A1",
+  "kind": "story",
+  "title": "Le gros chat noir",
+  "titleDe": "Der dicke schwarze Kater",
+  "rankLimit": 700,
+  "lines": [
+    { "fr": "Tous les soirs, à sept heures, un gros chat noir arrive devant la porte d'Hélène.", "de": "Jeden Abend um sieben Uhr kommt ein dicker schwarzer Kater an Hélènes Tür." },
+    { "fr": "Il s'assoit et il attend.", "de": "Er setzt sich hin und wartet." },
+    { "fr": "Hélène ouvre la porte et donne un peu de poisson au chat.", "de": "Hélène öffnet die Tür und gibt dem Kater ein bisschen Fisch." },
+    { "fr": "Le chat mange, puis il dort une heure sur le lit d'Hélène.", "de": "Der Kater frisst und schläft dann eine Stunde auf Hélènes Bett." },
+    { "fr": "Hélène est contente : elle habite seule, et maintenant, elle a un ami.", "de": "Hélène freut sich: Sie wohnt allein, und jetzt hat sie einen Freund." },
+    { "fr": "Un jour, elle parle du chat à son voisin, Monsieur Petit.", "de": "Eines Tages erzählt sie ihrem Nachbarn, Herrn Petit, von dem Kater." },
+    { "fr": "« Un gros chat noir ? Mais c'est mon chat ! Il s'appelle Félix. »", "de": "„Ein dicker schwarzer Kater? Das ist doch mein Kater! Er heißt Félix.“" },
+    { "fr": "« Vraiment ? Chez moi, il s'appelle Minou. »", "de": "„Wirklich? Bei mir heißt er Minou.“" },
+    { "fr": "Le lendemain, Hélène boit un café chez Monsieur Petit quand une jeune femme frappe à la porte.", "de": "Am nächsten Tag trinkt Hélène gerade einen Kaffee bei Herrn Petit, als eine junge Frau an die Tür klopft." },
+    { "fr": "« Bonjour, je cherche mon chat, un gros chat noir.", "de": "„Guten Tag, ich suche meine Katze, einen dicken schwarzen Kater." },
+    { "fr": "Il ne mange presque rien à la maison. Il est peut-être malade ! »", "de": "Er frisst zu Hause fast nichts. Vielleicht ist er krank!“" },
+    { "fr": "Hélène et Monsieur Petit se regardent et commencent à rire.", "de": "Hélène und Herr Petit sehen sich an und fangen an zu lachen." },
+    { "fr": "Le chat n'est pas malade. Il a seulement trois maisons et trois dîners.", "de": "Der Kater ist nicht krank. Er hat nur drei Zuhause und drei Abendessen." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Um einen Streit zwischen zwei Nachbarn",
+        "Um eine Frau, die eine Katze kaufen möchte",
+        "Um einen Kater, der in drei Wohnungen gefüttert wird"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht der Kater bei Hélène?",
+      "options": [
+        "Er frisst Fisch und schläft auf ihrem Bett.",
+        "Er spielt im Garten und geht dann nach Hause.",
+        "Er wartet vor der Tür, kommt aber nie herein."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Wie heißt der Kater bei Herrn Petit?",
+      "options": ["Minou", "Félix", "Max"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum macht sich die junge Frau Sorgen?",
+      "options": [
+        "Der Kater kommt nachts nicht nach Hause.",
+        "Der Kater frisst bei ihr fast nichts.",
+        "Der Kater ist zu dick."
+      ],
+      "correct": 1
+    }
+  ]
+}

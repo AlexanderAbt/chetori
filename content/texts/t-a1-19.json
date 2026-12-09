@@ -1,0 +1,52 @@
+{
+  "id": "t-a1-19",
+  "level": "A1",
+  "kind": "info",
+  "title": "Le champagne",
+  "titleDe": "Der Champagner",
+  "rankLimit": 1050,
+  "lines": [
+    { "fr": "Le champagne est un vin blanc avec des bulles.", "de": "Champagner ist ein Weißwein mit Bläschen." },
+    { "fr": "Il vient d'une seule région, la Champagne, à l'est de Paris.", "de": "Er kommt aus einer einzigen Region, der Champagne, östlich von Paris." },
+    { "fr": "Un vin avec des bulles d'une autre région n'a pas le droit de s'appeler « champagne ».", "de": "Ein Wein mit Bläschen aus einer anderen Region darf nicht „Champagner“ heißen." },
+    { "fr": "À Reims et à Épernay, on peut visiter les grandes maisons de champagne.", "de": "In Reims und Épernay kann man die großen Champagnerhäuser besichtigen." },
+    { "fr": "Sous ces villes, il y a des kilomètres de caves, avec des millions de bouteilles.", "de": "Unter diesen Städten gibt es kilometerlange Keller mit Millionen von Flaschen." },
+    { "fr": "Pour les Français, le champagne, c'est le vin des grands moments.", "de": "Für die Franzosen ist Champagner der Wein der großen Momente." },
+    { "fr": "On boit du champagne pour un mariage, un anniversaire, un succès au travail ou le 31 décembre.", "de": "Man trinkt Champagner zu einer Hochzeit, zu einem Geburtstag, bei einem beruflichen Erfolg oder an Silvester." },
+    { "fr": "Chaque année, la région vend plus de 250 millions de bouteilles dans le monde.", "de": "Jedes Jahr verkauft die Region mehr als 250 Millionen Flaschen in die ganze Welt." },
+    { "fr": "Quand on ouvre la bouteille, on entend un petit bruit.", "de": "Wenn man die Flasche öffnet, hört man ein kleines Knallen." },
+    { "fr": "Pour beaucoup de gens, c'est le bruit de la fête !", "de": "Für viele Leute ist das das Geräusch des Feierns!" },
+    { "fr": "Mais attention : le champagne coûte cher. Une bonne bouteille, c'est souvent plus de 30 euros.", "de": "Aber Achtung: Champagner ist teuer. Eine gute Flasche kostet oft mehr als 30 Euro." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es im Text?",
+      "options": [
+        "Um ein französisches Fest im Dezember",
+        "Um den Champagner und seine Region",
+        "Um eine Weinprobe in Paris"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Woher kommt Champagner?",
+      "options": ["Nur aus der Champagne, östlich von Paris", "Aus dem Süden Frankreichs", "Aus vielen Ländern der Welt"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was gibt es unter Reims und Épernay?",
+      "options": ["Eine U-Bahn", "Kilometerlange Keller voller Flaschen", "Alte Kirchen"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wann trinken Franzosen Champagner?",
+      "options": ["Jeden Tag zum Mittagessen", "Vor allem nach dem Sport", "Bei großen Momenten wie einer Hochzeit oder an Silvester"],
+      "correct": 2
+    }
+  ],
+  "gloss": { "bulle": "die Blase, das Bläschen", "cave": "der Keller" }
+}

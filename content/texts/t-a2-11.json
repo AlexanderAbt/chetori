@@ -1,0 +1,59 @@
+{
+  "id": "t-a2-11",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Un appartement sous le toit",
+  "titleDe": "Eine Wohnung unter dem Dach",
+  "rankLimit": 1595,
+  "lines": [
+    { "who": "M. Roux", "fr": "Bonjour, vous êtes Camille ? Entrez. Voici l'appartement.", "de": "Guten Tag, Sie sind Camille? Kommen Sie herein. Hier ist die Wohnung." },
+    { "who": "Camille", "fr": "Bonjour ! Cinq étages sans ascenseur… Je suis un peu fatiguée.", "de": "Guten Tag! Fünf Stockwerke ohne Aufzug … Ich bin ein bisschen müde." },
+    { "who": "M. Roux", "fr": "C'est bon pour la santé, vous savez. Et c'est pour ça que l'appartement ne coûte pas cher.", "de": "Das ist gut für die Gesundheit, wissen Sie. Und deshalb ist die Wohnung nicht teuer." },
+    { "who": "Camille", "fr": "Elle est jolie, cette pièce. Il y a beaucoup de lumière.", "de": "Das ist ein schönes Zimmer. Es gibt viel Licht." },
+    { "who": "M. Roux", "fr": "C'est le salon. Le soir, vous voyez les toits de Lyon.", "de": "Das ist das Wohnzimmer. Abends sehen Sie die Dächer von Lyon." },
+    { "who": "Camille", "fr": "Et la cuisine, où est-elle ?", "de": "Und die Küche, wo ist sie?" },
+    { "who": "M. Roux", "fr": "Ici, derrière cette porte. Elle est petite, mais très pratique.", "de": "Hier, hinter dieser Tür. Sie ist klein, aber sehr praktisch." },
+    { "who": "Camille", "fr": "Petite ? Je ne peux pas ouvrir la fenêtre et la porte en même temps !", "de": "Klein? Ich kann das Fenster und die Tür nicht gleichzeitig öffnen!" },
+    { "who": "M. Roux", "fr": "Mais vous n'avez pas besoin de les ouvrir en même temps.", "de": "Aber Sie müssen sie ja nicht gleichzeitig öffnen." },
+    { "who": "Camille", "fr": "Et la chambre ?", "de": "Und das Schlafzimmer?" },
+    { "who": "M. Roux", "fr": "Elle est au bout du couloir. Elle donne sur la cour, alors elle est très calme.", "de": "Es ist am Ende des Flurs. Es geht zum Hof hinaus, deshalb ist es sehr ruhig." },
+    { "who": "Camille", "fr": "Il y a une salle de bains ?", "de": "Gibt es ein Badezimmer?" },
+    { "who": "M. Roux", "fr": "Bien sûr. Il y a une douche, et les toilettes sont juste à côté.", "de": "Natürlich. Es gibt eine Dusche, und die Toilette ist gleich daneben." },
+    { "who": "Camille", "fr": "Et combien est-ce que je dois payer ?", "de": "Und wie viel muss ich zahlen?" },
+    { "who": "M. Roux", "fr": "600 euros par mois, avec l'électricité.", "de": "600 Euro im Monat, mit Strom." },
+    { "who": "Camille", "fr": "C'est moins cher que mon studio, et c'est deux fois plus grand ! Il me plaît vraiment.", "de": "Das ist billiger als meine Einzimmerwohnung, und doppelt so groß! Sie gefällt mir wirklich." },
+    { "who": "M. Roux", "fr": "Alors il faut décider vite. Douze personnes ont déjà visité l'appartement cette semaine.", "de": "Dann müssen Sie sich schnell entscheiden. Zwölf Leute haben die Wohnung diese Woche schon besichtigt." },
+    { "who": "Camille", "fr": "Douze ? Et pourquoi personne ne l'a pris ?", "de": "Zwölf? Und warum hat sie niemand genommen?" },
+    { "who": "M. Roux", "fr": "Ils ont vu l'escalier, ils ont compté les étages, et ils sont repartis.", "de": "Sie haben die Treppe gesehen, die Stockwerke gezählt, und sind wieder gegangen." },
+    { "who": "Camille", "fr": "Moi, je reste. Mais où est-ce que je mets mon vélo ?", "de": "Ich bleibe. Aber wo stelle ich mein Fahrrad hin?" },
+    { "who": "M. Roux", "fr": "Votre vélo ? Ici, avec vous, au cinquième étage !", "de": "Ihr Fahrrad? Hier, bei Ihnen, im fünften Stock!" },
+    { "who": "Camille", "fr": "Parfait. Comme ça, je vais faire du sport tous les jours.", "de": "Perfekt. Dann mache ich eben jeden Tag Sport." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Camille verkauft ihre Einzimmerwohnung.", "Camille besichtigt eine Wohnung in Lyon.", "Camille sucht einen Platz für ihr Fahrrad im Keller."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Warum ist die Wohnung laut Herrn Roux nicht teuer?",
+      "options": ["Weil es keinen Aufzug gibt.", "Weil die Küche keine Fenster hat.", "Weil der Strom extra kostet."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum haben die anderen Interessenten die Wohnung nicht genommen?",
+      "options": ["Das Schlafzimmer war zu laut.", "Die Miete war ihnen zu hoch.", "Sie wollten nicht so viele Treppen steigen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Wo soll Camille ihr Fahrrad abstellen?",
+      "options": ["Im Hof hinter dem Haus.", "In der Wohnung im fünften Stock.", "Im Flur im Erdgeschoss."],
+      "correct": 1
+    }
+  ],
+  "gloss": { "cinquième": "fünfter" }
+}

@@ -1,0 +1,15 @@
+[
+  { "id": "avoir__v", "set": { "ex": { "fr": "J'ai un frère et une sœur.", "de": "Ich habe einen Bruder und eine Schwester." } }, "reason": "Ligatur: sœur statt soeur" },
+  { "id": "ni__conj", "set": { "ex": { "fr": "Je n'ai ni frère ni sœur.", "de": "Ich habe weder Bruder noch Schwester." } }, "reason": "Ligatur: sœur statt soeur" },
+  { "id": "dire__v", "set": { "ex": { "fr": "Paul dit qu'il vient demain.", "de": "Paul sagt, dass er morgen kommt." } }, "reason": "Beispiel zeigte vouloir dire (meinen) statt sagen" },
+  { "id": "quelque__pro", "set": { "ex": { "fr": "J'ai quelques amis à Paris.", "de": "Ich habe ein paar Freunde in Paris." } }, "reason": "Beispiel zeigte quelque chose (etwas) statt einige" },
+  { "id": "écouter__v", "set": { "ex": { "fr": "Tu ne m'écoutes jamais !", "de": "Du hörst mir nie zu!" } }, "reason": "écouter la musique unnatürlich (de la musique), zudem Dublette zum Satz bei musique" },
+  { "id": "autre__adj", "set": { "ex": { "fr": "Je veux voir un autre film.", "de": "Ich möchte einen anderen Film sehen." } }, "reason": "„noch einen anderen Kaffee“ kein gutes Deutsch, un autre café heißt eher noch einen Kaffee" },
+  { "id": "quelqu'un__pro", "set": { "ex": { "fr": "Il y a quelqu'un à la porte.", "de": "Da ist jemand an der Tür." } }, "reason": "„Quelqu'un est dans la maison“ unnatürlich" },
+  { "id": "prier__v", "set": { "note": "förmlich; auch: beten", "ex": { "fr": "Reste ici, je t'en prie.", "de": "Bleib hier, ich bitte dich." } }, "reason": "bitten führt auch zu demander; Beispiel „Je te prie, reste ici“ holprig" },
+  { "id": "ouais__int", "set": { "note": "umgangssprachlich" }, "reason": "ja führt auch zu oui" },
+  { "id": "comment__adv", "set": { "note": "Fragewort" }, "reason": "wie führt auch zu comme" },
+  { "id": "donc__adv", "set": { "note": "Folgerung: deshalb" }, "reason": "also führt auch zu alors" },
+  { "id": "bon__adj", "set": { "note": "Adjektiv: ein guter Kaffee" }, "reason": "gut führt auch zu bien" },
+  { "id": "marcher__v", "set": { "note": "zu Fuß; auch: funktionieren" }, "reason": "gehen führt auch zu aller" }
+]

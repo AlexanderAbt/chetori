@@ -1,0 +1,326 @@
+{
+  "id": "exam-a2",
+  "level": "A2",
+  "title": "Probeprüfung A2",
+  "listening": [
+    {
+      "intro": "Frau Martin hört eine Nachricht der Arztpraxis auf ihrem Anrufbeantworter.",
+      "lines": [
+        { "who": "Secrétaire", "fr": "Bonjour, madame Martin, ici le cabinet du docteur Lefèvre." },
+        { "who": "Secrétaire", "fr": "Le docteur est tombé malade hier et il ne va pas travailler cette semaine. Votre rendez-vous de jeudi est donc annulé, nous sommes désolés." },
+        { "who": "Secrétaire", "fr": "Nous vous proposons un nouveau rendez-vous lundi prochain à dix heures quarante-cinq, ou mardi à quinze heures." },
+        { "who": "Secrétaire", "fr": "Si vous préférez garder votre rendez-vous de jeudi, sa collègue, madame Morel, peut vous recevoir à la même heure." },
+        { "who": "Secrétaire", "fr": "Merci de nous rappeler aujourd'hui ou demain matin pour nous dire ce que vous choisissez. Bonne journée !" }
+      ],
+      "questions": [
+        {
+          "q": "Warum ruft die Praxis an?",
+          "options": ["Frau Martin hat ihren Termin vergessen.", "Der Termin am Donnerstag fällt aus.", "Die Praxis hat neue Öffnungszeiten."],
+          "correct": 1
+        },
+        {
+          "q": "Was ist mit Doktor Lefèvre?",
+          "options": ["Er ist im Urlaub.", "Er hat zu viele Patienten.", "Er ist krank geworden."],
+          "correct": 2
+        },
+        {
+          "q": "Welche neuen Termine schlägt die Praxis vor?",
+          "options": ["Montag um 10.45 Uhr oder Dienstag um 15 Uhr", "Montag um 10.15 Uhr oder Dienstag um 15 Uhr", "Montag um 10.45 Uhr oder Dienstag um 13 Uhr"],
+          "correct": 0
+        },
+        {
+          "q": "Was kann Frau Martin auch machen?",
+          "options": ["Am Freitag zu Doktor Lefèvre gehen", "Ohne Termin in die Praxis kommen", "Am Donnerstag zur gleichen Zeit zu Frau Morel gehen"],
+          "correct": 2
+        },
+        {
+          "q": "Bis wann soll Frau Martin zurückrufen?",
+          "options": ["Bis Freitagmittag", "Heute oder morgen Vormittag", "Bis Montag"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Sie warten am Bahnhof in Lyon auf Ihren Zug und hören eine Durchsage.",
+      "lines": [
+        { "fr": "Mesdames et messieurs, votre attention, s'il vous plaît." },
+        { "fr": "Le TGV à destination de Marseille, départ prévu à seize heures douze, partira avec un retard d'environ trente minutes, à cause d'un problème technique." },
+        { "fr": "Attention : ce train partira de la voie B, et non de la voie D." },
+        { "fr": "Les voyageurs qui ont une correspondance pour Toulon peuvent s'adresser à l'accueil, dans le hall 2." },
+        { "fr": "La voiture-bar sera ouverte pendant tout le voyage. Nous vous prions de nous excuser pour ce retard." }
+      ],
+      "questions": [
+        {
+          "q": "Wie viel Verspätung hat der Zug nach Marseille?",
+          "options": ["Etwa 15 Minuten", "Etwa eine Stunde", "Etwa 30 Minuten"],
+          "correct": 2
+        },
+        {
+          "q": "Warum hat der Zug Verspätung?",
+          "options": ["Wegen eines technischen Problems", "Wegen eines Streiks", "Wegen des schlechten Wetters"],
+          "correct": 0
+        },
+        {
+          "q": "Von welchem Gleis fährt der Zug ab?",
+          "options": ["Gleis D", "Gleis B", "Gleis 2"],
+          "correct": 1
+        },
+        {
+          "q": "Was können Reisende mit Anschluss nach Toulon tun?",
+          "options": ["Einen früheren Zug nehmen", "Im Zug mit dem Schaffner sprechen", "In Halle 2 am Informationsschalter nachfragen"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Léa und Karim sind Freunde. Am Montag sprechen sie über das letzte Wochenende und über ihre Pläne.",
+      "lines": [
+        { "who": "Léa", "fr": "Salut, Karim ! Alors, ce week-end à la montagne, c'était bien ?" },
+        { "who": "Karim", "fr": "Super ! Je suis parti samedi matin avec mon frère. On a fait une grande randonnée : six heures de marche !" },
+        { "who": "Léa", "fr": "Six heures ! Vous n'étiez pas trop fatigués ?" },
+        { "who": "Karim", "fr": "Si, très ! Le soir, on a dormi dans un refuge, c'était sympa. Mais dimanche, il a plu toute la journée, alors on est rentrés plus tôt." },
+        { "who": "Léa", "fr": "Dommage ! Moi, je vais partir à la montagne en février, pour faire du ski." },
+        { "who": "Karim", "fr": "Ah bon ? Avec qui ?" },
+        { "who": "Léa", "fr": "Avec des collègues. On va louer un chalet pour une semaine. Tu veux venir avec nous ?" },
+        { "who": "Karim", "fr": "Pourquoi pas ! Mais d'abord, je dois demander des congés à mon chef." }
+      ],
+      "questions": [
+        {
+          "q": "Mit wem war Karim in den Bergen?",
+          "options": ["Mit Kollegen", "Mit seinem Bruder", "Mit Léa"],
+          "correct": 1
+        },
+        {
+          "q": "Wo haben sie in der Nacht geschlafen?",
+          "options": ["In einer Berghütte", "In einem Hotel", "In einem Zelt"],
+          "correct": 0
+        },
+        {
+          "q": "Warum sind sie früher nach Hause gefahren?",
+          "options": ["Sie waren zu müde.", "Karim musste arbeiten.", "Es hat am Sonntag den ganzen Tag geregnet."],
+          "correct": 2
+        },
+        {
+          "q": "Was plant Léa für Februar?",
+          "options": ["Eine Woche Skiurlaub mit Kollegen", "Eine Wanderung mit ihrem Bruder", "Eine Reise ans Meer"],
+          "correct": 0
+        },
+        {
+          "q": "Was muss Karim tun, bevor er mitfahren kann?",
+          "options": ["Ski kaufen", "Seinen Chef um Urlaub bitten", "Ein Chalet reservieren"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Eine Kundin kommt in ein Bekleidungsgeschäft und spricht mit der Verkäuferin.",
+      "lines": [
+        { "who": "Vendeuse", "fr": "Bonjour, madame. Je peux vous aider ?" },
+        { "who": "Cliente", "fr": "Oui, bonjour. J'ai acheté ce pull ici samedi dernier, mais il est trop petit. Je voudrais l'échanger." },
+        { "who": "Vendeuse", "fr": "Pas de problème. Vous avez gardé le ticket de caisse ?" },
+        { "who": "Cliente", "fr": "Oui, le voilà." },
+        { "who": "Vendeuse", "fr": "Merci. Alors, nous n'avons plus ce modèle en bleu dans votre taille, mais nous l'avons en gris et en vert." },
+        { "who": "Cliente", "fr": "Je préfère le gris. Je peux l'essayer ?" },
+        { "who": "Vendeuse", "fr": "Bien sûr, les cabines sont au fond, à droite." },
+        { "who": "Cliente", "fr": "Voilà, il me va très bien. Je le prends !" },
+        { "who": "Vendeuse", "fr": "Parfait. C'est le même prix, donc vous n'avez rien à payer." }
+      ],
+      "questions": [
+        {
+          "q": "Was ist das Problem mit dem Pullover?",
+          "options": ["Er ist zu groß.", "Er ist zu klein.", "Er hat ein Loch."],
+          "correct": 1
+        },
+        {
+          "q": "Welche Farbe nimmt die Kundin am Ende?",
+          "options": ["Grau", "Blau", "Grün"],
+          "correct": 0
+        },
+        {
+          "q": "Was muss die Kundin bezahlen?",
+          "options": ["Den Preisunterschied", "Zehn Euro", "Nichts"],
+          "correct": 2
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "intro": "Sie arbeiten in einer französischen Firma und bekommen diese E-Mail von Ihrer Kollegin Sandrine.",
+      "text": "Objet : Départ de Martine\n\nBonjour à tous,\n\nComme vous le savez, Martine part à la retraite à la fin du mois, après vingt-cinq ans dans notre entreprise. Pour lui dire au revoir, nous allons organiser un pot de départ le vendredi 25 juin à 17 heures, dans la salle de réunion du deuxième étage.\n\nNous voulons aussi lui offrir un cadeau : un week-end dans un hôtel au bord de la mer, parce qu'elle adore la Bretagne. Si vous voulez participer, vous pouvez donner de l'argent à Julien, à l'accueil, avant le 21 juin.\n\nAttention, c'est une surprise : ne dites rien à Martine !\n\nMerci de me répondre avant mercredi pour me dire si vous venez.\n\nBonne journée,\nSandrine",
+      "questions": [
+        {
+          "q": "Warum verlässt Martine die Firma?",
+          "options": ["Sie zieht in die Bretagne.", "Sie geht in Rente.", "Sie hat eine neue Stelle gefunden."],
+          "correct": 1
+        },
+        {
+          "q": "Wo findet die Feier statt?",
+          "options": ["Im Besprechungsraum im zweiten Stock", "In einem Hotel am Meer", "Am Empfang"],
+          "correct": 0
+        },
+        {
+          "q": "Was bekommt Martine als Geschenk?",
+          "options": ["Eine Reise nach Paris", "Blumen und ein Buch", "Ein Wochenende in einem Hotel am Meer"],
+          "correct": 2
+        },
+        {
+          "q": "Was können die Kollegen bis zum 21. Juni tun?",
+          "options": ["Sandrine anrufen", "Julien Geld für das Geschenk geben", "Martine eine Karte schreiben"],
+          "correct": 1
+        },
+        {
+          "q": "Worum bittet Sandrine am Ende?",
+          "options": ["Bis Mittwoch zu antworten, ob man kommt", "Etwas zu essen mitzubringen", "Martine zur Feier einzuladen"],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "intro": "Sie suchen eine Ferienunterkunft in Frankreich und lesen drei Anzeigen im Internet.",
+      "text": "A – Studio à Biarritz\nStudio de 25 m² en centre-ville, à 200 mètres de la plage. Pour deux personnes. Cuisine équipée, pas de parking. Animaux non acceptés. 450 € la semaine.\n\nB – Maison à la campagne, près de Sarlat\nGrande maison avec jardin et piscine, à 15 km du premier village. Trois chambres, idéale pour une famille. Les animaux sont les bienvenus. 900 € la semaine.\n\nC – Appartement à Annecy\nAppartement de deux chambres au deuxième étage, avec ascenseur et vue sur le lac. Parking gratuit. Restaurants et magasins à cinq minutes à pied. Animaux non acceptés. 700 € la semaine.",
+      "questions": [
+        {
+          "q": "Familie Weber hat zwei Kinder und einen Hund und möchte viel Ruhe und Natur. Welche Anzeige passt?",
+          "options": ["Anzeige A", "Anzeige B", "Anzeige C"],
+          "correct": 1
+        },
+        {
+          "q": "Ein Paar ohne Auto möchte jeden Tag im Meer baden. Welche Anzeige passt?",
+          "options": ["Anzeige A", "Anzeige B", "Anzeige C"],
+          "correct": 0
+        },
+        {
+          "q": "Vier Freunde kommen mit dem Auto und möchten abends zu Fuß ins Restaurant gehen. Welche Anzeige passt?",
+          "options": ["Anzeige A", "Anzeige B", "Anzeige C"],
+          "correct": 2
+        },
+        {
+          "q": "Wie viel kostet die Wohnung in Annecy für zwei Wochen?",
+          "options": ["700 €", "1 400 €", "1 800 €"],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "intro": "Herr Keller hat in Bordeaux für ein paar Tage eine Wohnung gemietet. Er bekommt eine E-Mail von der Vermieterin.",
+      "text": "Bonjour Monsieur Keller,\n\nMerci pour votre réservation du 12 au 15 août. Voici quelques informations pour votre arrivée.\n\nJe ne serai pas là quand vous arriverez, parce que je travaille jusqu'à 19 heures. Les clés sont dans une petite boîte à code, à côté de la porte d'entrée : le code est le 4718. L'appartement est au troisième étage, porte de gauche. Il n'y a pas d'ascenseur, désolée !\n\nLe mot de passe du wifi est sur le frigo. Pour aller au centre-ville, le plus simple est de prendre le tram B : l'arrêt est juste en face de l'immeuble.\n\nLe jour de votre départ, merci de laisser les clés dans la boîte avant 11 heures. Si vous avez un problème, vous pouvez m'envoyer un SMS au 06 12 48 95 37.\n\nBon voyage !\nClaire Duval",
+      "questions": [
+        {
+          "q": "Warum ist Frau Duval bei der Ankunft nicht da?",
+          "options": ["Sie ist im Urlaub.", "Sie arbeitet bis 19 Uhr.", "Sie wohnt in einer anderen Stadt."],
+          "correct": 1
+        },
+        {
+          "q": "Wo findet Herr Keller die Schlüssel?",
+          "options": ["Bei der Nachbarin im dritten Stock", "Im Briefkasten", "In einem Kästchen neben der Eingangstür"],
+          "correct": 2
+        },
+        {
+          "q": "Wie kommt man am besten ins Stadtzentrum?",
+          "options": ["Mit der Straßenbahn, die Haltestelle ist gegenüber", "Zu Fuß in zehn Minuten", "Mit dem Bus Nummer 3"],
+          "correct": 0
+        },
+        {
+          "q": "Was soll Herr Keller am Abreisetag tun?",
+          "options": ["Frau Duval eine SMS schreiben", "Die Schlüssel beim Nachbarn abgeben", "Die Schlüssel vor 11 Uhr in das Kästchen legen"],
+          "correct": 2
+        }
+      ]
+    },
+    {
+      "intro": "Sie lesen einen kurzen Artikel in einer Lokalzeitung.",
+      "text": "Un jardin pour tout le quartier\n\nDepuis le printemps dernier, les habitants du quartier Saint-Jean ont un nouveau lieu de rencontre : un jardin partagé, derrière l'école Jules-Ferry. L'idée vient de Nadia Chérif, 34 ans, infirmière. « Ici, beaucoup de gens habitent en appartement et n'ont pas de jardin. Je voulais créer un endroit où on peut cultiver des légumes et parler avec ses voisins », explique-t-elle.\n\nAu début, ils étaient seulement six. Aujourd'hui, l'association a cinquante membres, de 7 à 82 ans. Chaque membre paie 10 euros par an et a son petit coin de jardin. Les outils et l'eau sont pour tout le monde.\n\nLe mercredi après-midi, les enfants de l'école viennent planter des fleurs avec leur maîtresse. Et le premier samedi du mois, tout le monde se retrouve pour un grand repas avec les légumes du jardin.\n\nL'année prochaine, l'association va ouvrir un deuxième jardin, près de la gare. Vous voulez participer ? Passez au jardin le samedi matin, entre 9 heures et midi.",
+      "questions": [
+        {
+          "q": "Worum geht es in dem Artikel?",
+          "options": ["Um einen neuen Markt im Viertel", "Um einen Gemeinschaftsgarten im Viertel", "Um eine neue Schule"],
+          "correct": 1
+        },
+        {
+          "q": "Was ist Nadia Chérif von Beruf?",
+          "options": ["Lehrerin", "Gärtnerin", "Krankenpflegerin"],
+          "correct": 2
+        },
+        {
+          "q": "Warum hatte Nadia diese Idee?",
+          "options": ["Viele Leute im Viertel haben keinen Garten.", "Sie wollte Gemüse verkaufen.", "Die Schule brauchte mehr Platz."],
+          "correct": 0
+        },
+        {
+          "q": "Wie viele Mitglieder hat der Verein heute?",
+          "options": ["6", "50", "34"],
+          "correct": 1
+        },
+        {
+          "q": "Was passiert am ersten Samstag im Monat?",
+          "options": ["Die Kinder pflanzen Blumen.", "Es gibt einen Markt am Bahnhof.", "Alle essen zusammen, mit Gemüse aus dem Garten."],
+          "correct": 2
+        },
+        {
+          "q": "Was plant der Verein für das nächste Jahr?",
+          "options": ["Einen zweiten Garten beim Bahnhof", "Einen höheren Mitgliedsbeitrag", "Einen Kochkurs für Kinder"],
+          "correct": 0
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "task": "Sie haben am letzten Wochenende einen Ausflug gemacht. Schreiben Sie Ihrem französischen Freund Hugo eine E-Mail (mindestens 60 Wörter): Wohin sind Sie gefahren und mit wem? Was haben Sie gemacht? Wie war das Wetter, und was hat Ihnen besonders gefallen?",
+      "minWords": 60,
+      "points": [
+        "Alle Inhaltspunkte: Ziel, Begleitung, Aktivitäten, Wetter, Eindruck",
+        "Vergangenheit richtig: passé composé für Ereignisse, imparfait für Beschreibungen (c'était, il faisait beau)",
+        "Sätze sinnvoll verbunden (d'abord, ensuite, après, parce que)",
+        "Passende Anrede und Gruß für eine E-Mail an einen Freund",
+        "Wortschatz und Rechtschreibung auf A2-Niveau"
+      ]
+    },
+    {
+      "task": "Ihre französische Kollegin Émilie ist umgezogen. Sie lädt Sie per E-Mail zu ihrer Einweihungsfeier am nächsten Samstag um 20 Uhr ein und fragt, ob Sie etwas zu essen mitbringen können. Antworten Sie ihr (mindestens 60 Wörter): Bedanken Sie sich, sagen Sie leider ab und erklären Sie, warum. Schlagen Sie ein anderes Treffen vor (Tag, Uhrzeit, Ort).",
+      "minWords": 60,
+      "points": [
+        "Für die Einladung danken und zur neuen Wohnung gratulieren",
+        "Höflich absagen und einen Grund nennen",
+        "Ein anderes Treffen vorschlagen (Tag, Uhrzeit, Ort), Zukunft mit futur proche (je vais …)",
+        "Passende Anrede und Gruß",
+        "Wortschatz und Rechtschreibung auf A2-Niveau"
+      ]
+    }
+  ],
+  "speaking": [
+    {
+      "task": "Gespräch mit der Prüferin: Stellen Sie sich vor (Familie, Beruf oder Ausbildung, Wohnort, Freizeit) und sagen Sie, warum Sie Französisch lernen. Die Prüferin stellt Ihnen danach Fragen, zum Beispiel zu Ihrem letzten Urlaub oder zu Ihren Plänen für das nächste Jahr.",
+      "seconds": 90,
+      "points": [
+        "Persönliche Angaben zusammenhängend und verständlich",
+        "Fragen zu Vergangenheit und Zukunft passend beantworten",
+        "Sätze verbinden (et, mais, parce que, après)",
+        "Aussprache und Satzmelodie verständlich"
+      ]
+    },
+    {
+      "task": "Monolog: Sprechen Sie etwa zwei Minuten über Ihre Wohnsituation. Wo und wie wohnen Sie? Was gefällt Ihnen an Ihrer Wohnung und Ihrem Viertel, was nicht? Wo haben Sie früher gewohnt, und was war dort anders?",
+      "seconds": 120,
+      "points": [
+        "Thema vollständig behandelt: heute, früher, Vor- und Nachteile",
+        "Beschreibung im Präsens, Vergleich mit früher im imparfait (avant, j'habitais …)",
+        "Zusammenhängend sprechen, mit Verbindungswörtern (d'abord, aussi, mais, parce que)",
+        "Passender Wortschatz zu Wohnung und Stadtviertel",
+        "Aussprache verständlich"
+      ]
+    },
+    {
+      "task": "Rollenspiel: Sie übernachten in einem Hotel in Lyon. In Ihrem Zimmer funktioniert die Heizung nicht, und es ist sehr laut. Gehen Sie zur Rezeption: Erklären Sie das Problem, bitten Sie um ein anderes Zimmer und fragen Sie nach einem guten Restaurant in der Nähe. Die Prüferin spielt die Person an der Rezeption.",
+      "seconds": 180,
+      "points": [
+        "Gespräch höflich beginnen und beenden",
+        "Das Problem klar beschreiben",
+        "Höflich um eine Lösung bitten (je voudrais …, est-ce que vous pourriez … ?)",
+        "Auf Fragen und Vorschläge der Rezeption reagieren",
+        "Nach einer Information fragen und die Antwort verstehen"
+      ]
+    }
+  ]
+}

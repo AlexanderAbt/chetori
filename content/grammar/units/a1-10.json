@@ -1,0 +1,701 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "order": 10,
+  "title": "Pläne und Wünsche",
+  "grammar": "futur proche und „je voudrais“",
+  "goal": "Du kannst sagen, was du vorhast (je vais partir), und höflich ausdrücken, was du möchtest (je voudrais un café).",
+  "requires": [
+    "a1-09"
+  ],
+  "rankLimit": 1050,
+  "newWords": [
+    "croissant__n",
+    "addition__n",
+    "louer__v",
+    "déménager__v",
+    "guitare__n",
+    "randonnée__n"
+  ],
+  "dialog": {
+    "title": "Im Café: Pläne für den Sommer",
+    "scene": "Freitagnachmittag in einem Café in Paris. Julie und Thomas bestellen etwas und erzählen sich, was sie im Sommer vorhaben.",
+    "lines": [
+      {
+        "who": "Kellner",
+        "fr": "Bonjour ! Vous désirez ?",
+        "de": "Guten Tag! Was darf es sein?"
+      },
+      {
+        "who": "Julie",
+        "fr": "Je voudrais un café et un croissant, s'il vous plaît.",
+        "de": "Ich hätte gern einen Kaffee und ein Croissant, bitte."
+      },
+      {
+        "who": "Thomas",
+        "fr": "Moi, je voudrais un thé.",
+        "de": "Ich hätte gern einen Tee."
+      },
+      {
+        "who": "Julie",
+        "fr": "Alors, qu'est-ce que tu vas faire cet été ?",
+        "de": "Und, was machst du diesen Sommer?"
+      },
+      {
+        "who": "Thomas",
+        "fr": "Je vais partir en Bretagne avec ma sœur. Nous allons louer une maison près de la mer.",
+        "de": "Ich fahre mit meiner Schwester in die Bretagne. Wir mieten ein Haus in der Nähe vom Meer."
+      },
+      {
+        "who": "Julie",
+        "fr": "Super ! Moi, je ne vais pas partir : je vais déménager.",
+        "de": "Super! Ich fahre nicht weg: Ich ziehe um."
+      },
+      {
+        "who": "Thomas",
+        "fr": "C'est vrai ? Tu vas habiter où ?",
+        "de": "Wirklich? Wo wirst du wohnen?"
+      },
+      {
+        "who": "Julie",
+        "fr": "À Lyon, près de mon frère. Et après, je voudrais apprendre la guitare.",
+        "de": "In Lyon, in der Nähe von meinem Bruder. Und danach möchte ich Gitarre lernen."
+      },
+      {
+        "who": "Thomas",
+        "fr": "Moi, je voudrais faire une randonnée dans les Alpes.",
+        "de": "Ich möchte eine Wanderung in den Alpen machen."
+      },
+      {
+        "who": "Julie",
+        "fr": "Bonne idée ! Tu vas partir quand ?",
+        "de": "Gute Idee! Wann fährst du los?"
+      },
+      {
+        "who": "Thomas",
+        "fr": "En juillet. Monsieur, nous voudrions l'addition, s'il vous plaît !",
+        "de": "Im Juli. Entschuldigung, wir hätten gern die Rechnung, bitte!"
+      },
+      {
+        "who": "Kellner",
+        "fr": "Oui, tout de suite !",
+        "de": "Ja, sofort!"
+      }
+    ]
+  },
+  "discover": {
+    "examples": [
+      {
+        "fr": "Qu'est-ce que tu vas faire cet été ?",
+        "de": "Was machst du diesen Sommer?",
+        "mark": [
+          "vas faire"
+        ]
+      },
+      {
+        "fr": "Nous allons louer une maison près de la mer.",
+        "de": "Wir mieten ein Haus in der Nähe vom Meer.",
+        "mark": [
+          "allons louer"
+        ]
+      },
+      {
+        "fr": "Moi, je ne vais pas partir.",
+        "de": "Ich fahre nicht weg.",
+        "mark": [
+          "ne vais pas partir"
+        ]
+      },
+      {
+        "fr": "Je voudrais un café et un croissant, s'il vous plaît.",
+        "de": "Ich hätte gern einen Kaffee und ein Croissant, bitte.",
+        "mark": [
+          "voudrais"
+        ]
+      }
+    ],
+    "question": "Was fällt dir auf? Welche Form steht nach „vas“, „allons“ und „vais“, wenn jemand über seine Pläne spricht?",
+    "answer": "Für Pläne nimmt man aller im Präsens und hängt ein zweites Verb in der Grundform (Infinitiv) an: tu vas faire, nous allons louer. Die Verneinung umschließt nur die Form von aller. Mit „je voudrais“ (ich möchte, ich hätte gern) sagt man höflich, was man sich wünscht."
+  },
+  "rule": {
+    "id": "a1-futur-proche",
+    "level": "A1",
+    "title": "futur proche und je voudrais",
+    "summary": "Das futur proche (die nahe Zukunft) bildest du mit aller im Präsens und dem Infinitiv, also der Grundform: je vais partir. Mit je voudrais (ich möchte, ich hätte gern) sagst du höflich, was du dir wünschst, vor einem Nomen oder einem Infinitiv.",
+    "table": {
+      "head": [
+        "Person",
+        "futur proche (aller + Infinitiv)",
+        "Wunsch (vouloir)"
+      ],
+      "rows": [
+        [
+          "je",
+          "vais partir",
+          "voudrais"
+        ],
+        [
+          "tu",
+          "vas partir",
+          "voudrais"
+        ],
+        [
+          "il / elle / on",
+          "va partir",
+          "voudrait"
+        ],
+        [
+          "nous",
+          "allons partir",
+          "voudrions"
+        ],
+        [
+          "vous",
+          "allez partir",
+          "voudriez"
+        ],
+        [
+          "ils / elles",
+          "vont partir",
+          "voudraient"
+        ]
+      ]
+    },
+    "examples": [
+      {
+        "fr": "Demain, il va faire beau.",
+        "de": "Morgen wird das Wetter schön."
+      },
+      {
+        "fr": "Je ne vais pas rester ici.",
+        "de": "Ich werde nicht hierbleiben."
+      },
+      {
+        "fr": "Nous voudrions visiter Rome.",
+        "de": "Wir würden gern Rom besichtigen."
+      }
+    ],
+    "notes": [
+      "Die Verneinung umschließt nur die Form von aller: Je ne vais pas partir. Das zweite Verb bleibt in der Grundform.",
+      "je voudrais ist eine Form des conditionnel (Möglichkeitsform) von vouloir und klingt viel höflicher als je veux (ich will). Im Café und im Geschäft sagt man je voudrais.",
+      "Auch aller selbst kann im futur proche stehen: Je vais aller à Lyon (Ich werde nach Lyon fahren)."
+    ]
+  },
+  "drills": [
+    {
+      "verb": "aller",
+      "tense": "present"
+    },
+    {
+      "verb": "vouloir",
+      "tense": "conditionnel"
+    },
+    {
+      "verb": "partir",
+      "tense": "futur-proche"
+    },
+    {
+      "verb": "faire",
+      "tense": "futur-proche"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "Ce soir, je {vais} regarder un film.",
+      "options": [
+        "vas",
+        "allons"
+      ],
+      "de": "Heute Abend schaue ich einen Film.",
+      "hint": "Für Pläne nimmt man aller; hier spricht „je“.",
+      "explain": "Zu „je“ gehört „vais“: je vais regarder."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "Nous allons {manger} au restaurant.",
+      "options": [
+        "mangeons",
+        "mangez"
+      ],
+      "de": "Wir werden im Restaurant essen.",
+      "hint": "Nach der Form von aller steht das zweite Verb in der Grundform.",
+      "explain": "Im futur proche wird nur aller gebeugt; „manger“ bleibt im Infinitiv."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Je {voudrais} une bière, s'il vous plaît.",
+      "options": [
+        "voudrait",
+        "voudrions"
+      ],
+      "de": "Ich hätte gern ein Bier, bitte.",
+      "hint": "Zu „je“ passt eine Form, die auf -s endet.",
+      "explain": "Zu „je“ gehört „voudrais“; „voudrait“ ist die Form für „il“, „voudrions“ die für „nous“."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "Tu {vas} venir demain ?",
+      "cue": "aller",
+      "de": "Kommst du morgen?",
+      "hint": "Im futur proche wird aller passend zur Person gebeugt, hier zu „tu“.",
+      "explain": "Zu „tu“ gehört „vas“: tu vas venir."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Mes amis {vont} arriver ce soir.",
+      "cue": "aller",
+      "de": "Meine Freunde kommen heute Abend an.",
+      "hint": "„mes amis“ sind mehrere Personen, wie „ils“.",
+      "explain": "Zu „ils“ gehört „vont“: ils vont arriver."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "Nous {allons} partir en Espagne.",
+      "cue": "aller",
+      "de": "Wir werden nach Spanien fahren.",
+      "hint": "Nach „nous“ endet aller auf -ons.",
+      "explain": "Zu „nous“ gehört „allons“: nous allons partir."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Je vais au musée.",
+      "question": "Was drückt „vais“ in diesem Satz aus?",
+      "options": [
+        "gehen, im Präsens",
+        "einen Plan im futur proche (aller + Infinitiv)"
+      ],
+      "correct": 0,
+      "de": "Ich gehe ins Museum.",
+      "hint": "Schau, ob nach „vais“ ein Verb in der Grundform folgt.",
+      "explain": "Nach „vais“ folgt kein Infinitiv, sondern ein Ort: Hier heißt aller einfach „gehen“."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Elle va {acheter} un cadeau pour Paul.",
+      "cue": "acheter",
+      "de": "Sie wird ein Geschenk für Paul kaufen.",
+      "hint": "Nach der Form von aller steht das zweite Verb in der Grundform.",
+      "explain": "Im futur proche bleibt das zweite Verb im Infinitiv: elle va acheter."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Vous {voudriez} un café ?",
+      "cue": "vouloir (höflich)",
+      "de": "Möchten Sie einen Kaffee?",
+      "hint": "Gefragt ist die höfliche Wunschform passend zu „vous“.",
+      "explain": "Die höfliche Form zu „vous“ ist „voudriez“."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "Paul {voudrait} habiter à Paris.",
+      "cue": "vouloir (höflich)",
+      "de": "Paul würde gern in Paris wohnen.",
+      "hint": "„Paul“ ist eine Person, wie „il“.",
+      "explain": "Zu „il“ gehört „voudrait“, mit -t am Ende."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Il {ne va} pas pleuvoir demain.",
+      "cue": "aller",
+      "de": "Morgen wird es nicht regnen.",
+      "hint": "Die Verneinung umschließt nur die Form von aller.",
+      "explain": "„ne“ steht vor „va“, „pas“ danach: il ne va pas pleuvoir."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Mon frère va travailler à Lyon.",
+      "question": "Was drückt „va travailler“ aus?",
+      "options": [
+        "eine Gewohnheit",
+        "einen Plan für die Zukunft",
+        "etwas, das schon vorbei ist"
+      ],
+      "correct": 1,
+      "de": "Mein Bruder wird in Lyon arbeiten.",
+      "hint": "aller + Grundform zeigt in eine bestimmte Richtung der Zeit.",
+      "explain": "aller + Infinitiv ist das futur proche: ein Plan für die Zukunft."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Les enfants voudraient aller à la mer.",
+      "question": "Wer möchte ans Meer?",
+      "options": [
+        "ein Kind",
+        "mehrere Kinder",
+        "wir"
+      ],
+      "correct": 1,
+      "de": "Die Kinder würden gern ans Meer fahren.",
+      "hint": "Achte auf „les“ und auf die Endung von „voudraient“.",
+      "explain": "„voudraient“ ist die Form für „ils“: les enfants, also mehrere Kinder."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Ich werde morgen nicht arbeiten.",
+      "answer": "Je ne vais pas travailler demain.",
+      "extra": [
+        "travaille"
+      ],
+      "hint": "Die Verneinung umschließt nur die Form von aller.",
+      "explain": "„ne … pas“ steht um „vais“; „travailler“ bleibt dahinter in der Grundform."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Wir würden gern zwei Wochen bleiben.",
+      "answer": "Nous voudrions rester deux semaines.",
+      "extra": [
+        "restons"
+      ],
+      "hint": "Ein höflicher Wunsch mit vouloir, danach die Grundform.",
+      "explain": "Nach „nous voudrions“ steht der Infinitiv „rester“."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Meine Schwester würde gern nach Italien fahren.",
+      "answer": "Ma sœur voudrait partir en Italie.",
+      "extra": [
+        "voudrais"
+      ],
+      "hint": "„ma sœur“ ist eine Person, wie „elle“.",
+      "explain": "Zu „elle“ gehört „voudrait“ mit -t; danach folgt der Infinitiv „partir“."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Morgen werde ich zu meinem Bruder fahren.",
+      "answer": "Demain, je vais aller chez mon frère.",
+      "extra": [
+        "à"
+      ],
+      "hint": "Auch aller selbst kann nach der Form von aller stehen; zu Personen geht man mit chez.",
+      "explain": "futur proche von aller: je vais aller; „zu meinem Bruder“ heißt „chez mon frère“."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Julie",
+          "fr": "Tu vas faire quoi ce week-end ?",
+          "de": "Was machst du dieses Wochenende?"
+        },
+        {
+          "who": "Thomas",
+          "fr": "Je {vais} faire une randonnée avec ma sœur. Et toi ?",
+          "de": "Ich mache mit meiner Schwester eine Wanderung. Und du?"
+        },
+        {
+          "who": "Julie",
+          "fr": "Moi, je {ne vais pas} sortir. Je {voudrais} dormir !",
+          "de": "Ich gehe nicht aus. Ich möchte schlafen!"
+        }
+      ],
+      "hint": "Pläne stehen mit aller + Grundform, Wünsche mit der höflichen Form von vouloir; die Verneinung umschließt aller.",
+      "explain": "Zu „je“ gehören „vais“, „ne vais pas“ und „voudrais“; das zweite Verb bleibt jeweils in der Grundform."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Kellner",
+          "fr": "Bonjour ! Qu'est-ce que vous prenez ?",
+          "de": "Guten Tag! Was nehmen Sie?"
+        },
+        {
+          "who": "Marie",
+          "fr": "Je {voudrais} un verre d'eau, s'il vous plaît.",
+          "de": "Ich hätte gern ein Glas Wasser, bitte."
+        },
+        {
+          "who": "Paul",
+          "fr": "Et nous, nous {voudrions} deux cafés.",
+          "de": "Und wir hätten gern zwei Kaffee."
+        }
+      ],
+      "hint": "Im Café bestellt man mit der höflichen Form von vouloir; achte auf die Person.",
+      "explain": "Zu „je“ gehört „voudrais“, zu „nous“ gehört „voudrions“."
+    },
+    {
+      "id": "d03",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Paul",
+          "fr": "Vous allez partir en vacances cet été ?",
+          "de": "Fahrt ihr diesen Sommer in den Urlaub?"
+        },
+        {
+          "who": "Sophie",
+          "fr": "Oui, nous {allons} visiter l'Italie.",
+          "de": "Ja, wir werden Italien besichtigen."
+        },
+        {
+          "who": "Paul",
+          "fr": "Super ! Et les enfants, ils {vont} venir avec vous ?",
+          "de": "Super! Und die Kinder, kommen sie mit?"
+        }
+      ],
+      "hint": "Achte darauf, wer spricht: „nous“ und „ils“ brauchen verschiedene Formen von aller.",
+      "explain": "Zu „nous“ gehört „allons“, zu „ils“ gehört „vont“; das zweite Verb bleibt in der Grundform."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Setze den Satz ins futur proche.",
+      "from": "Nous restons à la maison.",
+      "answers": [
+        "Nous allons rester à la maison."
+      ],
+      "de": "Wir werden zu Hause bleiben.",
+      "hint": "Nimm aller im Präsens und das Verb in der Grundform.",
+      "explain": "futur proche: nous allons + rester."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Setze den Satz ins futur proche.",
+      "from": "Il dort chez Marie.",
+      "answers": [
+        "Il va dormir chez Marie."
+      ],
+      "de": "Er wird bei Marie schlafen.",
+      "hint": "Aus der Verbform wird die Grundform, davor steht aller.",
+      "explain": "Aus „il dort“ wird „il va dormir“."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "Ils vont prendre le bus.",
+      "answers": [
+        "Ils ne vont pas prendre le bus."
+      ],
+      "de": "Sie werden nicht den Bus nehmen.",
+      "hint": "Die Verneinung umschließt nur die Form von aller.",
+      "explain": "„ne … pas“ steht um „vont“: ils ne vont pas prendre le bus."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Sag den Wunsch höflich.",
+      "from": "Je veux parler à Paul.",
+      "answers": [
+        "Je voudrais parler à Paul."
+      ],
+      "de": "Ich möchte gern mit Paul sprechen.",
+      "hint": "Statt der direkten Form „veux“ nimmt man die weichere Wunschform.",
+      "explain": "„je veux“ (ich will) wird höflich zu „je voudrais“ (ich möchte)."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Ich hätte gern zwei Croissants, bitte.",
+      "answers": [
+        "Je voudrais deux croissants, s'il vous plaît.",
+        "Je voudrais deux croissants, s'il te plaît.",
+        "Je voudrais 2 croissants, s'il vous plaît."
+      ],
+      "hint": "Beim Bestellen nimmt man die höfliche Form von vouloir.",
+      "explain": "Höflich bestellt man mit „je voudrais“: je voudrais deux croissants."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Morgen werden wir das Museum besichtigen.",
+      "answers": [
+        "Demain, nous allons visiter le musée.",
+        "Nous allons visiter le musée demain.",
+        "Demain, on va visiter le musée.",
+        "On va visiter le musée demain.",
+        "Demain, nous visiterons le musée.",
+        "Nous visiterons le musée demain."
+      ],
+      "hint": "Ein Plan: aller passend zu „wir“ und danach die Grundform.",
+      "explain": "futur proche: nous allons visiter (oder: on va visiter)."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Möchtest du mit uns kommen?",
+      "answers": [
+        "Tu voudrais venir avec nous ?",
+        "Est-ce que tu voudrais venir avec nous ?",
+        "Voudrais-tu venir avec nous ?",
+        "Tu veux venir avec nous ?",
+        "Est-ce que tu veux venir avec nous ?",
+        "Veux-tu venir avec nous ?"
+      ],
+      "hint": "Eine höfliche Frage an „du“, danach das Verb in der Grundform.",
+      "explain": "Zu „tu“ gehört „voudrais“ (wie bei „je“); „tu veux“ geht auch, klingt aber direkter."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Was wirst du in Paris machen?",
+      "answers": [
+        "Qu'est-ce que tu vas faire à Paris ?",
+        "Tu vas faire quoi à Paris ?",
+        "Que vas-tu faire à Paris ?",
+        "Qu'est-ce que tu feras à Paris ?",
+        "Que feras-tu à Paris ?"
+      ],
+      "hint": "Nach der Form von aller steht faire in der Grundform.",
+      "explain": "futur proche: tu vas + faire; die Frage kann mit „Qu'est-ce que“ beginnen."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Schreib einer Freundin eine kurze Nachricht: Was wirst du nächsten Sommer machen, und was möchtest du gern einmal machen?",
+    "minWords": 30,
+    "points": [
+      "mindestens drei Pläne mit aller + Infinitiv (je vais …)",
+      "eine Verneinung im futur proche (je ne vais pas …)",
+      "zwei Wünsche mit je voudrais",
+      "eine Frage an deine Freundin"
+    ],
+    "sample": "Salut Anna ! L'été prochain, je vais partir en Bretagne avec mon frère. Nous allons louer une petite maison près de la mer. Je vais faire du vélo et je vais lire beaucoup. Je ne vais pas travailler ! Après, je voudrais apprendre l'italien et je voudrais visiter Rome. Et toi, qu'est-ce que tu vas faire ?",
+    "sampleDe": "Hallo Anna! Nächsten Sommer fahre ich mit meinem Bruder in die Bretagne. Wir mieten ein kleines Haus in der Nähe vom Meer. Ich werde Fahrrad fahren und viel lesen. Ich werde nicht arbeiten! Danach möchte ich Italienisch lernen und Rom besichtigen. Und du, was machst du?"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "Vous {allez} prendre la voiture ?",
+      "cue": "aller",
+      "de": "Werden Sie das Auto nehmen?",
+      "hint": "Zu „vous“ gehört eine Form von aller auf -ez.",
+      "explain": "Zu „vous“ gehört „allez“: vous allez prendre."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "Je {voudrais} une chambre pour deux nuits.",
+      "cue": "vouloir (höflich)",
+      "de": "Ich hätte gern ein Zimmer für zwei Nächte.",
+      "hint": "Gefragt ist die höfliche Wunschform passend zu „je“.",
+      "explain": "Die höfliche Form zu „je“ ist „voudrais“."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "Ils vont {sortir} ce soir.",
+      "cue": "sortir",
+      "de": "Sie werden heute Abend ausgehen.",
+      "hint": "Nach der Form von aller steht das zweite Verb in der Grundform.",
+      "explain": "Im futur proche bleibt das zweite Verb im Infinitiv: ils vont sortir."
+    },
+    {
+      "id": "b04",
+      "type": "recognize",
+      "fr": "Nous voudrions habiter près de la mer.",
+      "question": "Welche Person ist „voudrions“?",
+      "options": [
+        "ich",
+        "wir",
+        "ihr / Sie"
+      ],
+      "correct": 1,
+      "de": "Wir würden gern in der Nähe vom Meer wohnen.",
+      "hint": "Achte auf die Endung.",
+      "explain": "„voudrions“ endet auf -ions und gehört zu „nous“."
+    },
+    {
+      "id": "b05",
+      "type": "build",
+      "de": "Sie werden nicht kommen.",
+      "answer": "Ils ne vont pas venir.",
+      "extra": [
+        "viennent"
+      ],
+      "hint": "Die Verneinung umschließt nur die Form von aller.",
+      "explain": "„ne … pas“ steht um „vont“; „venir“ bleibt in der Grundform."
+    },
+    {
+      "id": "b06",
+      "type": "transform",
+      "task": "Setze den Satz ins futur proche.",
+      "from": "Je fais les courses.",
+      "answers": [
+        "Je vais faire les courses."
+      ],
+      "de": "Ich werde einkaufen gehen.",
+      "hint": "Nimm aller im Präsens und das Verb in der Grundform.",
+      "explain": "Aus „je fais“ wird „je vais faire“."
+    },
+    {
+      "id": "b07",
+      "type": "transform",
+      "task": "Sag die Frage höflich.",
+      "from": "Tu veux un thé ?",
+      "answers": [
+        "Tu voudrais un thé ?"
+      ],
+      "de": "Möchtest du einen Tee?",
+      "hint": "Statt „veux“ nimmt man die weichere Wunschform.",
+      "explain": "„tu veux“ wird höflich zu „tu voudrais“."
+    },
+    {
+      "id": "b08",
+      "type": "dialog",
+      "lines": [
+        {
+          "who": "Léa",
+          "fr": "Vous allez faire quoi en juillet ?",
+          "de": "Was macht ihr im Juli?"
+        },
+        {
+          "who": "Marc",
+          "fr": "Nous {allons} visiter Lyon.",
+          "de": "Wir werden Lyon besichtigen."
+        },
+        {
+          "who": "Léa",
+          "fr": "Super ! Et ta sœur {va} venir aussi ?",
+          "de": "Super! Und kommt deine Schwester auch mit?"
+        }
+      ],
+      "hint": "Achte darauf, wer etwas vorhat: „nous“ oder „ta sœur“.",
+      "explain": "Zu „nous“ gehört „allons“, zu „ta sœur“ (wie „elle“) gehört „va“."
+    },
+    {
+      "id": "b09",
+      "type": "translate",
+      "de": "Wir würden gern ein Auto mieten.",
+      "answers": [
+        "Nous voudrions louer une voiture.",
+        "On voudrait louer une voiture."
+      ],
+      "hint": "Ein höflicher Wunsch, danach das Verb in der Grundform.",
+      "explain": "Zu „nous“ gehört „voudrions“, danach der Infinitiv: nous voudrions louer une voiture."
+    },
+    {
+      "id": "b10",
+      "type": "translate",
+      "de": "Meine Freunde werden im Juli umziehen.",
+      "answers": [
+        "Mes amis vont déménager en juillet.",
+        "Mes amies vont déménager en juillet."
+      ],
+      "hint": "Ein Plan: aller passend zu „meine Freunde“, danach die Grundform.",
+      "explain": "„mes amis“ sind wie „ils“, also „vont déménager“."
+    }
+  ]
+}

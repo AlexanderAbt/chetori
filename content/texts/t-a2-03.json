@@ -1,0 +1,53 @@
+{
+  "id": "t-a2-03",
+  "level": "A2",
+  "kind": "story",
+  "title": "Vingt minutes de retard",
+  "titleDe": "Zwanzig Minuten zu spät",
+  "rankLimit": 1235,
+  "lines": [
+    { "fr": "Lundi matin, Paul avait un rendez-vous très important : une grande entreprise cherchait un nouvel informaticien.", "de": "Am Montagmorgen hatte Paul einen sehr wichtigen Termin: Eine große Firma suchte einen neuen Informatiker." },
+    { "fr": "Il a mis ses plus beaux vêtements et il est parti tôt de chez lui.", "de": "Er zog seine schönsten Sachen an und ging früh von zu Hause los." },
+    { "fr": "Dans le métro, il y avait beaucoup de monde.", "de": "In der U-Bahn waren sehr viele Leute." },
+    { "fr": "À la station Bastille, une dame âgée est montée avec deux gros sacs.", "de": "An der Station Bastille stieg eine ältere Dame mit zwei großen Taschen ein." },
+    { "fr": "Elle cherchait une place, mais personne ne se levait.", "de": "Sie suchte einen Sitzplatz, aber niemand stand auf." },
+    { "fr": "Alors Paul lui a donné sa place et il a pris ses sacs.", "de": "Also überließ Paul ihr seinen Platz und nahm ihre Taschen." },
+    { "fr": "Quand ils sont descendus, la dame lui a demandé : « Vous pouvez m'aider à trouver cette adresse ? »", "de": "Als sie ausstiegen, fragte ihn die Dame: „Können Sie mir helfen, diese Adresse zu finden?“" },
+    { "fr": "Paul a regardé l'heure : il était déjà huit heures et quart.", "de": "Paul sah auf die Uhr: Es war schon Viertel nach acht." },
+    { "fr": "Il a réfléchi un instant, puis il a dit oui.", "de": "Er überlegte kurz, dann sagte er Ja." },
+    { "fr": "L'adresse était loin, et la dame marchait lentement.", "de": "Die Adresse war weit weg, und die Dame ging langsam." },
+    { "fr": "Quand Paul est enfin arrivé à l'entreprise, il avait vingt minutes de retard.", "de": "Als Paul endlich bei der Firma ankam, war er zwanzig Minuten zu spät." },
+    { "fr": "« Pardon, madame, je suis en retard parce que... », a-t-il commencé.", "de": "„Entschuldigung, ich bin zu spät, weil …“, fing er an." },
+    { "fr": "La directrice l'a regardé et elle a souri : « Je sais. Vous avez aidé une dame avec deux gros sacs. »", "de": "Die Direktorin sah ihn an und lächelte: „Ich weiß. Sie haben einer Dame mit zwei großen Taschen geholfen.“" },
+    { "fr": "« Mais... comment le savez-vous ? »", "de": "„Aber … woher wissen Sie das?“" },
+    { "fr": "« C'est ma mère. Elle vient de m'appeler. Elle m'a dit : ce garçon, il faut le prendre ! »", "de": "„Das ist meine Mutter. Sie hat mich gerade angerufen. Sie hat gesagt: Diesen jungen Mann musst du nehmen!“" },
+    { "fr": "Paul a commencé son nouveau travail une semaine plus tard.", "de": "Paul fing eine Woche später mit seiner neuen Arbeit an." },
+    { "fr": "Et chaque vendredi, la mère de la directrice apporte maintenant un gâteau pour toute l'équipe.", "de": "Und jeden Freitag bringt die Mutter der Direktorin jetzt einen Kuchen für das ganze Team mit." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Ein Mann verpasst seinen Zug und kommt nie an.", "Ein Mann kommt zu spät zu einem Vorstellungsgespräch, weil er jemandem geholfen hat.", "Eine Frau sucht in der U-Bahn ihre Taschen."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht Paul in der U-Bahn?",
+      "options": ["Er gibt der Dame seinen Platz und nimmt ihre Taschen.", "Er liest seine Unterlagen für das Gespräch.", "Er ruft die Firma an."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Woher weiß die Direktorin, warum Paul zu spät ist?",
+      "options": ["Ein Kollege hat Paul in der U-Bahn gesehen.", "Paul hat ihr vorher eine Nachricht geschickt.", "Die Dame ist ihre Mutter und hat sie angerufen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viele Minuten kommt Paul zu spät?",
+      "options": ["Zehn", "Zwanzig", "Dreißig"],
+      "correct": 1
+    }
+  ]
+}

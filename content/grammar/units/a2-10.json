@@ -1,0 +1,136 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 20,
+  "title": "Vergleichen",
+  "grammar": "Vergleich mit plus, moins, aussi … que",
+  "goal": "Du kannst Menschen und Dinge vergleichen: plus grand que, moins cher que, aussi calme que, dazu meilleur und mieux.",
+  "requires": ["a2-01"],
+  "rankLimit": 1780,
+  "newWords": ["jumeau__n", "pareil__adj", "contraire__n", "natation__n", "fatigant__adj", "grandir__v"],
+  "dialog": {
+    "title": "Les jumeaux",
+    "scene": "Kaffeepause im Büro. Emma zeigt ihrem Kollegen Lucas ein Foto von ihren Zwillingen Léa und Tom.",
+    "lines": [
+      { "who": "Lucas", "fr": "C'est qui sur la photo ? Ce sont tes enfants ?", "de": "Wer ist auf dem Foto? Sind das deine Kinder?" },
+      { "who": "Emma", "fr": "Oui, ce sont mes jumeaux, Léa et Tom. Ils ont 10 ans.", "de": "Ja, das sind meine Zwillinge, Léa und Tom. Sie sind zehn." },
+      { "who": "Lucas", "fr": "Ils se ressemblent beaucoup ! Mais Léa est un peu plus grande que Tom, non ?", "de": "Sie sehen sich sehr ähnlich! Aber Léa ist ein bisschen größer als Tom, oder?" },
+      { "who": "Emma", "fr": "Oui, elle est plus grande que lui. Mais ils ne sont pas pareils du tout !", "de": "Ja, sie ist größer als er. Aber sie sind überhaupt nicht gleich!" },
+      { "who": "Lucas", "fr": "Vraiment ? Et Tom, il est plus timide qu'elle ?", "de": "Wirklich? Und Tom, ist er schüchterner als sie?" },
+      { "who": "Emma", "fr": "Non, c'est le contraire : il est moins timide que sa sœur. Léa est plus calme, elle lit beaucoup.", "de": "Nein, es ist umgekehrt: Er ist weniger schüchtern als seine Schwester. Léa ist ruhiger, sie liest viel." },
+      { "who": "Lucas", "fr": "Et à l'école ?", "de": "Und in der Schule?" },
+      { "who": "Emma", "fr": "Léa est meilleure que Tom en maths, mais Tom parle mieux anglais qu'elle.", "de": "Léa ist in Mathe besser als Tom, aber Tom spricht besser Englisch als sie." },
+      { "who": "Lucas", "fr": "Et en sport ?", "de": "Und im Sport?" },
+      { "who": "Emma", "fr": "Ils font de la natation. Ils sont aussi rapides l'un que l'autre, et beaucoup plus rapides que moi !", "de": "Sie gehen zum Schwimmen. Sie sind beide gleich schnell, und viel schneller als ich!" },
+      { "who": "Lucas", "fr": "Deux enfants du même âge, ça doit être fatigant !", "de": "Zwei Kinder im gleichen Alter, das muss anstrengend sein!" },
+      { "who": "Emma", "fr": "Oui, c'est plus fatigant qu'un seul enfant. Et ils grandissent vite : bientôt, ils vont être plus grands que moi !", "de": "Ja, es ist anstrengender als ein einziges Kind. Und sie wachsen schnell: Bald sind sie größer als ich!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Mais Léa est un peu plus grande que Tom, non ?", "de": "Aber Léa ist ein bisschen größer als Tom, oder?", "mark": ["plus grande que"] },
+      { "fr": "Il est moins timide que sa sœur.", "de": "Er ist weniger schüchtern als seine Schwester.", "mark": ["moins timide que"] },
+      { "fr": "Ils sont aussi rapides l'un que l'autre.", "de": "Sie sind beide gleich schnell.", "mark": ["aussi rapides", "que"] },
+      { "fr": "Léa est meilleure que Tom en maths, mais Tom parle mieux anglais qu'elle.", "de": "Léa ist in Mathe besser als Tom, aber Tom spricht besser Englisch als sie.", "mark": ["meilleure que", "mieux"] }
+    ],
+    "question": "Was fällt dir auf? Welche Wörter stehen vor und nach dem Adjektiv, und was wird aus ‚bon‘ und ‚bien‘?",
+    "answer": "Vor dem Adjektiv steht plus (mehr), moins (weniger) oder aussi (genauso), danach que (als, wie). Das Adjektiv wird wie immer angeglichen: plus grande, weil Léa ein Mädchen ist. ‚bon‘ wird zu meilleur(e), ‚bien‘ wird zu mieux."
+  },
+  "rule": {
+    "id": "a2-comparatif",
+    "level": "A2",
+    "title": "Vergleichen: plus, moins, aussi … que",
+    "summary": "Vor das Adjektiv oder Adverb (ein Wort wie ‚vite‘, das ein Verb beschreibt) kommt plus (mehr), moins (weniger) oder aussi (genauso), vor das Verglichene que (als, wie). Das Adjektiv wird wie immer angeglichen: Léa est plus grande que Tom.",
+    "table": {
+      "head": ["Deutsch", "Französisch", "Beispiel"],
+      "rows": [
+        ["größer als", "plus grand que", "Tom est plus grand que moi."],
+        ["weniger groß als", "moins grand que", "Je suis moins grande que lui."],
+        ["genauso groß wie", "aussi grand que", "Il est aussi grand que son père."],
+        ["besser (beim Nomen)", "meilleur que", "Ce café est meilleur qu'au bureau."],
+        ["besser (beim Verb)", "mieux que", "Elle chante mieux que toi."],
+        ["mehr / weniger / genauso viel", "plus de / moins de / autant de … que", "J'ai autant de travail que toi."]
+      ]
+    },
+    "examples": [
+      { "fr": "En ville, le vélo est plus rapide que la voiture.", "de": "In der Stadt ist das Fahrrad schneller als das Auto." },
+      { "fr": "Je suis moins sportive que ma sœur.", "de": "Ich bin weniger sportlich als meine Schwester." },
+      { "fr": "Tu parles aussi bien français que moi !", "de": "Du sprichst genauso gut Französisch wie ich!" },
+      { "fr": "Cette soupe est meilleure que l'autre.", "de": "Diese Suppe ist besser als die andere." }
+    ],
+    "notes": [
+      "Nach que steht die betonte Form des Pronomens, also die Form, die auch allein stehen kann: que moi, que toi, que lui, qu'elle, que nous, que vous, qu'eux. Nie ‚que je‘.",
+      "Deutsch ‚besser‘ hat zwei Formen: meilleur beim Nomen (un meilleur film, angeglichen: meilleure), mieux beim Verb (il chante mieux). ‚Plus bon‘ und ‚plus bien‘ gibt es nicht.",
+      "Mit Nomen steht de: plus de temps, moins d'argent, autant de travail que toi. ‚Genauso viel‘ heißt dann autant, nicht aussi."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Mon père est plus âgé {que} ma mère.", "options": ["comme", "de"], "de": "Mein Vater ist älter als meine Mutter.", "hint": "Beim Vergleich steht nach dem Adjektiv immer dasselbe kleine Wort, ob im Deutschen ‚als‘ oder ‚wie‘ steht.", "explain": "Beim Vergleich heißt ‚als‘ que: plus âgé que ma mère." },
+    { "id": "k02", "type": "bank", "fr": "Tu es aussi sportif que {moi}.", "options": ["je", "me"], "de": "Du bist genauso sportlich wie ich.", "hint": "Nach ‚que‘ steht die betonte Form des Pronomens, also die Form, die auch allein stehen kann.", "explain": "Nach que steht moi, toi, lui oder elle: aussi sportif que moi, nie ‚que je‘." },
+    { "id": "k03", "type": "bank", "fr": "Le vin rouge est {meilleur} que le vin blanc.", "options": ["mieux", "plus bon"], "de": "Der Rotwein ist besser als der Weißwein.", "hint": "‚bon‘ hat eine eigene Vergleichsform; hier beschreibt ‚besser‘ ein Nomen.", "explain": "bon → meilleur; ‚plus bon‘ gibt es nicht, und ‚mieux‘ gehört zu Verben." },
+    { "id": "r01", "type": "recognize", "fr": "Mon frère est moins grand que moi.", "question": "Wer ist größer?", "options": ["mein Bruder", "ich", "beide sind gleich groß"], "correct": 1, "de": "Mein Bruder ist kleiner als ich.", "hint": "‚moins‘ bedeutet ‚weniger‘.", "explain": "‚moins grand que moi‘ heißt: weniger groß als ich, also bin ich größer." },
+    { "id": "c01", "type": "cloze", "fr": "Léa a 20 ans et Paul a 25 ans. Léa est {plus} jeune que Paul.", "de": "Léa ist 20 und Paul ist 25. Léa ist jünger als Paul.", "hint": "Wer hat weniger Jahre? Überleg, ob Léa ‚mehr‘ oder ‚weniger‘ jung ist.", "explain": "20 ist weniger als 25, also ist Léa jünger: plus jeune que Paul." },
+    { "id": "c02", "type": "cloze", "fr": "Le métro est {aussi} rapide {que} le taxi, et il est moins cher.", "de": "Die U-Bahn ist genauso schnell wie das Taxi, und sie ist billiger.", "hint": "‚genauso schnell wie‘ braucht im Französischen zwei Wörter, eins vor und eins nach dem Adjektiv.", "explain": "genauso schnell wie = aussi rapide que." },
+    { "id": "c03", "type": "cloze", "fr": "Cette ville est plus {belle} que Paris !", "cue": "beau", "de": "Diese Stadt ist schöner als Paris!", "hint": "Das Adjektiv richtet sich nach ‚ville‘; ‚beau‘ hat eine besondere weibliche Form.", "explain": "‚la ville‘ ist weiblich: beau → belle, also plus belle que Paris." },
+    { "id": "s01", "type": "build", "de": "Meine Kinder sind ruhiger als ich.", "answer": "Mes enfants sont plus calmes que moi.", "extra": ["je"], "hint": "‚plus‘ kommt vor das Adjektiv, ‚que‘ vor das, womit man vergleicht.", "explain": "ruhiger als = plus calme que; ‚calmes‘ im Plural, weil es um mehrere Kinder geht." },
+    { "id": "c04", "type": "cloze", "fr": "Les croissants de cette boulangerie sont {meilleurs} qu'au supermarché.", "cue": "bon", "de": "Die Croissants aus dieser Bäckerei sind besser als im Supermarkt.", "hint": "‚bon‘ hat eine eigene Vergleichsform, die wie ein Adjektiv angeglichen wird.", "explain": "bon → meilleur; ‚les croissants‘ ist männlich Plural, also meilleurs." },
+    { "id": "c05", "type": "cloze", "fr": "Ma mère conduit {mieux} que mon père.", "cue": "bien", "de": "Meine Mutter fährt besser Auto als mein Vater.", "hint": "Hier beschreibt ‚besser‘ ein Verb (conduire), kein Nomen.", "explain": "bien → mieux; zu einem Verb gehört mieux, nicht meilleur." },
+    { "id": "t01", "type": "transform", "task": "Sag das Gegenteil: Ersetze ‚plus‘ durch ‚moins‘.", "from": "Le bus est plus rapide que le métro.", "answers": ["Le bus est moins rapide que le métro."], "de": "Der Bus ist langsamer als die U-Bahn.", "hint": "Nur das erste Wort des Vergleichs ändert sich, ‚que‘ bleibt.", "explain": "plus rapide = schneller, moins rapide = weniger schnell: le bus est moins rapide que le métro." },
+    { "id": "s02", "type": "build", "de": "Diese Wohnung ist billiger als die andere.", "answer": "Cet appartement est moins cher que l'autre.", "extra": ["chère"], "hint": "Billiger heißt im Französischen ‚weniger teuer‘; ‚appartement‘ ist männlich.", "explain": "billiger = moins cher; ‚cher‘ bleibt männlich, weil ‚appartement‘ männlich ist." },
+    { "id": "r02", "type": "recognize", "fr": "Il chante mieux que moi.", "question": "Warum steht hier ‚mieux‘ und nicht ‚meilleur‘?", "options": ["‚mieux‘ beschreibt das Verb ‚chanter‘.", "‚mieux‘ ist die männliche Form von ‚meilleur‘.", "Nach ‚il‘ steht immer ‚mieux‘."], "correct": 0, "de": "Er singt besser als ich.", "hint": "Frag dich, was ‚besser‘ hier beschreibt: eine Person oder Sache oder eine Tätigkeit?", "explain": "mieux ist die Vergleichsform von bien und gehört zu Verben; meilleur gehört zu Nomen." },
+    { "id": "c06", "type": "cloze", "fr": "Mes cousins courent vite, mais je cours aussi vite qu'{eux}.", "de": "Meine Cousins laufen schnell, aber ich laufe genauso schnell wie sie.", "hint": "Nach ‚que‘ steht die betonte Form des Pronomens; gemeint sind die Cousins.", "explain": "Für mehrere Männer ist die betonte Form ‚eux‘: aussi vite qu'eux." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Claire", "fr": "Tu préfères Paris ou Lyon ?", "de": "Magst du Paris oder Lyon lieber?" },
+      { "who": "Marc", "fr": "Lyon. La vie est {moins} chère et c'est plus calme.", "de": "Lyon. Das Leben ist billiger, und es ist ruhiger." },
+      { "who": "Claire", "fr": "Et la cuisine ?", "de": "Und das Essen?" },
+      { "who": "Marc", "fr": "Pour moi, elle est {meilleure} qu'à Paris !", "de": "Für mich ist es besser als in Paris!" }
+    ], "hint": "‚billiger‘ heißt ‚weniger teuer‘; ‚la cuisine‘ ist weiblich.", "explain": "moins cher = billiger; bon → meilleur, mit -e für ‚la cuisine‘: meilleure." },
+    { "id": "t02", "type": "transform", "task": "Verbinde die Sätze mit ‚aussi … que‘.", "from": "Marie est grande. Sa mère est grande aussi.", "answers": ["Marie est aussi grande que sa mère.", "Sa mère est aussi grande que Marie."], "de": "Marie ist genauso groß wie ihre Mutter.", "hint": "Bei Gleichheit steht ‚aussi‘ vor dem Adjektiv und ‚que‘ vor der zweiten Person.", "explain": "genauso groß wie = aussi grande que; ‚grande‘ mit -e, weil es um Frauen geht." },
+    { "id": "s03", "type": "build", "de": "Sie kocht genauso gut wie ihre Mutter.", "answer": "Elle fait la cuisine aussi bien que sa mère.", "extra": ["meilleur"], "hint": "Bei einem Verb heißt ‚genauso gut‘ aussi bien; der Vergleich steht nach ‚faire la cuisine‘.", "explain": "aussi bien que = genauso gut wie; ‚bien‘ bleibt bei Gleichheit unverändert." },
+    { "id": "c07", "type": "cloze", "fr": "À la fête, il y a {autant d'}enfants que d'adultes.", "de": "Auf dem Fest gibt es genauso viele Kinder wie Erwachsene.", "hint": "Vor einem Nomen heißt ‚genauso viele‘ nicht ‚aussi‘.", "explain": "Mit Nomen heißt ‚genauso viele‘ autant de; vor einem Vokal wird ‚de‘ zu ‚d'‘: autant d'enfants que d'adultes." },
+    { "id": "u01", "type": "translate", "de": "Heute ist es kälter als gestern.", "answers": ["Aujourd'hui, il fait plus froid qu'hier.", "Il fait plus froid aujourd'hui qu'hier.", "Aujourd'hui il fait plus froid qu'hier."], "hint": "Beim Wetter sagt man ‚il fait froid‘; der Vergleich kommt dazu.", "explain": "kälter = plus froid; vor ‚hier‘ wird que zu qu': plus froid qu'hier." },
+    { "id": "t03", "type": "transform", "task": "Ersetze ‚Marie‘ durch ein Pronomen.", "from": "Tu es plus patient que Marie.", "answers": ["Tu es plus patient qu'elle."], "de": "Du bist geduldiger als sie.", "hint": "Marie ist eine Frau; vor einem Vokal wird ‚que‘ verkürzt.", "explain": "Die betonte Form für eine Frau ist ‚elle‘: plus patient qu'elle." },
+    { "id": "s04", "type": "build", "de": "Der Zug kommt früher an als der Bus.", "answer": "Le train arrive plus tôt que le bus.", "extra": ["de"], "hint": "‚früher‘ ist der Vergleich von ‚tôt‘, einem Wort, das das Verb beschreibt.", "explain": "früher = plus tôt; danach folgt que: plus tôt que le bus." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Anna", "fr": "Tu prends la robe bleue ou la rouge ?", "de": "Nimmst du das blaue Kleid oder das rote?" },
+      { "who": "Léa", "fr": "La rouge. Elle est {aussi} belle {que} la bleue, mais elle est moins chère.", "de": "Das rote. Es ist genauso schön wie das blaue, aber billiger." },
+      { "who": "Anna", "fr": "Et elle te va bien ?", "de": "Und steht es dir?" },
+      { "who": "Léa", "fr": "Oui, elle me va {mieux} que l'autre !", "de": "Ja, es steht mir besser als das andere!" }
+    ], "hint": "‚genauso schön wie‘ hat zwei Teile; zu ‚aller bien‘ (gut stehen) gehört die Vergleichsform von ‚bien‘.", "explain": "aussi belle que = genauso schön wie; bien → mieux: elle me va mieux." },
+    { "id": "u02", "type": "translate", "de": "Ich bin genauso müde wie du.", "answers": ["Je suis aussi fatigué que toi.", "Je suis aussi fatiguée que toi."], "hint": "Für ‚genauso müde wie‘ brauchst du ein Wort vor und eins nach dem Adjektiv; nach dem zweiten steht die betonte Form.", "explain": "aussi fatigué que toi; nach que steht toi, nicht tu." },
+    { "id": "e01", "type": "error", "fr": "Ils travaillent plus que je.", "wrong": "je", "fix": "moi", "de": "Sie arbeiten mehr als ich.", "hint": "Nach ‚que‘ steht das Pronomen ohne Verb und braucht deshalb die betonte Form.", "explain": "Nach que steht moi, nicht je: ils travaillent plus que moi." },
+    { "id": "u03", "type": "translate", "de": "Du hast mehr Zeit als ich.", "answers": ["Tu as plus de temps que moi."], "hint": "Vor einem Nomen steht nach ‚plus‘ noch ein kleines Wort.", "explain": "mehr Zeit = plus de temps; danach que moi." },
+    { "id": "e02", "type": "error", "fr": "Ma fille écrit meilleur que moi.", "wrong": "meilleur", "fix": "mieux", "de": "Meine Tochter schreibt besser als ich.", "hint": "‚besser‘ beschreibt hier, wie sie schreibt, also ein Verb.", "explain": "Zu einem Verb gehört mieux: elle écrit mieux que moi; meilleur steht nur beim Nomen." },
+    { "id": "u04", "type": "translate", "de": "Dieser Film ist besser als das Buch.", "answers": ["Ce film est meilleur que le livre.", "Le film est meilleur que le livre."], "hint": "‚besser‘ beschreibt hier ein Nomen, den Film.", "explain": "bon → meilleur, nicht ‚plus bon‘: ce film est meilleur que le livre." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Vergleiche zwei Menschen aus deiner Familie oder deinem Freundeskreis: Wer ist größer, älter, sportlicher, ruhiger? Was kann wer besser?",
+    "minWords": 40,
+    "points": [
+      "Benutze plus … que, moins … que und aussi … que.",
+      "Benutze einmal meilleur und einmal mieux.",
+      "Gleiche die Adjektive an (plus grande, plus calmes …)."
+    ],
+    "sample": "J'ai deux sœurs, Marie et Claire. Marie a 30 ans, elle est plus âgée que Claire. Claire est plus grande qu'elle, mais elle est moins sportive. Marie fait de la natation et elle court aussi vite que mon frère ! Claire est très calme, elle lit beaucoup. Elle est meilleure que nous en maths, et elle chante mieux que moi.",
+    "sampleDe": "Ich habe zwei Schwestern, Marie und Claire. Marie ist 30, sie ist älter als Claire. Claire ist größer als sie, aber sie ist weniger sportlich. Marie geht schwimmen und läuft genauso schnell wie mein Bruder! Claire ist sehr ruhig, sie liest viel. Sie ist in Mathe besser als wir, und sie singt besser als ich."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Ma sœur a 15 ans et mon frère a 12 ans. Mon frère est {moins} âgé {qu'}elle.", "de": "Meine Schwester ist 15 und mein Bruder ist 12. Mein Bruder ist jünger als sie.", "hint": "Wer hat weniger Jahre? Achte nach dem Vergleich auf den Vokal.", "explain": "12 ist weniger als 15: moins âgé; vor ‚elle‘ wird que zu qu'." },
+    { "id": "b02", "type": "cloze", "fr": "Ces chaussures sont {meilleures} que les autres.", "cue": "bon", "de": "Diese Schuhe sind besser als die anderen.", "hint": "‚les chaussures‘ ist weiblich Plural; die Vergleichsform von ‚bon‘ wird angeglichen.", "explain": "bon → meilleur, hier mit -es: meilleures." },
+    { "id": "b03", "type": "cloze", "fr": "Paul a {plus de} livres que moi.", "de": "Paul hat mehr Bücher als ich.", "hint": "Vor einem Nomen braucht ‚plus‘ noch ein kleines Wort.", "explain": "Vor einem Nomen heißt ‚mehr‘ plus de: plus de livres que moi." },
+    { "id": "b04", "type": "recognize", "fr": "Je dors autant que toi.", "question": "Was bedeutet ‚autant que toi‘?", "options": ["mehr als du", "genauso viel wie du", "weniger als du"], "correct": 1, "de": "Ich schlafe genauso viel wie du.", "hint": "Bei einem Verb oder Nomen steht für ‚genauso viel‘ ein eigenes Wort.", "explain": "autant que = genauso viel wie; bei einem Adjektiv hieße es aussi." },
+    { "id": "b05", "type": "error", "fr": "Ma sœur est plus petit que moi.", "wrong": "petit", "fix": "petite", "de": "Meine Schwester ist kleiner als ich.", "hint": "Das Adjektiv richtet sich nach der Person, über die man spricht.", "explain": "‚ma sœur‘ ist weiblich, also plus petite que moi." },
+    { "id": "b06", "type": "transform", "task": "Ersetze ‚ma femme et moi‘ durch ein Pronomen.", "from": "Nos voisins sont plus jeunes que ma femme et moi.", "answers": ["Nos voisins sont plus jeunes que nous."], "de": "Unsere Nachbarn sind jünger als wir.", "hint": "‚ma femme et moi‘ sind zwei Personen, zu denen ich gehöre.", "explain": "ma femme et moi = wir; die betonte Form ist nous: plus jeunes que nous." },
+    { "id": "b07", "type": "translate", "de": "Diese Straße ist gefährlicher als die andere.", "answers": ["Cette rue est plus dangereuse que l'autre."], "hint": "‚la rue‘ ist weiblich; ‚dangereux‘ hat eine besondere weibliche Form.", "explain": "gefährlicher = plus dangereux; für ‚la rue‘ weiblich: plus dangereuse que l'autre." },
+    { "id": "b08", "type": "translate", "de": "Wir spielen genauso gut wie ihr.", "answers": ["Nous jouons aussi bien que vous.", "On joue aussi bien que vous."], "hint": "‚genauso gut‘ beschreibt hier ein Verb; ‚ihr‘ steht nach que in der betonten Form.", "explain": "aussi bien que = genauso gut wie; die betonte Form von ‚ihr‘ ist vous." },
+    { "id": "b09", "type": "build", "de": "Meine Mutter ist genauso nett wie mein Vater.", "answer": "Ma mère est aussi gentille que mon père.", "extra": ["gentil"], "hint": "Das Adjektiv richtet sich nach ‚ma mère‘.", "explain": "genauso nett wie = aussi gentille que; gentil wird bei einer Frau zu gentille." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Paul", "fr": "Tu aimes ta nouvelle maison ?", "de": "Gefällt dir dein neues Haus?" },
+      { "who": "Julie", "fr": "Oui ! Elle est {plus} grande que l'ancienne, et elle est {moins} chère.", "de": "Ja! Es ist größer als das alte, und es ist billiger." },
+      { "who": "Paul", "fr": "Et le quartier ?", "de": "Und das Viertel?" },
+      { "who": "Julie", "fr": "Il est {aussi} calme que l'autre.", "de": "Es ist genauso ruhig wie das andere." }
+    ], "hint": "Größer, billiger, genauso ruhig: Überleg bei jeder Lücke, ob ‚mehr‘, ‚weniger‘ oder ‚genauso‘ gemeint ist.", "explain": "größer = plus grande, billiger = moins chère, genauso ruhig = aussi calme." }
+  ]
+}

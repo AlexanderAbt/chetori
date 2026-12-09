@@ -1,0 +1,66 @@
+{
+  "id": "t-a1-02",
+  "level": "A1",
+  "kind": "story",
+  "title": "L'homme devant la maison",
+  "titleDe": "Der Mann vor dem Haus",
+  "rankLimit": 200,
+  "lines": [
+    { "fr": "Madame Morel a 75 ans et elle vit seule dans une petite maison.", "de": "Madame Morel ist 75 Jahre alt und lebt allein in einem kleinen Haus." },
+    { "fr": "Depuis une semaine, un jeune homme vient tous les soirs devant sa porte.", "de": "Seit einer Woche kommt jeden Abend ein junger Mann vor ihre Tür." },
+    { "fr": "Il reste là une heure ou deux.", "de": "Er bleibt ein oder zwei Stunden dort." },
+    { "fr": "Il ne parle pas, il regarde quelque chose dans sa main.", "de": "Er spricht nicht, er schaut auf etwas in seiner Hand." },
+    { "fr": "Madame Morel a peur.", "de": "Madame Morel hat Angst." },
+    { "fr": "Qui est cet homme ? Qu'est-ce qu'il veut ?", "de": "Wer ist dieser Mann? Was will er?" },
+    { "fr": "Un soir, elle ouvre la porte et elle demande : « Monsieur, qu'est-ce que vous faites ici ? »", "de": "Eines Abends öffnet sie die Tür und fragt: „Monsieur, was machen Sie hier?“" },
+    { "fr": "Le jeune homme répond : « Je ne fais pas de mal, madame. Je travaille. »", "de": "Der junge Mann antwortet: „Ich tue nichts Böses, Madame. Ich arbeite.“" },
+    { "fr": "« Chez moi, il n'y a pas de wifi. Mais ici, devant votre porte, votre wifi marche très bien. »", "de": "„Bei mir gibt es kein WLAN. Aber hier vor Ihrer Tür funktioniert Ihr WLAN sehr gut.“" },
+    { "fr": "Madame Morel ne comprend pas : « Mon wifi ? Quel wifi ? »", "de": "Madame Morel versteht nicht: „Mein WLAN? Welches WLAN?“" },
+    { "fr": "Elle pense un moment.", "de": "Sie denkt einen Moment nach." },
+    { "fr": "Puis elle dit : « Bon. Il est tard, entrez ! »", "de": "Dann sagt sie: „Na gut. Es ist spät, kommen Sie herein!“" },
+    { "fr": "« Vous pouvez travailler ici. Mais demain, vous me montrez ce wifi ! »", "de": "„Sie können hier arbeiten. Aber morgen zeigen Sie mir dieses WLAN!“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Ein junger Mann will bei einer alten Frau einbrechen.",
+        "Eine alte Frau sucht einen Mitbewohner für ihr Haus.",
+        "Ein junger Mann sitzt jeden Abend vor dem Haus einer alten Frau – wegen ihres WLANs."
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht der junge Mann vor der Tür?",
+      "options": [
+        "Er arbeitet.",
+        "Er wartet auf seine Freundin.",
+        "Er schläft."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum kommt er gerade zu diesem Haus?",
+      "options": [
+        "Er kennt Madame Morel.",
+        "Ihr WLAN funktioniert dort sehr gut.",
+        "Er wohnt im Haus nebenan."
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was soll er morgen tun?",
+      "options": [
+        "Madame Morel das WLAN zeigen",
+        "Ein neues Telefon kaufen",
+        "Woanders arbeiten"
+      ],
+      "correct": 0
+    }
+  ],
+  "gloss": { "wifi": "das WLAN", "marche": "funktioniert" }
+}

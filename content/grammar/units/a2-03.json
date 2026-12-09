@@ -1,0 +1,406 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 13,
+  "title": "Mein Morgen",
+  "grammar": "reflexive Verben",
+  "goal": "Du kannst deinen Morgen beschreiben: wann du aufwachst, aufstehst, dich anziehst und ins Bett gehst, auch für gestern.",
+  "requires": ["a2-02"],
+  "rankLimit": 1290,
+  "newWords": ["debout__adv", "fatigué__adj", "sommeil__n", "douche__n", "coiffer__v", "croissant__n"],
+  "dialog": {
+    "title": "Müde am Montag",
+    "scene": "Montagmorgen im Büro. Léa kommt müde an, ihr Kollege Thomas wartet schon mit einem Kaffee.",
+    "lines": [
+      { "who": "Thomas", "fr": "Ça va, Léa ? Tu es fatiguée ?", "de": "Alles in Ordnung, Léa? Bist du müde?" },
+      { "who": "Léa", "fr": "Oui, j'ai sommeil. Je me lève tous les jours à cinq heures.", "de": "Ja, ich bin so müde. Ich stehe jeden Tag um fünf Uhr auf." },
+      { "who": "Thomas", "fr": "À cinq heures ? Pourquoi tu es debout si tôt ?", "de": "Um fünf? Warum bist du so früh auf den Beinen?" },
+      { "who": "Léa", "fr": "Mes enfants se réveillent à six heures. Avant, je prends ma douche et je m'habille.", "de": "Meine Kinder wachen um sechs auf. Vorher dusche ich und ziehe mich an." },
+      { "who": "Thomas", "fr": "Et ton mari, il se lève aussi à cinq heures ?", "de": "Und dein Mann, steht er auch um fünf auf?" },
+      { "who": "Léa", "fr": "Non, il se lève à sept heures. Il se lave, il se coiffe et il part. Dix minutes, c'est tout !", "de": "Nein, er steht um sieben auf. Er wäscht sich, kämmt sich und geht. Zehn Minuten, das ist alles!" },
+      { "who": "Thomas", "fr": "Moi, le matin, je ne me dépêche pas. Je me réveille, je bois un café et je mange un croissant.", "de": "Ich beeile mich morgens nicht. Ich wache auf, trinke einen Kaffee und esse ein Croissant." },
+      { "who": "Léa", "fr": "Tu as de la chance ! Et hier, tu t'es levé à quelle heure ?", "de": "Du hast Glück! Und gestern, um wie viel Uhr bist du aufgestanden?" },
+      { "who": "Thomas", "fr": "Hier ? Je me suis réveillé à huit heures et je me suis habillé en deux minutes.", "de": "Gestern? Ich bin um acht Uhr aufgewacht und habe mich in zwei Minuten angezogen." },
+      { "who": "Léa", "fr": "Voilà pourquoi tu ne t'es pas coiffé hier !", "de": "Darum hast du dich gestern nicht gekämmt!" },
+      { "who": "Thomas", "fr": "Oui ! Ce soir, je vais me coucher tôt.", "de": "Ja! Heute Abend gehe ich früh ins Bett." },
+      { "who": "Léa", "fr": "Moi aussi… si je ne m'endors pas avant devant la télé !", "de": "Ich auch … wenn ich nicht vorher vor dem Fernseher einschlafe!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Je me lève tous les jours à cinq heures.", "de": "Ich stehe jeden Tag um fünf Uhr auf.", "mark": ["me lève"] },
+      { "fr": "Mes enfants se réveillent à six heures.", "de": "Meine Kinder wachen um sechs Uhr auf.", "mark": ["se réveillent"] },
+      { "fr": "Je prends ma douche et je m'habille.", "de": "Ich dusche und ziehe mich an.", "mark": ["m'habille"] },
+      { "fr": "Je me suis réveillé à huit heures.", "de": "Ich bin um acht Uhr aufgewacht.", "mark": ["me suis réveillé"] }
+    ],
+    "question": "Was steht bei diesen Verben zwischen Subjekt und Verb? Und welches Hilfsverb steht im letzten Satz, im passé composé?",
+    "answer": "Diese Verben haben ein zusätzliches Pronomen, das auf das Subjekt zurückzeigt, wie das deutsche ‚sich‘: je me, tu te, il se, nous nous, vous vous, ils se. Es steht direkt vor dem Verb und wird vor einem Vokal zu m', t', s'. Im passé composé stehen diese reflexiven Verben immer mit être."
+  },
+  "rule": {
+    "id": "a2-reflexiv",
+    "level": "A2",
+    "title": "Reflexive Verben (se lever, s'habiller)",
+    "summary": "Reflexive Verben haben ein Pronomen, das sich auf das Subjekt bezieht (me, te, se, nous, vous, se), und es steht direkt vor dem Verb. Im passé composé bilden sie ihre Form immer mit être.",
+    "table": {
+      "head": ["Person", "Pronomen", "se lever", "s'habiller"],
+      "rows": [
+        ["je", "me / m'", "je me lève", "je m'habille"],
+        ["tu", "te / t'", "tu te lèves", "tu t'habilles"],
+        ["il / elle / on", "se / s'", "il se lève", "elle s'habille"],
+        ["nous", "nous", "nous nous levons", "nous nous habillons"],
+        ["vous", "vous", "vous vous levez", "vous vous habillez"],
+        ["ils / elles", "se / s'", "ils se lèvent", "elles s'habillent"]
+      ]
+    },
+    "examples": [
+      { "fr": "Le matin, je me lave et je m'habille.", "de": "Morgens wasche ich mich und ziehe mich an." },
+      { "fr": "Je ne me lève pas tôt le dimanche.", "de": "Sonntags stehe ich nicht früh auf." },
+      { "fr": "Nous allons nous promener.", "de": "Wir gehen spazieren." },
+      { "fr": "Ma fille s'est habillée toute seule.", "de": "Meine Tochter hat sich ganz allein angezogen." }
+    ],
+    "notes": [
+      "Vor Vokal oder stummem h wird me, te, se zu m', t', s': je m'habille, il s'appelle. Bei der Verneinung umschließen ne und pas das Pronomen und das Verb: je ne me lève pas.",
+      "Im passé composé immer être. Das Partizip (die Form ‚levé‘) richtet sich nach dem Subjekt: elle s'est levée, ils se sont levés. Verneint: je ne me suis pas levé.",
+      "Im Infinitiv passt das Pronomen zur Person: je vais me coucher, tu dois te lever. Bei Körperteilen steht der Artikel: je me lave les mains (nicht ‚mes mains‘)."
+    ]
+  },
+  "drills": [
+    { "verb": "lever", "tense": "present" },
+    { "verb": "appeler", "tense": "present" },
+    { "verb": "réveiller", "tense": "present" },
+    { "verb": "habiller", "tense": "present" },
+    { "verb": "endormir", "tense": "present" }
+  ],
+  "exercises": [
+    {
+      "id": "k01", "type": "bank",
+      "fr": "Je {me} lève à sept heures.",
+      "options": ["te", "se"],
+      "de": "Ich stehe um sieben Uhr auf.",
+      "hint": "Das Pronomen vor dem Verb gehört zur selben Person wie das Subjekt ‚je‘.",
+      "explain": "Zu ‚je‘ gehört das Reflexivpronomen ‚me‘: je me lève."
+    },
+    {
+      "id": "k02", "type": "bank",
+      "fr": "Tu {te} réveilles tôt le matin ?",
+      "options": ["me", "se"],
+      "de": "Wachst du morgens früh auf?",
+      "hint": "Das Subjekt ist ‚tu‘, das Pronomen muss zu dieser Person passen.",
+      "explain": "Zu ‚tu‘ gehört ‚te‘: tu te réveilles."
+    },
+    {
+      "id": "k03", "type": "bank",
+      "fr": "Les enfants {se} couchent à huit heures.",
+      "options": ["nous", "vous"],
+      "de": "Die Kinder gehen um acht Uhr ins Bett.",
+      "hint": "‚Les enfants‘ kannst du durch ‚ils‘ ersetzen.",
+      "explain": "Bei il, elle, ils und elles heißt das Reflexivpronomen ‚se‘: ils se couchent."
+    },
+    {
+      "id": "c01", "type": "cloze",
+      "fr": "Nous {nous} dépêchons, nous sommes en retard !",
+      "de": "Wir beeilen uns, wir sind spät dran!",
+      "hint": "Bei ‚nous‘ sieht das Reflexivpronomen genauso aus wie das Subjekt.",
+      "explain": "Zu ‚nous‘ gehört das Pronomen ‚nous‘: nous nous dépêchons."
+    },
+    {
+      "id": "c02", "type": "cloze",
+      "fr": "Elle {s'habille} après sa douche.",
+      "cue": "s'habiller",
+      "de": "Sie zieht sich nach dem Duschen an.",
+      "hint": "‚habiller‘ beginnt mit einem stummen h, das man nicht spricht.",
+      "explain": "Vor stummem h wird ‚se‘ zu ‚s'‘, und zu ‚elle‘ gehört die Endung -e: elle s'habille."
+    },
+    {
+      "id": "r01", "type": "recognize",
+      "fr": "Je réveille les enfants.",
+      "question": "Ist ‚réveiller‘ hier reflexiv?",
+      "options": ["Ja: Ich wache auf.", "Nein: Ich wecke jemand anderen, die Kinder."],
+      "correct": 1,
+      "de": "Ich wecke die Kinder.",
+      "hint": "Schau, ob zwischen ‚je‘ und dem Verb ein Pronomen wie ‚me‘ steht.",
+      "explain": "Ohne ‚me‘ ist ‚réveiller‘ nicht reflexiv: Man weckt jemand anderen, hier die Kinder."
+    },
+    {
+      "id": "c03", "type": "cloze",
+      "fr": "Vous {vous inquiétez} pour vos enfants ?",
+      "cue": "s'inquiéter",
+      "de": "Machen Sie sich Sorgen um Ihre Kinder?",
+      "hint": "Zu ‚vous‘ gehören das Pronomen ‚vous‘ und die Endung -ez.",
+      "explain": "Bei ‚vous‘ steht zweimal ‚vous‘: vous vous inquiétez."
+    },
+    {
+      "id": "s01", "type": "build",
+      "de": "Ich fühle mich nicht gut.",
+      "answer": "Je ne me sens pas bien.",
+      "extra": ["se"],
+      "hint": "Das Pronomen bleibt direkt vor dem Verb, die Verneinung kommt außen herum.",
+      "explain": "Die Reihenfolge ist: ne, Pronomen, Verb, pas. Also: je ne me sens pas bien."
+    },
+    {
+      "id": "c04", "type": "cloze",
+      "fr": "Le dimanche, je {me repose}.",
+      "cue": "se reposer",
+      "de": "Sonntags ruhe ich mich aus.",
+      "hint": "Zum Verb gehört ein Pronomen, das zu ‚je‘ passt.",
+      "explain": "Zu ‚je‘ gehört ‚me‘, das Verb endet auf -e: je me repose."
+    },
+    {
+      "id": "d01", "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Tu te lèves à quelle heure le dimanche ?", "de": "Um wie viel Uhr stehst du sonntags auf?" },
+        { "who": "Thomas", "fr": "Le dimanche ? Je {me lève} à dix heures !", "de": "Sonntags? Ich stehe um zehn Uhr auf!" }
+      ],
+      "hint": "Thomas spricht über sich selbst, also ändert sich auch das Pronomen.",
+      "explain": "Auf ‚tu te lèves‘ antwortet man mit ‚je me lève‘."
+    },
+    {
+      "id": "c05", "type": "cloze",
+      "fr": "Mon mari {s'endort} tout de suite.",
+      "cue": "s'endormir",
+      "de": "Mein Mann schläft sofort ein.",
+      "hint": "‚endormir‘ wird wie ‚dormir‘ konjugiert: il dort.",
+      "explain": "Wie bei ‚il dort‘ heißt es ‚il s'endort‘; vor dem Vokal wird ‚se‘ zu ‚s'‘."
+    },
+    {
+      "id": "s02", "type": "build",
+      "de": "Ich wasche mir die Hände.",
+      "answer": "Je me lave les mains.",
+      "extra": ["mes"],
+      "hint": "Bei Körperteilen zeigt das Reflexivpronomen schon, wessen Hände es sind.",
+      "explain": "Mit reflexivem Verb steht vor Körperteilen der Artikel: je me lave les mains, nicht ‚mes mains‘."
+    },
+    {
+      "id": "r02", "type": "recognize",
+      "fr": "Vous vous appelez comment ?",
+      "question": "Welches der beiden ‚vous‘ ist das Reflexivpronomen?",
+      "options": ["das erste", "das zweite"],
+      "correct": 1,
+      "de": "Wie heißen Sie?",
+      "hint": "Das Subjekt steht vorn, das Reflexivpronomen direkt vor dem Verb.",
+      "explain": "Das erste ‚vous‘ ist das Subjekt, das zweite das Reflexivpronomen direkt vor ‚appelez‘."
+    },
+    {
+      "id": "t01", "type": "transform",
+      "task": "Verneine den Satz.",
+      "from": "Mon mari se réveille tôt.",
+      "answers": ["Mon mari ne se réveille pas tôt."],
+      "de": "Mein Mann wacht nicht früh auf.",
+      "hint": "Das Pronomen bleibt fest beim Verb.",
+      "explain": "‚ne‘ steht vor dem Pronomen, ‚pas‘ nach dem Verb: ne se réveille pas."
+    },
+    {
+      "id": "c06", "type": "cloze",
+      "fr": "Hier, je {me suis levé|me suis levée} à six heures.",
+      "cue": "se lever",
+      "de": "Gestern bin ich um sechs Uhr aufgestanden.",
+      "hint": "Reflexive Verben bilden das passé composé mit einem bestimmten Hilfsverb.",
+      "explain": "Im passé composé: Pronomen + être + Partizip, also je me suis levé (oder levée, wenn eine Frau spricht)."
+    },
+    {
+      "id": "c07", "type": "cloze",
+      "fr": "Hier soir, Marie {s'est couchée} très tard.",
+      "cue": "se coucher",
+      "de": "Gestern Abend ist Marie sehr spät ins Bett gegangen.",
+      "hint": "Mit être richtet sich das Partizip nach dem Subjekt, und Marie ist eine Frau.",
+      "explain": "passé composé mit être, Subjekt weiblich: Marie s'est couchée, mit -e."
+    },
+    {
+      "id": "s03", "type": "build",
+      "de": "Sie hat sich nicht gekämmt.",
+      "answer": "Elle ne s'est pas coiffée.",
+      "extra": ["coiffé"],
+      "hint": "Im passé composé umschließt die Verneinung das Pronomen mit être.",
+      "explain": "Verneint: ne + s'est + pas + Partizip; bei ‚elle‘ bekommt das Partizip ein -e: coiffée."
+    },
+    {
+      "id": "c08", "type": "cloze",
+      "fr": "Les enfants {se sont} bien {amusés} à la fête.",
+      "cue": "s'amuser",
+      "de": "Die Kinder haben sich auf dem Fest gut amüsiert.",
+      "hint": "‚Les enfants‘ sind mehrere Personen, das betrifft Hilfsverb und Partizip.",
+      "explain": "Plural mit être: ils se sont amusés, mit -s am Partizip."
+    },
+    {
+      "id": "t02", "type": "transform",
+      "task": "Setze den Satz ins passé composé.",
+      "from": "Nous nous promenons après le dîner.",
+      "answers": ["Nous nous sommes promenés après le dîner.", "Nous nous sommes promenées après le dîner."],
+      "de": "Wir sind nach dem Abendessen spazieren gegangen.",
+      "hint": "Das Hilfsverb steht zwischen Pronomen und Partizip.",
+      "explain": "nous nous promenons wird zu nous nous sommes promenés; bei nous bekommt das Partizip ein -s."
+    },
+    {
+      "id": "t03", "type": "transform",
+      "task": "Setze den Satz ins futur proche (aller + Infinitiv).",
+      "from": "Paul et Marie se marient.",
+      "answers": ["Paul et Marie vont se marier."],
+      "de": "Paul und Marie werden heiraten.",
+      "hint": "‚aller‘ wird konjugiert, das Pronomen bleibt beim Infinitiv.",
+      "explain": "futur proche: vont + se + marier; das Pronomen passt zu ‚Paul et Marie‘, also ‚se‘."
+    },
+    {
+      "id": "s04", "type": "build",
+      "de": "Die Mädchen werden sich für die Schule fertig machen.",
+      "answer": "Les filles vont se préparer pour l'école.",
+      "extra": ["préparent"],
+      "hint": "Nach ‚aller‘ kommt der Infinitiv, das Pronomen steht direkt davor.",
+      "explain": "futur proche mit reflexivem Verb: vont se préparer; ‚se‘ passt zu ‚les filles‘."
+    },
+    {
+      "id": "e01", "type": "error",
+      "fr": "Il s'a levé à cinq heures pour aller au travail.",
+      "wrong": "s'a",
+      "fix": "s'est",
+      "de": "Er ist um fünf Uhr aufgestanden, um zur Arbeit zu gehen.",
+      "hint": "Achte auf das Hilfsverb im passé composé.",
+      "explain": "Reflexive Verben stehen im passé composé immer mit être: il s'est levé."
+    },
+    {
+      "id": "d02", "type": "dialog",
+      "lines": [
+        { "who": "Paul", "fr": "Vous vous êtes bien amusés hier soir ?", "de": "Habt ihr euch gestern Abend gut amüsiert?" },
+        { "who": "Marie", "fr": "Oui ! Nous {nous sommes} couchés à deux heures.", "de": "Ja! Wir sind um zwei Uhr ins Bett gegangen." },
+        { "who": "Paul", "fr": "Et ce matin ?", "de": "Und heute Morgen?" },
+        { "who": "Marie", "fr": "Ce matin, je {me suis réveillée} à dix heures !", "de": "Heute Morgen bin ich um zehn Uhr aufgewacht!" }
+      ],
+      "hint": "Beide Sätze stehen im passé composé, und Marie ist eine Frau.",
+      "explain": "Pronomen + être + Partizip: nous nous sommes couchés, je me suis réveillée (mit -e, weil Marie spricht)."
+    },
+    {
+      "id": "e02", "type": "error",
+      "fr": "Vous voulez se reposer ?",
+      "wrong": "se",
+      "fix": "vous",
+      "de": "Wollen Sie sich ausruhen?",
+      "hint": "Auch im Infinitiv passt das Pronomen zur Person.",
+      "explain": "Das Subjekt ist ‚vous‘, also heißt es ‚vous reposer‘: vous voulez vous reposer."
+    },
+    {
+      "id": "u01", "type": "translate",
+      "de": "Ich ziehe mich an und gehe zur Arbeit.",
+      "answers": ["Je m'habille et je vais au travail.", "Je m'habille et je pars au travail."],
+      "hint": "‚sich anziehen‘ ist auch im Französischen reflexiv.",
+      "explain": "s'habiller mit je: je m'habille, mit Apostroph vor dem stummen h."
+    },
+    {
+      "id": "u02", "type": "translate",
+      "de": "Um wie viel Uhr gehst du ins Bett?",
+      "answers": ["Tu te couches à quelle heure ?", "À quelle heure tu te couches ?", "À quelle heure est-ce que tu te couches ?", "À quelle heure te couches-tu ?"],
+      "hint": "‚ins Bett gehen‘ ist im Französischen ein einziges reflexives Verb.",
+      "explain": "‚ins Bett gehen‘ heißt se coucher; mit tu: tu te couches."
+    },
+    {
+      "id": "u03", "type": "translate",
+      "de": "Léa ist um sieben Uhr aufgewacht.",
+      "answers": ["Léa s'est réveillée à sept heures.", "Léa s'est réveillée à 7 heures."],
+      "hint": "‚aufwachen‘ ist im Französischen reflexiv, und Léa ist eine Frau.",
+      "explain": "se réveiller im passé composé mit être: Léa s'est réveillée, mit -e, weil Léa weiblich ist."
+    },
+    {
+      "id": "u04", "type": "translate",
+      "de": "Ich erinnere mich an meinen ersten Tag in Paris.",
+      "answers": ["Je me souviens de mon premier jour à Paris."],
+      "hint": "‚sich erinnern an‘ heißt se souvenir de und wird wie ‚venir‘ konjugiert.",
+      "explain": "Wie ‚je viens‘ heißt es ‚je me souviens‘, und nach se souvenir steht ‚de‘."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreibe deinen ganz normalen Morgen: Wann wachst du auf, wann stehst du auf, was machst du im Bad, was isst und trinkst du? Erzähl dann in zwei Sätzen, was gestern Morgen anders war.",
+    "minWords": 40,
+    "points": [
+      "mindestens vier reflexive Verben im Präsens (je me lève, je m'habille …)",
+      "einen verneinten Satz mit reflexivem Verb (je ne me lève pas …)",
+      "zwei Sätze über gestern im passé composé mit être (je me suis levé/levée)",
+      "Zeitangaben wie à sept heures, d'abord, ensuite"
+    ],
+    "sample": "Le matin, je me réveille à six heures, mais je ne me lève pas tout de suite. À six heures et quart, je me lève et je prends ma douche. Ensuite, je m'habille et je me coiffe. Je bois un café et je mange une tartine. Hier, je ne me suis pas réveillée ! Je me suis levée à huit heures, je me suis dépêchée et je suis arrivée au bureau en retard.",
+    "sampleDe": "Morgens wache ich um sechs Uhr auf, aber ich stehe nicht sofort auf. Um Viertel nach sechs stehe ich auf und dusche. Dann ziehe ich mich an und kämme mich. Ich trinke einen Kaffee und esse eine Scheibe Brot. Gestern bin ich nicht aufgewacht! Ich bin um acht Uhr aufgestanden, habe mich beeilt und bin zu spät ins Büro gekommen."
+  },
+  "bilanz": [
+    {
+      "id": "b01", "type": "cloze",
+      "fr": "Tu {t'habilles} pour la fête ?",
+      "cue": "s'habiller",
+      "de": "Ziehst du dich für das Fest um?",
+      "hint": "Das Pronomen passt zu ‚tu‘ und steht vor einem stummen h.",
+      "explain": "Zu ‚tu‘ gehört ‚te‘, vor stummem h ‚t'‘, und das Verb endet auf -es: tu t'habilles."
+    },
+    {
+      "id": "b02", "type": "cloze",
+      "fr": "Pardon, je {me suis trompé|me suis trompée} !",
+      "cue": "se tromper",
+      "de": "Entschuldigung, ich habe mich geirrt!",
+      "hint": "Der Fehler ist schon passiert: passé composé eines reflexiven Verbs.",
+      "explain": "se tromper im passé composé: je me suis trompé (oder trompée, wenn eine Frau spricht)."
+    },
+    {
+      "id": "b03", "type": "recognize",
+      "fr": "Nous nous sommes réveillées tôt.",
+      "question": "Wer spricht hier?",
+      "options": ["mehrere Männer", "mehrere Frauen", "eine einzelne Frau"],
+      "correct": 1,
+      "de": "Wir sind früh aufgewacht.",
+      "hint": "Schau dir die Endung des Partizips an.",
+      "explain": "‚réveillées‘ endet auf -es: weiblich und Plural, also mehrere Frauen."
+    },
+    {
+      "id": "b04", "type": "build",
+      "de": "Ich will nicht aufstehen.",
+      "answer": "Je ne veux pas me lever.",
+      "extra": ["te"],
+      "hint": "Die Verneinung umschließt das konjugierte Verb, das Pronomen bleibt beim Infinitiv.",
+      "explain": "je ne veux pas + me lever: ‚me‘ passt zu ‚je‘ und steht direkt vor dem Infinitiv."
+    },
+    {
+      "id": "b05", "type": "transform",
+      "task": "Setze den Satz ins passé composé.",
+      "from": "Elle se repose devant la télé.",
+      "answers": ["Elle s'est reposée devant la télé."],
+      "de": "Sie hat sich vor dem Fernseher ausgeruht.",
+      "hint": "Hilfsverb und Partizip müssen zu ‚elle‘ passen.",
+      "explain": "Reflexiv heißt être: elle s'est reposée, mit -e für ‚elle‘."
+    },
+    {
+      "id": "b06", "type": "error",
+      "fr": "Les enfants se sont lavé avant le dîner.",
+      "wrong": "lavé",
+      "fix": "lavés",
+      "de": "Die Kinder haben sich vor dem Abendessen gewaschen.",
+      "hint": "Mit être richtet sich das Partizip nach dem Subjekt.",
+      "explain": "‚Les enfants‘ ist Plural, also bekommt das Partizip ein -s: se sont lavés."
+    },
+    {
+      "id": "b07", "type": "translate",
+      "de": "Paul hat sich nicht entschuldigt.",
+      "answers": ["Paul ne s'est pas excusé."],
+      "hint": "‚sich entschuldigen‘ heißt s'excuser; im passé composé mit Verneinung.",
+      "explain": "Verneint umschließen ne und pas das Pronomen mit être: Paul ne s'est pas excusé."
+    },
+    {
+      "id": "b08", "type": "translate",
+      "de": "Ich muss mich beeilen.",
+      "answers": ["Je dois me dépêcher.", "Il faut que je me dépêche."],
+      "hint": "Nach ‚devoir‘ steht der Infinitiv, das Pronomen passt zu ‚je‘.",
+      "explain": "je dois + me dépêcher: Das Pronomen ‚me‘ steht vor dem Infinitiv."
+    },
+    {
+      "id": "b09", "type": "dialog",
+      "lines": [
+        { "who": "Marie", "fr": "Tu t'occupes des enfants ce matin ?", "de": "Kümmerst du dich heute Morgen um die Kinder?" },
+        { "who": "Paul", "fr": "Oui, je {m'occupe} des enfants. Et toi, tu {te reposes} !", "de": "Ja, ich kümmere mich um die Kinder. Und du ruhst dich aus!" }
+      ],
+      "hint": "Paul spricht erst über sich, dann über Marie.",
+      "explain": "je m'occupe (Apostroph vor Vokal), tu te reposes: Das Pronomen wechselt mit der Person."
+    },
+    {
+      "id": "b10", "type": "cloze",
+      "fr": "Demain, tu vas {te réveiller} à quelle heure ?",
+      "cue": "se réveiller",
+      "de": "Um wie viel Uhr wachst du morgen auf?",
+      "hint": "Nach ‚aller‘ steht der Infinitiv, mit dem Pronomen, das zu ‚tu‘ passt.",
+      "explain": "futur proche: tu vas te réveiller; das Pronomen ‚te‘ steht vor dem Infinitiv."
+    }
+  ]
+}

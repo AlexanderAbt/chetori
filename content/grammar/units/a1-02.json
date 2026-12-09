@@ -1,0 +1,437 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "title": "Menschen und Dinge",
+  "grammar": "Artikel und Geschlecht (un, une, des, le, la, les)",
+  "goal": "Du kannst Menschen und Dinge benennen und weißt, wann du un, une, des und wann du le, la, l', les verwendest.",
+  "requires": ["a1-01"],
+  "rankLimit": 250,
+  "newWords": ["appartement__n", "lit__n", "table__n", "clé__n", "chat__n", "livre__n", "photo__n"],
+  "dialog": {
+    "title": "Die neue Wohnung",
+    "scene": "Léa zieht in eine Wohngemeinschaft in Lyon. Paul wohnt schon dort und zeigt ihr die Wohnung.",
+    "lines": [
+      { "who": "Paul", "fr": "Bonjour, Léa ! Voilà l'appartement.", "de": "Hallo Léa! Hier ist die Wohnung." },
+      { "who": "Léa", "fr": "Oui, c'est un grand appartement !", "de": "Ja, das ist eine große Wohnung!" },
+      { "who": "Paul", "fr": "Oui. Et voilà la chambre, avec un lit et une table.", "de": "Ja. Und hier ist das Zimmer, mit einem Bett und einem Tisch." },
+      { "who": "Léa", "fr": "Elle est belle, la chambre ! Et les clés, elles sont où ?", "de": "Das Zimmer ist schön! Und die Schlüssel, wo sind die?" },
+      { "who": "Paul", "fr": "Les clés sont là, sur la table.", "de": "Die Schlüssel liegen da, auf dem Tisch." },
+      { "who": "Léa", "fr": "Et ça, c'est un chat ?", "de": "Und das, ist das eine Katze?" },
+      { "who": "Paul", "fr": "Oui, c'est le chat de Marie. Elle habite ici aussi.", "de": "Ja, das ist Maries Katze. Sie wohnt auch hier." },
+      { "who": "Léa", "fr": "Et les livres, là ? Ce sont les livres de Marie ?", "de": "Und die Bücher da? Sind das Maries Bücher?" },
+      { "who": "Paul", "fr": "Non, ce sont les livres de Marc, un ami. Il est toujours là.", "de": "Nein, das sind die Bücher von Marc, einem Freund. Er ist immer hier." },
+      { "who": "Léa", "fr": "Et la photo, c'est une photo de Marc ?", "de": "Und das Foto, ist das ein Foto von Marc?" },
+      { "who": "Paul", "fr": "Oui, c'est Marc avec des amis, à Paris.", "de": "Ja, das ist Marc mit Freunden, in Paris." },
+      { "who": "Léa", "fr": "Merci, Paul ! L'appartement est vraiment beau.", "de": "Danke, Paul! Die Wohnung ist wirklich schön." }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Et voilà la chambre, avec un lit et une table.", "de": "Und hier ist das Zimmer, mit einem Bett und einem Tisch.", "mark": ["la chambre", "un lit", "une table"] },
+      { "fr": "Les clés sont là, sur la table.", "de": "Die Schlüssel liegen da, auf dem Tisch.", "mark": ["Les clés", "la table"] },
+      { "fr": "Oui, c'est le chat de Marie.", "de": "Ja, das ist Maries Katze.", "mark": ["le chat"] },
+      { "fr": "Oui, c'est Marc avec des amis, à Paris.", "de": "Ja, das ist Marc mit Freunden, in Paris.", "mark": ["des amis"] }
+    ],
+    "question": "Was fällt dir an den kleinen Wörtern vor den Nomen auf? Vergleiche mit dem Deutschen.",
+    "answer": "Vor fast jedem Nomen steht ein Artikel: un oder une (ein, eine), le oder la (der, die, das), im Plural des oder les. Ein Neutrum gibt es nicht, und das Geschlecht passt oft nicht zum Deutschen: la table, aber ‚der Tisch‘; le chat, aber ‚die Katze‘. ‚des amis‘ steht sogar dort, wo das Deutsche keinen Artikel hat (‚mit Freunden‘)."
+  },
+  "rule": {
+    "id": "a1-artikel",
+    "level": "A1",
+    "title": "Artikel und Geschlecht: un, une, des – le, la, les",
+    "summary": "Jedes Nomen (Hauptwort) ist im Französischen männlich oder weiblich, ein Neutrum gibt es nicht. un, une und des (ein, eine) stehen für Neues oder Unbestimmtes, le, la, l' und les (der, die, das) für Bekanntes oder Bestimmtes.",
+    "table": {
+      "head": ["Artikel", "männlich", "weiblich", "Plural"],
+      "rows": [
+        ["unbestimmt (ein, eine)", "un livre", "une table", "des livres, des tables"],
+        ["bestimmt (der, die, das)", "le livre", "la table", "les livres, les tables"],
+        ["bestimmt vor Vokal oder stummem h", "l'ami, l'homme", "l'école", "les amis, les écoles"]
+      ]
+    },
+    "examples": [
+      { "fr": "Voilà une voiture. C'est la voiture de Paul ?", "de": "Da ist ein Auto. Ist das Pauls Auto?" },
+      { "fr": "Ce sont des questions pour Léa.", "de": "Das sind Fragen für Léa." },
+      { "fr": "L'ami de Léa est là.", "de": "Léas Freund ist da." }
+    ],
+    "notes": [
+      "Das Geschlecht passt oft nicht zum Deutschen: la table (der Tisch), le chat (die Katze), la voiture (das Auto). Lerne jedes Nomen deshalb mit seinem Artikel.",
+      "Vor Vokal und stummem h werden le und la zu l': l'ami, l'école, l'homme. Im Plural steht immer les; das -s am Nomen spricht man nicht.",
+      "‚des‘ steht auch dort, wo das Deutsche keinen Artikel hat: ‚Das sind Freunde‘ heißt ‚Ce sont des amis‘. Ganz ohne Artikel steht ein Nomen fast nie."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "C'est {une} histoire vraie.",
+      "options": ["un", "des"],
+      "de": "Das ist eine wahre Geschichte.",
+      "hint": "Es geht um irgendeine Geschichte, keine bestimmte; ‚vraie‘ mit -e verrät das Geschlecht.",
+      "explain": "‚histoire‘ ist weiblich, also ‚une histoire‘ (eine Geschichte)."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "{La} chambre est petite.",
+      "options": ["Le", "Les"],
+      "de": "Das Zimmer ist klein.",
+      "hint": "Gemeint ist ein bestimmtes Zimmer, und das Geschlecht weicht vom Deutschen ab.",
+      "explain": "‚chambre‘ ist weiblich, also ‚la chambre‘, obwohl es im Deutschen ‚das Zimmer‘ heißt."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Voilà {des} livres pour les enfants.",
+      "options": ["un", "une"],
+      "de": "Hier sind Bücher für die Kinder.",
+      "hint": "‚livres‘ steht in der Mehrzahl, und es sind keine bestimmten Bücher.",
+      "explain": "Der unbestimmte Artikel (ein, eine) heißt im Plural ‚des‘; im Deutschen steht hier gar kein Artikel."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "C'est {un} problème.",
+      "cue": "un / une / des",
+      "de": "Das ist ein Problem.",
+      "hint": "Vorsicht: Die Endung -e bedeutet nicht immer, dass ein Nomen weiblich ist.",
+      "explain": "‚problème‘ ist männlich: un problème, le problème."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "Où est {l'}école, s'il vous plaît ?",
+      "cue": "le / la / l' / les",
+      "de": "Wo ist die Schule, bitte?",
+      "hint": "‚école‘ beginnt mit einem Vokal.",
+      "explain": "Vor Vokal werden le und la zu l': l'école."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "{Le} lit est très bon.",
+      "cue": "le / la / l' / les",
+      "de": "Das Bett ist sehr gut.",
+      "hint": "Gemeint ist ein bestimmtes Bett; ‚bon‘ ohne -e passt zu einem männlichen Nomen.",
+      "explain": "‚lit‘ ist männlich, anders als im Deutschen: le lit."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Où sont les livres ?",
+      "question": "Wie viele Bücher werden gesucht?",
+      "options": ["ein Buch", "mehrere Bücher"],
+      "correct": 1,
+      "de": "Wo sind die Bücher?",
+      "hint": "Das -s am Ende hört man nicht; achte auf den Artikel und das Verb.",
+      "explain": "‚les‘ und ‚sont‘ zeigen die Mehrzahl, das -s von ‚livres‘ ist stumm."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "{La} famille, c'est important.",
+      "cue": "le / la / l' / les",
+      "de": "Die Familie ist wichtig.",
+      "hint": "Auch wenn man ganz allgemein über etwas spricht, steht der bestimmte Artikel (der, die, das).",
+      "explain": "‚famille‘ ist weiblich: la famille."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "Voilà {des} photos de Paris.",
+      "cue": "un / une / des",
+      "de": "Hier sind Fotos von Paris.",
+      "hint": "Es sind mehrere Fotos, die noch nicht bekannt sind.",
+      "explain": "Im Plural heißt der unbestimmte Artikel ‚des‘, auch wenn das Deutsche keinen Artikel hat."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Die Katze ist unter dem Bett.",
+      "answer": "Le chat est sous le lit.",
+      "extra": ["la"],
+      "hint": "‚sous‘ heißt ‚unter‘; Katze und Bett haben im Französischen dasselbe Geschlecht.",
+      "explain": "‚chat‘ und ‚lit‘ sind männlich: le chat, le lit."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "C'est l'amie de Paul.",
+      "question": "Ist mit ‚l'amie‘ ein Mann oder eine Frau gemeint?",
+      "options": ["ein Mann", "eine Frau"],
+      "correct": 1,
+      "de": "Das ist Pauls Freundin.",
+      "hint": "Bei ‚l'‘ siehst du das Geschlecht nicht; schau auf die Endung des Nomens.",
+      "explain": "‚amie‘ mit -e ist weiblich (die Freundin); ‚l'ami‘ wäre ein Mann, und beide klingen gleich."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "{L'}homme et {la} femme sont dans la voiture.",
+      "cue": "le / la / l' / les",
+      "de": "Der Mann und die Frau sitzen im Auto.",
+      "hint": "Bei ‚homme‘ hört man das h nicht.",
+      "explain": "Vor stummem h wird le zu l': l'homme; ‚femme‘ ist weiblich: la femme."
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Setze den Satz in den Plural.",
+      "from": "L'enfant est dans la chambre.",
+      "answers": ["Les enfants sont dans la chambre."],
+      "de": "Die Kinder sind im Zimmer.",
+      "hint": "Artikel, Nomen und Verb ändern sich alle drei.",
+      "explain": "Aus ‚l'enfant est‘ wird ‚les enfants sont‘; das -s von ‚enfants‘ hört man nicht."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Où est {le} livre de Marc ?", "de": "Wo ist Marcs Buch?" },
+        { "who": "Paul", "fr": "Il est dans {la} chambre, sur {le} lit.", "de": "Es ist im Zimmer, auf dem Bett." }
+      ],
+      "hint": "Es geht um bestimmte Dinge, die beide kennen, also um den bestimmten Artikel (der, die, das).",
+      "explain": "‚livre‘ und ‚lit‘ sind männlich (le), ‚chambre‘ ist weiblich (la)."
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Paul est {une} personne importante pour Marie.",
+      "cue": "un / une / des",
+      "de": "Paul ist ein wichtiger Mensch für Marie.",
+      "hint": "Das Geschlecht hängt am Wort ‚personne‘, nicht an Paul.",
+      "explain": "‚personne‘ ist immer weiblich, auch wenn ein Mann gemeint ist: une personne."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Hier ist ein Zimmer für zwei Personen.",
+      "answer": "Voilà une chambre pour deux personnes.",
+      "extra": ["un"],
+      "hint": "‚voilà‘ (hier ist) steht am Anfang, und es geht um irgendein Zimmer.",
+      "explain": "‚chambre‘ ist weiblich, also ‚une chambre‘; auch ‚personne‘ ist weiblich."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Ersetze ‚livre‘ durch ‚photo‘ und pass den Artikel an.",
+      "from": "Le livre est sur la table.",
+      "answers": ["La photo est sur la table."],
+      "de": "Das Foto liegt auf dem Tisch.",
+      "hint": "‚photo‘ hat ein anderes Geschlecht als ‚livre‘.",
+      "explain": "‚photo‘ ist weiblich, also ‚la photo‘; ‚livre‘ ist männlich: le livre."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Die Wohnung ist sehr groß.",
+      "answers": ["L'appartement est très grand."],
+      "hint": "Das Wort für ‚Wohnung‘ beginnt mit einem Vokal und hat ein anderes Geschlecht als im Deutschen.",
+      "explain": "‚appartement‘ ist männlich und beginnt mit Vokal: l'appartement, dazu ‚grand‘ ohne -e."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Voilà l'homme de la photo !",
+      "question": "Warum steht hier ‚l'‘ und nicht ‚le‘?",
+      "options": ["weil ‚homme‘ weiblich ist", "weil ‚homme‘ mit stummem h beginnt", "weil mehrere Männer gemeint sind"],
+      "correct": 1,
+      "de": "Da ist der Mann vom Foto!",
+      "hint": "Wie spricht man ‚homme‘ aus? Hört man das h?",
+      "explain": "Das h in ‚homme‘ ist stumm, das Wort beginnt also mit einem Vokal, und le wird zu l'."
+    },
+    {
+      "id": "c08",
+      "type": "cloze",
+      "fr": "Léa, c'est {un} nom de fille.",
+      "cue": "un / une / des",
+      "de": "Léa ist ein Mädchenname.",
+      "hint": "Das Geschlecht hängt am Wort ‚nom‘, nicht an Léa.",
+      "explain": "‚nom‘ ist männlich: un nom."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Die Schlüssel stecken in der Tür.",
+      "answer": "Les clés sont sur la porte.",
+      "extra": ["le"],
+      "hint": "Französisch sagt hier ‚auf der Tür‘ (sur), und für ‚stecken‘ reicht ‚être‘.",
+      "explain": "‚les clés‘ ist Plural, dazu gehört ‚sont‘; ‚porte‘ ist weiblich: la porte."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Setze den Satz in den Plural.",
+      "from": "C'est un ami de l'école.",
+      "answers": ["Ce sont des amis de l'école."],
+      "de": "Das sind Freunde aus der Schule.",
+      "hint": "Im Plural ändern sich ‚c'est‘, der Artikel und das Nomen.",
+      "explain": "Aus ‚c'est un ami‘ wird ‚ce sont des amis‘: Der Plural von un und une ist des."
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Das Problem ist das Geld.",
+      "answers": ["Le problème, c'est l'argent.", "Le problème est l'argent."],
+      "hint": "Beide Nomen sind männlich, und eines beginnt mit einem Vokal.",
+      "explain": "‚le problème‘ ist männlich, obwohl es auf -e endet; vor ‚argent‘ wird le zu l'."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Ersetze ‚maison‘ durch ‚appartement‘ und pass den Artikel an.",
+      "from": "La maison de Léa est à Lyon.",
+      "answers": ["L'appartement de Léa est à Lyon."],
+      "de": "Léas Wohnung ist in Lyon.",
+      "hint": "‚appartement‘ beginnt mit einem Vokal.",
+      "explain": "Vor Vokal wird der Artikel zu l': l'appartement (männlich, anders als ‚die Wohnung‘)."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Der Vater ist mit den Kindern im Zug.",
+      "answer": "Le père est avec les enfants dans le train.",
+      "extra": ["la"],
+      "hint": "Erst wer, dann mit wem, dann wo: ‚avec‘ (mit) kommt vor ‚dans‘ (in).",
+      "explain": "Bestimmte Personen und Dinge bekommen le, la oder les: le père, les enfants, le train."
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Das Auto steht vor dem Haus.",
+      "answers": ["La voiture est devant la maison."],
+      "hint": "‚stehen‘ heißt hier einfach ‚être‘. Vorsicht: Beide Nomen haben ein anderes Geschlecht als im Deutschen.",
+      "explain": "‚voiture‘ und ‚maison‘ sind weiblich: la voiture, la maison."
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Das Mädchen ist eine Freundin von Léa.",
+      "answers": ["La fille est une amie de Léa.", "La fille, c'est une amie de Léa."],
+      "hint": "Im Französischen gibt es kein Neutrum; das Mädchen ist weiblich.",
+      "explain": "‚la fille‘ (das Mädchen) und ‚une amie‘ (eine Freundin) sind beide weiblich."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Qui est l'homme, là ?", "de": "Wer ist der Mann da?" },
+        { "who": "Paul", "fr": "C'est {le} père de Marie.", "de": "Das ist Maries Vater." },
+        { "who": "Léa", "fr": "Et la femme, avec {les} enfants ?", "de": "Und die Frau mit den Kindern?" },
+        { "who": "Paul", "fr": "C'est {une} amie de la famille.", "de": "Das ist eine Freundin der Familie." }
+      ],
+      "hint": "Der Vater und die Kinder sind bestimmte Personen; die Freundin ist eine von mehreren.",
+      "explain": "Bestimmte Personen bekommen le, la oder les; ‚une amie‘ heißt ‚eine Freundin‘, denn die Familie hat mehrere."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreibe dein Zimmer oder deine Wohnung in fünf bis sechs Sätzen: Was gibt es dort, und wo ist es? Achte bei jedem Nomen auf den Artikel.",
+    "minWords": 25,
+    "points": [
+      "Dinge vorstellen mit voilà oder c'est und un, une oder des",
+      "bestimmte Dinge mit le, la, l' oder les",
+      "mindestens ein Nomen im Plural",
+      "sagen, wo etwas ist: sur, sous, dans"
+    ],
+    "sample": "Voilà ma chambre. C'est une petite chambre, mais elle est belle. Ici, c'est le lit, et là, c'est une table. Les livres sont sur la table, avec des photos de ma famille. Le chat est souvent sous le lit. Et les clés ? Elles sont sur la porte !",
+    "sampleDe": "Hier ist mein Zimmer. Es ist ein kleines Zimmer, aber es ist schön. Hier ist das Bett, und da ist ein Tisch. Die Bücher liegen auf dem Tisch, mit Fotos von meiner Familie. Die Katze ist oft unter dem Bett. Und die Schlüssel? Die stecken in der Tür!"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "C'est {une} bonne question !",
+      "cue": "un / une / des",
+      "de": "Das ist eine gute Frage!",
+      "hint": "‚bonne‘ verrät das Geschlecht von ‚question‘.",
+      "explain": "‚question‘ ist weiblich: une question."
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "{Les} rues de Lyon sont belles.",
+      "cue": "le / la / l' / les",
+      "de": "Die Straßen von Lyon sind schön.",
+      "hint": "Achte auf ‚sont‘: Wie viele Straßen sind es?",
+      "explain": "Im Plural heißt der bestimmte Artikel immer ‚les‘."
+    },
+    {
+      "id": "b03",
+      "type": "cloze",
+      "fr": "{L'}eau est très bonne.",
+      "cue": "le / la / l' / les",
+      "de": "Das Wasser ist sehr gut.",
+      "hint": "‚eau‘ beginnt mit einem Vokal.",
+      "explain": "Vor Vokal wird la zu l': l'eau ist weiblich, anders als ‚das Wasser‘."
+    },
+    {
+      "id": "b04",
+      "type": "recognize",
+      "fr": "Les photos sont là.",
+      "question": "Ist ‚photo‘ männlich oder weiblich?",
+      "options": ["männlich", "weiblich", "Das zeigt dieser Satz nicht."],
+      "correct": 2,
+      "de": "Die Fotos sind da.",
+      "hint": "Überlege, ob ‚les‘ ein Geschlecht zeigt.",
+      "explain": "‚les‘ gilt für beide Geschlechter; dass ‚photo‘ weiblich ist, zeigt erst ‚la photo‘ oder ‚une photo‘."
+    },
+    {
+      "id": "b05",
+      "type": "build",
+      "de": "Die Stadt ist sehr schön.",
+      "answer": "La ville est très belle.",
+      "extra": ["Le"],
+      "hint": "Es geht um eine bestimmte Stadt; ‚belle‘ zeigt das Geschlecht.",
+      "explain": "‚ville‘ ist weiblich: la ville."
+    },
+    {
+      "id": "b06",
+      "type": "build",
+      "de": "Der Junge ist ein Freund von Léa.",
+      "answer": "Le garçon est un ami de Léa.",
+      "extra": ["une"],
+      "hint": "Ein bestimmter Junge, aber irgendein Freund von mehreren.",
+      "explain": "‚le garçon‘ ist bestimmt, ‚un ami‘ unbestimmt; beide Nomen sind männlich."
+    },
+    {
+      "id": "b07",
+      "type": "transform",
+      "task": "Setze den Satz in den Plural.",
+      "from": "Voilà une clé.",
+      "answers": ["Voilà des clés."],
+      "de": "Hier sind Schlüssel.",
+      "hint": "Der Artikel und das Nomen ändern sich, ‚voilà‘ bleibt.",
+      "explain": "Der Plural von une ist des, und ‚clé‘ bekommt ein -s."
+    },
+    {
+      "id": "b08",
+      "type": "transform",
+      "task": "Ersetze ‚homme‘ durch ‚femme‘ und pass den Artikel an.",
+      "from": "L'homme est à la maison.",
+      "answers": ["La femme est à la maison."],
+      "de": "Die Frau ist zu Hause.",
+      "hint": "‚femme‘ beginnt nicht mit einem Vokal.",
+      "explain": "Vor Konsonant bleibt der volle Artikel: la femme; l' steht nur vor Vokal oder stummem h."
+    },
+    {
+      "id": "b09",
+      "type": "translate",
+      "de": "Das ist ein Haus für eine Familie.",
+      "answers": ["C'est une maison pour une famille."],
+      "hint": "Es geht um irgendein Haus, und beide Nomen haben dasselbe Geschlecht.",
+      "explain": "‚maison‘ und ‚famille‘ sind weiblich: une maison, une famille."
+    },
+    {
+      "id": "b10",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Où est {la} clé de l'appartement ?", "de": "Wo ist der Wohnungsschlüssel?" },
+        { "who": "Paul", "fr": "Elle est sur {la} table, avec {les} photos.", "de": "Er liegt auf dem Tisch, bei den Fotos." }
+      ],
+      "hint": "Es geht um bestimmte Dinge; ‚elle‘ in der Antwort zeigt das Geschlecht von ‚clé‘.",
+      "explain": "‚clé‘ und ‚table‘ sind weiblich (la), im Plural heißt es ‚les photos‘."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "t-a1-16",
+  "level": "A1",
+  "kind": "info",
+  "title": "Le Tour de France",
+  "titleDe": "Die Tour de France",
+  "rankLimit": 900,
+  "lines": [
+    { "fr": "Chaque année, en juillet, c'est le Tour de France, une grande course de vélo.", "de": "Jedes Jahr im Juli ist die Tour de France, ein großes Radrennen." },
+    { "fr": "Le Tour dure trois semaines, et les coureurs font plus de 3 000 kilomètres.", "de": "Die Tour dauert drei Wochen, und die Fahrer legen mehr als 3000 Kilometer zurück." },
+    { "fr": "Ils passent par les villes, les villages, la campagne et les grandes montagnes.", "de": "Sie fahren durch Städte, Dörfer, über das Land und durch die hohen Berge." },
+    { "fr": "Sur la route, des millions de gens attendent le Tour.", "de": "An der Strecke warten Millionen Menschen auf die Tour." },
+    { "fr": "Ils arrivent tôt le matin, avec leur famille, leurs amis et quelque chose à manger.", "de": "Sie kommen früh am Morgen, mit ihrer Familie, ihren Freunden und etwas zu essen." },
+    { "fr": "Une heure avant, des voitures de toutes les couleurs passent et jettent de petits cadeaux aux gens.", "de": "Eine Stunde vorher fahren bunte Autos vorbei und werfen den Leuten kleine Geschenke zu." },
+    { "fr": "Les enfants adorent ça.", "de": "Die Kinder lieben das." },
+    { "fr": "Puis, enfin, les coureurs arrivent.", "de": "Dann kommen endlich die Fahrer." },
+    { "fr": "Ils passent très vite… et en vingt secondes, tout est fini !", "de": "Sie fahren sehr schnell vorbei … und nach zwanzig Sekunden ist alles vorbei!" },
+    { "fr": "On attend cinq heures pour vingt secondes.", "de": "Man wartet fünf Stunden für zwanzig Sekunden." },
+    { "fr": "Mais pour beaucoup de Français, c'est une très belle journée d'été.", "de": "Aber für viele Franzosen ist das ein sehr schöner Sommertag." },
+    { "fr": "Le dernier jour, la course arrive presque toujours à Paris, sur les Champs-Élysées.", "de": "Am letzten Tag kommt das Rennen fast immer in Paris an, auf den Champs-Élysées." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es im Text?",
+      "options": [
+        "Um ein Autorennen quer durch Frankreich",
+        "Um ein bekanntes Radrennen und seine Zuschauer",
+        "Um eine Fahrradtour für Touristen"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie lange dauert die Tour de France?",
+      "options": ["Drei Wochen", "Drei Tage", "Drei Monate"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was werfen die bunten Autos den Leuten zu?",
+      "options": ["Blumen", "Zeitungen", "Kleine Geschenke"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Wie lange sieht man die Fahrer, wenn sie vorbeikommen?",
+      "options": ["Etwa eine Stunde", "Ungefähr zwanzig Sekunden", "Fünf Minuten"],
+      "correct": 1
+    }
+  ],
+  "gloss": { "coureur": "der Rennfahrer" }
+}

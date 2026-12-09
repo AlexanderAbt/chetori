@@ -1,0 +1,53 @@
+{
+  "id": "t-a2-13",
+  "level": "A2",
+  "kind": "story",
+  "title": "Deux bises, trois bises ?",
+  "titleDe": "Zwei Küsschen, drei Küsschen?",
+  "rankLimit": 1685,
+  "lines": [
+    { "fr": "Jonas est allemand, et depuis un an, il travaille à Bordeaux.", "de": "Jonas ist Deutscher und arbeitet seit einem Jahr in Bordeaux." },
+    { "fr": "Le premier jour, il était un peu nerveux.", "de": "Am ersten Tag war er ein bisschen nervös." },
+    { "fr": "Au bureau, une collègue, Sophie, s'est approchée de lui avec un grand sourire.", "de": "Im Büro kam eine Kollegin, Sophie, mit einem breiten Lächeln auf ihn zu." },
+    { "fr": "Jonas lui a tendu la main, comme en Allemagne.", "de": "Jonas reichte ihr die Hand, wie in Deutschland." },
+    { "fr": "Sophie a ri : « Ici, on se fait la bise ! » Et elle l'a embrassé sur les deux joues.", "de": "Sophie lachte: „Hier gibt man sich Küsschen!“ Und sie küsste ihn auf beide Wangen." },
+    { "fr": "« Bon, deux bises, ce n'est pas difficile », a pensé Jonas.", "de": "„Gut, zwei Küsschen, das ist nicht schwer“, dachte Jonas." },
+    { "fr": "Le lendemain, il a dit bonjour à Marc, un collègue qui venait de Marseille.", "de": "Am nächsten Tag begrüßte er Marc, einen Kollegen, der aus Marseille kam." },
+    { "fr": "Il lui a fait deux bises et il a voulu partir, mais Marc n'avait pas fini : chez lui, on en fait trois !", "de": "Er gab ihm zwei Küsschen und wollte gehen, aber Marc war noch nicht fertig: Bei ihm zu Hause gibt man drei!" },
+    { "fr": "Leurs nez se sont touchés, et tout le monde a ri.", "de": "Ihre Nasen stießen zusammen, und alle lachten." },
+    { "fr": "Le soir, Jonas a acheté un petit carnet et il a écrit : « À Paris : deux. À Marseille : trois. »", "de": "Am Abend kaufte Jonas ein kleines Notizbuch und schrieb: „In Paris: zwei. In Marseille: drei.“" },
+    { "fr": "Ses collègues l'ont aidé à le compléter : « Dans certaines régions, on en fait même quatre ! »", "de": "Seine Kollegen halfen ihm, es zu ergänzen: „In manchen Regionen gibt man sogar vier!“" },
+    { "fr": "Jonas a vite appris. Après quelques semaines, il faisait la bise à tout le monde, sans réfléchir.", "de": "Jonas lernte schnell. Nach ein paar Wochen gab er allen Küsschen, ohne nachzudenken." },
+    { "fr": "Un jour, le grand directeur est venu de Paris pour visiter le bureau.", "de": "Eines Tages kam der große Direktor aus Paris, um das Büro zu besuchen." },
+    { "fr": "Jonas s'est levé, il s'est approché de lui et il a avancé la tête pour lui faire la bise.", "de": "Jonas stand auf, ging auf ihn zu und beugte den Kopf vor, um ihm Küsschen zu geben." },
+    { "fr": "Le directeur l'a regardé, très surpris, et il lui a tendu la main.", "de": "Der Direktor sah ihn sehr überrascht an und reichte ihm die Hand." },
+    { "fr": "Le soir, Jonas a ouvert son carnet et il a ajouté : « Directeur : zéro. »", "de": "Am Abend öffnete Jonas sein Notizbuch und ergänzte: „Direktor: null.“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Jonas lernt, wie man sich in Frankreich mit Küsschen begrüßt.", "Jonas sucht in Bordeaux eine neue Arbeit.", "Jonas schreibt ein Buch über die Regionen Frankreichs."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum stoßen Jonas und Marc mit der Nase zusammen?",
+      "options": ["Marc wollte Jonas nur die Hand geben.", "Jonas hat zu schnell den Kopf gedreht.", "Marc erwartete drei Küsschen, Jonas gab nur zwei."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was schreibt Jonas in sein Notizbuch?",
+      "options": ["Die Namen seiner neuen Kollegen", "Wie viele Küsschen man wo gibt", "Französische Wörter, die er nicht versteht"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie reagiert der Direktor aus Paris?",
+      "options": ["Er gibt Jonas drei Küsschen.", "Er lacht und gibt ihm zwei Küsschen.", "Er ist überrascht und reicht ihm die Hand."],
+      "correct": 2
+    }
+  ],
+  "gloss": { "tendre": "reichen, hinhalten", "zéro": "null" }
+}

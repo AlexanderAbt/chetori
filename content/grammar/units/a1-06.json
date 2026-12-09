@@ -1,0 +1,452 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "title": "Fragen stellen",
+  "grammar": "Fragen mit Betonung, est-ce que und Fragewörtern",
+  "goal": "Du kannst Ja-Nein-Fragen stellen und mit où, quand, comment, pourquoi, combien, qui, quel und qu'est-ce que nachfragen.",
+  "requires": ["a1-05"],
+  "rankLimit": 650,
+  "newWords": ["voisin__n", "allemand__adj", "étudiant__n", "parce__conj", "coûter__v", "euro__n", "midi__n"],
+  "dialog": {
+    "title": "Die neue Nachbarin",
+    "scene": "Nina aus Berlin wohnt seit ein paar Tagen in Lyon. Im Treppenhaus trifft sie ihren Nachbarn Lucas, und der hat viele Fragen.",
+    "lines": [
+      { "who": "Lucas", "fr": "Salut ! Tu es la nouvelle voisine ?", "de": "Hallo! Bist du die neue Nachbarin?" },
+      { "who": "Nina", "fr": "Oui, je m'appelle Nina. Et toi, comment tu t'appelles ?", "de": "Ja, ich heiße Nina. Und du, wie heißt du?" },
+      { "who": "Lucas", "fr": "Lucas. Tu es française ?", "de": "Lucas. Bist du Französin?" },
+      { "who": "Nina", "fr": "Non, je suis allemande. Je suis étudiante.", "de": "Nein, ich bin Deutsche. Ich bin Studentin." },
+      { "who": "Lucas", "fr": "Et pourquoi est-ce que tu es à Lyon ?", "de": "Und warum bist du in Lyon?" },
+      { "who": "Nina", "fr": "Parce que j'étudie la musique ici. Et toi, qu'est-ce que tu fais ?", "de": "Weil ich hier Musik studiere. Und du, was machst du?" },
+      { "who": "Lucas", "fr": "Je travaille dans un restaurant. Est-ce que tu aimes la cuisine française ?", "de": "Ich arbeite in einem Restaurant. Magst du die französische Küche?" },
+      { "who": "Nina", "fr": "Oui, beaucoup ! C'est où ?", "de": "Ja, sehr! Wo ist das?" },
+      { "who": "Lucas", "fr": "Rue Mercière. Et ce n'est pas cher : le déjeuner coûte quinze euros.", "de": "In der Rue Mercière. Und es ist nicht teuer: Das Mittagessen kostet fünfzehn Euro." },
+      { "who": "Nina", "fr": "Super ! Quand est-ce que vous êtes ouverts ?", "de": "Super! Wann habt ihr geöffnet?" },
+      { "who": "Lucas", "fr": "Tous les jours, à midi et le soir. Tu viens samedi ?", "de": "Jeden Tag, mittags und abends. Kommst du am Samstag?" },
+      { "who": "Nina", "fr": "Avec plaisir ! À samedi !", "de": "Gern! Bis Samstag!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Tu es française ?", "de": "Bist du Französin?", "mark": ["?"] },
+      { "fr": "Est-ce que tu aimes la cuisine française ?", "de": "Magst du die französische Küche?", "mark": ["Est-ce que"] },
+      { "fr": "Et pourquoi est-ce que tu es à Lyon ?", "de": "Und warum bist du in Lyon?", "mark": ["pourquoi", "est-ce que"] },
+      { "fr": "Et toi, qu'est-ce que tu fais ?", "de": "Und du, was machst du?", "mark": ["qu'est-ce que"] }
+    ],
+    "question": "Was fällt dir auf? Vergleiche die Wortstellung nach dem Fragewort mit einem Aussagesatz wie „Tu es française.“",
+    "answer": "Die Wortstellung bleibt wie im Aussagesatz: tu es, tu aimes, tu fais. Für eine Ja-Nein-Frage reicht die Stimme oder est-ce que am Satzanfang. Fragewörter wie pourquoi stehen vorn vor est-ce que, und qu'est-ce que bedeutet „was“."
+  },
+  "rule": {
+    "id": "a1-fragen",
+    "level": "A1",
+    "title": "Fragen mit Betonung, est-ce que und Fragewörtern",
+    "summary": "Für eine Ja-Nein-Frage hebst du am Satzende die Stimme oder setzt est-ce que vor den Satz, die Wortstellung bleibt wie im Aussagesatz. Fragewörter wie où, quand oder pourquoi stehen vorn vor est-ce que, im Alltag auch ohne est-ce que oder am Satzende.",
+    "table": {
+      "head": ["Fragewort", "Deutsch", "Beispiel"],
+      "rows": [
+        ["où", "wo", "Où est-ce qu'on mange ?"],
+        ["quand", "wann", "Quand est-ce que tu es libre ?"],
+        ["comment", "wie", "Comment tu t'appelles ?"],
+        ["pourquoi", "warum", "Pourquoi est-ce que tu es là ?"],
+        ["combien (de)", "wie viel, wie viele", "Ça coûte combien ?"],
+        ["qui", "wer", "Qui est-ce ?"],
+        ["qu'est-ce que", "was", "Qu'est-ce que tu fais ?"],
+        ["quel, quelle", "welcher, welche, welches", "Tu as quel âge ?"]
+      ]
+    },
+    "examples": [
+      { "fr": "Tu habites ici ?", "de": "Wohnst du hier?" },
+      { "fr": "Est-ce que tu habites ici ?", "de": "Wohnst du hier?" },
+      { "fr": "Où est-ce que tu habites ?", "de": "Wo wohnst du?" }
+    ],
+    "notes": [
+      "Nicht verwechseln: est-ce que fragt nach Ja oder Nein, qu'est-ce que fragt nach „was“. Vor Vokal wird que zu qu': Est-ce qu'il est là ?",
+      "Die Umstellung von Subjekt und Verb wie im Deutschen (Habitez-vous ici ?) gibt es auch, sie klingt aber formell. Im Alltag reichen Betonung und est-ce que.",
+      "quel passt sich dem Nomen an: quel jour, quelle heure, quels amis, quelles questions. Auf pourquoi antwortet man mit parce que (weil)."
+    ]
+  },
+  "drills": [
+    { "verb": "appeler", "tense": "present" },
+    { "verb": "étudier", "tense": "present" }
+  ],
+  "exercises": [
+    {
+      "id": "k01",
+      "type": "bank",
+      "fr": "{Est-ce que} vous parlez anglais ?",
+      "options": ["Qu'est-ce que", "Qui"],
+      "de": "Sprechen Sie Englisch?",
+      "hint": "Die Antwort auf diese Frage ist Ja oder Nein.",
+      "explain": "Ja-Nein-Fragen beginnen mit est-ce que, qu'est-ce que fragt dagegen nach „was“."
+    },
+    {
+      "id": "k02",
+      "type": "bank",
+      "fr": "{Où} est-ce que tu travailles ?",
+      "options": ["Quand", "Qui"],
+      "de": "Wo arbeitest du?",
+      "hint": "Gefragt wird nach einem Ort.",
+      "explain": "„wo“ heißt où, es steht vor est-ce que."
+    },
+    {
+      "id": "k03",
+      "type": "bank",
+      "fr": "Tu as {quel} âge ?",
+      "options": ["quelle", "qui"],
+      "de": "Wie alt bist du?",
+      "hint": "Auf Französisch fragt man „Welches Alter hast du?“, und âge ist männlich.",
+      "explain": "Vor einem männlichen Nomen steht quel: quel âge."
+    },
+    {
+      "id": "c01",
+      "type": "cloze",
+      "fr": "{Qu'est-ce que} tu regardes ?",
+      "de": "Was siehst du dir an?",
+      "hint": "Gefragt wird nach einer Sache, nicht nach Ja oder Nein.",
+      "explain": "„was“ heißt am Anfang einer Frage qu'est-ce que."
+    },
+    {
+      "id": "c02",
+      "type": "cloze",
+      "fr": "{Quand} est-ce que tu rentres ?",
+      "de": "Wann kommst du nach Hause?",
+      "hint": "Gefragt wird nach einer Zeit.",
+      "explain": "„wann“ heißt quand und steht vor est-ce que."
+    },
+    {
+      "id": "r01",
+      "type": "recognize",
+      "fr": "Est-ce que tu aimes le café ?",
+      "question": "Was für eine Frage ist das?",
+      "options": ["eine Ja-Nein-Frage", "eine Frage nach dem Ort", "eine Frage nach dem Grund"],
+      "correct": 0,
+      "de": "Magst du Kaffee?",
+      "hint": "Am Anfang steht kein Fragewort.",
+      "explain": "est-ce que ohne Fragewort davor macht eine Ja-Nein-Frage."
+    },
+    {
+      "id": "c03",
+      "type": "cloze",
+      "fr": "{Pourquoi} est-ce que tu es triste ?",
+      "de": "Warum bist du traurig?",
+      "hint": "Gefragt wird nach einem Grund, die Antwort beginnt mit parce que.",
+      "explain": "„warum“ heißt pourquoi."
+    },
+    {
+      "id": "c04",
+      "type": "cloze",
+      "fr": "Tu as {combien} de frères et sœurs ?",
+      "de": "Wie viele Geschwister hast du?",
+      "hint": "Gefragt wird nach einer Zahl.",
+      "explain": "„wie viele“ heißt combien, vor dem Nomen mit de: combien de frères."
+    },
+    {
+      "id": "s01",
+      "type": "build",
+      "de": "Wo spielen die Kinder?",
+      "answer": "Où est-ce que les enfants jouent ?",
+      "extra": ["Qu'est-ce"],
+      "hint": "Erst das Fragewort, dann est-ce que, dann ein ganz normaler Aussagesatz.",
+      "explain": "Où est-ce que + les enfants jouent: Nach est-ce que bleibt die Wortstellung wie im Aussagesatz."
+    },
+    {
+      "id": "r02",
+      "type": "recognize",
+      "fr": "Qu'est-ce que tu aimes ?",
+      "question": "Wonach wird gefragt?",
+      "options": ["ob du etwas magst", "was du magst", "wen du magst"],
+      "correct": 1,
+      "de": "Was magst du?",
+      "hint": "Achte auf das Qu' ganz am Anfang.",
+      "explain": "qu'est-ce que fragt nach „was“, est-ce que allein nur nach Ja oder Nein."
+    },
+    {
+      "id": "c05",
+      "type": "cloze",
+      "fr": "{Qui} est-ce ? – C'est mon professeur.",
+      "de": "Wer ist das? – Das ist mein Lehrer.",
+      "hint": "Gefragt wird nach einer Person.",
+      "explain": "„wer“ heißt qui, und „Wer ist das?“ heißt Qui est-ce ?"
+    },
+    {
+      "id": "t01",
+      "type": "transform",
+      "task": "Stell die Frage mit est-ce que.",
+      "from": "Vous êtes étudiant ?",
+      "answers": ["Est-ce que vous êtes étudiant ?"],
+      "de": "Sind Sie Student?",
+      "hint": "est-ce que kommt einfach vor den Satz, sonst ändert sich nichts.",
+      "explain": "Est-ce que + vous êtes étudiant: Die Wortstellung bleibt gleich."
+    },
+    {
+      "id": "c06",
+      "type": "cloze",
+      "fr": "{Comment} est-ce qu'on dit ça en français ?",
+      "de": "Wie sagt man das auf Französisch?",
+      "hint": "Gefragt wird nach der Art und Weise.",
+      "explain": "„wie“ heißt comment, und vor on wird que zu qu'."
+    },
+    {
+      "id": "s02",
+      "type": "build",
+      "de": "Ist Paul zu Hause?",
+      "answer": "Est-ce que Paul est à la maison ?",
+      "extra": ["Qu'est-ce"],
+      "hint": "Bei einer Ja-Nein-Frage kommt est-ce que vor den Aussagesatz.",
+      "explain": "Est-ce que + Paul est à la maison: Die Wortstellung bleibt wie im Aussagesatz."
+    },
+    {
+      "id": "t02",
+      "type": "transform",
+      "task": "Stell die Frage mit est-ce que.",
+      "from": "Elle habite ici ?",
+      "answers": ["Est-ce qu'elle habite ici ?"],
+      "de": "Wohnt sie hier?",
+      "hint": "Vor einem Vokal verliert que sein e.",
+      "explain": "Vor elle wird que zu qu': Est-ce qu'elle habite ici ?"
+    },
+    {
+      "id": "c07",
+      "type": "cloze",
+      "fr": "Tu commences à {quelle} heure ?",
+      "de": "Um wie viel Uhr fängst du an?",
+      "hint": "„heure“ ist weiblich.",
+      "explain": "Vor einem weiblichen Nomen steht quelle: à quelle heure."
+    },
+    {
+      "id": "r03",
+      "type": "recognize",
+      "fr": "Vous travaillez où ?",
+      "question": "Wie klingt diese Frage?",
+      "options": ["umgangssprachlich, aber richtig", "sehr formell", "falsch"],
+      "correct": 0,
+      "de": "Wo arbeiten Sie?",
+      "hint": "Das Fragewort steht hier am Ende.",
+      "explain": "Im Alltag darf das Fragewort am Satzende stehen, das ist richtig, aber locker."
+    },
+    {
+      "id": "s03",
+      "type": "build",
+      "de": "Warum lernst du Französisch?",
+      "answer": "Pourquoi est-ce que tu étudies le français ?",
+      "extra": ["qu'"],
+      "hint": "Nach Fragewort und est-ce que folgt ein normaler Aussagesatz.",
+      "explain": "Pourquoi est-ce que + tu étudies le français: Das Subjekt steht vor dem Verb."
+    },
+    {
+      "id": "t03",
+      "type": "transform",
+      "task": "Frag nach der Zeit (wann).",
+      "from": "Le train arrive à midi.",
+      "answers": [
+        "Quand est-ce que le train arrive ?",
+        "Le train arrive quand ?",
+        "Quand arrive le train ?",
+        "À quelle heure est-ce que le train arrive ?",
+        "Le train arrive à quelle heure ?"
+      ],
+      "de": "Wann kommt der Zug an?",
+      "hint": "Die Zeitangabe fällt weg, dafür kommt ein Fragewort.",
+      "explain": "Quand est-ce que + le train arrive: „à midi“ wird durch quand ersetzt."
+    },
+    {
+      "id": "d01",
+      "type": "dialog",
+      "lines": [
+        { "who": "Marie", "fr": "{Est-ce que} tu as un frère ?", "de": "Hast du einen Bruder?" },
+        { "who": "Paul", "fr": "Oui, il s'appelle Léo.", "de": "Ja, er heißt Léo." },
+        { "who": "Marie", "fr": "Il habite {où} ?", "de": "Wo wohnt er?" },
+        { "who": "Paul", "fr": "À Lyon, avec sa femme.", "de": "In Lyon, mit seiner Frau." }
+      ],
+      "hint": "Zuerst kommt eine Ja-Nein-Frage, dann eine Frage nach dem Ort.",
+      "explain": "Ja-Nein-Fragen beginnen mit est-ce que. „wo“ heißt où und darf im Alltag am Ende stehen."
+    },
+    {
+      "id": "s04",
+      "type": "build",
+      "de": "Was hörst du?",
+      "answer": "Qu'est-ce que tu écoutes ?",
+      "extra": ["Est-ce"],
+      "hint": "Gefragt wird nach einer Sache, nicht nach Ja oder Nein.",
+      "explain": "„was“ heißt qu'est-ce que, danach folgt tu écoutes."
+    },
+    {
+      "id": "t04",
+      "type": "transform",
+      "task": "Frag nach dem Grund (warum).",
+      "from": "Marie ne mange pas.",
+      "answers": ["Pourquoi est-ce que Marie ne mange pas ?", "Pourquoi Marie ne mange pas ?", "Pourquoi Marie ne mange-t-elle pas ?"],
+      "de": "Warum isst Marie nicht?",
+      "hint": "Die Verneinung bleibt, wie sie ist, vorn kommt das Fragewort.",
+      "explain": "Pourquoi est-ce que + Marie ne mange pas: Der verneinte Satz bleibt unverändert."
+    },
+    {
+      "id": "u01",
+      "type": "translate",
+      "de": "Wie heißt deine Schwester?",
+      "answers": ["Comment s'appelle ta sœur ?", "Comment est-ce que ta sœur s'appelle ?", "Ta sœur s'appelle comment ?", "Comment ta sœur s'appelle ?"],
+      "hint": "„heißen“ ist s'appeler, „deine Schwester“ heißt ta sœur.",
+      "explain": "„wie“ heißt comment: Comment s'appelle ta sœur ?"
+    },
+    {
+      "id": "u02",
+      "type": "translate",
+      "de": "Wo ist meine Tasche?",
+      "answers": ["Où est mon sac ?", "Mon sac est où ?", "Il est où, mon sac ?"],
+      "hint": "Bei „Wo ist …“ mit einem Nomen reicht où plus est.",
+      "explain": "„wo“ heißt où: Où est mon sac ?"
+    },
+    {
+      "id": "u03",
+      "type": "translate",
+      "de": "Hast du einen Hund?",
+      "answers": ["Est-ce que tu as un chien ?", "Tu as un chien ?", "As-tu un chien ?"],
+      "hint": "Eine Ja-Nein-Frage geht mit Betonung oder mit est-ce que.",
+      "explain": "Setze est-ce que vor den Satz oder heb nur die Stimme: Tu as un chien ?"
+    },
+    {
+      "id": "u04",
+      "type": "translate",
+      "de": "Was isst du heute Abend?",
+      "answers": ["Qu'est-ce que tu manges ce soir ?", "Ce soir, qu'est-ce que tu manges ?", "Tu manges quoi ce soir ?", "Ce soir, tu manges quoi ?"],
+      "hint": "„was“ am Satzanfang heißt qu'est-ce que.",
+      "explain": "Qu'est-ce que + tu manges ce soir, am Satzende heißt „was“ dagegen quoi."
+    },
+    {
+      "id": "d02",
+      "type": "dialog",
+      "lines": [
+        { "who": "Tom", "fr": "Bonjour, vous avez une chambre pour ce soir ?", "de": "Guten Tag, haben Sie ein Zimmer für heute Abend?" },
+        { "who": "Madame Roux", "fr": "Oui. C'est pour {combien} de personnes ?", "de": "Ja. Für wie viele Personen?" },
+        { "who": "Tom", "fr": "Pour deux. {Est-ce qu'il} y a un restaurant ?", "de": "Für zwei. Gibt es ein Restaurant?" },
+        { "who": "Madame Roux", "fr": "Oui, à côté de l'hôtel.", "de": "Ja, neben dem Hotel." }
+      ],
+      "hint": "Erst fragt Madame Roux nach einer Zahl, dann stellt Tom eine Ja-Nein-Frage.",
+      "explain": "„wie viele“ heißt combien de, und vor il wird est-ce que zu est-ce qu'il."
+    },
+    {
+      "id": "d03",
+      "type": "dialog",
+      "lines": [
+        { "who": "Léa", "fr": "Tu ne viens pas à la fête ?", "de": "Kommst du nicht zum Fest?" },
+        { "who": "Tom", "fr": "Non, je ne peux pas.", "de": "Nein, ich kann nicht." },
+        { "who": "Léa", "fr": "{Pourquoi} ?", "de": "Warum?" },
+        { "who": "Tom", "fr": "{Parce que} je suis malade.", "de": "Weil ich krank bin." }
+      ],
+      "hint": "Léa fragt nach dem Grund, und Tom nennt ihn.",
+      "explain": "Auf pourquoi (warum) antwortet man mit parce que (weil)."
+    }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Du lernst auf einer Party eine Französin kennen. Schreib sechs bis sieben Fragen, die du ihr stellst.",
+    "minWords": 25,
+    "points": [
+      "mindestens eine Frage nur mit Betonung",
+      "mindestens eine Ja-Nein-Frage mit est-ce que",
+      "mindestens drei verschiedene Fragewörter (où, quand, pourquoi, qu'est-ce que …)",
+      "eine Frage mit quel oder quelle"
+    ],
+    "sample": "Salut ! Comment tu t'appelles ? Tu es d'ici ? Où est-ce que tu habites ? Est-ce que tu aimes la musique ? Qu'est-ce que tu fais dans la vie ? Pourquoi est-ce que tu es à la fête ? Quel est ton numéro ?",
+    "sampleDe": "Hallo! Wie heißt du? Bist du von hier? Wo wohnst du? Magst du Musik? Was machst du beruflich? Warum bist du auf der Party? Wie ist deine Nummer?"
+  },
+  "bilanz": [
+    {
+      "id": "b01",
+      "type": "cloze",
+      "fr": "{Où} est-ce que tu as mal ?",
+      "de": "Wo tut es dir weh?",
+      "hint": "Gefragt wird nach einer Stelle am Körper.",
+      "explain": "„wo“ heißt où: Où est-ce que tu as mal ?"
+    },
+    {
+      "id": "b02",
+      "type": "cloze",
+      "fr": "C'est {quel} jour, aujourd'hui ?",
+      "de": "Welcher Tag ist heute?",
+      "hint": "„jour“ ist männlich.",
+      "explain": "Vor einem männlichen Nomen steht quel: quel jour."
+    },
+    {
+      "id": "b03",
+      "type": "transform",
+      "task": "Stell die Frage mit est-ce que.",
+      "from": "Vous avez des enfants ?",
+      "answers": ["Est-ce que vous avez des enfants ?"],
+      "de": "Haben Sie Kinder?",
+      "hint": "est-ce que kommt vor den Satz, die Wortstellung bleibt.",
+      "explain": "Est-ce que + vous avez des enfants: Sonst ändert sich nichts."
+    },
+    {
+      "id": "b04",
+      "type": "transform",
+      "task": "Frag nach der Sache (was).",
+      "from": "Elle cherche un livre.",
+      "answers": ["Qu'est-ce qu'elle cherche ?", "Elle cherche quoi ?"],
+      "de": "Was sucht sie?",
+      "hint": "„un livre“ fällt weg, und vor elle wird que verkürzt.",
+      "explain": "Vor elle wird qu'est-ce que zu qu'est-ce qu': Qu'est-ce qu'elle cherche ?"
+    },
+    {
+      "id": "b05",
+      "type": "recognize",
+      "fr": "Quand est-ce que le magasin ferme ?",
+      "question": "Welche Antwort passt?",
+      "options": ["Um 19 Uhr.", "In der Rue Mercière.", "Weil es spät ist."],
+      "correct": 0,
+      "de": "Wann schließt das Geschäft?",
+      "hint": "Achte auf das Fragewort am Anfang.",
+      "explain": "quand fragt nach der Zeit, also passt eine Uhrzeit."
+    },
+    {
+      "id": "b06",
+      "type": "build",
+      "de": "Wohnt deine Mutter in Paris?",
+      "answer": "Est-ce que ta mère habite à Paris ?",
+      "extra": ["qu'"],
+      "hint": "Bei einer Ja-Nein-Frage kommt est-ce que vor den Aussagesatz.",
+      "explain": "Est-ce que + ta mère habite à Paris: Die Wortstellung bleibt wie im Aussagesatz."
+    },
+    {
+      "id": "b07",
+      "type": "translate",
+      "de": "Warum bleibst du zu Hause?",
+      "answers": [
+        "Pourquoi est-ce que tu restes à la maison ?",
+        "Pourquoi tu restes à la maison ?",
+        "Pourquoi restes-tu à la maison ?",
+        "Pourquoi est-ce que tu restes chez toi ?",
+        "Pourquoi tu restes chez toi ?"
+      ],
+      "hint": "„bleiben“ heißt rester, „zu Hause“ heißt à la maison.",
+      "explain": "„warum“ heißt pourquoi, danach est-ce que und der Aussagesatz."
+    },
+    {
+      "id": "b08",
+      "type": "translate",
+      "de": "Wie alt ist dein Vater?",
+      "answers": ["Quel âge a ton père ?", "Ton père a quel âge ?", "Quel âge est-ce que ton père a ?"],
+      "hint": "Auf Französisch fragt man „Welches Alter hat dein Vater?“.",
+      "explain": "Das Alter fragt man mit quel âge und avoir: Quel âge a ton père ?"
+    },
+    {
+      "id": "b09",
+      "type": "dialog",
+      "lines": [
+        { "who": "Marc", "fr": "{Qu'est-ce que} tu fais samedi ?", "de": "Was machst du am Samstag?" },
+        { "who": "Julie", "fr": "Je travaille. {Pourquoi} ?", "de": "Ich arbeite. Warum?" },
+        { "who": "Marc", "fr": "Parce qu'il y a une fête chez moi.", "de": "Weil bei mir eine Party ist." }
+      ],
+      "hint": "Marc fragt nach einer Sache, Julie fragt nach dem Grund.",
+      "explain": "„was“ heißt qu'est-ce que, „warum“ heißt pourquoi."
+    },
+    {
+      "id": "b10",
+      "type": "cloze",
+      "fr": "Vous êtes {combien} ?",
+      "de": "Wie viele seid ihr?",
+      "hint": "Im Restaurant fragt man so nach der Zahl der Gäste.",
+      "explain": "„wie viele“ heißt combien, hier steht es am Satzende."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "t-a2-15",
+  "level": "A2",
+  "kind": "story",
+  "title": "Une voisine pas comme les autres",
+  "titleDe": "Eine Nachbarin wie keine andere",
+  "rankLimit": 1775,
+  "long": true,
+  "lines": [
+    { "fr": "Claire habite à Nantes, dans un vieil immeuble près du centre.", "de": "Claire wohnt in Nantes, in einem alten Wohnhaus nahe der Innenstadt." },
+    { "fr": "Elle aime beaucoup son appartement, mais depuis quelques semaines, elle a un problème.", "de": "Sie mag ihre Wohnung sehr, aber seit ein paar Wochen hat sie ein Problem." },
+    { "fr": "Tous les mardis soir, à dix heures, un bruit commence au-dessus de sa tête.", "de": "Jeden Dienstagabend um zehn Uhr beginnt über ihrem Kopf ein Lärm." },
+    { "fr": "D'abord, il y a de la musique.", "de": "Zuerst kommt Musik." },
+    { "fr": "Puis quelqu'un saute, tourne et court dans tout l'appartement.", "de": "Dann springt jemand, dreht sich und rennt durch die ganze Wohnung." },
+    { "fr": "Même les verres font du bruit dans la cuisine.", "de": "Sogar die Gläser in der Küche klirren." },
+    { "fr": "Ça dure une heure, parfois plus.", "de": "Das dauert eine Stunde, manchmal länger." },
+    { "fr": "Claire travaille dans une banque et elle se lève à six heures. Elle a besoin de dormir.", "de": "Claire arbeitet in einer Bank und steht um sechs Uhr auf. Sie braucht ihren Schlaf." },
+    { "fr": "Le premier mardi, elle n'a rien dit.", "de": "Am ersten Dienstag sagte sie nichts." },
+    { "fr": "Le deuxième mardi, elle a ouvert la fenêtre et elle a crié : « Il est dix heures ! Il y a des gens qui dorment ! »", "de": "Am zweiten Dienstag öffnete sie das Fenster und rief: „Es ist zehn Uhr! Hier gibt es Leute, die schlafen!“" },
+    { "fr": "Mais la musique a continué.", "de": "Aber die Musik ging weiter." },
+    { "fr": "Le troisième mardi, elle a écrit une lettre et elle l'a mise sous la porte de l'appartement au-dessus.", "de": "Am dritten Dienstag schrieb sie einen Brief und schob ihn unter der Tür der Wohnung über ihr durch." },
+    { "fr": "« Madame, Monsieur, je ne peux pas dormir à cause de vous. Merci de faire moins de bruit. »", "de": "„Sehr geehrte Damen und Herren, wegen Ihnen kann ich nicht schlafen. Bitte machen Sie weniger Lärm.“" },
+    { "fr": "Pas de réponse.", "de": "Keine Antwort." },
+    { "fr": "Le mardi suivant, à dix heures et quart, Claire a mis un pull et elle est montée.", "de": "Am folgenden Dienstag, um Viertel nach zehn, zog Claire einen Pullover an und ging hinauf." },
+    { "fr": "Elle était très en colère. Elle a sonné longtemps.", "de": "Sie war sehr wütend. Sie klingelte lange." },
+    { "fr": "La porte s'est ouverte, et Claire est restée sans voix.", "de": "Die Tür ging auf, und Claire war sprachlos." },
+    { "fr": "Devant elle, il y avait une vieille dame aux cheveux blancs, en vêtements de sport, avec des chaussures rouges.", "de": "Vor ihr stand eine alte Dame mit weißen Haaren, in Sportkleidung, mit roten Schuhen." },
+    { "fr": "« Bonsoir ! Vous êtes la jeune femme d'en bas ? »", "de": "„Guten Abend! Sind Sie die junge Frau von unten?“" },
+    { "fr": "« Oui. Je m'appelle Claire. Et je voudrais dormir ! »", "de": "„Ja. Ich heiße Claire. Und ich würde gern schlafen!“" },
+    { "fr": "La dame a souri : « Moi, c'est Odette. J'ai soixante-dix-huit ans, et j'apprends le rock. »", "de": "Die Dame lächelte: „Ich bin Odette. Ich bin achtundsiebzig und lerne Rock ’n’ Roll.“" },
+    { "fr": "Elle a expliqué que son mari était mort il y a deux ans.", "de": "Sie erklärte, dass ihr Mann vor zwei Jahren gestorben war." },
+    { "fr": "Lui, il dansait très bien. Elle, elle n'avait jamais appris.", "de": "Er hatte sehr gut getanzt. Sie hatte es nie gelernt." },
+    { "fr": "« Maintenant, je prends des cours sur internet, le mardi soir. Le professeur est à Montréal, alors pour lui, c'est l'après-midi. »", "de": "„Jetzt nehme ich dienstagabends Kurse im Internet. Der Lehrer ist in Montreal, für ihn ist es also Nachmittag.“" },
+    { "fr": "« Je suis désolée pour le bruit. Je ne savais pas que vous l'entendiez. »", "de": "„Das mit dem Lärm tut mir leid. Ich wusste nicht, dass Sie ihn hören.“" },
+    { "fr": "Puis elle a pris Claire par le bras : « Entrez donc ! Vous voulez essayer ? »", "de": "Dann nahm sie Claire am Arm: „Kommen Sie doch herein! Wollen Sie es versuchen?“" },
+    { "fr": "Claire a voulu refuser.", "de": "Claire wollte ablehnen." },
+    { "fr": "Mais elle était déjà dans le salon, et l'ordinateur jouait une vieille chanson américaine.", "de": "Aber sie stand schon im Wohnzimmer, und der Computer spielte ein altes amerikanisches Lied." },
+    { "fr": "Sur l'écran, le professeur criait : « Et un, et deux, et on tourne ! »", "de": "Auf dem Bildschirm rief der Lehrer: „Und eins, und zwei, und drehen!“" },
+    { "fr": "Claire a tourné. Odette a tourné. Elles ont ri comme deux enfants.", "de": "Claire drehte sich. Odette drehte sich. Sie lachten wie zwei Kinder." },
+    { "fr": "Elles se sont arrêtées à onze heures, très fatiguées et très contentes.", "de": "Um elf Uhr hörten sie auf, sehr müde und sehr zufrieden." },
+    { "fr": "Depuis, tous les mardis soir, Claire monte chez Odette à dix heures.", "de": "Seitdem geht Claire jeden Dienstagabend um zehn Uhr zu Odette hinauf." },
+    { "fr": "Elle dort un peu moins, mais elle est de bien meilleure humeur au travail.", "de": "Sie schläft etwas weniger, aber sie hat bei der Arbeit viel bessere Laune." },
+    { "fr": "Il y a seulement un nouveau problème.", "de": "Es gibt nur ein neues Problem." },
+    { "fr": "Hier, Odette a trouvé une lettre sous sa porte. Elle venait de Monsieur Petit, le voisin d'à côté.", "de": "Gestern fand Odette einen Brief unter ihrer Tür. Er kam von Herrn Petit, dem Nachbarn von nebenan." },
+    { "fr": "« Madame, avant, c'était difficile. Mais maintenant, vous êtes deux ! »", "de": "„Gnädige Frau, früher war es schon schwierig. Aber jetzt sind Sie zu zweit!“" },
+    { "fr": "Odette a lu la lettre à Claire, et elle a souri : « Mardi prochain, on l'invite. »", "de": "Odette las Claire den Brief vor und lächelte: „Nächsten Dienstag laden wir ihn ein.“" }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Claire zieht wegen des Lärms in eine andere Stadt.", "Claire beschwert sich über Lärm und findet eine neue Freundin.", "Claire lernt in einem Tanzkurs ihren Nachbarn kennen."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Woher kommt der Lärm am Dienstagabend?",
+      "options": ["Eine alte Dame lernt in ihrer Wohnung tanzen.", "Junge Leute feiern über Claire eine Party.", "Herr Petit hört nebenan laute Musik."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Warum lernt Odette Rock ’n’ Roll?",
+      "options": ["Sie will an einem Wettbewerb in Montreal teilnehmen.", "Ihr Arzt hat ihr mehr Sport empfohlen.", "Ihr verstorbener Mann tanzte gut, sie selbst hatte es nie gelernt."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was steht im Brief von Herrn Petit?",
+      "options": ["Er möchte auch tanzen lernen.", "Jetzt sind es zwei, die Lärm machen.", "Er zieht bald aus."],
+      "correct": 1
+    }
+  ]
+}

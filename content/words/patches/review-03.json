@@ -1,0 +1,19 @@
+[
+  { "id": "pire__adj", "set": { "ex": { "fr": "C'est pire qu'hier.", "de": "Das ist schlimmer als gestern." } }, "reason": "Elision fehlte: qu'hier" },
+  { "id": "certain__pro", "set": { "ex": { "fr": "Certains trouvent ce livre trop cher.", "de": "Manche finden dieses Buch zu teuer." } }, "reason": "Beispiel war unnatürlich (ein Film ist nicht faux)" },
+  { "id": "forme__n", "set": { "ex": { "fr": "Cette table a une drôle de forme.", "de": "Dieser Tisch hat eine seltsame Form." } }, "reason": "une forme drôle ist unidiomatisch" },
+  { "id": "société__n", "set": { "ex": { "fr": "La société change très vite.", "de": "Die Gesellschaft verändert sich sehr schnell." } }, "reason": "Beispiel zeigte Firma statt de[0] Gesellschaft" },
+  { "id": "bande__n", "set": { "ex": { "fr": "Il sort avec sa bande ce soir.", "de": "Er geht heute Abend mit seiner Clique aus." } }, "reason": "Übersetzung „Clique von Freunden“ war kein gutes Deutsch" },
+  { "id": "bord__n", "set": { "ex": { "fr": "Il y a des fleurs au bord de la route.", "de": "Am Straßenrand stehen Blumen." } }, "reason": "Beispiel (am Rand des Tisches sitzen) war unnatürlich" },
+  { "id": "mademoiselle__n", "set": { "fr": "mademoiselle", "bare": true, "de": ["Fräulein", "junge Frau"], "note": "Anrede", "ex": { "fr": "Bonjour mademoiselle, je peux vous aider ?", "de": "Guten Tag, junge Frau, kann ich Ihnen helfen?" } }, "unset": ["skip"], "reason": "Anrede wird ohne Artikel gelernt (wie monsieur, madame), kein Grund zum Überspringen" },
+  { "id": "ensuite__adv", "set": { "note": "anschließend, als Nächstes" }, "reason": "„dann“ führt auch zu puis (häufiger, im Stapel)" },
+  { "id": "épouser__v", "set": { "note": "transitiv: jemanden heiraten" }, "reason": "„heiraten“ führt auch zu se marier" },
+  { "id": "message__n", "set": { "note": "SMS, E-Mail, Mitteilung" }, "reason": "„die Nachricht“ führt auch zu nouvelle" },
+  { "id": "certain__adj", "set": { "note": "im Sinne von: gewiss" }, "reason": "„sicher“ führt auch zu sûr" },
+  { "id": "sympa__adj", "set": { "note": "umgangssprachlich" }, "reason": "„nett“ führt auch zu gentil" },
+  { "id": "bonheur__n", "set": { "note": "Glücklichsein" }, "reason": "„das Glück“ führt auch zu chance" },
+  { "id": "manière__n", "set": { "note": "gehobener; Pl.: Manieren" }, "reason": "„die Art“ führt auch zu façon" },
+  { "id": "chacun__pro", "set": { "note": "Pronomen: jeder Einzelne" }, "reason": "„jeder“ führt auch zu chaque" },
+  { "id": "selon__prep", "set": { "note": "im Sinne von: gemäß" }, "reason": "„laut“ führt eher zu fort (laut = nicht leise)" },
+  { "id": "bout__n", "set": { "note": "räumliches Ende, Stück" }, "reason": "„das Ende“ führt auch zu fin" }
+]

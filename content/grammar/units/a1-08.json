@@ -1,0 +1,139 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "order": 8,
+  "title": "Beschreiben",
+  "grammar": "Adjektive angleichen und stellen",
+  "goal": "Du kannst Menschen und Dinge beschreiben und die Adjektive richtig anpassen und stellen: une petite voiture blanche.",
+  "requires": ["a1-02"],
+  "rankLimit": 850,
+  "newWords": ["blond__adj", "brun__adj", "court__adj", "mince__adj", "sportif__adj", "timide__adj", "moderne__adj"],
+  "dialog": {
+    "title": "Wer kommt mit dem Zug?",
+    "scene": "Marc soll Julies Freundin Sophie und ihren Freund am Bahnhof abholen. Er kennt die beiden nicht und fragt Julie am Telefon, wie sie aussehen.",
+    "lines": [
+      { "who": "Marc", "fr": "Elle est comment, ton amie Sophie ?", "de": "Wie sieht deine Freundin Sophie aus?" },
+      { "who": "Julie", "fr": "Elle est petite et mince. Elle a les cheveux courts et blonds.", "de": "Sie ist klein und schlank. Sie hat kurze blonde Haare." },
+      { "who": "Marc", "fr": "Et ses yeux ? Ils sont bleus ?", "de": "Und ihre Augen? Sind sie blau?" },
+      { "who": "Julie", "fr": "Non, elle a les yeux verts. Et elle a toujours un grand sac rouge.", "de": "Nein, sie hat grüne Augen. Und sie hat immer eine große rote Tasche dabei." },
+      { "who": "Marc", "fr": "Elle est sympa ?", "de": "Ist sie nett?" },
+      { "who": "Julie", "fr": "Oui, très ! Mais elle est un peu timide.", "de": "Ja, sehr! Aber sie ist ein bisschen schüchtern." },
+      { "who": "Marc", "fr": "Et son copain ?", "de": "Und ihr Freund?" },
+      { "who": "Julie", "fr": "Thomas ? Il est grand et brun. Il est très sportif.", "de": "Thomas? Er ist groß und dunkelhaarig. Er ist sehr sportlich." },
+      { "who": "Marc", "fr": "Bon. Je prends ta petite voiture blanche ?", "de": "Gut. Nehme ich dein kleines weißes Auto?" },
+      { "who": "Julie", "fr": "Non, tu prends la voiture de mon père. Elle est grande et moderne.", "de": "Nein, du nimmst das Auto meines Vaters. Es ist groß und modern." },
+      { "who": "Marc", "fr": "Et le train arrive à quelle heure ?", "de": "Und wann kommt der Zug an?" },
+      { "who": "Julie", "fr": "À 18 heures. Merci, Marc, tu es vraiment gentil !", "de": "Um 18 Uhr. Danke, Marc, du bist wirklich nett!" }
+    ]
+  },
+  "discover": {
+    "examples": [
+      { "fr": "Elle est petite et mince.", "de": "Sie ist klein und schlank.", "mark": ["petite", "mince"] },
+      { "fr": "Elle a les cheveux courts et blonds.", "de": "Sie hat kurze blonde Haare.", "mark": ["courts", "blonds"] },
+      { "fr": "Elle a toujours un grand sac rouge.", "de": "Sie hat immer eine große rote Tasche dabei.", "mark": ["grand", "rouge"] },
+      { "fr": "Je prends ta petite voiture blanche ?", "de": "Nehme ich dein kleines weißes Auto?", "mark": ["petite", "blanche"] }
+    ],
+    "question": "Was fällt dir auf? Vergleiche die Endungen der Adjektive. Und wo stehen sie: vor oder nach dem Nomen?",
+    "answer": "Adjektive passen sich dem Nomen an: weiblich meist mit -e (petite), in der Mehrzahl mit -s (courts, blonds). Endet ein Adjektiv schon auf -e, bleibt es gleich (mince, rouge). Die meisten Adjektive stehen nach dem Nomen (un sac rouge), einige kurze, häufige wie grand und petit davor (un grand sac)."
+  },
+  "rule": {
+    "id": "a1-adjectifs",
+    "level": "A1",
+    "title": "Adjektive: Form und Stellung",
+    "summary": "Adjektive (Eigenschaftswörter wie ‚klein‘ oder ‚rot‘) richten sich in Geschlecht und Zahl nach ihrem Nomen: weiblich meist mit -e, in der Mehrzahl mit -s. Die meisten stehen nach dem Nomen, einige kurze, häufige davor.",
+    "table": {
+      "head": ["männlich", "weiblich", "Mehrzahl männlich", "Mehrzahl weiblich"],
+      "rows": [
+        ["petit", "petite", "petits", "petites"],
+        ["rouge", "rouge", "rouges", "rouges"],
+        ["heureux", "heureuse", "heureux", "heureuses"],
+        ["sportif", "sportive", "sportifs", "sportives"],
+        ["gentil", "gentille", "gentils", "gentilles"],
+        ["bon", "bonne", "bons", "bonnes"],
+        ["blanc", "blanche", "blancs", "blanches"],
+        ["beau", "belle", "beaux", "belles"],
+        ["vieux", "vieille", "vieux", "vieilles"],
+        ["nouveau", "nouvelle", "nouveaux", "nouvelles"]
+      ]
+    },
+    "examples": [
+      { "fr": "C'est un bon film français.", "de": "Das ist ein guter französischer Film." },
+      { "fr": "Mes cousines sont petites et très jolies.", "de": "Meine Cousinen sind klein und sehr hübsch." },
+      { "fr": "Nous habitons dans une vieille maison blanche.", "de": "Wir wohnen in einem alten weißen Haus." }
+    ],
+    "notes": [
+      "Vor dem Nomen stehen nur einige kurze, häufige Adjektive: grand, petit, beau, joli, bon, mauvais, jeune, vieux, nouveau. Farben und Herkunft stehen immer danach: une voiture blanche, un film français.",
+      "Typischer Fehler: Auch nach être wird angeglichen, anders als im Deutschen: elle est petite. Bei Männern und Frauen zusammen steht die männliche Mehrzahl: Marie et Paul sont grands.",
+      "Vor einem männlichen Nomen mit Vokal werden beau, nouveau und vieux zu bel, nouvel und vieil: un bel homme, un nouvel ami."
+    ]
+  },
+  "drills": [],
+  "exercises": [
+    { "id": "k01", "type": "bank", "fr": "Ma fille est très {petite}.", "options": ["petit", "petits"], "de": "Meine Tochter ist sehr klein.", "hint": "Das Adjektiv richtet sich nach ‚ma fille‘.", "explain": "‚fille‘ ist weiblich, also bekommt ‚petit‘ ein -e: petite." },
+    { "id": "k02", "type": "bank", "fr": "Paul a les yeux {bleus}.", "options": ["bleu", "bleues"], "de": "Paul hat blaue Augen.", "hint": "‚yeux‘ ist männlich und steht in der Mehrzahl.", "explain": "Zu ‚les yeux‘ (männlich, Mehrzahl) gehört ‚bleus‘ mit -s." },
+    { "id": "k03", "type": "bank", "fr": "Les filles sont très {gentilles}.", "options": ["gentils", "gentille"], "de": "Die Mädchen sind sehr nett.", "hint": "Mehrere Mädchen: weiblich und Mehrzahl.", "explain": "Weiblich Mehrzahl von ‚gentil‘ ist ‚gentilles‘, mit doppeltem l, -e und -s." },
+    { "id": "c01", "type": "cloze", "fr": "Julie est très {jolie}.", "cue": "joli", "de": "Julie ist sehr hübsch.", "hint": "Auch nach ‚être‘ richtet sich das Adjektiv nach der Person.", "explain": "Julie ist eine Frau, also ‚jolie‘ mit -e, auch wenn man es nicht hört." },
+    { "id": "c02", "type": "cloze", "fr": "C'est une très {bonne} idée !", "cue": "bon", "de": "Das ist eine sehr gute Idee!", "hint": "‚idée‘ ist weiblich.", "explain": "Die weibliche Form von ‚bon‘ ist ‚bonne‘, mit doppeltem n." },
+    { "id": "r01", "type": "recognize", "fr": "Les enfants de Marie sont blonds.", "question": "Warum endet ‚blonds‘ auf -s?", "options": ["Weil ‚enfants‘ in der Mehrzahl steht", "Weil Marie eine Frau ist", "Weil ‚blond‘ immer mit -s geschrieben wird"], "correct": 0, "de": "Maries Kinder sind blond.", "hint": "Frag dich, wer blond ist.", "explain": "Das Adjektiv gehört zu ‚les enfants‘ (Mehrzahl), deshalb ‚blonds‘ mit -s." },
+    { "id": "c03", "type": "cloze", "fr": "Ma cousine est très {heureuse} à Paris.", "cue": "heureux", "de": "Meine Cousine ist in Paris sehr glücklich.", "hint": "Adjektive auf -eux haben eine besondere weibliche Form.", "explain": "Aus -eux wird weiblich -euse: heureux, heureuse." },
+    { "id": "c04", "type": "cloze", "fr": "Marie est {sportive} : elle court tous les jours.", "cue": "sportif", "de": "Marie ist sportlich: Sie läuft jeden Tag.", "hint": "Adjektive auf -if haben eine besondere weibliche Form.", "explain": "Aus -if wird weiblich -ive: sportif, sportive." },
+    { "id": "r02", "type": "recognize", "fr": "Ma sœur Julie est très timide.", "question": "Warum bekommt ‚timide‘ hier kein zusätzliches -e?", "options": ["Weil es schon auf -e endet", "Weil Julie ein Name ist", "Weil nach ‚être‘ nicht angeglichen wird"], "correct": 0, "de": "Meine Schwester Julie ist sehr schüchtern.", "hint": "Schau auf den letzten Buchstaben von ‚timide‘.", "explain": "Adjektive, die schon auf -e enden, sind männlich und weiblich gleich: timide." },
+    { "id": "c05", "type": "cloze", "fr": "Ta maison est très {belle} !", "cue": "beau", "de": "Dein Haus ist sehr schön!", "hint": "‚maison‘ ist weiblich, und ‚beau‘ hat eine ganz eigene weibliche Form.", "explain": "Die weibliche Form von ‚beau‘ ist ‚belle‘." },
+    { "id": "c06", "type": "cloze", "fr": "Mon frère a une {nouvelle} voiture.", "cue": "nouveau", "de": "Mein Bruder hat ein neues Auto.", "hint": "‚voiture‘ ist im Französischen weiblich, anders als ‚das Auto‘.", "explain": "Zu ‚une voiture‘ gehört die weibliche Form ‚nouvelle‘." },
+    { "id": "c07", "type": "cloze", "fr": "Marie et Paul sont très {contents}.", "cue": "content", "de": "Marie und Paul sind sehr froh.", "hint": "Ein Mann und eine Frau zusammen: Welche Mehrzahl nimmt man?", "explain": "Bei Männern und Frauen zusammen steht die männliche Mehrzahl: contents." },
+    { "id": "c08", "type": "cloze", "fr": "Les chambres sont {belles}, mais elles sont {chères}.", "cue": "beau, cher", "de": "Die Zimmer sind schön, aber sie sind teuer.", "hint": "‚chambre‘ ist im Französischen weiblich und steht hier in der Mehrzahl.", "explain": "Weiblich Mehrzahl: beau wird zu ‚belles‘, cher zu ‚chères‘ mit è." },
+    { "id": "r03", "type": "recognize", "fr": "Nous avons un chat noir et un petit chien.", "question": "Warum steht ‚petit‘ vor dem Nomen, ‚noir‘ aber danach?", "options": ["‚petit‘ gehört zu den kurzen, häufigen Adjektiven, die vorn stehen", "‚petit‘ soll hier besonders betont werden", "Die Stellung ist frei"], "correct": 0, "de": "Wir haben eine schwarze Katze und einen kleinen Hund.", "hint": "Farben verhalten sich anders als ‚petit‘ oder ‚grand‘.", "explain": "Farben stehen nach dem Nomen; einige kurze, häufige Adjektive wie ‚petit‘ stehen davor." },
+    { "id": "s01", "type": "build", "de": "Er hat ein neues schwarzes Handy.", "answer": "Il a un nouveau téléphone noir.", "extra": ["nouvelle", "noire"], "hint": "‚téléphone‘ ist männlich; eines der Adjektive steht vor dem Nomen, eines danach.", "explain": "‚nouveau‘ steht vor dem Nomen, die Farbe ‚noir‘ danach: un nouveau téléphone noir." },
+    { "id": "s02", "type": "build", "de": "Das ist eine schöne grüne Tasche.", "answer": "C'est un beau sac vert.", "extra": ["belle", "verte"], "hint": "‚sac‘ ist im Französischen männlich, anders als ‚die Tasche‘.", "explain": "Zu ‚un sac‘ gehören die männlichen Formen: ‚beau‘ davor, ‚vert‘ danach." },
+    { "id": "s03", "type": "build", "de": "Meine Mutter ist groß und schlank.", "answer": "Ma mère est grande et mince.", "extra": ["grand"], "hint": "Nach ‚être‘ richtet sich das Adjektiv nach ‚ma mère‘.", "explain": "‚grand‘ bekommt bei einer Frau ein -e; ‚mince‘ endet schon auf -e und bleibt gleich." },
+    { "id": "s04", "type": "build", "de": "Meine Brüder sind groß und sportlich.", "answer": "Mes frères sont grands et sportifs.", "extra": ["sportives"], "hint": "Mehrere Männer: männlich und Mehrzahl.", "explain": "Männlich Mehrzahl: grand wird zu ‚grands‘, sportif zu ‚sportifs‘." },
+    { "id": "t01", "type": "transform", "task": "Ersetze ‚mon frère‘ durch ‚ma sœur‘.", "from": "Mon frère est petit et très gentil.", "answers": ["Ma sœur est petite et très gentille."], "de": "Meine Schwester ist klein und sehr nett.", "hint": "Beide Adjektive müssen weiblich werden.", "explain": "Bei einer Frau: petit wird zu ‚petite‘, gentil zu ‚gentille‘." },
+    { "id": "t02", "type": "transform", "task": "Setze den Satz in die Mehrzahl.", "from": "Le film est long.", "answers": ["Les films sont longs."], "de": "Die Filme sind lang.", "hint": "Artikel, Nomen, Verb und Adjektiv ändern sich.", "explain": "In der Mehrzahl bekommt auch das Adjektiv ein -s: longs." },
+    { "id": "t03", "type": "transform", "task": "Füge das Adjektiv ‚français‘ richtig ein.", "from": "J'aime la musique.", "answers": ["J'aime la musique française."], "de": "Ich mag französische Musik.", "hint": "Adjektive der Herkunft stehen wie Farben nach dem Nomen.", "explain": "‚musique‘ ist weiblich, also ‚française‘, und es steht nach dem Nomen." },
+    { "id": "t04", "type": "transform", "task": "Füge das Adjektiv ‚beau‘ richtig ein.", "from": "Lyon est une ville.", "answers": ["Lyon est une belle ville."], "de": "Lyon ist eine schöne Stadt.", "hint": "‚beau‘ gehört zu den kurzen Adjektiven, die vor dem Nomen stehen.", "explain": "‚beau‘ steht vor dem Nomen und wird bei ‚ville‘ (weiblich) zu ‚belle‘." },
+    { "id": "d01", "type": "dialog", "lines": [
+      { "who": "Léa", "fr": "Tu aimes ta nouvelle chambre ?", "de": "Magst du dein neues Zimmer?" },
+      { "who": "Tom", "fr": "Oui, elle est très {claire}, mais un peu {petite}.", "de": "Ja, es ist sehr hell, aber ein bisschen klein." },
+      { "who": "Léa", "fr": "Et ton lit ?", "de": "Und dein Bett?" },
+      { "who": "Tom", "fr": "C'est un {vieux} lit, mais il est très bon.", "de": "Es ist ein altes Bett, aber es ist sehr gut." }
+    ], "hint": "‚chambre‘ ist weiblich, ‚lit‘ ist männlich.", "explain": "‚elle‘ steht für ‚la chambre‘, also claire und petite; zu ‚un lit‘ gehört die männliche Form ‚vieux‘." },
+    { "id": "d02", "type": "dialog", "lines": [
+      { "who": "Anne", "fr": "Ta nouvelle voisine est comment ?", "de": "Wie ist deine neue Nachbarin?" },
+      { "who": "Marc", "fr": "Elle est très {gentille}, mais un peu {sérieuse}.", "de": "Sie ist sehr nett, aber ein bisschen ernst." },
+      { "who": "Anne", "fr": "Et son chien ?", "de": "Und ihr Hund?" },
+      { "who": "Marc", "fr": "Il est vieux et très {gros} !", "de": "Er ist alt und sehr dick!" }
+    ], "hint": "Erst geht es um eine Frau, dann um einen Hund.", "explain": "Bei der Nachbarin weiblich: gentille, sérieuse; beim Hund (il) männlich: gros." },
+    { "id": "u01", "type": "translate", "de": "Das Wasser ist kalt.", "answers": ["L'eau est froide."], "hint": "‚eau‘ ist im Französischen weiblich.", "explain": "‚l'eau‘ ist weiblich, also ‚froide‘ mit -e." },
+    { "id": "u02", "type": "translate", "de": "Meine Großmutter ist sehr nett.", "answers": ["Ma grand-mère est très gentille.", "Ma grand-mère est très sympa."], "hint": "Das Adjektiv richtet sich nach der Großmutter.", "explain": "Bei einer Frau wird ‚gentil‘ zu ‚gentille‘; ‚sympa‘ bleibt gleich." },
+    { "id": "u03", "type": "translate", "de": "Die Kinder sind sehr schüchtern.", "answers": ["Les enfants sont très timides."], "hint": "Mehrere Kinder, also Mehrzahl.", "explain": "‚timide‘ bekommt in der Mehrzahl nur ein -s: timides." },
+    { "id": "u04", "type": "translate", "de": "Wir haben ein großes Haus mit einem kleinen Garten.", "answers": ["Nous avons une grande maison avec un petit jardin.", "On a une grande maison avec un petit jardin."], "hint": "‚grand‘ und ‚petit‘ stehen vor dem Nomen; ‚maison‘ ist weiblich.", "explain": "Es heißt ‚une grande maison‘ (weiblich) und ‚un petit jardin‘ (männlich), beide Adjektive vor dem Nomen." }
+  ],
+  "apply": {
+    "kind": "write",
+    "task": "Beschreibe in fünf bis sechs Sätzen eine Person, die du gut kennst: Wie sieht sie aus, wie ist sie, und was hat sie?",
+    "minWords": 30,
+    "points": [
+      "Aussehen: Größe, Haare oder Augen",
+      "zwei Eigenschaften wie gentil, timide oder sportif",
+      "ein Ding mit zwei Adjektiven, etwa une petite voiture rouge",
+      "alle Adjektive passend zur Person oder zum Ding angeglichen"
+    ],
+    "sample": "Ma voisine Claire a 30 ans. Elle est grande et mince. Elle a les cheveux longs et bruns et les yeux bleus. Elle est très gentille et un peu timide, mais elle est drôle. Elle est sportive : elle a un vieux vélo rouge. Son mari Paul est petit et blond.",
+    "sampleDe": "Meine Nachbarin Claire ist 30 Jahre alt. Sie ist groß und schlank. Sie hat lange braune Haare und blaue Augen. Sie ist sehr nett und ein bisschen schüchtern, aber sie ist lustig. Sie ist sportlich: Sie hat ein altes rotes Fahrrad. Ihr Mann Paul ist klein und blond."
+  },
+  "bilanz": [
+    { "id": "b01", "type": "cloze", "fr": "Sa mère est {grande} et {blonde}.", "cue": "grand, blond", "de": "Seine Mutter ist groß und blond.", "hint": "Beide Adjektive beschreiben eine Frau.", "explain": "Bei einer Frau bekommen ‚grand‘ und ‚blond‘ ein -e." },
+    { "id": "b02", "type": "cloze", "fr": "Nous avons deux chats {noirs}.", "cue": "noir", "de": "Wir haben zwei schwarze Katzen.", "hint": "‚chats‘ ist männlich und steht in der Mehrzahl.", "explain": "Männlich Mehrzahl: ‚noirs‘ mit -s." },
+    { "id": "b03", "type": "cloze", "fr": "La musique est trop {forte}.", "cue": "fort", "de": "Die Musik ist zu laut.", "hint": "‚musique‘ ist weiblich.", "explain": "Zu ‚la musique‘ gehört die weibliche Form ‚forte‘." },
+    { "id": "b04", "type": "recognize", "fr": "Mes amies sont sportives.", "question": "Wer ist gemeint?", "options": ["mehrere Freundinnen", "mehrere Freunde, nur Männer", "eine Freundin"], "correct": 0, "de": "Meine Freundinnen sind sportlich.", "hint": "Achte auf die Endungen von ‚amies‘ und ‚sportives‘.", "explain": "Die Endung -ives zeigt weiblich und Mehrzahl, also mehrere Freundinnen." },
+    { "id": "b05", "type": "build", "de": "Sie hat einen kleinen weißen Hund.", "answer": "Elle a un petit chien blanc.", "extra": ["petite", "blanche"], "hint": "Das Adjektiv richtet sich nach dem Hund, nicht nach ‚elle‘.", "explain": "‚chien‘ ist männlich: ‚petit‘ steht davor, die Farbe ‚blanc‘ danach." },
+    { "id": "b06", "type": "transform", "task": "Ersetze ‚le garçon‘ durch ‚la fille‘.", "from": "Le garçon est petit et timide.", "answers": ["La fille est petite et timide."], "de": "Das Mädchen ist klein und schüchtern.", "hint": "Nur eines der beiden Adjektive ändert sich.", "explain": "‚petit‘ wird zu ‚petite‘; ‚timide‘ endet schon auf -e und bleibt gleich." },
+    { "id": "b07", "type": "transform", "task": "Füge das Adjektiv ‚jeune‘ richtig ein.", "from": "Je connais un homme.", "answers": ["Je connais un jeune homme."], "de": "Ich kenne einen jungen Mann.", "hint": "‚jeune‘ gehört zu den kurzen, häufigen Adjektiven.", "explain": "‚jeune‘ steht wie ‚petit‘ oder ‚grand‘ vor dem Nomen: un jeune homme." },
+    { "id": "b08", "type": "translate", "de": "Das ist ein schöner Tag.", "answers": ["C'est un beau jour.", "C'est une belle journée."], "hint": "‚beau‘ steht vor dem Nomen und richtet sich nach ihm.", "explain": "Bei ‚jour‘ (männlich) heißt es ‚un beau jour‘, bei ‚journée‘ (weiblich) ‚une belle journée‘." },
+    { "id": "b09", "type": "translate", "de": "Meine Schwester hat kurze Haare.", "answers": ["Ma sœur a les cheveux courts."], "hint": "Das Adjektiv richtet sich nach ‚cheveux‘, nicht nach der Schwester.", "explain": "‚les cheveux‘ ist männlich Mehrzahl, also ‚courts‘ mit -s." },
+    { "id": "b10", "type": "dialog", "lines": [
+      { "who": "Paul", "fr": "Tu aimes la voiture de Marc ?", "de": "Magst du Marcs Auto?" },
+      { "who": "Léa", "fr": "Oui, elle est très {belle}, mais elle est {vieille}.", "de": "Ja, es ist sehr schön, aber es ist alt." }
+    ], "hint": "‚elle‘ steht hier für ‚la voiture‘.", "explain": "‚voiture‘ ist weiblich: beau wird zu ‚belle‘, vieux zu ‚vieille‘." }
+  ]
+}

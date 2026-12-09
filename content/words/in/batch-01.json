@@ -1,0 +1,1522 @@
+[
+ {
+  "id": "avoir__v",
+  "lemma": "avoir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "avwaʁ"
+ },
+ {
+  "id": "aller__v",
+  "lemma": "aller",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ale"
+ },
+ {
+  "id": "faire__v",
+  "lemma": "faire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "fɛʁ"
+ },
+ {
+  "id": "être__v",
+  "lemma": "être",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɛtʁ"
+ },
+ {
+  "id": "pour__prep",
+  "lemma": "pour",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "puʁ"
+ },
+ {
+  "id": "dire__v",
+  "lemma": "dire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "diʁ"
+ },
+ {
+  "id": "pouvoir__v",
+  "lemma": "pouvoir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "puvwaʁ"
+ },
+ {
+  "id": "vouloir__v",
+  "lemma": "vouloir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "vulwaʁ"
+ },
+ {
+  "id": "mais__conj",
+  "lemma": "mais",
+  "pos": "conj",
+  "level": "A1",
+  "ipa": "mɛ"
+ },
+ {
+  "id": "dans__prep",
+  "lemma": "dans",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "dɑ̃"
+ },
+ {
+  "id": "savoir__v",
+  "lemma": "savoir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "savwaʁ"
+ },
+ {
+  "id": "bien__adv",
+  "lemma": "bien",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "bjɛ̃"
+ },
+ {
+  "id": "voir__v",
+  "lemma": "voir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "vwaʁ"
+ },
+ {
+  "id": "plus__adv",
+  "lemma": "plus",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "ply"
+ },
+ {
+  "id": "non__adv",
+  "lemma": "non",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "nɔ̃"
+ },
+ {
+  "id": "avec__prep",
+  "lemma": "avec",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "avɛk"
+ },
+ {
+  "id": "devoir__v",
+  "lemma": "devoir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dəvwaʁ"
+ },
+ {
+  "id": "oui__int",
+  "lemma": "oui",
+  "pos": "int",
+  "level": "A1",
+  "ipa": "wi"
+ },
+ {
+  "id": "tout__pro",
+  "lemma": "tout",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "tu"
+ },
+ {
+  "id": "venir__v",
+  "lemma": "venir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "vəniʁ"
+ },
+ {
+  "id": "sur__prep",
+  "lemma": "sur",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "syʁ"
+ },
+ {
+  "id": "ici__adv",
+  "lemma": "ici",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "isi"
+ },
+ {
+  "id": "comme__conj",
+  "lemma": "comme",
+  "pos": "conj",
+  "level": "A1",
+  "ipa": "kɔm"
+ },
+ {
+  "id": "où__pro",
+  "lemma": "où",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "u"
+ },
+ {
+  "id": "si__adv",
+  "lemma": "si",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "si"
+ },
+ {
+  "id": "là__adv",
+  "lemma": "là",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "la"
+ },
+ {
+  "id": "suivre__v",
+  "lemma": "suivre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "sɥivʁ"
+ },
+ {
+  "id": "parler__v",
+  "lemma": "parler",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "paʁle"
+ },
+ {
+  "id": "prendre__v",
+  "lemma": "prendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pʁɑ̃dʁ"
+ },
+ {
+  "id": "quand__conj",
+  "lemma": "quand",
+  "pos": "conj",
+  "level": "A1",
+  "ipa": "kɑ̃"
+ },
+ {
+  "id": "alors__adv",
+  "lemma": "alors",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "alɔʁ"
+ },
+ {
+  "id": "chose__n",
+  "lemma": "chose",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ʃoz"
+ },
+ {
+  "id": "par__prep",
+  "lemma": "par",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "paʁ"
+ },
+ {
+  "id": "croire__v",
+  "lemma": "croire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "kʁwaʁ"
+ },
+ {
+  "id": "aimer__v",
+  "lemma": "aimer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "eme"
+ },
+ {
+  "id": "falloir__v",
+  "lemma": "falloir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "falwaʁ"
+ },
+ {
+  "id": "très__adv",
+  "lemma": "très",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "tʁɛ"
+ },
+ {
+  "id": "bon__adj",
+  "lemma": "bon",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "bɔ̃"
+ },
+ {
+  "id": "passer__v",
+  "lemma": "passer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pase"
+ },
+ {
+  "id": "penser__v",
+  "lemma": "penser",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pɑ̃se"
+ },
+ {
+  "id": "aussi__adv",
+  "lemma": "aussi",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "osi"
+ },
+ {
+  "id": "jamais__adv",
+  "lemma": "jamais",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "ʒamɛ"
+ },
+ {
+  "id": "attendre__v",
+  "lemma": "attendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "atɑ̃dʁ"
+ },
+ {
+  "id": "pourquoi__adv",
+  "lemma": "pourquoi",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "puʁkwa"
+ },
+ {
+  "id": "trouver__v",
+  "lemma": "trouver",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "tʁuve"
+ },
+ {
+  "id": "laisser__v",
+  "lemma": "laisser",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "lese"
+ },
+ {
+  "id": "arriver__v",
+  "lemma": "arriver",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "aʁive"
+ },
+ {
+  "id": "donner__v",
+  "lemma": "donner",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "done"
+ },
+ {
+  "id": "regarder__v",
+  "lemma": "regarder",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʁəɡaʁde"
+ },
+ {
+  "id": "encore__adv",
+  "lemma": "encore",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "ɑ̃kɔʁ"
+ },
+ {
+  "id": "appeler__v",
+  "lemma": "appeler",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "apəle"
+ },
+ {
+  "id": "homme__n",
+  "lemma": "homme",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɔm"
+ },
+ {
+  "id": "partir__v",
+  "lemma": "partir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "paʁtiʁ"
+ },
+ {
+  "id": "petit__adj",
+  "lemma": "petit",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "pəti"
+ },
+ {
+  "id": "toujours__adv",
+  "lemma": "toujours",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "tuʒuʁ"
+ },
+ {
+  "id": "jour__n",
+  "lemma": "jour",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ʒuʁ"
+ },
+ {
+  "id": "femme__n",
+  "lemma": "femme",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "fam"
+ },
+ {
+  "id": "temps__n",
+  "lemma": "temps",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tɑ̃"
+ },
+ {
+  "id": "maintenant__adv",
+  "lemma": "maintenant",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "mɛ̃tənɑ̃"
+ },
+ {
+  "id": "vie__n",
+  "lemma": "vie",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "vi"
+ },
+ {
+  "id": "deux__num",
+  "lemma": "deux",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "dø"
+ },
+ {
+  "id": "mettre__v",
+  "lemma": "mettre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "mɛtʁ"
+ },
+ {
+  "id": "rester__v",
+  "lemma": "rester",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʁɛste"
+ },
+ {
+  "id": "sans__prep",
+  "lemma": "sans",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "sɑ̃"
+ },
+ {
+  "id": "arrêter__v",
+  "lemma": "arrêter",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "aʁete"
+ },
+ {
+  "id": "vraiment__adv",
+  "lemma": "vraiment",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "vʁɛmɑ̃"
+ },
+ {
+  "id": "connaître__v",
+  "lemma": "connaître",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "konɛtʁ"
+ },
+ {
+  "id": "sûr__adj",
+  "lemma": "sûr",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "syʁ"
+ },
+ {
+  "id": "quoi__pro",
+  "lemma": "quoi",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "kwa"
+ },
+ {
+  "id": "comment__adv",
+  "lemma": "comment",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "komɑ̃"
+ },
+ {
+  "id": "mourir__v",
+  "lemma": "mourir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "muʁiʁ"
+ },
+ {
+  "id": "demander__v",
+  "lemma": "demander",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dəmɑ̃de"
+ },
+ {
+  "id": "même__adv",
+  "lemma": "même",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "mɛm"
+ },
+ {
+  "id": "peut-être__adv",
+  "lemma": "peut-être",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "pøtɛtʁ"
+ },
+ {
+  "id": "dieu__n",
+  "lemma": "dieu",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "djø"
+ },
+ {
+  "id": "père__n",
+  "lemma": "père",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "pɛʁ"
+ },
+ {
+  "id": "comprendre__v",
+  "lemma": "comprendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "kɔ̃pʁɑ̃dʁ"
+ },
+ {
+  "id": "seul__adj",
+  "lemma": "seul",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "sœl"
+ },
+ {
+  "id": "quelque__pro",
+  "lemma": "quelque",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "kɛlk"
+ },
+ {
+  "id": "sortir__v",
+  "lemma": "sortir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "sɔʁtiʁ"
+ },
+ {
+  "id": "an__n",
+  "lemma": "an",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɑ̃"
+ },
+ {
+  "id": "trop__adv",
+  "lemma": "trop",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "tʁo"
+ },
+ {
+  "id": "chez__prep",
+  "lemma": "chez",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "ʃe"
+ },
+ {
+  "id": "fille__n",
+  "lemma": "fille",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "fij"
+ },
+ {
+  "id": "monde__n",
+  "lemma": "monde",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mɔ̃d"
+ },
+ {
+  "id": "vrai__adj",
+  "lemma": "vrai",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "vʁɛ"
+ },
+ {
+  "id": "autre__adj",
+  "lemma": "autre",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "otʁ"
+ },
+ {
+  "id": "besoin__n",
+  "lemma": "besoin",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "bəzwɛ̃"
+ },
+ {
+  "id": "ami__n",
+  "lemma": "ami",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ami"
+ },
+ {
+  "id": "monsieur__n",
+  "lemma": "monsieur",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "məsjø"
+ },
+ {
+  "id": "enfant__n",
+  "lemma": "enfant",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "ɑ̃fɑ̃"
+ },
+ {
+  "id": "entendre__v",
+  "lemma": "entendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɑ̃tɑ̃dʁ"
+ },
+ {
+  "id": "voilà__adv",
+  "lemma": "voilà",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "vwala"
+ },
+ {
+  "id": "chercher__v",
+  "lemma": "chercher",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʃɛʁʃe"
+ },
+ {
+  "id": "heure__n",
+  "lemma": "heure",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "œʁ"
+ },
+ {
+  "id": "aider__v",
+  "lemma": "aider",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ede"
+ },
+ {
+  "id": "mère__n",
+  "lemma": "mère",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "mɛʁ"
+ },
+ {
+  "id": "déjà__adv",
+  "lemma": "déjà",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "deʒa"
+ },
+ {
+  "id": "beau__adj",
+  "lemma": "beau",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "bo"
+ },
+ {
+  "id": "essayer__v",
+  "lemma": "essayer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "eseje"
+ },
+ {
+  "id": "quel__pro",
+  "lemma": "quel",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "kɛl"
+ },
+ {
+  "id": "juste__adj",
+  "lemma": "juste",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "ʒyst"
+ },
+ {
+  "id": "mieux__adv",
+  "lemma": "mieux",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "mjø"
+ },
+ {
+  "id": "grand__adj",
+  "lemma": "grand",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "ɡʁɑ̃"
+ },
+ {
+  "id": "quelqu'un__pro",
+  "lemma": "quelqu'un",
+  "pos": "pro",
+  "level": "A1",
+  "ipa": "kɛlkœ̃"
+ },
+ {
+  "id": "beaucoup__adv",
+  "lemma": "beaucoup",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "boku"
+ },
+ {
+  "id": "revenir__v",
+  "lemma": "revenir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʁəvəniʁ"
+ },
+ {
+  "id": "donc__adv",
+  "lemma": "donc",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "dɔ̃k"
+ },
+ {
+  "id": "plaire__v",
+  "lemma": "plaire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "plɛʁ"
+ },
+ {
+  "id": "maison__n",
+  "lemma": "maison",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "mɛzɔ̃"
+ },
+ {
+  "id": "gens__n",
+  "lemma": "gens",
+  "pos": "n",
+  "level": "A1",
+  "pl": true,
+  "ipa": "ʒɑ̃"
+ },
+ {
+  "id": "après__prep",
+  "lemma": "après",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "apʁɛ"
+ },
+ {
+  "id": "nuit__n",
+  "lemma": "nuit",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "nɥi"
+ },
+ {
+  "id": "soir__n",
+  "lemma": "soir",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "swaʁ"
+ },
+ {
+  "id": "nom__n",
+  "lemma": "nom",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "nɔ̃"
+ },
+ {
+  "id": "bonjour__n",
+  "lemma": "bonjour",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "bɔ̃ʒuʁ"
+ },
+ {
+  "id": "jouer__v",
+  "lemma": "jouer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʒwe"
+ },
+ {
+  "id": "finir__v",
+  "lemma": "finir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "finiʁ"
+ },
+ {
+  "id": "peur__n",
+  "lemma": "peur",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "pøʁ"
+ },
+ {
+  "id": "perdre__v",
+  "lemma": "perdre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pɛʁdʁ"
+ },
+ {
+  "id": "maman__n",
+  "lemma": "maman",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "mamɑ̃"
+ },
+ {
+  "id": "sentir__v",
+  "lemma": "sentir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "sɑ̃tiʁ"
+ },
+ {
+  "id": "ouais__int",
+  "lemma": "ouais",
+  "pos": "int",
+  "level": "A1",
+  "ipa": "wɛ"
+ },
+ {
+  "id": "rentrer__v",
+  "lemma": "rentrer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʁɑ̃tʁe"
+ },
+ {
+  "id": "avant__prep",
+  "lemma": "avant",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "avɑ̃"
+ },
+ {
+  "id": "problème__n",
+  "lemma": "problème",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "pʁoblɛm"
+ },
+ {
+  "id": "argent__n",
+  "lemma": "argent",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "aʁʒɑ̃"
+ },
+ {
+  "id": "vivre__v",
+  "lemma": "vivre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "vivʁ"
+ },
+ {
+  "id": "rendre__v",
+  "lemma": "rendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʁɑ̃dʁ"
+ },
+ {
+  "id": "tenir__v",
+  "lemma": "tenir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "təniʁ"
+ },
+ {
+  "id": "main__n",
+  "lemma": "main",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "mɛ̃"
+ },
+ {
+  "id": "vite__adv",
+  "lemma": "vite",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "vit"
+ },
+ {
+  "id": "oublier__v",
+  "lemma": "oublier",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ublije"
+ },
+ {
+  "id": "air__n",
+  "lemma": "air",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ɛʁ"
+ },
+ {
+  "id": "depuis__prep",
+  "lemma": "depuis",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "dəpɥi"
+ },
+ {
+  "id": "travailler__v",
+  "lemma": "travailler",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "tʁavaje"
+ },
+ {
+  "id": "moins__adv",
+  "lemma": "moins",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "mwɛ̃"
+ },
+ {
+  "id": "tête__n",
+  "lemma": "tête",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "tɛt"
+ },
+ {
+  "id": "coup__n",
+  "lemma": "coup",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "ku"
+ },
+ {
+  "id": "écouter__v",
+  "lemma": "écouter",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ekute"
+ },
+ {
+  "id": "raison__n",
+  "lemma": "raison",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ʁɛzɔ̃"
+ },
+ {
+  "id": "manger__v",
+  "lemma": "manger",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "mɑ̃ʒe"
+ },
+ {
+  "id": "mort__n",
+  "lemma": "mort",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "mɔʁ"
+ },
+ {
+  "id": "amour__n",
+  "lemma": "amour",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "amuʁ"
+ },
+ {
+  "id": "mal__adv",
+  "lemma": "mal",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "mal"
+ },
+ {
+  "id": "entrer__v",
+  "lemma": "entrer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɑ̃tʁe"
+ },
+ {
+  "id": "devenir__v",
+  "lemma": "devenir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dəvəniʁ"
+ },
+ {
+  "id": "commencer__v",
+  "lemma": "commencer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "komɑ̃se"
+ },
+ {
+  "id": "moment__n",
+  "lemma": "moment",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "momɑ̃"
+ },
+ {
+  "id": "dernier__adj",
+  "lemma": "dernier",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "dɛʁnje"
+ },
+ {
+  "id": "voiture__n",
+  "lemma": "voiture",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "vwatyʁ"
+ },
+ {
+  "id": "demain__adv",
+  "lemma": "demain",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "dəmɛ̃"
+ },
+ {
+  "id": "tirer__v",
+  "lemma": "tirer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "tiʁe"
+ },
+ {
+  "id": "ouvrir__v",
+  "lemma": "ouvrir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "uvʁiʁ"
+ },
+ {
+  "id": "oeil__n",
+  "lemma": "oeil",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "œj"
+ },
+ {
+  "id": "fait__n",
+  "lemma": "fait",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "fɛ"
+ },
+ {
+  "id": "changer__v",
+  "lemma": "changer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ʃɑ̃ʒe"
+ },
+ {
+  "id": "question__n",
+  "lemma": "question",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "kɛstjɔ̃"
+ },
+ {
+  "id": "tomber__v",
+  "lemma": "tomber",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "tɔ̃be"
+ },
+ {
+  "id": "assez__adv",
+  "lemma": "assez",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "ase"
+ },
+ {
+  "id": "même__adj",
+  "lemma": "même",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "mɛm"
+ },
+ {
+  "id": "excuser__v",
+  "lemma": "excuser",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɛkskyze"
+ },
+ {
+  "id": "affaire__n",
+  "lemma": "affaire",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "afɛʁ"
+ },
+ {
+  "id": "dormir__v",
+  "lemma": "dormir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dɔʁmiʁ"
+ },
+ {
+  "id": "combien__adv",
+  "lemma": "combien",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "kɔ̃bjɛ̃"
+ },
+ {
+  "id": "frère__n",
+  "lemma": "frère",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "fʁɛʁ"
+ },
+ {
+  "id": "travail__n",
+  "lemma": "travail",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tʁavaj"
+ },
+ {
+  "id": "idée__n",
+  "lemma": "idée",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ide"
+ },
+ {
+  "id": "famille__n",
+  "lemma": "famille",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "famij"
+ },
+ {
+  "id": "trois__num",
+  "lemma": "trois",
+  "pos": "num",
+  "level": "A1",
+  "ipa": "tʁwa"
+ },
+ {
+  "id": "tant__adv",
+  "lemma": "tant",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "tɑ̃"
+ },
+ {
+  "id": "merci__n",
+  "lemma": "merci",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "mɛʁsi"
+ },
+ {
+  "id": "ni__conj",
+  "lemma": "ni",
+  "pos": "conj",
+  "level": "A1",
+  "ipa": "ni"
+ },
+ {
+  "id": "occuper__v",
+  "lemma": "occuper",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "okype"
+ },
+ {
+  "id": "entre__prep",
+  "lemma": "entre",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "ɑ̃tʁ"
+ },
+ {
+  "id": "marcher__v",
+  "lemma": "marcher",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "maʁʃe"
+ },
+ {
+  "id": "chance__n",
+  "lemma": "chance",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "ʃɑ̃s"
+ },
+ {
+  "id": "aujourd'hui__adv",
+  "lemma": "aujourd'hui",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "oʒuʁdɥi"
+ },
+ {
+  "id": "envoyer__v",
+  "lemma": "envoyer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɑ̃vwaje"
+ },
+ {
+  "id": "histoire__n",
+  "lemma": "histoire",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "istwaʁ"
+ },
+ {
+  "id": "tard__adv",
+  "lemma": "tard",
+  "pos": "adv",
+  "level": "A1",
+  "ipa": "taʁ"
+ },
+ {
+  "id": "apprendre__v",
+  "lemma": "apprendre",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "apʁɑ̃dʁ"
+ },
+ {
+  "id": "minute__n",
+  "lemma": "minute",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "minyt"
+ },
+ {
+  "id": "boire__v",
+  "lemma": "boire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "bwaʁ"
+ },
+ {
+  "id": "garder__v",
+  "lemma": "garder",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɡaʁde"
+ },
+ {
+  "id": "type__n",
+  "lemma": "type",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "tip"
+ },
+ {
+  "id": "porte__n",
+  "lemma": "porte",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "pɔʁt"
+ },
+ {
+  "id": "montrer__v",
+  "lemma": "montrer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "mɔ̃tʁe"
+ },
+ {
+  "id": "mal__n",
+  "lemma": "mal",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mal"
+ },
+ {
+  "id": "mec__n",
+  "lemma": "mec",
+  "pos": "n",
+  "level": "A1",
+  "g": "m",
+  "ipa": "mɛk"
+ },
+ {
+  "id": "asseoir__v",
+  "lemma": "asseoir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "aswaʁ"
+ },
+ {
+  "id": "fou__adj",
+  "lemma": "fou",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "fu"
+ },
+ {
+  "id": "porter__v",
+  "lemma": "porter",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "poʁte"
+ },
+ {
+  "id": "année__n",
+  "lemma": "année",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "ane"
+ },
+ {
+  "id": "sous__prep",
+  "lemma": "sous",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "su"
+ },
+ {
+  "id": "souvenir__v",
+  "lemma": "souvenir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "suvəniʁ"
+ },
+ {
+  "id": "prêt__adj",
+  "lemma": "prêt",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "pʁɛ"
+ },
+ {
+  "id": "contre__prep",
+  "lemma": "contre",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "kɔ̃tʁ"
+ },
+ {
+  "id": "prier__v",
+  "lemma": "prier",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "pʁije"
+ },
+ {
+  "id": "pendant__prep",
+  "lemma": "pendant",
+  "pos": "prep",
+  "level": "A1",
+  "ipa": "pɑ̃dɑ̃"
+ },
+ {
+  "id": "servir__v",
+  "lemma": "servir",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "sɛʁviʁ"
+ },
+ {
+  "id": "madame__n",
+  "lemma": "madame",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "madam"
+ },
+ {
+  "id": "écrire__v",
+  "lemma": "écrire",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ekʁiʁ"
+ },
+ {
+  "id": "part__n",
+  "lemma": "part",
+  "pos": "n",
+  "level": "A1",
+  "ipa": "paʁ"
+ },
+ {
+  "id": "eau__n",
+  "lemma": "eau",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "o"
+ },
+ {
+  "id": "place__n",
+  "lemma": "place",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "plas"
+ },
+ {
+  "id": "espérer__v",
+  "lemma": "espérer",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "ɛspeʁe"
+ },
+ {
+  "id": "désoler__v",
+  "lemma": "désoler",
+  "pos": "v",
+  "level": "A1",
+  "ipa": "dezole"
+ },
+ {
+  "id": "jeune__adj",
+  "lemma": "jeune",
+  "pos": "adj",
+  "level": "A1",
+  "ipa": "ʒœn"
+ },
+ {
+  "id": "personne__n",
+  "lemma": "personne",
+  "pos": "n",
+  "level": "A1",
+  "g": "f",
+  "ipa": "pɛʁsɔn"
+ }
+]

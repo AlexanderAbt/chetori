@@ -1,0 +1,55 @@
+{
+  "id": "t-a2-14",
+  "level": "A2",
+  "kind": "dialog",
+  "title": "Qui paie l'addition ?",
+  "titleDe": "Wer bezahlt die Rechnung?",
+  "rankLimit": 1730,
+  "lines": [
+    { "who": "Le serveur", "fr": "Voilà l'addition. Prenez votre temps.", "de": "Hier ist die Rechnung. Lassen Sie sich Zeit." },
+    { "who": "Lena", "fr": "Merci. Alors… moi, j'ai pris la salade de chèvre et un verre de vin blanc.", "de": "Danke. Also … ich hatte den Salat mit Ziegenkäse und ein Glas Weißwein." },
+    { "who": "Hugo", "fr": "Qu'est-ce que tu fais ? Tu comptes ?", "de": "Was machst du da? Rechnest du?" },
+    { "who": "Lena", "fr": "Oui. En Allemagne, chacun paie ce qu'il a mangé et ce qu'il a bu.", "de": "Ja. In Deutschland bezahlt jeder, was er gegessen und getrunken hat." },
+    { "who": "Hugo", "fr": "Ici, entre amis, on partage souvent en deux. C'est plus simple.", "de": "Hier teilt man unter Freunden oft durch zwei. Das ist einfacher." },
+    { "who": "Lena", "fr": "Plus simple pour toi, peut-être ! Tu as pris le menu complet, deux bières et un dessert.", "de": "Einfacher für dich, vielleicht! Du hattest das ganze Menü, zwei Bier und einen Nachtisch." },
+    { "who": "Hugo", "fr": "Justement. La prochaine fois, prends un dessert, toi aussi !", "de": "Eben. Nimm nächstes Mal auch einen Nachtisch!" },
+    { "who": "Lena", "fr": "Bon, d'accord. Et le pourboire ? Combien est-ce qu'on laisse ?", "de": "Na gut. Und das Trinkgeld? Wie viel lässt man da?" },
+    { "who": "Hugo", "fr": "En France, le service est compris dans le prix. Mais si on est content, on laisse quelques euros.", "de": "In Frankreich ist die Bedienung im Preis inbegriffen. Aber wenn man zufrieden ist, lässt man ein paar Euro da." },
+    { "who": "Lena", "fr": "Le serveur a été très sympa. On lui laisse cinq euros ?", "de": "Der Kellner war sehr nett. Lassen wir ihm fünf Euro da?" },
+    { "who": "Hugo", "fr": "Si tu veux. Dis, Lena… j'ai un petit problème.", "de": "Wenn du willst. Sag mal, Lena … ich habe ein kleines Problem." },
+    { "who": "Lena", "fr": "Quel problème ?", "de": "Was für ein Problem?" },
+    { "who": "Hugo", "fr": "J'ai laissé mon sac au bureau, avec ma carte et mon argent.", "de": "Ich habe meine Tasche im Büro gelassen, mit meiner Karte und meinem Geld." },
+    { "who": "Lena", "fr": "Tu plaisantes ?", "de": "Machst du Witze?" },
+    { "who": "Hugo", "fr": "Non, pardon. Tu peux payer ce soir ? Je te rends l'argent demain, promis.", "de": "Nein, tut mir leid. Kannst du heute Abend bezahlen? Ich gebe dir das Geld morgen zurück, versprochen." },
+    { "who": "Lena", "fr": "Ah, je comprends maintenant pourquoi tu voulais partager en deux !", "de": "Ah, jetzt verstehe ich, warum du durch zwei teilen wolltest!" },
+    { "who": "Hugo", "fr": "Mais non ! Écoute, demain, c'est moi qui t'invite. Et tu prends deux desserts.", "de": "Aber nein! Hör zu, morgen lade ich dich ein. Und du nimmst zwei Nachtische." },
+    { "who": "Lena", "fr": "Monsieur ! Je paie tout, avec ma carte. Et lui, il va faire la vaisselle.", "de": "Herr Ober! Ich bezahle alles, mit meiner Karte. Und er wird abwaschen." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Lena und Hugo bestellen ihr Essen im Restaurant.", "Lena und Hugo sprechen darüber, wie sie die Rechnung bezahlen.", "Lena und Hugo beschweren sich beim Kellner über das Essen."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was macht man laut Hugo unter Freunden in Frankreich oft?",
+      "options": ["Man teilt die Rechnung durch zwei.", "Jeder bezahlt, was er gegessen hat.", "Wer eingeladen hat, bezahlt alles."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was sagt Hugo über das Trinkgeld?",
+      "options": ["Man muss immer zehn Prozent geben.", "In Frankreich gibt man nie Trinkgeld.", "Die Bedienung ist im Preis inbegriffen, man kann aber ein paar Euro dalassen."],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Warum kann Hugo nicht bezahlen?",
+      "options": ["Seine Karte funktioniert nicht.", "Er hat seine Tasche mit Karte und Geld im Büro gelassen.", "Er hat sein ganzes Geld für Bier ausgegeben."],
+      "correct": 1
+    }
+  ],
+  "gloss": { "vaisselle": "das Geschirr (faire la vaisselle: abwaschen)" }
+}

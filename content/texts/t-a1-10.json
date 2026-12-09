@@ -1,0 +1,63 @@
+{
+  "id": "t-a1-10",
+  "level": "A1",
+  "kind": "info",
+  "title": "Le café du coin",
+  "titleDe": "Das Café an der Ecke",
+  "rankLimit": 600,
+  "lines": [
+    { "fr": "En France, dans chaque quartier, il y a un café.", "de": "In Frankreich gibt es in jedem Viertel ein Café." },
+    { "fr": "Le matin, beaucoup de gens y prennent un petit café avant le travail.", "de": "Morgens trinken dort viele Leute vor der Arbeit einen kleinen Kaffee." },
+    { "fr": "Ils le boivent souvent au comptoir, en deux minutes.", "de": "Oft trinken sie ihn an der Theke, in zwei Minuten." },
+    { "fr": "Les étrangers ne le savent pas toujours : dans un café, le prix n'est pas le même partout !", "de": "Ausländer wissen es nicht immer: In einem Café ist der Preis nicht überall gleich!" },
+    { "fr": "Au comptoir, le café est moins cher qu'à une table.", "de": "An der Theke ist der Kaffee billiger als am Tisch." },
+    { "fr": "Et en terrasse, au soleil, il est souvent encore plus cher.", "de": "Und draußen auf der Terrasse, in der Sonne, ist er oft noch teurer." },
+    { "fr": "Mais le café, ce n'est pas seulement un endroit pour boire.", "de": "Aber das Café ist nicht nur ein Ort zum Trinken." },
+    { "fr": "On y lit le journal, on discute avec les voisins, on regarde les gens dans la rue.", "de": "Man liest dort Zeitung, plaudert mit den Nachbarn und schaut den Leuten auf der Straße zu." },
+    { "fr": "Certaines personnes restent là des heures avec un seul café, et personne ne leur dit de partir.", "de": "Manche Leute bleiben stundenlang bei einem einzigen Kaffee sitzen, und niemand bittet sie zu gehen." },
+    { "fr": "Dans les petits villages, le café est parfois le dernier endroit où les gens se retrouvent.", "de": "In kleinen Dörfern ist das Café manchmal der letzte Ort, an dem sich die Leute treffen." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": [
+        "Um die Geschichte des Kaffees in Frankreich",
+        "Um das Café im Viertel und seine Rolle im Alltag",
+        "Um ein neues Café, das in Paris eröffnet"
+      ],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wo ist der Kaffee am billigsten?",
+      "options": [
+        "Auf der Terrasse",
+        "Am Tisch",
+        "An der Theke"
+      ],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Was machen manche Leute im Café?",
+      "options": [
+        "Sie bleiben stundenlang bei einem einzigen Kaffee.",
+        "Sie arbeiten dort am Computer.",
+        "Sie kochen ihr Mittagessen selbst."
+      ],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was ist das Café in kleinen Dörfern manchmal?",
+      "options": [
+        "Das einzige Geschäft",
+        "Der letzte Ort, an dem sich die Leute treffen",
+        "Auch die Post"
+      ],
+      "correct": 1
+    }
+  ],
+  "gloss": { "comptoir": "die Theke", "terrasse": "die Terrasse" }
+}

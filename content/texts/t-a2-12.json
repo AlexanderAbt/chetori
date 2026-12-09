@@ -1,0 +1,52 @@
+{
+  "id": "t-a2-12",
+  "level": "A2",
+  "kind": "info",
+  "title": "Toute la France part en vacances",
+  "titleDe": "Ganz Frankreich fährt in den Urlaub",
+  "rankLimit": 1640,
+  "lines": [
+    { "fr": "En France, beaucoup de gens prennent leurs vacances d'été en même temps.", "de": "In Frankreich nehmen viele Leute ihren Sommerurlaub zur gleichen Zeit." },
+    { "fr": "Certains partent en juillet, les autres en août.", "de": "Manche fahren im Juli weg, die anderen im August." },
+    { "fr": "Le premier samedi d'août est un jour célèbre : des millions de voitures quittent les villes.", "de": "Der erste Samstag im August ist ein berühmter Tag: Millionen von Autos verlassen die Städte." },
+    { "fr": "Sur l'autoroute entre Paris et Marseille, on attend parfois des heures au soleil.", "de": "Auf der Autobahn zwischen Paris und Marseille wartet man manchmal stundenlang in der Sonne." },
+    { "fr": "À la radio, on donne des conseils : partez tôt le matin, buvez beaucoup d'eau et arrêtez-vous souvent.", "de": "Im Radio gibt man Ratschläge: Fahren Sie früh morgens los, trinken Sie viel Wasser und halten Sie oft an." },
+    { "fr": "Pendant ce temps, Paris change de visage.", "de": "Währenddessen verändert Paris sein Gesicht." },
+    { "fr": "Beaucoup de Parisiens sont partis, et la ville est plus calme que d'habitude.", "de": "Viele Pariser sind weggefahren, und die Stadt ist ruhiger als sonst." },
+    { "fr": "Dans certains quartiers, le boulanger ferme pendant trois semaines.", "de": "In manchen Vierteln schließt der Bäcker für drei Wochen." },
+    { "fr": "Sur sa porte, il y a un petit papier : « Fermeture pour vacances, retour le 25 août. »", "de": "An seiner Tür hängt ein kleiner Zettel: „Wegen Urlaub geschlossen, zurück am 25. August.“" },
+    { "fr": "Les gens qui restent doivent alors marcher dix minutes de plus pour acheter leur baguette.", "de": "Die Leute, die bleiben, müssen dann zehn Minuten weiter laufen, um ihr Baguette zu kaufen." },
+    { "fr": "Mais les touristes, eux, sont là : ils visitent les musées et se promènent au bord de la Seine.", "de": "Aber die Touristen sind da: Sie besuchen die Museen und gehen am Ufer der Seine spazieren." },
+    { "fr": "Depuis 2002, la ville installe même des plages au bord du fleuve, avec du sable et des chaises.", "de": "Seit 2002 richtet die Stadt sogar Strände am Fluss ein, mit Sand und Stühlen." },
+    { "fr": "Comme ça, ceux qui ne partent pas ont aussi un peu de vacances.", "de": "So haben auch die, die nicht wegfahren, ein bisschen Urlaub." },
+    { "fr": "Et à la fin d'août, c'est le grand retour : tout le monde rentre en même temps.", "de": "Und Ende August kommt die große Rückkehr: Alle kommen zur gleichen Zeit zurück." },
+    { "fr": "Les enfants retournent à l'école, les adultes au bureau, et on appelle ce moment « la rentrée ».", "de": "Die Kinder gehen wieder zur Schule, die Erwachsenen ins Büro, und diesen Moment nennt man „la rentrée“." },
+    { "fr": "Au bureau, on boit un café avec les collègues et on parle déjà… des prochaines vacances.", "de": "Im Büro trinkt man einen Kaffee mit den Kollegen und spricht schon … über den nächsten Urlaub." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Warum Franzosen lieber zu Hause bleiben", "Wie Frankreich im Sommer Urlaub macht", "Wie man in Paris eine Bäckerei eröffnet"],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Was passiert am ersten Samstag im August?",
+      "options": ["Millionen Autos verlassen die Städte.", "Alle Museen in Paris schließen.", "Die Kinder gehen wieder zur Schule."],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was gibt es seit 2002 in Paris?",
+      "options": ["Eine neue Autobahn nach Marseille", "Einen Radiosender für Autofahrer", "Strände mit Sand am Ufer der Seine"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Worüber sprechen die Kollegen nach der Rückkehr im Büro?",
+      "options": ["Über den nächsten Urlaub", "Über den Stau auf der Autobahn", "Über den Bäcker im Viertel"],
+      "correct": 0
+    }
+  ]
+}

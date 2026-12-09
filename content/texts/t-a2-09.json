@@ -1,0 +1,54 @@
+{
+  "id": "t-a2-09",
+  "level": "A2",
+  "kind": "info",
+  "title": "Lyon, ville de lumière",
+  "titleDe": "Lyon, Stadt des Lichts",
+  "rankLimit": 1505,
+  "lines": [
+    { "fr": "Chaque année en décembre, Lyon devient pendant quatre jours une ville de lumière : c'est la Fête des Lumières.", "de": "Jedes Jahr im Dezember wird Lyon für vier Tage zu einer Stadt des Lichts: Das ist das Lichterfest." },
+    { "fr": "Tout a commencé en 1852.", "de": "Alles begann im Jahr 1852." },
+    { "fr": "Cette année-là, la ville voulait fêter une nouvelle statue de la Vierge Marie, en haut de la colline de Fourvière.", "de": "In jenem Jahr wollte die Stadt eine neue Marienstatue oben auf dem Hügel von Fourvière feiern." },
+    { "fr": "La grande fête était prévue pour le soir du 8 décembre.", "de": "Das große Fest war für den Abend des 8. Dezember geplant." },
+    { "fr": "Mais ce jour-là, il a fait très mauvais temps, et la ville a décidé de ne pas faire la fête.", "de": "Aber an diesem Tag war das Wetter sehr schlecht, und die Stadt beschloss, das Fest ausfallen zu lassen." },
+    { "fr": "Le soir, pourtant, la pluie s'est arrêtée et le ciel est devenu clair.", "de": "Am Abend hörte der Regen jedoch auf, und der Himmel wurde klar." },
+    { "fr": "Alors les habitants ont mis des bougies sur leurs fenêtres, et toute la ville a brillé dans la nuit.", "de": "Da stellten die Einwohner Kerzen in ihre Fenster, und die ganze Stadt leuchtete in der Nacht." },
+    { "fr": "Depuis, c'est une tradition : le 8 décembre, beaucoup de Lyonnais mettent encore des bougies sur leurs fenêtres.", "de": "Seitdem ist das Tradition: Am 8. Dezember stellen viele Lyoner noch immer Kerzen in ihre Fenster." },
+    { "fr": "Aujourd'hui, la fête est beaucoup plus grande.", "de": "Heute ist das Fest viel größer." },
+    { "fr": "Des artistes du monde entier créent des spectacles de lumière sur les monuments, les églises et les places.", "de": "Künstler aus der ganzen Welt gestalten Lichtshows auf den Denkmälern, Kirchen und Plätzen." },
+    { "fr": "Sur la cathédrale, par exemple, des images de toutes les couleurs racontent des histoires en musique.", "de": "Auf der Kathedrale zum Beispiel erzählen Bilder in allen Farben Geschichten mit Musik." },
+    { "fr": "Chaque année, environ deux millions de visiteurs viennent voir la fête.", "de": "Jedes Jahr kommen etwa zwei Millionen Besucher zum Fest." },
+    { "fr": "Si vous voulez y aller, voici quelques conseils.", "de": "Wenn Sie hinfahren möchten, hier ein paar Tipps." },
+    { "fr": "Réservez votre hôtel très tôt : en décembre, il n'y a presque plus de chambres libres.", "de": "Buchen Sie Ihr Hotel sehr früh: Im Dezember gibt es fast keine freien Zimmer mehr." },
+    { "fr": "Mettez de bonnes chaussures et des vêtements chauds : on marche beaucoup, et il fait souvent froid.", "de": "Ziehen Sie gute Schuhe und warme Kleidung an: Man läuft viel, und es ist oft kalt." },
+    { "fr": "Après les spectacles, goûtez un vin chaud dans une petite rue du Vieux Lyon.", "de": "Probieren Sie nach den Shows einen Glühwein in einer kleinen Gasse der Lyoner Altstadt." },
+    { "fr": "Et le soir du 8 décembre, n'oubliez pas de regarder les fenêtres : les petites bougies sont toujours là.", "de": "Und vergessen Sie am Abend des 8. Dezember nicht, auf die Fenster zu schauen: Die kleinen Kerzen sind immer noch da." }
+  ],
+  "questions": [
+    {
+      "kind": "global",
+      "q": "Worum geht es?",
+      "options": ["Um das Lichterfest in Lyon und seine Geschichte", "Um die Weihnachtsmärkte in Frankreich", "Um eine berühmte Kirche in Paris"],
+      "correct": 0
+    },
+    {
+      "kind": "detail",
+      "q": "Was geschah am Abend des 8. Dezember 1852?",
+      "options": ["Die Stadt organisierte ein großes Feuerwerk.", "Die Einwohner stellten Kerzen in ihre Fenster.", "Ein Sturm zerstörte die neue Statue."],
+      "correct": 1
+    },
+    {
+      "kind": "detail",
+      "q": "Wie viele Besucher kommen jedes Jahr ungefähr?",
+      "options": ["Zweihunderttausend", "Zwanzig Millionen", "Zwei Millionen"],
+      "correct": 2
+    },
+    {
+      "kind": "detail",
+      "q": "Welchen Tipp gibt der Text?",
+      "options": ["Das Hotel früh buchen", "Mit dem Auto in die Altstadt fahren", "Nur am ersten Tag kommen"],
+      "correct": 0
+    }
+  ],
+  "gloss": { "statue": "die Statue", "bougie": "die Kerze" }
+}
